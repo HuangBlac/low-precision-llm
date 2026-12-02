@@ -1,0 +1,11 @@
+{
+  "regular_checkpoint_steps": [
+    128,
+    384,
+    512,
+    640
+  ],
+  "controller_sha256": "1304b056d740750730013320464ac6fe3768921fab1a31dcc05b689c219b1abc",
+  "reference_grid_cache": "Refresh endpoints at each optimizer update; fresh randomness per forward",
+  "cache_sha256": "55b23ab55152336c3005139518dc81b75a195758a147cb3ea34f206e5ba0155f"
+}

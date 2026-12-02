@@ -1,0 +1,22 @@
+{
+  "size": "small",
+  "seed": 174438191,
+  "mode": "stochastic",
+  "steps": 32,
+  "sequence": 256,
+  "batch": 2,
+  "lr": 0.0002,
+  "parameters": 134302464,
+  "projection_parameters": 84934656,
+  "projection_rows": 95232,
+  "initial_sample_sha256": "aa7a170cfda1c6d258a34eed6f61c8ba7f35365eab5de789b11d70e46c228f4f",
+  "sample_order_sha256": "dfbe47ac1c709fe33824c16e6b48277366aac2b580481bce1b2182963a17278a",
+  "seconds": 13.729479249974247,
+  "device": "mps",
+  "torch": "2.15.0",
+  "val": {
+    "0": 10.51794989903768,
+    "16": 8.171549816926321,
+    "32": 7.736968179543813
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "800M": {
+    "update_floor_GiB": 14.211944580078125,
+    "eligible_GiB": 9.1875,
+    "peak_GiB_at_50pct": 18.375,
+    "strict_share_ceiling_pct_using_update_floor": 64.6463258298851,
+    "scenarios": {
+      "200M_fraction": {
+        "process_GiB": 19.473914559388692,
+        "target_share_pct": 47.17849599258181
+      },
+      "430M_fraction": {
+        "process_GiB": 18.699335372971834,
+        "target_share_pct": 49.132762297422
+      },
+      "two_point_line": {
+        "process_GiB": 18.345544058298366,
+        "target_share_pct": 50.080280916194226
+      }
+    }
+  },
+  "1700M": {
+    "update_floor_GiB": 28.41521644592285,
+    "eligible_GiB": 19.3798828125,
+    "peak_GiB_at_50pct": 38.759765625,
+    "strict_share_ceiling_pct_using_update_floor": 68.20248175614624,
+    "scenarios": {
+      "200M_fraction": {
+        "process_GiB": 38.93594533362556,
+        "target_share_pct": 49.77375699098102
+      },
+      "430M_fraction": {
+        "process_GiB": 37.38725964093052,
+        "target_share_pct": 51.835526322671285
+      },
+      "two_point_line": {
+        "process_GiB": 36.19825927615898,
+        "target_share_pct": 53.53816233164572
+      }
+    }
+  },
+  "3200M": {
+    "update_floor_GiB": 50.19401550292969,
+    "eligible_GiB": 35.4375,
+    "peak_GiB_at_50pct": 70.875,
+    "strict_share_ceiling_pct_using_update_floor": 70.6010460508616,
+    "scenarios": {
+      "200M_fraction": {
+        "process_GiB": 68.77834090817365,
+        "target_share_pct": 51.52421464674876
+      },
+      "430M_fraction": {
+        "process_GiB": 66.04266744194341,
+        "target_share_pct": 53.65849286925349
+      },
+      "two_point_line": {
+        "process_GiB": 63.572986805436614,
+        "target_share_pct": 55.743015674968206
+      }
+    }
+  }
+}

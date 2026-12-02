@@ -1,0 +1,13 @@
+{
+  "size": "1700M",
+  "backend": "native",
+  "pid": 6957,
+  "full_updates": 21,
+  "val_sequences": 256,
+  "val_loss": 10.734230041503906,
+  "eligible_bytes": 20808990720,
+  "warm_mean_sec": 1.0247371720000502,
+  "peak_allocated_bytes": 36150910976,
+  "peak_reserved_bytes": 36765171712,
+  "final_process": "6957, 35578"
+}

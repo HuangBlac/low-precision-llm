@@ -1,0 +1,26 @@
+{
+  "C": {
+    "step": 640,
+    "seed": 135725581,
+    "filesize": 871968948,
+    "strict_state_dict": true,
+    "cpu_logits_shape": [
+      1,
+      8,
+      32128
+    ],
+    "finite_logits": true
+  },
+  "F": {
+    "step": 640,
+    "seed": 135725581,
+    "filesize": 871968948,
+    "strict_state_dict": true,
+    "cpu_logits_shape": [
+      1,
+      8,
+      32128
+    ],
+    "finite_logits": true
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "30M": {
+    "total_params": 71606400,
+    "target_params": 30474240,
+    "eligible_bytes": 365690880,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 1145702400,
+      "bf16_projection_and_output_weights": 102072320,
+      "bf16_projection_inputs": 34603008,
+      "bf16_swiglu_operands": 33030144
+    },
+    "peak_floor_bytes": 1315407872,
+    "share_ceiling": 0.2780056952555625,
+    "additional_bytes_at_half": -584026112
+  },
+  "50M": {
+    "total_params": 98905344,
+    "target_params": 49545216,
+    "eligible_bytes": 594542592,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 1582485504,
+      "bf16_projection_and_output_weights": 148439040,
+      "bf16_projection_inputs": 47710208,
+      "bf16_swiglu_operands": 44040192
+    },
+    "peak_floor_bytes": 1822674944,
+    "share_ceiling": 0.32619233284418264,
+    "additional_bytes_at_half": -633589760
+  },
+  "100M": {
+    "total_params": 168576000,
+    "target_params": 102760448,
+    "eligible_bytes": 1233125376,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 2697216000,
+      "bf16_projection_and_output_weights": 271319040,
+      "bf16_projection_inputs": 73400320,
+      "bf16_swiglu_operands": 69206016
+    },
+    "peak_floor_bytes": 3111141376,
+    "share_ceiling": 0.3963578722306189,
+    "additional_bytes_at_half": -644890624
+  },
+  "200M": {
+    "total_params": 285436160,
+    "target_params": 203161600,
+    "eligible_bytes": 2437939200,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 4566978560,
+      "bf16_projection_and_output_weights": 488570880,
+      "bf16_projection_inputs": 115343360,
+      "bf16_swiglu_operands": 110100480
+    },
+    "peak_floor_bytes": 5280993280,
+    "share_ceiling": 0.46164406405001146,
+    "additional_bytes_at_half": -405114880
+  },
+  "430M": {
+    "total_params": 549990272,
+    "target_params": 443023360,
+    "eligible_bytes": 5316280320,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 8799844352,
+      "bf16_projection_and_output_weights": 992968704,
+      "bf16_projection_inputs": 194248704,
+      "bf16_swiglu_operands": 184025088
+    },
+    "peak_floor_bytes": 10171086848,
+    "share_ceiling": 0.5226855693445751,
+    "additional_bytes_at_half": 461473792
+  },
+  "800M": {
+    "total_params": 953747456,
+    "target_params": 822083584,
+    "eligible_bytes": 9865003008,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 15259959296,
+      "bf16_projection_and_output_weights": 1775763456,
+      "bf16_projection_inputs": 293601280,
+      "bf16_swiglu_operands": 276824064
+    },
+    "peak_floor_bytes": 17606148096,
+    "share_ceiling": 0.5603158029916415,
+    "additional_bytes_at_half": 2123857920
+  },
+  "1700M": {
+    "total_params": 1906912896,
+    "target_params": 1734082560,
+    "eligible_bytes": 20808990720,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 30510606336,
+      "bf16_projection_and_output_weights": 3640885248,
+      "bf16_projection_inputs": 477102080,
+      "bf16_swiglu_operands": 440401920
+    },
+    "peak_floor_bytes": 35068995584,
+    "share_ceiling": 0.5933728746281506,
+    "additional_bytes_at_half": 6548985856
+  },
+  "3200M": {
+    "total_params": 3368463360,
+    "target_params": 3170893824,
+    "eligible_bytes": 38050725888,
+    "components_bytes": {
+      "fp32_parameters_gradients_and_two_moments": 53895413760,
+      "bf16_projection_and_output_weights": 6539182080,
+      "bf16_projection_inputs": 763363328,
+      "bf16_swiglu_operands": 704643072
+    },
+    "peak_floor_bytes": 61902602240,
+    "share_ceiling": 0.6146870165566726,
+    "additional_bytes_at_half": 14198849536
+  }
+}

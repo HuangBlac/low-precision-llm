@@ -1,0 +1,24 @@
+{
+  "provider": "智星云",
+  "accelerator": "Tesla V100-SXM2-32GB",
+  "gpu_count": 1,
+  "starts_at": "2026-12-01T20:48:37+08:00",
+  "expires_at": "2026-12-01T21:48:37+08:00",
+  "voucher_hours": 1,
+  "cash_cny": 0.0,
+  "auto_renew": false,
+  "training_seed_name": "sakiko",
+  "training_seed": 135725581,
+  "branch_order": [
+    "C",
+    "F",
+    "A"
+  ],
+  "optimizer_updates_per_branch": 640,
+  "precision": "E4M3 quantized projection operands with FP16 execution; FP32 AdamW moments",
+  "validation_tokens_per_evaluation": 131072,
+  "training_tokens_per_branch": 2621440,
+  "remaining_voucher_hours_at_readback": 5,
+  "provider_status": "已停止",
+  "provider_end_time": "2026-12-01T21:50:43+08:00"
+}

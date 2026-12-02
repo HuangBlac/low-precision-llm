@@ -1,0 +1,20 @@
+. | birth 2026-12-01 17:54:26.313101554 +0800 | modified 2026-12-01 18:42:31.546711789 +0800
+train.npy | birth 2026-12-01 17:54:27.422087865 +0800 | modified 2026-12-01 16:53:06.615363617 +0800
+install-torch.log | birth 2026-12-01 17:55:35.915240674 +0800 | modified 2026-12-01 17:55:37.886404187 +0800
+headers.log | birth 2026-12-01 17:58:22.316944606 +0800 | modified 2026-12-01 17:59:52.523257574 +0800
+uv.lock | birth 2026-12-01 18:09:26.628992150 +0800 | modified 2026-12-01 18:09:26.998915457 +0800
+mirror-wheels.log | birth 2026-12-01 18:18:19.715835602 +0800 | modified 2026-12-01 18:23:08.067647006 +0800
+uv-sync.log | birth 2026-12-01 18:23:09.948694090 +0800 | modified 2026-12-01 18:23:14.795867945 +0800
+torch-probe.txt | birth 2026-12-01 18:23:14.795867945 +0800 | modified 2026-12-01 18:23:17.877015456 +0800
+records/800M.log | birth 2026-12-01 18:23:32.699408464 +0800 | modified 2026-12-01 18:23:50.972774049 +0800
+records/800M/gate.json | birth 2026-12-01 18:23:50.971081619 +0800 | modified 2026-12-01 18:23:50.972774049 +0800
+TimeoutError nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.mirrorpart 117440512 retry
+TimeoutError nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.mirrorpart 117440512 retry
+TimeoutError nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.mirrorpart 83886080 retry
+18:23:08 nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl 145942937
+Resolved 30 packages in 1ms
+Prepared 30 packages in 3.79s
+Installed 30 packages in 982ms
+/root/eco/.venv/bin/python 2.14.1+cu130 13.0 2.5.5 NVIDIA A100-SXM4-40GB
+{"step": 1, "loss": 10.814598083496094, "grad_norm": 9.733654022216797}
+{"step": 2, "loss": 10.774406433105469, "grad_norm": 8.959732055664062}

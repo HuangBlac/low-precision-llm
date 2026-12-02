@@ -1,0 +1,91 @@
+{
+  "seed": 135725581,
+  "step": 640,
+  "folder": "https://drive.google.com/drive/folders/1bJRHGl0-EgxMYjlQVORnxoWndai6RF_u",
+  "models": {
+    "C": {
+      "contents": "complete model.state_dict, excluding AdamW state",
+      "bytes": 871968948,
+      "drive_id": "1eLDAXSfbpystg_rWqb4xxl0zS5GAygYt",
+      "sha256": "add83aeddd531f18562923f9d9eb6bb951af61690d3e761c3fd0d3fee5dde241",
+      "md5": "b7a3e01e0d58bcb8b6fe326ff6e6060d"
+    },
+    "F": {
+      "contents": "complete model.state_dict, excluding AdamW state",
+      "bytes": 871968948,
+      "drive_id": "1P0E6mcHg_7uriDSEXkPwcMrL3bytawYX",
+      "sha256": "eaf9136d3b48b286726c6150eacb9c2d89a7a89378ccae7053ccfd8c7aacece0",
+      "md5": "013834f9cfecc8b56730594f5af4c4a7"
+    },
+    "A": {
+      "contents": "both validated evaluation representations, E4M3 and FP16; includes loader; FP32 masters and AdamW state not stored",
+      "bytes": 1075606922,
+      "drive_id": "1iBcc5xCxGnL0nQ-cL6xveMyzEmib7gzc",
+      "webViewLink": "https://drive.google.com/file/d/1iBcc5xCxGnL0nQ-cL6xveMyzEmib7gzc/view?usp=drivesdk",
+      "sha256": "24dc74c3f0119c762c27f46b7870c10dc8de629349ff7723b7c9726c58c8f479",
+      "md5": "2a0f9883e7e2e093b4288b5cdecbe86e"
+    }
+  },
+  "paired_result_sha256": "32e89ee48a78f237dd8e5e0d21d9a51333f903fa8abf87381b1628600892d107",
+  "A_load_check": {
+    "seed": 135725581,
+    "step": 640,
+    "archive": "sakiko-V100-A-step640-evaluation-weights.zip",
+    "sha256": "24dc74c3f0119c762c27f46b7870c10dc8de629349ff7723b7c9726c58c8f479",
+    "cpu_loader_smoke": {
+      "e4m3": {
+        "shape": [
+          1,
+          8,
+          32128
+        ],
+        "finite": true
+      },
+      "fp16": {
+        "shape": [
+          1,
+          8,
+          32128
+        ],
+        "finite": true
+      }
+    },
+    "fp16_v100_proof": {
+      "seed": 135725581,
+      "branch": "A",
+      "step": 640,
+      "mode": "fp16",
+      "targets": 131072,
+      "evaluated_nll": 6.095916271209717,
+      "training_record_nll": 6.095916271209717,
+      "exact": true,
+      "model_state": "exact FP16 evaluation operands"
+    }
+  },
+  "CF_load_check": {
+    "C": {
+      "step": 640,
+      "seed": 135725581,
+      "filesize": 871968948,
+      "strict_state_dict": true,
+      "cpu_logits_shape": [
+        1,
+        8,
+        32128
+      ],
+      "finite_logits": true
+    },
+    "F": {
+      "step": 640,
+      "seed": 135725581,
+      "filesize": 871968948,
+      "strict_state_dict": true,
+      "cpu_logits_shape": [
+        1,
+        8,
+        32128
+      ],
+      "finite_logits": true
+    }
+  }
+}

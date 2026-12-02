@@ -1,0 +1,20 @@
+{
+  "device": "mps",
+  "torch": "2.15.0",
+  "seed": 135725581,
+  "step": 640,
+  "evaluator": "FP16 operands, original C4 validation windows, fixed prefixes",
+  "validation_file_sha256": "d5333e3197da16b196f3b540677af3e45d329c922ae02d65abbe6253ec8b311b",
+  "stride": 1,
+  "windows": 256,
+  "tokens": 131072,
+  "reference_nll": 6.09592238508241,
+  "direct_nll": 6.093624982611473,
+  "mean_delta": -0.0022974024709374596,
+  "mean_absolute_delta": 0.17257155341661123,
+  "fraction_positive": 0.49680328369140625,
+  "top1_disagreements": 21090,
+  "reference_only_correct": 1556,
+  "direct_only_correct": 1546,
+  "both_correct": 17611
+}

@@ -1,0 +1,73 @@
+{
+  "800M": {
+    "exit_code": 0,
+    "eligible_MiB": 9408.0,
+    "driver_sample_max_MiB": 18248,
+    "peak_allocated_MiB": 17356.94775390625,
+    "peak_reserved_MiB": 17732.0,
+    "max_target_share_pct": 51.55633494081543,
+    "ruled_out_at_half": false
+  },
+  "1700M": {
+    "exit_code": 0,
+    "eligible_MiB": 19845.0,
+    "driver_sample_max_MiB": 35584,
+    "peak_allocated_MiB": 34465.1328125,
+    "peak_reserved_MiB": 35068.0,
+    "max_target_share_pct": 55.769446942446045,
+    "ruled_out_at_half": false
+  },
+  "30M": {
+    "exit_code": 0,
+    "eligible_MiB": 348.75,
+    "driver_sample_max_MiB": 2128,
+    "peak_allocated_MiB": 1474.1923828125,
+    "peak_reserved_MiB": 1612.0,
+    "max_target_share_pct": 16.388627819548873,
+    "ruled_out_at_half": true
+  },
+  "50M": {
+    "exit_code": 0,
+    "eligible_MiB": 567.0,
+    "driver_sample_max_MiB": 2664,
+    "peak_allocated_MiB": 1981.02734375,
+    "peak_reserved_MiB": 2148.0,
+    "max_target_share_pct": 21.283783783783782,
+    "ruled_out_at_half": true
+  },
+  "100M": {
+    "exit_code": 0,
+    "eligible_MiB": 1176.0,
+    "driver_sample_max_MiB": 4014,
+    "peak_allocated_MiB": 3296.85498046875,
+    "peak_reserved_MiB": 3498.0,
+    "max_target_share_pct": 29.29745889387145,
+    "ruled_out_at_half": true
+  },
+  "200M": {
+    "exit_code": 0,
+    "eligible_MiB": 2325.0,
+    "driver_sample_max_MiB": 6226,
+    "peak_allocated_MiB": 5390.65380859375,
+    "peak_reserved_MiB": 5710.0,
+    "max_target_share_pct": 37.34339865081915,
+    "ruled_out_at_half": true
+  },
+  "430M": {
+    "exit_code": 0,
+    "eligible_MiB": 5070.0,
+    "driver_sample_max_MiB": 11298,
+    "peak_allocated_MiB": 10246.43701171875,
+    "peak_reserved_MiB": 10782.0,
+    "max_target_share_pct": 44.87519915029209,
+    "ruled_out_at_half": true
+  },
+  "1700M-steady": {
+    "exit_code": 1,
+    "error": "torch._dynamo.exc.FailOnRecompileLimitHit: Hard failure due to fullgraph=True"
+  },
+  "800M-steady": {
+    "exit_code": 1,
+    "error": "torch._dynamo.exc.FailOnRecompileLimitHit: Hard failure due to fullgraph=True"
+  }
+}

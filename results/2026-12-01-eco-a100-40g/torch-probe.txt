@@ -1,0 +1,1 @@
+/root/eco/.venv/bin/python 2.14.1+cu130 13.0 2.5.5 NVIDIA A100-SXM4-40GB

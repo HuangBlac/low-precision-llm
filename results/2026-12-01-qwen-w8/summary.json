@@ -1,0 +1,46 @@
+{
+  "model": "Qwen2.5-0.5B Base",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "dataset": "WikiText-2 raw test",
+  "device": "mps",
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "context": 512,
+  "blocks": 32,
+  "targets": 15910,
+  "corpus_tokens": 299078,
+  "results": {
+    "bf16": {
+      "projections": 0,
+      "model_tensor_bytes": 988065664,
+      "nll": 2.768304790542382,
+      "ppl": 15.93160369998154,
+      "delta_nll": 0.0,
+      "ppl_change_pct": 0.0
+    },
+    "attention": {
+      "projections": 96,
+      "model_tensor_bytes": 944123776,
+      "nll": 2.769724295260695,
+      "ppl": 15.954234745241607,
+      "delta_nll": 0.0014195047183132026,
+      "ppl_change_pct": 0.14205126920205802
+    },
+    "mlp": {
+      "projections": 72,
+      "model_tensor_bytes": 674789248,
+      "nll": 2.772635946507577,
+      "ppl": 16.000755606126063,
+      "delta_nll": 0.004331155965195066,
+      "ppl_change_pct": 0.4340548977163162
+    },
+    "both": {
+      "projections": 168,
+      "model_tensor_bytes": 630847360,
+      "nll": 2.773807420616701,
+      "ppl": 16.01951106066484,
+      "delta_nll": 0.005502630074319281,
+      "ppl_change_pct": 0.5517797350394915
+    }
+  }
+}

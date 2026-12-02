@@ -1,0 +1,35 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "pytorch": "2.14.1+cu130",
+  "seed": 174438191,
+  "pid": 6479,
+  "size": "800M",
+  "layers": 16,
+  "width": 2048,
+  "heads": 16,
+  "ffn": 5632,
+  "peak_lr": 7.5e-05,
+  "vocab": 32128,
+  "untied": true,
+  "params": 953747456,
+  "target_params": 822083584,
+  "eligible_bytes": 9865003008,
+  "peak_allocated_bytes": 18200078848,
+  "peak_reserved_bytes": 18593349632,
+  "upper_bound_fraction": 0.5420307840635571,
+  "fail_even_using_allocated": false,
+  "samples": [
+    {
+      "when": "after_second_micro_forward",
+      "allocated": 18033092608,
+      "reserved": 18129879040,
+      "processes": "6479, 17806"
+    },
+    {
+      "when": "after_second_update",
+      "allocated": 15285611008,
+      "reserved": 18593349632,
+      "processes": "6479, 18248"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Colab assignment outcomes, Shanghai local time. Backend status text copied from the CLI.
+2026-12-01T17:14:13+08:00  POST /tun/m/assign  L4  Service Unavailable
+2026-12-01T17:15:29+08:00  POST /tun/m/assign  A100  Service Unavailable
+2026-12-01T17:17:00+08:00  POST /tun/m/assign  A100  Service Unavailable
+[colab] No active sessions found on server.

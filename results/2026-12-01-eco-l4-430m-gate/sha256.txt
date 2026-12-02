@@ -1,0 +1,5 @@
+bee840a6732e9606929b5f377da693d2ce4ca2d6b7b08785231e6a1ba0463ccc  results/2026-12-01-eco-l4-430m-gate/gate.json
+9261d5092b86b8d921a808455ca39cd6ec4801a04099dfe5d75ec55a8f7d12ae  results/2026-12-01-eco-l4-430m-gate/gate.log
+054311882acaad91d9dbaae7f9cbb1a66e6da6332ab9e1a199a7a04fa7f41ad6  experiments/eco_memory_gate.py
+511b652daf1a6e3682a8f97a8f6c826760cd439385b03ca8640905035dba5936  experiments/eco_diagnostics.py
+f1d38eb88541b02506f9e8de0a5721eacc655a12964bad890b9bcce1b91a4aa7  results/2026-12-01-eco-l4-gate/train.npy

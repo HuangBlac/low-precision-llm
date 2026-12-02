@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+"""Prepare an environment before renting a GPU, then run any project's command."""
+
+import argparse
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tarfile
+import tempfile
+import time
+
+
+HERE = Path(__file__).resolve().parent
+STATE = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "gpu-env"
+CLIENT = Path.home() / ".config/gpu-env/client.json"
+STORE = Path(os.environ.get("GPU_ENV_STORE", Path.home() / ".local/share/gpu-env/releases")).expanduser()
+
+
+def release_path(value):
+    if value in (".", "..") or "/" in value or value.startswith("~"):
+        return Path(value).expanduser()
+    return STORE / value
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for block in iter(lambda: f.read(2**20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def docker_client():
+    config = json.loads(CLIENT.read_text()) if CLIENT.exists() else {}
+    if config and not (os.environ.get("DOCKER_HOST") or os.environ.get("DOCKER_CONTEXT")):
+        if "lima" in config:
+            vm = [config["lima"], "list", "--format", "{{.Status}}", config["instance"]]
+            if subprocess.check_output(vm, text=True).strip() != "Running":
+                subprocess.run([config["lima"], "start", "--tty=false", config["instance"]], check=True)
+        return [config["docker"], "--host", config["host"]]
+    return [shutil.which("docker") or config.get("docker", "docker")]
+
+
+def image_metadata(archive, platform):
+    # Docker save has two layouts. Both include manifest.json; newer engines
+    # can identify the same image by its OCI index instead of its config ID.
+    small = {}
+    with tarfile.open(archive, "r|*", bufsize=1024 * 1024) as tar:
+        for member in tar:
+            if member.isfile() and 0 < member.size <= 2**20:
+                data = tar.extractfile(member).read()
+                if data.lstrip().startswith((b"{", b"[")):
+                    try:
+                        small[member.name.removeprefix("./")] = json.loads(data)
+                    except (UnicodeDecodeError, ValueError):
+                        pass
+    choices = []
+    for row in small.get("manifest.json", []):
+        config = small.get(row["Config"], {})
+        if row.get("RepoTags") and f"{config.get('os')}/{config.get('architecture')}" == platform:
+            choices.append(row)
+    if len(choices) != 1:
+        raise ValueError(f"Expected one tagged {platform} image in the Docker save archive, found {len(choices)}")
+    row = choices[0]
+    cfg = small[row["Config"]]
+    config_id = "sha256:" + Path(row["Config"]).name.removesuffix(".json")
+    if not re.fullmatch("sha256:[0-9a-f]{64}", config_id):
+        raise ValueError("Invalid Docker configuration digest")
+    ids = [config_id]
+    for name, value in small.items():
+        if not isinstance(value, dict) or not name.startswith("blobs/sha256/"):
+            continue
+        config = value.get("config")
+        if isinstance(config, dict) and config.get("digest") == config_id:
+            ids.append("sha256:" + Path(name).name)
+    for desc in small.get("index.json", {}).get("manifests", []):
+        obj = small.get("blobs/sha256/" + desc["digest"].split(":")[-1], {})
+        if any(child["digest"] in ids for child in obj.get("manifests", [])):
+            ids.append(desc["digest"])
+    return dict(tag=row["RepoTags"][0], ids=ids, platform=platform,
+                layers=cfg["rootfs"]["diff_ids"])
+
+
+def pack(args):
+    destination = args.release.resolve()
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    if destination.exists():
+        raise ValueError(f"Use a new release directory: {destination}")
+    with tempfile.TemporaryDirectory(dir=destination.parent) as temp:
+        bundle = Path(temp) / "release"
+        bundle.mkdir()
+        if args.uv:
+            from gpu_env_native import prepare
+            prepare(args.uv.resolve(), bundle, args.wheel_cache.expanduser().resolve())
+            meta = {"backend": "uv"}
+            python_hash = json.loads((bundle / "manifest.json").read_text())["files"]["python.tar.gz"]
+            (bundle / "python.sha256").write_text(f"{python_hash}  python.tar.gz\n")
+        else:
+            archive = bundle / "image.tar"
+            if args.archive:
+                shutil.copyfile(args.archive, archive)
+            else:
+                docker = docker_client()
+                if args.dockerfile:
+                    image = "gpu-env/build:" + os.urandom(8).hex()
+                    context = (args.context or args.dockerfile.parent).resolve()
+                    subprocess.run(docker + ["build", "--platform", args.platform, "--load",
+                                             "-t", image, "-f", str(args.dockerfile.resolve()), str(context)], check=True)
+                else:
+                    image = args.image
+                image_id = subprocess.check_output(docker + ["image", "inspect", "-f", "{{.Id}}", image], text=True).strip()
+                tag = "gpu-env/bundle:" + image_id.split(":")[-1]
+                subprocess.run(docker + ["tag", image_id, tag], check=True)
+                subprocess.run(docker + ["save", "-o", str(archive), tag], check=True)
+            meta = {"backend": "docker", **image_metadata(archive, args.platform), "sha256": digest(archive)}
+        meta["format"] = 1
+        (bundle / "release.json").write_text(json.dumps(meta, indent=2) + "\n")
+        for name in ("gpu-env", "gpu-env-bootstrap", "gpu_env_native.py"):
+            shutil.copy2(HERE / name, bundle / name)
+        bundle.rename(destination)
+    print(destination)
+
+
+def docker_image(release, meta, docker):
+    def inspect(ref):
+        result = subprocess.run(docker + ["image", "inspect", ref], text=True, capture_output=True)
+        return json.loads(result.stdout)[0] if result.returncode == 0 else None
+
+    def find_local():
+        for ref in reversed(meta["ids"]):
+            item = inspect(ref)
+            if item:
+                return item["Id"]
+        return None
+
+    local = find_local()
+    if local:
+        return local
+    locks = STATE / "locks"
+    locks.mkdir(parents=True, exist_ok=True)
+    with (locks / ("docker-" + meta["sha256"])).open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        local = find_local()
+        if local:
+            return local
+        archive = release / "image.tar"
+        if digest(archive) != meta["sha256"]:
+            raise ValueError(f"Archive checksum mismatch: {archive}")
+        subprocess.run(docker + ["load", "-i", str(archive)], check=True, stdout=sys.stderr)
+        local = find_local()
+        if not local:
+            raise ValueError("Docker loaded the archive but did not expose its expected image ID")
+        return local
+
+
+def operate(args, command):
+    release = args.release.resolve()
+    meta = json.loads((release / "release.json").read_text())
+    if meta.get("format") != 1:
+        raise ValueError("Unsupported release format")
+    started = time.monotonic()
+    work = args.workdir.resolve() if getattr(args, "workdir", None) else None
+    if work is not None and not work.is_dir():
+        raise ValueError(f"Missing project directory: {work}")
+
+    if meta["backend"] == "docker":
+        docker = docker_client()
+        image = docker_image(release, meta, docker)
+        prefix = docker + ["run", "--rm", "--pull=never", "--platform", meta["platform"]]
+        if args.action != "warm":
+            if work:
+                prefix += ["--mount", f"type=bind,source={work},target=/workspace", "-w", "/workspace"]
+            if args.offline:
+                prefix += ["--network", "none"]
+            if args.gpus != "none":
+                devices = f'"{args.gpus}"' if "," in args.gpus else args.gpus
+                prefix += ["--gpus", devices]
+            for mount in args.mount:
+                prefix += ["-v", mount]
+            for key in args.env:
+                prefix += ["-e", key]
+            if args.host_pid:
+                prefix.append("--pid=host")
+            if args.action == "check":
+                prefix += ["--entrypoint", command[0]]
+                command = command[1:]
+            elif args.entrypoint:
+                prefix += ["--entrypoint", args.entrypoint]
+        prefix.append(image)
+        env = None
+    elif meta["backend"] == "uv":
+        from gpu_env_native import restore
+        python = Path(restore(release, STATE))
+        env = {**os.environ, "VIRTUAL_ENV": str(python.parent.parent),
+               "PATH": str(python.parent) + os.pathsep + os.environ.get("PATH", "")}
+        if args.action != "warm":
+            if args.mount or args.entrypoint or args.host_pid or args.offline:
+                raise ValueError("Mount, entrypoint, PID and network namespace options require Docker; uv restores offline")
+            if args.gpus == "none":
+                env["CUDA_VISIBLE_DEVICES"] = ""
+            elif args.gpus != "all":
+                if not args.gpus.startswith("device="):
+                    raise ValueError("For native uv use --gpus all, none, or device=0,1")
+                env["CUDA_VISIBLE_DEVICES"] = args.gpus.removeprefix("device=")
+            for setting in args.env:
+                key, eq, value = setting.partition("=")
+                if eq:
+                    env[key] = value
+        prefix = []
+    else:
+        raise ValueError("Unsupported environment backend")
+    print(f"{meta['backend']} environment ready in {time.monotonic()-started:.2f} s", file=sys.stderr)
+    if args.action == "warm":
+        return 0
+    return subprocess.run(prefix + command, env=env, cwd=work).returncode
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    actions = parser.add_subparsers(dest="action", required=True)
+    build = actions.add_parser("pack", help="prepare a self-contained release on a CPU machine")
+    actions.add_parser("list", help="list named releases in GPU_ENV_STORE")
+    build.add_argument("release", type=release_path)
+    source = build.add_mutually_exclusive_group(required=True)
+    source.add_argument("--image", help="existing Docker image to export")
+    source.add_argument("--dockerfile", type=Path, help="build a project's own Dockerfile")
+    source.add_argument("--archive", type=Path, help="existing Docker save archive, optionally compressed")
+    source.add_argument("--uv", type=Path, help="directory with .python-version, pyproject.toml and uv.lock")
+    build.add_argument("--platform", default="linux/amd64", help="target Docker platform")
+    build.add_argument("--context", type=Path, help="Docker build context (default: Dockerfile's directory)")
+    build.add_argument("--wheel-cache", type=Path, default=STATE / "wheels")
+    for action, help_text in [("warm", "load or restore the environment without running a job"),
+                              ("check", "probe the selected environment"),
+                              ("run", "execute the command following --")]:
+        p = actions.add_parser(action, help=help_text)
+        p.add_argument("release", type=release_path)
+        if action != "warm":
+            p.add_argument("--workdir", type=Path, default=Path.cwd() if action == "run" else None,
+                           help="project directory on the execution host (run defaults to the current directory)")
+            p.add_argument("--gpus", default="all", help="all, none, or a Docker device selection")
+            p.add_argument("--mount", action="append", default=[], help="additional Docker volume, e.g. /data:/data:ro")
+            p.add_argument("--env", action="append", default=[], help="forward a name or set NAME=value")
+            p.add_argument("--entrypoint", help="override the Docker image entrypoint for run")
+            p.add_argument("--host-pid", action="store_true", help="use host PIDs for process-level GPU profiling")
+            p.add_argument("--offline", action="store_true", help="disable the Docker container's network for this command")
+    values = sys.argv[1:]
+    sep = values.index("--") if "--" in values else len(values)
+    args = parser.parse_args(values[:sep])
+    command = values[sep+1:]
+    if args.action == "list":
+        for path in sorted(STORE.glob("*/release.json")):
+            meta = json.loads(path.read_text())
+            print(f"{path.parent.name}\t{meta['backend']}\t{meta.get('platform', 'linux/amd64')}")
+        return 0
+    if args.action in ("pack", "warm") and command:
+        parser.error("only run and check accept a command")
+    if args.action == "pack":
+        if args.context and not args.dockerfile:
+            parser.error("--context requires --dockerfile")
+        if args.uv and args.platform != "linux/amd64":
+            parser.error("the native uv backend targets linux/amd64; use a Docker image for other platforms")
+        if args.uv and sys.version_info < (3, 11):
+            for program in ("python3.13", "python3.12", "python3.11", "python3.14"):
+                executable = shutil.which(program)
+                if executable:
+                    os.execv(executable, [executable, str(HERE / "gpu-env"), *sys.argv[1:]])
+            parser.error("preparing a uv bundle requires Python 3.11+ on the build machine")
+        pack(args)
+        return 0
+    if args.action == "run" and not command:
+        parser.error("append -- followed by the project command")
+    if args.action == "check" and not command:
+        command = ["python", "--version"] if args.gpus == "none" else ["nvidia-smi", "-L"]
+    return operate(args, command)
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except subprocess.CalledProcessError as exc:
+        sys.exit(exc.returncode)
+    except (ValueError, OSError, RuntimeError, tarfile.TarError) as exc:
+        sys.exit(str(exc))

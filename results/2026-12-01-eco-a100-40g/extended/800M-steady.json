@@ -1,0 +1,13 @@
+{
+  "size": "800M",
+  "backend": "native",
+  "pid": 8063,
+  "full_updates": 21,
+  "val_sequences": 256,
+  "val_loss": 10.174689292907715,
+  "eligible_bytes": 9865003008,
+  "warm_mean_sec": 0.6572391328499861,
+  "peak_allocated_bytes": 18207421952,
+  "peak_reserved_bytes": 18599641088,
+  "final_process": "8063, 18254"
+}

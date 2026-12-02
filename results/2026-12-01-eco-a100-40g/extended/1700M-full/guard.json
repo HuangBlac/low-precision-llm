@@ -1,0 +1,13 @@
+{
+  "guard_pid": 8092,
+  "cuda_visible_bytes": 42405855232,
+  "nvml_device_total_MiB": 40960,
+  "device_upper_bytes": 42950721536,
+  "guard_fixed_MiB": 1961,
+  "guard_initial_extra_MiB": 4096,
+  "initial_upper_bytes": 36599496704,
+  "upper_bytes": 40894464000,
+  "training_pid": 8102,
+  "all_moments_materialized_before_release": true,
+  "exit_code": 0
+}

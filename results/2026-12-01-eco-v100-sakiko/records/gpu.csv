@@ -1,0 +1,2 @@
+name, uuid, memory.total [MiB], driver_version
+Tesla V100-SXM2-32GB, GPU-ab8e0d4b-aefe-8acf-d038-22d5eae8362e, 32768 MiB, 550.127.05

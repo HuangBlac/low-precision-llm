@@ -1,0 +1,35 @@
+{
+  "seed": 135725581,
+  "step": 640,
+  "archive": "sakiko-V100-A-step640-evaluation-weights.zip",
+  "sha256": "24dc74c3f0119c762c27f46b7870c10dc8de629349ff7723b7c9726c58c8f479",
+  "cpu_loader_smoke": {
+    "e4m3": {
+      "shape": [
+        1,
+        8,
+        32128
+      ],
+      "finite": true
+    },
+    "fp16": {
+      "shape": [
+        1,
+        8,
+        32128
+      ],
+      "finite": true
+    }
+  },
+  "fp16_v100_proof": {
+    "seed": 135725581,
+    "branch": "A",
+    "step": 640,
+    "mode": "fp16",
+    "targets": 131072,
+    "evaluated_nll": 6.095916271209717,
+    "training_record_nll": 6.095916271209717,
+    "exact": true,
+    "model_state": "exact FP16 evaluation operands"
+  }
+}

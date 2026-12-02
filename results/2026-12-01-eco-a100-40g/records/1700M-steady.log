@@ -1,0 +1,98 @@
+{"step": 1, "s": 2.912351998000304, "train_loss": 10.900962829589844}
+{"step": 2, "s": 1.0246500360003665, "train_loss": 10.931991577148438}
+{"step": 3, "s": 1.010771551000289, "train_loss": 10.891548156738281}
+{"step": 4, "s": 1.0057984860000033, "train_loss": 10.888862609863281}
+{"step": 5, "s": 1.0009338059999209, "train_loss": 10.858688354492188}
+{"step": 6, "s": 1.005801989000247, "train_loss": 10.819572448730469}
+{"step": 7, "s": 1.0096820789999583, "train_loss": 10.788505554199219}
+{"step": 8, "s": 1.007104698999683, "train_loss": 10.68792724609375}
+{"step": 9, "s": 1.0022128750001684, "train_loss": 10.606422424316406}
+{"step": 10, "s": 1.000105269999949, "train_loss": 10.55084228515625}
+{"step": 11, "s": 1.0036453850002545, "train_loss": 10.434761047363281}
+{"step": 12, "s": 1.005607628999769, "train_loss": 10.295768737792969}
+{"step": 13, "s": 1.0039552230000481, "train_loss": 10.3720703125}
+{"step": 14, "s": 1.0021590559999822, "train_loss": 9.995590209960938}
+{"step": 15, "s": 1.0059593779997158, "train_loss": 9.97903060913086}
+{"step": 16, "s": 1.0090549320002538, "train_loss": 9.693567276000977}
+{"step": 17, "s": 1.0115862799998467, "train_loss": 9.668630599975586}
+{"step": 18, "s": 1.0062000869997973, "train_loss": 9.572492599487305}
+{"step": 19, "s": 1.0042281860000912, "train_loss": 9.466635704040527}
+{"step": 20, "s": 1.0074743599998328, "train_loss": 9.242886543273926}
+{"step": 21, "s": 1.0077002259999972, "train_loss": 9.05478286743164}
+W1201 18:25:59.402000 6854 .venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1201 18:25:59.402000 6854 .venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'row_quant' (/root/eco/eco_memory_gate.py:29)
+W1201 18:25:59.402000 6854 .venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/5: expected type of 'x' to be <class 'torch.Tensor'>, but found <class 'torch.nn.parameter.Parameter'>
+W1201 18:25:59.402000 6854 .venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1201 18:25:59.402000 6854 .venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+Traceback (most recent call last):
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2038, in _compile
+    raise_unimplemented_cache_limit_exceeded()
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2022, in raise_unimplemented_cache_limit_exceeded
+    unimplemented(
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_dynamo/exc.py", line 775, in unimplemented
+    raise Unsupported(msg, gb_type, skip_frame)
+torch._dynamo.exc.Unsupported: Dynamo recompile limit exceeded
+  Explanation: Dynamo attempted to recompile the code object too many times, exceeding the recompile_limit cache size limit (currently set to 8). Excessive recompilations can degrade performance due to the compilation overhead of each recompilation.
+  Hint: To monitor recompilations, enable TORCH_LOGS=recompiles. If recompilations are expected, consider increasing torch._dynamo.config.recompile_limit to an appropriate value.
+  Hint: See https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html for tips on dealing with recompilations.
+
+  Developer debug context: Limit type: recompile_limit
+
+ For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0039.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/eco/steady_gate.py", line 85, in <module>
+    main()
+  File "/root/eco/steady_gate.py", line 69, in main
+    heldout = torch.stack([loss_for(validation, i*512) for i in range(256)]).mean().item()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/steady_gate.py", line 41, in loss_for
+    logits = model(xy[:-1][None])
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/eco_memory_gate.py", line 99, in forward
+    x = block(x, self.cos, self.sin)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/eco_memory_gate.py", line 78, in forward
+    return x + self.down(F.silu(self.gate(a))*self.up(a))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/eco_memory_gate.py", line 56, in forward
+    return F.linear(Quantize.apply(x, False), Quantize.apply(self.weight, True))
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/eco_memory_gate.py", line 47, in forward
+    return row_quant(x, stochastic)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/steady_gate.py", line 66, in <lambda>
+    gate.row_quant = lambda tensor, stochastic: original(tensor, False)
+                                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1261, in compile_wrapper
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2649, in __call__
+    result = self._torchdynamo_orig_backend(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 778, in __call__
+    result = _compile(
+             ^^^^^^^^^
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2045, in _compile
+    raise FailOnRecompileLimitHit(
+torch._dynamo.exc.FailOnRecompileLimitHit: Hard failure due to fullgraph=True

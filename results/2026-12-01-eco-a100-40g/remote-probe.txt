@@ -1,0 +1,9 @@
+name, uuid, memory.total [MiB], driver_version
+NVIDIA A100-SXM4-40GB, GPU-dfb5b8dd-92e9-ad0a-0052-8d12355430da, 40960 MiB, 595.84
+PRETTY_NAME="Ubuntu 24.04.3 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.1Gi        12Gi        13Mi       2.6Gi        14Gi
+Swap:          8.0Gi          0B       8.0Gi
+Python 3.12.3

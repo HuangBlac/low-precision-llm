@@ -1,0 +1,18 @@
+[project]
+name = "nanogpt-l4"
+version = "0.1.0"
+requires-python = "==3.12.3"
+dependencies = [
+    "matplotlib==3.11.2",
+    "numpy==2.5.5",
+    "requests==2.34.2",
+    # The Linux x86_64 PyPI wheel reports 2.14.1+cu130 at runtime.
+    "torch==2.14.1",
+    "torchao==0.10.0",
+    "triton==3.8.0",
+]
+
+[tool.uv]
+package = false
+required-version = "==0.13.10"
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]

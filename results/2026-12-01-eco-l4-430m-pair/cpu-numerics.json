@@ -1,0 +1,36 @@
+{
+  "device": "cpu",
+  "pytorch": "2.15.0",
+  "model": {
+    "microbatches": 3,
+    "tokens_per_microbatch": 512,
+    "logits_exact": true,
+    "gradients_exact": true,
+    "first_writeback_exact_across_c_and_f": true,
+    "private_rng": true,
+    "target_weights": 327680,
+    "compact_weight_and_moment_bytes": 2958336
+  },
+  "adamw_reference": {
+    "branches": [
+      "C",
+      "F"
+    ],
+    "learning_rates": [
+      1.5e-05,
+      0.00015,
+      3e-06
+    ],
+    "codes_exact": true,
+    "scales_and_moments_within_tolerance": true
+  },
+  "inductor": {
+    "branches": [
+      "C",
+      "F"
+    ],
+    "decode_exact": true,
+    "codes_exact": true,
+    "scales_and_moments_within_tolerance": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "drive_folder_id": "1bJRHGl0-EgxMYjlQVORnxoWndai6RF_u",
+  "seed": 135725581,
+  "recovery_tools_drive_id": "1OLETJ_UxV4mIZDz141Urnoo1iWubjv_a",
+  "a_evaluation_tensor_verification_drive_id": "1i_bKVLHNs8CDFW6a7iCJuB9Ntq9iGhG3",
+  "files": [
+    {
+      "branch": "C",
+      "step": 640,
+      "contents": "model_state_only",
+      "local_path": "checkpoints/sakiko-V100-C-step640-final-weights-only.pt",
+      "drive_file_id": "1eLDAXSfbpystg_rWqb4xxl0zS5GAygYt",
+      "drive_md5": "b7a3e01e0d58bcb8b6fe326ff6e6060d",
+      "sha256_verified_at_source_and_mac": "add83aeddd531f18562923f9d9eb6bb951af61690d3e761c3fd0d3fee5dde241",
+      "size_bytes": 871968948
+    },
+    {
+      "branch": "F",
+      "step": 640,
+      "contents": "model_state_only",
+      "local_path": "checkpoints/sakiko-V100-F-step640-final-weights-only.pt",
+      "drive_file_id": "1P0E6mcHg_7uriDSEXkPwcMrL3bytawYX",
+      "drive_md5": "013834f9cfecc8b56730594f5af4c4a7",
+      "sha256_verified_at_source_and_mac": "eaf9136d3b48b286726c6150eacb9c2d89a7a89378ccae7053ccfd8c7aacece0",
+      "size_bytes": 871968948
+    },
+    {
+      "branch": "A",
+      "step": 384,
+      "contents": "e4m3_evaluation_base",
+      "local_path": "checkpoints/sakiko-V100-A-step384-e4m3-eval-only.pt.zst",
+      "drive_file_id": "1iSyvoKgrXM2efUKb8lQgoYQaoJg7bQYb",
+      "drive_md5": "c22c296819c387c1500bf8126a8a2067",
+      "sha256_verified_at_source_and_mac": "1da95fff57d6f9eab644ed3ae80f167800406aa86f2b9deefbd599ce1c766581",
+      "size_bytes": 561721938
+    },
+    {
+      "branch": "A",
+      "step": 640,
+      "contents": "e4m3_evaluation_xor_delta",
+      "local_path": "checkpoints/sakiko-V100-A-step640-e4m3-eval-only-xor-delta.pt.zst",
+      "drive_file_id": "1DRiaQY1XMwDKFFuzRY9mjn2F3IOZY7lv",
+      "drive_md5": "d413c1b6cb8eeede30bdcdc0b427553f",
+      "sha256_verified_at_source_and_mac": "0d45121c54e4cae550eae7a068fa8b941b8295e002794d2dbeea1dac380d09fd",
+      "size_bytes": 308348865
+    }
+  ],
+  "a_e4m3_evaluation_recoverable": true
+}

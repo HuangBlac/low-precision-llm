@@ -1,0 +1,32 @@
+number of parameters: 2.15M
+plain 256 7.337780833244324
+plain 512 7.094428380951285
+plain 768 6.971662452444434
+number of parameters: 2.15M
+bf16_small 256 7.286334136500955
+bf16_small 512 6.9917258359491825
+bf16_small 768 6.850931419059634
+number of parameters: 2.15M
+shadow_small 256 7.313571527600288
+shadow_small 512 7.066816283389926
+shadow_small 768 6.902056938037276
+number of parameters: 2.15M
+packed_small 256 7.305845711380243
+packed_small 512 6.987584860995412
+packed_small 768 6.851911965757608
+number of parameters: 2.15M
+bf16_large 256 7.287832215428352
+bf16_large 512 7.01890866830945
+bf16_large 768 6.863321805372834
+number of parameters: 2.15M
+packed_large 256 7.260412663221359
+packed_large 512 6.9436563141644
+packed_large 768 6.809883587062359
+number of parameters: 2.15M
+unigram_small 256 7.118033930659294
+unigram_small 512 6.860179914161563
+unigram_small 768 6.760208623483777
+number of parameters: 2.15M
+unigram_packed_large 256 7.107522962614894
+unigram_packed_large 512 6.841674365103245
+unigram_packed_large 768 6.733594302088022

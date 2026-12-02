@@ -1,0 +1,52 @@
+{
+  "signature": {
+    "gpu": "Tesla V100-SXM2-32GB",
+    "torch": "2.5.0+cu124",
+    "cuda": "12.4",
+    "operands": "software E4M3 to FP16",
+    "protocol_sha256": "09f798fed0667467dc589cc58db267216b32f32bf831de1742a64ea6988ce433"
+  },
+  "seed": 135725581,
+  "branch": "A",
+  "steps": 640,
+  "evals": [
+    {
+      "step": 128,
+      "e4m3": 6.838299751281738,
+      "fp16": 6.8435773849487305
+    },
+    {
+      "step": 256,
+      "e4m3": 6.463591575622559,
+      "fp16": 6.4656982421875
+    },
+    {
+      "step": 384,
+      "e4m3": 6.252848148345947,
+      "fp16": 6.253077030181885
+    },
+    {
+      "step": 512,
+      "e4m3": 6.1121392250061035,
+      "fp16": 6.112171649932861
+    },
+    {
+      "step": 640,
+      "e4m3": 6.0958967208862305,
+      "fp16": 6.095916271209717
+    }
+  ],
+  "peak_allocated_bytes": 14566695424,
+  "peak_reserved_bytes": 15189671936,
+  "checkpoint_policy": {
+    "regular_checkpoint_steps": [
+      128,
+      384,
+      512,
+      640
+    ],
+    "controller_sha256": "1304b056d740750730013320464ac6fe3768921fab1a31dcc05b689c219b1abc",
+    "reference_grid_cache": "Refresh endpoints at each optimizer update; fresh randomness per forward",
+    "cache_sha256": "55b23ab55152336c3005139518dc81b75a195758a147cb3ea34f206e5ba0155f"
+  }
+}

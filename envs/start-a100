@@ -1,0 +1,36 @@
+#!/bin/sh
+# Run the archived A100 baseline with a prebuilt image and verified C4 inputs.
+set -eu
+if [ "$#" -ne 2 ]; then
+    echo "usage: start-a100 RELEASE_DIRECTORY OUTPUT_PARENT" >&2
+    exit 2
+fi
+release=$(cd "$1" && pwd -P)
+parent=$(cd "$2" && pwd -P)
+cd "$release"
+image_id=$(cat eco-a100.image-id)
+if ! printf '%s\n' "$image_id" | grep -Eq '^sha256:[0-9a-f]{64}$'; then
+    echo "Invalid Docker image ID in eco-a100.image-id" >&2
+    exit 1
+fi
+if ! docker image inspect "$image_id" >/dev/null 2>&1; then
+    # Classic Docker identifies an imported image by its configuration digest.
+    config_id=$(cat eco-a100.config-id 2>/dev/null || true)
+    if printf '%s\n' "$config_id" | grep -Eq '^sha256:[0-9a-f]{64}$' &&
+       docker image inspect "$config_id" >/dev/null 2>&1; then
+        image_id=$config_id
+    else
+        sha256sum -c eco-a100.tar.gz.sha256
+        docker load -i eco-a100.tar.gz
+        image_id=$(docker image inspect --format '{{.Id}}' low-precision/eco-a100:locked)
+    fi
+fi
+docker run --rm --pull=never --gpus all "$image_id" python -c \
+    'import torch; print(torch.__version__, torch.version.cuda, torch.cuda.get_device_name(0))'
+sha256sum -c eco-a100-inputs.tar.gz.sha256
+run_dir=$(mktemp -d "$parent/a100-run.XXXXXXXX")
+echo "Experiment directory: $run_dir"
+tar -xzf eco-a100-inputs.tar.gz -C "$run_dir"
+(cd "$run_dir" && sha256sum -c SHA256SUMS)
+exec docker run --rm --pull=never --gpus all --pid=host \
+    -v "$run_dir:/workspace" -w /workspace "$image_id" bash run.sh

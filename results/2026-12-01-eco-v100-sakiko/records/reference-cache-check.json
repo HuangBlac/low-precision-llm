@@ -1,0 +1,1 @@
+{"device": "cuda", "pytorch": "2.5.0+cu124", "bitwise_operand_comparisons": 23201792, "equal_updates": 3, "parameters_and_moments_checked": 50, "equal_rng": true}

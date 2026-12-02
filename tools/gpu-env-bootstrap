@@ -1,0 +1,16 @@
+#!/bin/sh
+# Start the portable uv runner on a Linux host without a usable system Python.
+set -eu
+release=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+if command -v python3 >/dev/null && python3 -c 'import sys; sys.exit(sys.version_info < (3, 9))'; then
+    exec python3 "$release/gpu-env" "$@"
+fi
+if [ ! -f "$release/python.sha256" ]; then
+    echo "This Docker release uses the normal gpu-env runner with Python 3.9 or newer." >&2
+    exit 1
+fi
+(cd "$release" && sha256sum -c python.sha256)
+stage=$(mktemp -d)
+trap 'rm -rf "$stage"' EXIT
+tar -xzf "$release/python.tar.gz" --no-same-owner -C "$stage"
+"$stage/python/bin/python3" "$release/gpu-env" "$@"

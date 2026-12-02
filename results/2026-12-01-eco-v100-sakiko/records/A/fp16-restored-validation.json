@@ -1,0 +1,1 @@
+{"seed": 135725581, "branch": "A", "step": 640, "mode": "fp16", "targets": 131072, "evaluated_nll": 6.095916271209717, "training_record_nll": 6.095916271209717, "exact": true, "model_state": "exact FP16 evaluation operands"}

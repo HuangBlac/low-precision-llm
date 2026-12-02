@@ -1,0 +1,3 @@
+Reading train from c4-train.00626-of-01024.json.gz
+Reading validation from c4-validation.00007-of-00008.json.gz
+Prepared C4 data in /content/eco-run/data

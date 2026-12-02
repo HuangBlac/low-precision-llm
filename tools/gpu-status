@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Inspect a Linux GPU over SSH, using an existing machine or Colab session."""
+
+import argparse
+import shlex
+import subprocess
+from pathlib import Path
+
+
+PROBE = """set -eu
+mode=$1
+shift
+if [ "$#" -gt 0 ]; then
+    cd -- "$1"
+    python=.venv/bin/python
+else
+    python=python3
+fi
+. /etc/os-release
+printf '%s | %s | %s | %s\\n' "$(date -u '+%F %T UTC')" "$(hostname)" "$PRETTY_NAME" "$PWD"
+df -hP .
+free -h
+nvidia-smi --query-gpu=index,name,driver_version,memory.used,memory.total,utilization.gpu --format=csv
+nvidia-smi --query-compute-apps=pid,process_name,used_gpu_memory --format=csv
+if [ "$mode" = hardware ]; then
+    exit 0
+fi
+PYTORCH_NVML_BASED_CUDA_CHECK=1 "$python" -B - <<'PY'
+import platform
+import sys
+from importlib.metadata import PackageNotFoundError, version
+
+print("Python", platform.python_version(), sys.executable, flush=True)
+import torch
+
+print("PyTorch", torch.__version__, "| CUDA build", torch.version.cuda)
+for package in ("numpy", "torchao"):
+    try:
+        print(package, version(package))
+    except PackageNotFoundError:
+        print(package, "(not installed)")
+if not torch.cuda.is_available():
+    sys.exit("The selected Python environment cannot see a CUDA device.")
+PY
+"""
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("target", help="OpenSSH destination or named Colab session")
+    parser.add_argument("--colab", action="store_true", help="use an existing Colab session")
+    parser.add_argument("--project", help="remote directory whose .venv should be checked")
+    parser.add_argument("--hardware-only", action="store_true", help="check the host and NVIDIA devices without importing Python packages")
+    args = parser.parse_args()
+    if not args.target or args.target.startswith("-"):
+        parser.error("provide an SSH destination or session name")
+
+    remote = ["sh", "-s", "--", "hardware" if args.hardware_only else "torch"]
+    if args.project is not None:
+        remote.append(args.project)
+    if args.colab:
+        cli = Path.home() / ".local/bin/colab"
+        key = Path.home() / ".config/colab-cli/ssh/colab_ed25519"
+        command = [cli, "ssh", "-s", args.target, "-i", key, "--"]
+    else:
+        command = ["ssh", "-T", "-o", "BatchMode=yes", "-o", "ConnectTimeout=8", "--", args.target]
+    return subprocess.run(command + [shlex.join(remote)], input=PROBE, text=True).returncode
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

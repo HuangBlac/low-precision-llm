@@ -1,0 +1,4 @@
+[submodule "nanoGPT"]
+	path = nanoGPT
+	url = https://github.com/HuangBlac/nanoGPT.git
+	branch = research/precision-pretraining

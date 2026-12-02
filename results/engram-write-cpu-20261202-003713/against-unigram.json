@@ -1,0 +1,8 @@
+{
+  "contrast": "packed_large_minus_unigram_small",
+  "delta": 0.0665756817907095,
+  "ci95_documents": [
+    0.05580867323649162,
+    0.07657756023001498
+  ]
+}

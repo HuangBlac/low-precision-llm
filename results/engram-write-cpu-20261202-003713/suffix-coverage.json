@@ -1,0 +1,26 @@
+{
+  "2": {
+    "distinct_train_suffixes": 109580,
+    "fraction_validation_suffixes_seen": 0.4969618055555556,
+    "small": {
+      "rows_visited_away_from_left_edge": 1021,
+      "median_training_visits_per_row": 168.0
+    },
+    "large": {
+      "rows_visited_away_from_left_edge": 5591,
+      "median_training_visits_per_row": 28.0
+    }
+  },
+  "3": {
+    "distinct_train_suffixes": 165453,
+    "fraction_validation_suffixes_seen": 0.14490927419354838,
+    "small": {
+      "rows_visited_away_from_left_edge": 1031,
+      "median_training_visits_per_row": 182.0
+    },
+    "large": {
+      "rows_visited_away_from_left_edge": 5669,
+      "median_training_visits_per_row": 32.0
+    }
+  }
+}

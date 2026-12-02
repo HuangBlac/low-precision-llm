@@ -1,0 +1,18 @@
+{
+  "step": 257,
+  "replay_training_nll": 6.574684143066406,
+  "recorded_training_nll": 6.574684143066406,
+  "replay_gradient_norm": 1.2653530836105347,
+  "recorded_gradient_norm": 1.2653571367263794,
+  "exact_loss_match": true,
+  "exact_norm_match": false,
+  "relative_gradient_norm_difference": -3.20313983071406e-06,
+  "scope": "sampled repeat update from the saved checkpoint, same next batch",
+  "coordinates": 2688,
+  "with_directional_spacing": 2688,
+  "fraction_small_update": 0.9765625,
+  "fraction_scale_changed": 1.0,
+  "stochastic_coordinates": 2687,
+  "predicted_upper_fraction": 0.5024474512745467,
+  "actual_upper_fraction": 0.49944175660588014
+}

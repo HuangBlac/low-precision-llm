@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "final_step": 640,
+  "final_pack": "sakiko-V100-A-step640-e4m3-eval-only-xor-delta.pt",
+  "base_step": 384,
+  "base_pack": "sakiko-V100-A-step384-e4m3-eval-only.pt",
+  "delta": true,
+  "base_tensor_sha256": "6c1105ca6b6f846286cf71784cbf951fd890f8140c19fa73809739cb321466b3",
+  "final_tensor_sha256": "976e723b85d04320804c6696ef03d16667be985e0cc88bff24d51ea8a6841740",
+  "byte_sha256": {
+    "sakiko-V100-A-step384-e4m3-eval-only.pt": "9646723e4e7480a3a8b6cf6693609ec0f09994dd18b12607422d4a585503abb7",
+    "sakiko-V100-A-step384-e4m3-eval-only.pt.zst": "1da95fff57d6f9eab644ed3ae80f167800406aa86f2b9deefbd599ce1c766581",
+    "sakiko-V100-A-step640-e4m3-eval-only.pt": "e706f4cfcc62d137d2ae7b590b8fc2407856ed5598f4d4e056c3766cea48fd99",
+    "sakiko-V100-A-step640-e4m3-eval-only.pt.zst": "8abb35ef3393d6daf18e1467ee1bf32c36aeff9de5f9027b5044a2f396219dc4",
+    "sakiko-V100-A-step640-e4m3-eval-only-xor-delta.pt": "c0f0076f5141c2cbb03190f061ca9d74399a28f90fde49841c384daa35e07814",
+    "sakiko-V100-A-step640-e4m3-eval-only-xor-delta.pt.zst": "0d45121c54e4cae550eae7a068fa8b941b8295e002794d2dbeea1dac380d09fd"
+  }
+}

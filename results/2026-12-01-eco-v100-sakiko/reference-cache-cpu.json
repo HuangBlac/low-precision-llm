@@ -1,0 +1,1 @@
+{"device": "cpu", "pytorch": "2.15.0", "bitwise_operand_comparisons": 23201792, "equal_updates": 3, "parameters_and_moments_checked": 50, "equal_rng": true}

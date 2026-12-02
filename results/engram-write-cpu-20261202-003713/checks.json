@@ -1,0 +1,8 @@
+{
+  "roundtrip_256_codes": true,
+  "shadow_and_bf16_master_same_for_prescribed_gradient": true,
+  "packed_writes_leave_untouched_rows_bitwise_unchanged": true,
+  "nonzero_guarded_gate_and_conv_causality": true,
+  "cores_for_training": 3,
+  "source_sha256": "13c03e677d5655ca097546bbc2d5bf06e240ee5b21fb200d32c9dc25ab72d990"
+}

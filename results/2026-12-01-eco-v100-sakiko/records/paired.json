@@ -1,0 +1,18 @@
+{
+  "seed": 135725581,
+  "signature": {
+    "gpu": "Tesla V100-SXM2-32GB",
+    "torch": "2.5.0+cu124",
+    "cuda": "12.4",
+    "operands": "software E4M3 to FP16",
+    "protocol_sha256": "09f798fed0667467dc589cc58db267216b32f32bf831de1742a64ea6988ce433"
+  },
+  "late_e4m3_nll": {
+    "C": 6.153461297353108,
+    "F": 6.1524356206258135,
+    "A": 6.153628031412761
+  },
+  "direct_minus_reference": -0.0011924107869472067,
+  "feedback_minus_reference": -0.00016673405965228483,
+  "direct_degrades_and_feedback_recovers": false
+}

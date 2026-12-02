@@ -1,0 +1,22 @@
+{
+  "257": {
+    "coordinates": 2688,
+    "changed_codes": 149,
+    "changed_decoded_weights": 2688,
+    "changed_fp16_operands": 1412,
+    "energy_fraction_on_changed_codes": 0.998282086111498,
+    "norm_ratio": 7.093378630244764,
+    "cosine": 0.1425323001020347,
+    "projection_coefficient": 1.0110355716634063
+  },
+  "577": {
+    "coordinates": 2688,
+    "changed_codes": 8,
+    "changed_decoded_weights": 2688,
+    "changed_fp16_operands": 34,
+    "energy_fraction_on_changed_codes": 0.9999789041731284,
+    "norm_ratio": 55.42189088550545,
+    "cosine": 0.027229883856203178,
+    "projection_coefficient": 1.5091316519034788
+  }
+}

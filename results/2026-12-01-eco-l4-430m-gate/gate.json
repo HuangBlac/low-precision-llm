@@ -1,0 +1,35 @@
+{
+  "gpu": "NVIDIA L4",
+  "pytorch": "2.14.1+cu130",
+  "seed": 174438191,
+  "pid": 676,
+  "size": "430M",
+  "layers": 13,
+  "width": 1664,
+  "heads": 13,
+  "ffn": 4608,
+  "peak_lr": 0.00015,
+  "vocab": 32128,
+  "untied": true,
+  "params": 549990272,
+  "target_params": 443023360,
+  "eligible_bytes": 5316280320,
+  "peak_allocated_bytes": 10751409664,
+  "peak_reserved_bytes": 11326717952,
+  "upper_bound_fraction": 0.4944728632005367,
+  "fail_even_using_allocated": true,
+  "samples": [
+    {
+      "when": "after_second_micro_forward",
+      "allocated": 10633834496,
+      "reserved": 10938744832,
+      "processes": "676, 10672"
+    },
+    {
+      "when": "after_second_update",
+      "allocated": 8928470528,
+      "reserved": 11326717952,
+      "processes": "676, 11042"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "observed_at": "2026-12-01T21:41:47+08:00",
+  "branches": {
+    "A": {
+      "step": 640,
+      "recent_seconds": 0.9128276235999919,
+      "validation": {
+        "time": 1796132479.0706434,
+        "event": "validation",
+        "seconds": 23.04263849100016,
+        "step": 640,
+        "e4m3": 6.0958967208862305,
+        "fp16": 6.095916271209717
+      },
+      "complete": true
+    },
+    "C": {
+      "step": 640,
+      "recent_seconds": 1.0097712926999975,
+      "validation": {
+        "time": 1796130772.596812,
+        "event": "validation",
+        "seconds": 20.627607890000036,
+        "step": 640,
+        "e4m3": 6.0950703620910645,
+        "fp16": 6.095069885253906
+      },
+      "complete": true
+    },
+    "F": {
+      "step": 640,
+      "recent_seconds": 0.9659045026000286,
+      "validation": {
+        "time": 1796131681.7887278,
+        "event": "validation",
+        "seconds": 19.415270325000165,
+        "step": 640,
+        "e4m3": 6.093592643737793,
+        "fp16": 6.0936279296875
+      },
+      "complete": true
+    }
+  }
+}

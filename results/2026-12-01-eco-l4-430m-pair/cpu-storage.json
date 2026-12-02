@@ -1,0 +1,30 @@
+{
+  "device": "cpu",
+  "torch": "2.15.0",
+  "shapes": [
+    {
+      "out_features": 1664,
+      "in_features": 1664,
+      "count": 52,
+      "fp32_weight_moments_bytes": 33226752,
+      "fp8_scale_moments_bytes": 24926720
+    },
+    {
+      "out_features": 4608,
+      "in_features": 1664,
+      "count": 26,
+      "fp32_weight_moments_bytes": 92012544,
+      "fp8_scale_moments_bytes": 69027840
+    },
+    {
+      "out_features": 1664,
+      "in_features": 4608,
+      "count": 13,
+      "fp32_weight_moments_bytes": 92012544,
+      "fp8_scale_moments_bytes": 69016064
+    }
+  ],
+  "fp32_target_MiB": 5070.0,
+  "fp8_feedback_target_MiB": 3803.36962890625,
+  "target_storage_saved_MiB": 1266.63037109375
+}

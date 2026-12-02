@@ -1,0 +1,16 @@
+{"step": 1, "s": 2.7216023230002975, "train_loss": 10.814598083496094}
+[W1201 18:41:42.952419279 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 67108864 bytes (free: 7798784, total: 42405855232).
+[W1201 18:41:42.954088204 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 67108864 bytes (free: 58130432, total: 42405855232).
+Traceback (most recent call last):
+  File "/root/eco/full_reference.py", line 114, in <module>
+    main()
+  File "/root/eco/full_reference.py", line 80, in main
+    (loss / 8).backward()
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/root/eco/.venv/lib/python3.12/site-packages/torch/autograd/graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 39.49 GiB of which 55.44 MiB is free. Process 54755 has 22.06 GiB memory in use. Including non-PyTorch memory, this process has 17.35 GiB memory in use. Of the allocated memory 16.80 GiB is allocated by PyTorch, and 46.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

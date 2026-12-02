@@ -1,0 +1,4 @@
+1700M-steady 0
+800M-steady 0
+1700M-full 0
+800M-full 1

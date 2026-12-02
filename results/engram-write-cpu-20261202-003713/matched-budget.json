@@ -1,0 +1,43 @@
+{
+  "late_nll": {
+    "bf16_small": 6.921328627504408,
+    "packed_large": 6.8767699506133795,
+    "unigram_small": 6.81019426882267,
+    "unigram_packed_large": 6.7876343335956335
+  },
+  "ngram_packed_minus_bf16": {
+    "delta": -0.04455867689102888,
+    "ci95_documents": [
+      -0.05093490608290029,
+      -0.03816890518093323
+    ]
+  },
+  "unigram_packed_minus_bf16": {
+    "delta": -0.022559935227036476,
+    "ci95_documents": [
+      -0.028975829928642578,
+      -0.015952376805291386
+    ]
+  },
+  "ngram_minus_unigram_bf16": {
+    "delta": 0.11113435868173838,
+    "ci95_documents": [
+      0.09729209270097491,
+      0.1250574862837804
+    ]
+  },
+  "ngram_minus_unigram_packed": {
+    "delta": 0.08913561701774597,
+    "ci95_documents": [
+      0.07779466117126,
+      0.09988846323438254
+    ]
+  },
+  "difference_of_precision_capacity_effects": {
+    "delta": -0.021998741663992405,
+    "ci95_documents": [
+      -0.0324611726060786,
+      -0.01196474535183448
+    ]
+  }
+}

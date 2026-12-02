@@ -1,0 +1,2 @@
+name, uuid, memory.total [MiB], driver_version
+NVIDIA A100-SXM4-40GB, GPU-dfb5b8dd-92e9-ad0a-0052-8d12355430da, 40960 MiB, 595.84

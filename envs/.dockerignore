@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!sync
+!eco-a100/
+!nanogpt-l4/
+*/*
+!*/.python-version
+!*/pyproject.toml
+!*/uv.lock
+**/.venv

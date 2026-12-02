@@ -1,0 +1,63 @@
+{
+  "800M": {
+    "target_MiB": 9408.0,
+    "unconstrained_21_steps": {
+      "driver_sample_max_MiB": 18254,
+      "mean_warm_step_seconds": 0.6572391328499861,
+      "share_upper_pct": 51.53938862715022,
+      "validation_nll": 10.174689292907715
+    },
+    "bounded_640_steps": {
+      "exit_code": 1
+    },
+    "whole_card_followup": {
+      "logged_updates": 609,
+      "logged_train_tokens": 2494464,
+      "completed_evaluations": [
+        {
+          "step": 128,
+          "e4m3_nll": 6.952195167541504,
+          "bf16_nll": 6.950033187866211
+        },
+        {
+          "step": 256,
+          "e4m3_nll": 6.500527858734131,
+          "bf16_nll": 6.508735656738281
+        },
+        {
+          "step": 384,
+          "e4m3_nll": 6.2925519943237305,
+          "bf16_nll": 6.2940239906311035
+        },
+        {
+          "step": 512,
+          "e4m3_nll": 6.158868789672852,
+          "bf16_nll": 6.1578569412231445
+        }
+      ],
+      "driver_sample_max_MiB": 18254,
+      "has_final_record": false,
+      "share_upper_pct": 51.53938862715022
+    }
+  },
+  "1700M": {
+    "target_MiB": 19845.0,
+    "unconstrained_21_steps": {
+      "driver_sample_max_MiB": 35578,
+      "mean_warm_step_seconds": 1.0247371720000502,
+      "share_upper_pct": 55.778852099612116,
+      "validation_nll": 10.734230041503906
+    },
+    "bounded_640_steps": {
+      "peak_process_lower_MiB": 35578.0,
+      "peak_process_upper_MiB": 39000.0,
+      "initial_phase_upper_MiB": 34904.0,
+      "peak_after_moments_initialized": true,
+      "share_upper_pct": 55.778852099612116,
+      "mean_warm_step_seconds": 1.02192477339907,
+      "validation_e4m3_last3_mean_nll": 6.302353382110596,
+      "validation_bf16_last3_mean_nll": 6.284382343292236,
+      "share_lower_pct": 50.88461538461539
+    }
+  }
+}
