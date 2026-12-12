@@ -1,5 +1,7 @@
 # 低精度推理效率｜Qwen3-4B 数学解题实验
 
+作者 [@HuangBlac](https://github.com/HuangBlac)
+
 **模型生成得更快，每分钟就能答对更多题吗？** 在 A100 40 GB 上，3 位权重量化让 Qwen3-4B 的固定长度生成吞吐提高了约 32%。在自然解题时，每分钟答对的题数随采样种子而变，一轮下降，另一轮略有上升。
 
 [总实验报告](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/总实验报告.md) · [实验方案与阶段报告](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/README.md) · [原始结果](https://github.com/HuangBlac/low-precision-llm/blob/main/results/README.md) · [论文与阅读笔记](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/literature/README.md)
