@@ -1,0 +1,19 @@
+[project]
+name = "overthinking-a100-infer"
+version = "0.1.0"
+requires-python = "==3.12.3"
+dependencies = [
+  "vllm==0.34.0",
+  "humming-kernels[cu13]==0.1.19",
+  "torch==2.14.0",
+  "transformers==5.21.0",
+  "datasets",
+  "sympy",
+  "math-verify[antlr4_13_2]",
+  "antlr4-python3-runtime==4.13.2",
+]
+
+[tool.uv]
+required-version = "==0.13.9"
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]

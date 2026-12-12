@@ -1,0 +1,405 @@
+#!/usr/bin/env python3
+"""Sync releases/code/assets, warm and verify GPU environments, and run any script on SSH or Colab."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+from pathlib import Path
+import shlex
+import shutil
+import subprocess
+import sys
+import time
+
+
+HERE = Path(__file__).resolve().parent
+REPO_ROOT = HERE.parent
+ENV_STORE = Path(os.environ.get("GPU_ENV_STORE", Path.home() / ".local/share/gpu-env/releases")).expanduser()
+COLAB_CLI = Path.home() / ".local/bin/colab"
+COLAB_KEY = Path.home() / ".config/colab-cli/ssh/colab_ed25519"
+
+DEFAULT_EXCLUDES = (
+    ".git/",
+    "results/",
+    "nanoGPT/results/",
+    "outputs/",
+    "__pycache__/",
+    "*.pyc",
+    ".venv/",
+    ".uv-bootstrap/",
+    ".DS_Store",
+)
+
+
+def resolve_local_release(spec: str) -> tuple[str | None, Path, str]:
+    """Parse '[ALIAS=]NAME_OR_PATH' -> (alias_or_None, local_path, remote_dirname)."""
+    alias = None
+    target = spec
+    if "=" in spec and not Path(spec).exists():
+        alias, target = spec.split("=", 1)
+        if not alias.isidentifier():
+            raise ValueError(f"Release alias must be a valid identifier (e.g. quant=...), got {alias!r}")
+    if target in (".", "..") or "/" in target or target.startswith("~"):
+        path = Path(target).expanduser().resolve()
+    else:
+        path = (ENV_STORE / target).resolve()
+    if not (path / "release.json").is_file():
+        raise ValueError(f"Missing gpu-env release at {path}. Run 'gpu-env list' or 'gpu-env pack' first.")
+    return alias, path, path.name
+
+
+def ssh_base(target: str, colab: bool) -> list[str]:
+    if colab:
+        return [str(COLAB_CLI), "ssh", "-s", target, "-i", str(COLAB_KEY), "--"]
+    return ["ssh", "-T", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", "--", target]
+
+
+def run_remote(target: str, colab: bool, script: str, args: list[str] | None = None, capture: bool = False):
+    cmd = ["sh", "-s", "--", *(args or [])]
+    proc = subprocess.run(
+        ssh_base(target, colab) + [shlex.join(cmd)],
+        input=script,
+        text=True,
+        capture_output=capture,
+    )
+    if proc.returncode != 0:
+        if capture and proc.stderr:
+            sys.stderr.write(proc.stderr)
+        raise subprocess.CalledProcessError(proc.returncode, cmd)
+    return proc.stdout if capture else ""
+
+
+def sync_directory(source: Path, target: str, remote_dest: str, colab: bool, excludes: tuple[str, ...] = ()):
+    """Sync a local directory to remote_dest preserving hardlinks."""
+    source = source.resolve()
+    if not colab and shutil.which("rsync"):
+        # Check whether remote has rsync; fall back to tar over ssh if missing.
+        has_rsync = subprocess.run(
+            ssh_base(target, False) + ["command -v rsync >/dev/null 2>&1"],
+        ).returncode == 0
+        if has_rsync:
+            run_remote(target, False, 'mkdir -p -- "$1"', [str(Path(remote_dest).parent)])
+            cmd = ["rsync", "-aH", "--stats"]
+            for pattern in excludes:
+                cmd += ["--exclude", pattern]
+            cmd += [f"{source}/", f"{target}:{remote_dest}/"]
+            subprocess.run(cmd, check=True)
+            return
+
+    # Universal tar-over-SSH stream (works on Colab CLI and minimal containers without rsync).
+    tar_cmd = ["tar", "-czf", "-"]
+    if sys.platform == "darwin":
+        tar_cmd.insert(1, "--no-mac-metadata")
+    for pattern in excludes:
+        clean = pattern.rstrip("/")
+        tar_cmd += [f"--exclude={clean}"]
+    tar_cmd += ["-C", str(source), "."]
+
+    remote_untar = 'mkdir -p -- "$1" && tar -xzf - --no-same-owner -C "$1"'
+    ssh_cmd = ssh_base(target, colab) + [shlex.join(["sh", "-c", remote_untar, "sh", remote_dest])]
+
+    env = {**os.environ, "COPYFILE_DISABLE": "1"}
+    with subprocess.Popen(tar_cmd, stdout=subprocess.PIPE, env=env) as tar_proc:
+        with subprocess.Popen(ssh_cmd, stdin=tar_proc.stdout) as ssh_proc:
+            assert tar_proc.stdout is not None
+            tar_proc.stdout.close()
+            ssh_rc = ssh_proc.wait()
+        tar_rc = tar_proc.wait()
+    if tar_rc != 0 or ssh_rc != 0:
+        raise RuntimeError(f"Directory sync failed for {source} -> {remote_dest} (tar={tar_rc}, ssh={ssh_rc})")
+
+
+REMOTE_WARM_AND_CHECK = """set -eu
+remote_root=$1
+mode=$2
+min_sm=$3
+require_bf16=$4
+shift 4
+
+mkdir -p -- "$remote_root/envs" "$remote_root/cache"
+export XDG_CACHE_HOME="$remote_root/cache"
+
+if [ "$mode" != cpu ]; then
+    if ! command -v nvidia-smi >/dev/null 2>&1; then
+        echo "ERROR: nvidia-smi not found on remote host (pass --gpus none for CPU staging)." >&2
+        exit 1
+    fi
+    gpu_info=$(nvidia-smi --query-gpu=index,name,memory.total,compute_cap --format=csv,noheader)
+    echo "[gpu-launch] Detected GPUs:" >&2
+    printf '%s\\n' "$gpu_info" >&2
+else
+    gpu_info="CPU-only (--gpus none)"
+    echo "[gpu-launch] CPU-only staging mode (--gpus none)" >&2
+fi
+
+libc=$(getconf GNU_LIBC_VERSION 2>/dev/null || echo "glibc unknown")
+echo "[gpu-launch] Host glibc: $libc" >&2
+
+for spec in "$@"; do
+    alias_name=${spec%%=*}
+    rel_dir=${spec#*=}
+    runner="$rel_dir/gpu-env-bootstrap"
+    if [ ! -x "$runner" ]; then
+        runner="$rel_dir/gpu-env"
+    fi
+    "$runner" warm "$rel_dir" >&2
+    backend=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["backend"])' "$rel_dir/release.json" 2>/dev/null || echo uv)
+    if [ "$backend" = uv ]; then
+        py=$("$runner" python "$rel_dir")
+    else
+        py="docker:$rel_dir"
+    fi
+    if [ "$mode" != cpu ]; then
+        "$runner" check "$rel_dir" --env "MIN_SM=$min_sm" --env "REQ_BF16=$require_bf16" -- python -c '
+import os, sys, torch
+assert torch.cuda.is_available(), "torch.cuda.is_available() is False"
+cap = torch.cuda.get_device_capability(0)
+sm = cap[0] * 10 + cap[1]
+min_sm = int(os.environ.get("MIN_SM", "0"))
+if sm < min_sm:
+    raise SystemExit(f"GPU SM {cap[0]}.{cap[1]} is below required --min-sm {min_sm / 10:.1f}")
+req_bf16 = os.environ.get("REQ_BF16") == "1"
+has_bf16 = torch.cuda.is_bf16_supported(including_emulation=False)
+if req_bf16 and not has_bf16:
+    raise SystemExit(f"GPU {torch.cuda.get_device_name(0)} lacks native BF16 required by this job")
+dtype = torch.bfloat16 if has_bf16 else torch.float16
+x = torch.eye(16, device="cuda", dtype=dtype)
+assert (x @ x)[0, 0].item() == 1
+torch.cuda.synchronize()
+vram_gib = torch.cuda.get_device_properties(0).total_memory / 2**30
+recommended_seqs = 32 if vram_gib >= 38 else (16 if vram_gib >= 20 else 8)
+print(f"[check ok] {torch.cuda.get_device_name(0)} | SM {cap[0]}.{cap[1]} | {vram_gib:.1f} GiB | dtype={dtype} | recommended_max_seqs={recommended_seqs}", file=sys.stderr)
+'
+    else
+        "$runner" check "$rel_dir" --gpus none -- python -c 'import platform; print("[cpu check ok] Python", platform.python_version())' >&2
+    fi
+    printf 'ENV_PYTHON\\t%s\\t%s\\n' "$alias_name" "$py"
+done
+"""
+
+
+REMOTE_EXEC = """set -eu
+remote_root=$1
+primary_rel=$2
+workdir=$3
+gpus=$4
+offline=$5
+shift 5
+
+export XDG_CACHE_HOME="$remote_root/cache"
+if [ "$offline" = 1 ]; then
+    export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+fi
+
+while [ "$#" -gt 0 ]; do
+    if [ "$1" = "--" ]; then
+        shift
+        break
+    fi
+    export "$1"
+    shift
+done
+
+# Compute GPU_MAX_SEQS and GPU_VRAM_GIB automatically if a GPU is visible, so commands or wrapper scripts can read them.
+if [ "$gpus" != none ] && command -v nvidia-smi >/dev/null 2>&1; then
+    vram_mib=$(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits | head -n 1 | tr -d ' ')
+    if [ -n "$vram_mib" ]; then
+        export GPU_VRAM_MIB="$vram_mib"
+        if [ "$vram_mib" -ge 38000 ]; then
+            export GPU_MAX_SEQS="${GPU_MAX_SEQS:-32}"
+        elif [ "$vram_mib" -ge 20000 ]; then
+            export GPU_MAX_SEQS="${GPU_MAX_SEQS:-16}"
+        else
+            export GPU_MAX_SEQS="${GPU_MAX_SEQS:-8}"
+        fi
+    fi
+fi
+
+runner="$primary_rel/gpu-env-bootstrap"
+if [ ! -x "$runner" ]; then
+    runner="$primary_rel/gpu-env"
+fi
+exec "$runner" run "$primary_rel" --workdir "$workdir" --gpus "$gpus" -- "$@"
+"""
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("target", help="SSH host alias or Colab session name")
+    parser.add_argument("--colab", action="store_true", help="connect via ~/.local/bin/colab ssh")
+    parser.add_argument("--remote-root", help="remote workspace root (default: /content/lp-workspace on Colab, ~/lp-workspace on SSH)")
+    parser.add_argument("--env", dest="releases", action="append", required=True,
+                        help="gpu-env release name or '[alias=]release' (first is primary; aliases export GPU_ENV_<ALIAS>_PYTHON and OVERTHINKING_<ALIAS>_PYTHON)")
+    parser.add_argument("--sync-envs", action="store_true",
+                        help="upload the specified local gpu-env release bundles to <remote-root>/envs/ if missing")
+    parser.add_argument("--sync-code", nargs="?", const=str(Path.cwd()), metavar="LOCAL_REPO",
+                        help="sync local repository code (excluding results/ and .git/) to <remote-root>/repo")
+    parser.add_argument("--sync-assets", type=Path,
+                        help="sync a local assets directory (models/datasets + manifest.sha256) to <remote-root>/assets")
+    parser.add_argument("--workdir", help="remote working directory for the command (default: <remote-root>/repo if present, else <remote-root>)")
+    parser.add_argument("--gpus", default="all", help="all, none (for CPU pre-staging), or device=0")
+    parser.add_argument("--min-sm", type=int, default=70,
+                        help="minimum GPU compute capability * 10 (e.g. 70 for V100, 80 for A100/L4/4090, 89 for L4/4090, 90 for H100; default: 70)")
+    parser.add_argument("--require-bf16", action="store_true",
+                        help="require native hardware BF16 support (SM >= 8.0)")
+    parser.add_argument("--offline", action="store_true",
+                        help="export HF_HUB_OFFLINE=1, HF_DATASETS_OFFLINE=1, TRANSFORMERS_OFFLINE=1")
+    parser.add_argument("--set-env", action="append", default=[], metavar="KEY=VALUE",
+                        help="extra environment variable to set on remote job")
+    parser.add_argument("--pull", action="append", default=[], metavar="REMOTE_REL:LOCAL_DIR",
+                        help="after command succeeds, pull remote path (relative to remote-root or absolute) to a local directory")
+
+    argv = sys.argv[1:]
+    sep = argv.index("--") if "--" in argv else len(argv)
+    args = parser.parse_args(argv[:sep])
+    command = argv[sep + 1:]
+
+    remote_root = args.remote_root or ("/content/lp-workspace" if args.colab else "lp-workspace")
+    if not remote_root.startswith("/"):
+        remote_home = run_remote(args.target, args.colab, 'pwd -P', capture=True).strip()
+        remote_root = str(Path(remote_home) / remote_root)
+    parsed_releases = []
+    for idx, spec in enumerate(args.releases):
+        alias, local_path, dirname = resolve_local_release(spec)
+        effective_alias = alias or ("PRIMARY" if idx == 0 else f"ENV{idx}")
+        parsed_releases.append((effective_alias, local_path, dirname))
+
+    t0 = time.monotonic()
+
+    # Phase 1: Optional Data / Env / Code Transfer
+    if args.sync_envs or args.sync_code or args.sync_assets:
+        t_sync = time.monotonic()
+        if args.sync_envs:
+            for _, local_path, dirname in parsed_releases:
+                remote_rel = f"{remote_root}/envs/{dirname}"
+                exists = subprocess.run(
+                    ssh_base(args.target, args.colab)
+                    + [shlex.join(["sh", "-c", 'test -f "$1/release.json"', "sh", remote_rel])]
+                ).returncode == 0
+                if exists:
+                    print(f"[gpu-launch] Reusing existing remote release: {remote_rel}", file=sys.stderr)
+                else:
+                    print(f"[gpu-launch] Syncing release {dirname} -> {remote_rel} ...", file=sys.stderr)
+                    sync_directory(local_path, args.target, remote_rel, args.colab)
+        if args.sync_code:
+            code_src = Path(args.sync_code).expanduser().resolve()
+            remote_repo = f"{remote_root}/repo"
+            print(f"[gpu-launch] Syncing code {code_src} -> {remote_repo} ...", file=sys.stderr)
+            sync_directory(code_src, args.target, remote_repo, args.colab, excludes=DEFAULT_EXCLUDES)
+        if args.sync_assets:
+            assets_src = args.sync_assets.expanduser().resolve()
+            remote_assets = f"{remote_root}/assets"
+            print(f"[gpu-launch] Syncing assets {assets_src} -> {remote_assets} ...", file=sys.stderr)
+            sync_directory(assets_src, args.target, remote_assets, args.colab)
+            run_remote(
+                args.target,
+                args.colab,
+                'if [ -f "$1/manifest.sha256" ]; then (cd -- "$1" && sha256sum -c manifest.sha256 >&2); fi',
+                [remote_assets],
+            )
+        print(f"[timing] transfer_s={time.monotonic() - t_sync:.2f}", file=sys.stderr)
+
+    # Phase 2: Warm & Hardware/Framework Check
+    t_warm = time.monotonic()
+    mode = "cpu" if args.gpus == "none" else "gpu"
+    rel_specs = [f"{alias}={remote_root}/envs/{dirname}" for alias, _, dirname in parsed_releases]
+    out = run_remote(
+        args.target,
+        args.colab,
+        REMOTE_WARM_AND_CHECK,
+        [remote_root, mode, str(args.min_sm), "1" if args.require_bf16 else "0", *rel_specs],
+        capture=True,
+    )
+    env_pythons = {}
+    for line in out.splitlines():
+        if line.startswith("ENV_PYTHON\t"):
+            _, alias, py = line.split("\t", 2)
+            env_pythons[alias] = py
+    print(f"[timing] env_ready_s={time.monotonic() - t_warm:.2f}", file=sys.stderr)
+    for alias, py in env_pythons.items():
+        print(f"[gpu-launch] {alias} -> {py}", file=sys.stderr)
+
+    # Phase 3: Execute Arbitrary Script (if provided)
+    if command:
+        t_exec = time.monotonic()
+        primary_remote = f"{remote_root}/envs/{parsed_releases[0][2]}"
+        workdir = args.workdir
+        if not workdir:
+            workdir = run_remote(args.target, args.colab,
+                                 'if [ -d "$1/repo" ]; then echo "$1/repo"; else echo "$1"; fi',
+                                 [remote_root], capture=True).strip()
+        exported = [f"LP_REMOTE_ROOT={remote_root}", f"LP_ASSETS_DIR={remote_root}/assets"]
+        for alias, py in env_pythons.items():
+            upper = alias.upper()
+            exported.append(f"GPU_ENV_{upper}_PYTHON={py}")
+            if upper == "QUANT":
+                exported.append(f"OVERTHINKING_QUANT_PYTHON={py}")
+        for item in args.set_env:
+            if "=" not in item:
+                parser.error(f"--set-env requires KEY=VALUE, got {item!r}")
+            exported.append(item)
+
+        # Replace @QUANT_PYTHON or @ASSETS or @ROOT placeholders in command arguments for zero-boilerplate CLI calls!
+        expanded_cmd = []
+        replacements = {
+            "@ROOT": remote_root,
+            "@ASSETS": f"{remote_root}/assets",
+            **{f"@{alias.upper()}_PYTHON": py for alias, py in env_pythons.items()},
+        }
+        for token in command:
+            for key, val in replacements.items():
+                token = token.replace(key, val)
+            expanded_cmd.append(token)
+
+        run_remote(
+            args.target,
+            args.colab,
+            REMOTE_EXEC,
+            [
+                remote_root,
+                primary_remote,
+                workdir,
+                args.gpus,
+                "1" if args.offline else "0",
+                *exported,
+                "--",
+                *expanded_cmd,
+            ],
+        )
+        print(f"[timing] job_exec_s={time.monotonic() - t_exec:.2f}", file=sys.stderr)
+
+    # Phase 4: Optional Result Pull
+    for pull_spec in args.pull:
+        if ":" not in pull_spec:
+            parser.error(f"--pull expects REMOTE_PATH:LOCAL_DIR, got {pull_spec!r}")
+        rpath, lpath = pull_spec.split(":", 1)
+        if not rpath.startswith("/"):
+            rpath = f"{remote_root}/{rpath}"
+        local_dest = Path(lpath).expanduser().resolve()
+        local_dest.mkdir(parents=True, exist_ok=True)
+        print(f"[gpu-launch] Pulling {rpath} -> {local_dest} ...", file=sys.stderr)
+        ssh_cmd = ssh_base(args.target, args.colab) + [
+            shlex.join(["tar", "-czf", "-", "-C", rpath, "."])
+        ]
+        with subprocess.Popen(ssh_cmd, stdout=subprocess.PIPE) as ssh_proc:
+            with subprocess.Popen(["tar", "-xzf", "-", "-C", str(local_dest)], stdin=ssh_proc.stdout) as tar_proc:
+                assert ssh_proc.stdout is not None
+                ssh_proc.stdout.close()
+                t_rc = tar_proc.wait()
+            s_rc = ssh_proc.wait()
+        if s_rc != 0 or t_rc != 0:
+            raise RuntimeError(f"Failed pulling {rpath} -> {local_dest}")
+
+    print(f"[timing] total_s={time.monotonic() - t0:.2f}", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except subprocess.CalledProcessError as exc:
+        raise SystemExit(exc.returncode)
+    except (ValueError, OSError, RuntimeError) as exc:
+        sys.exit(f"gpu-launch: {exc}")

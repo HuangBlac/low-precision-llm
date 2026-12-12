@@ -1,13 +1,13 @@
 # 远程 GPU 与 Python 环境
 
-通用的租前准备、离线恢复和任意项目执行方式见[跨项目 GPU 环境工具](../tools/GPU环境管理.md)。以下保留本项目的机器、配方与实测记录。
+智星云的现役连接与回收入口见 [A100 运维手册](A100.md#codex-的统一智星云入口)。租前环境准备和离线恢复见[跨项目 GPU 环境工具](../../tools/GPU环境管理.md)。下方的 `/root/eco` 命令对应 2026 年 12 月 1 日的历史部署。
 
-以下命令从这台 Mac 的项目根目录执行。硬件检查使用远端 `nvidia-smi`，Python 检查读取指定解释器里的 PyTorch 版本、CUDA 构建版本和设备可见性。[检查脚本](../tools/gpu-status)
+以下命令从这台 Mac 的项目根目录执行。硬件检查使用远端 `nvidia-smi`，Python 检查读取指定解释器里的 PyTorch 版本、CUDA 构建版本和设备可见性。[检查脚本](../../tools/gpu-status)
 
 | 平台 | SSH 入口 | Python 环境与验证记录 |
 |---|---|---|
-| 智星云 A100 | 本机短名 `eco-a100`，记录于 12 月 1 日该次租期 | 2026-12-01 18:38（北京时间）通过 SSH 实测 Ubuntu 24.04.3、A100-SXM4-40GB、Python 3.12.3、PyTorch 2.14.1+cu130、NumPy 2.5.5。解释器为 `/root/eco/.venv/bin/python`。[环境锁文件](../results/2026-12-01-eco-a100-40g/uv.lock) |
-| Google Colab L4 | 按 `colab sessions` 返回的本机会话名连接 | 2026-12-01 查询时服务端无活动会话。上次 nanoGPT 实测为 NVIDIA L4、PyTorch 2.14.1+cu130，FP8 训练配方使用 torchao 0.10.0。新会话按实测版本登记。[训练配方](../nanoGPT/README.md) · [设备记录](../nanoGPT/results/l4-full-768/device.csv) |
+| 智星云 A100 | 本机短名 `eco-a100`，记录于 12 月 1 日该次租期 | 2026-12-01 18:38（北京时间）通过 SSH 实测 Ubuntu 24.04.3、A100-SXM4-40GB、Python 3.12.3、PyTorch 2.14.1+cu130、NumPy 2.5.5。解释器为 `/root/eco/.venv/bin/python`。[环境锁文件](../../results/2026-12-01-eco-a100-40g/uv.lock) |
+| Google Colab L4 | 按 `colab sessions` 返回的本机会话名连接 | 2026-12-01 查询时服务端无活动会话。上次 nanoGPT 实测为 NVIDIA L4、PyTorch 2.14.1+cu130，FP8 训练配方使用 torchao 0.10.0。新会话按实测版本登记。[训练配方](../../nanoGPT/README.md) · [设备记录](../../nanoGPT/results/l4-full-768/device.csv) |
 | 矩池云 | 已登记本机公钥，尚无已验证的实例入口 | 平台分配实例后，使用当期 SSH 用户、主机、端口和本机身份文件 `~/.ssh/matpool_eco_ed25519` 登录，再运行同一套探针。 |
 
 ## 检查已有机器（第 03、10、11 课）
@@ -45,7 +45,7 @@ ssh eco-a100 'cd /root/eco && /root/eco-tools/bin/uv sync --check --locked --off
 
 ## 智星云首次开机复盘
 
-12 月 1 日租用的 A100 按 1 小时计费。从远端创建项目目录到第一次 800M 参数更新用了 **29 分 06 秒至 29 分 25 秒**。首步日志没有逐行时间戳，区间由训练日志的创建时间和两步更新结束时结果文件的创建时间夹定。下表用北京时间，文件时间取自远端文件系统。[原始时间与日志摘录](智星云首次启动记录.txt) · [首步训练记录](../results/2026-12-01-eco-a100-40g/records/800M.log)
+12 月 1 日租用的 A100 按 1 小时计费。从远端创建项目目录到第一次 800M 参数更新用了 **29 分 06 秒至 29 分 25 秒**。首步日志没有逐行时间戳，区间由训练日志的创建时间和两步更新结束时结果文件的创建时间夹定。下表用北京时间，文件时间取自远端文件系统。[原始时间与日志摘录](../../archive/deploy/logs/智星云首次启动记录.txt) · [首步训练记录](../../results/2026-12-01-eco-a100-40g/records/800M.log)
 
 | 时间 | 实际发生的事 |
 |---|---|
@@ -60,7 +60,7 @@ ssh eco-a100 'cd /root/eco && /root/eco-tools/bin/uv sync --check --locked --off
 
 ## 租卡前构建，租卡后直接运行（第 07 课 Docker 与第 06 课 uv）
 
-A100 显存实验使用 `eco-a100`，nanoGPT 的 L4 FP8 训练使用 `nanogpt-l4`。二者锁定 Linux x86_64、CPython 3.12.3、uv 0.13.10 和全部 Python 依赖。L4 的 PyTorch 与 torchao 版本来自训练记录；Python 补丁版本和未留档的辅助包按本次配方固定。Dockerfile 另以 SHA-256 固定 Python 基础镜像与 uv 镜像，完整基础镜像包含 C/C++ 编译器和 Python 头文件。[Dockerfile](../envs/Dockerfile) · [A100 依赖](../envs/eco-a100/pyproject.toml) · [L4 依赖](../envs/nanogpt-l4/pyproject.toml)
+A100 显存实验使用 `eco-a100`，nanoGPT 的 L4 FP8 训练使用 `nanogpt-l4`。二者锁定 Linux x86_64、CPython 3.12.3、uv 0.13.10 和全部 Python 依赖。L4 的 PyTorch 与 torchao 版本来自训练记录；Python 补丁版本和未留档的辅助包按本次配方固定。Dockerfile 另以 SHA-256 固定 Python 基础镜像与 uv 镜像，完整基础镜像包含 C/C++ 编译器和 Python 头文件。[Dockerfile](../../envs/Dockerfile) · [A100 依赖](../../envs/eco-a100/pyproject.toml) · [L4 依赖](../../envs/nanogpt-l4/pyproject.toml)
 
 在一台有 Docker 的 CPU 机器上提前构建。在项目根目录运行下例，切换 `profile` 即可准备另一套环境。把导出的镜像与镜像 ID 提前放进平台持久盘，或用这份环境制作平台支持的私有镜像。镜像已缓存的机器可以直接按 ID 启动。
 
@@ -94,7 +94,7 @@ docker run --rm --pull=never --gpus all "$image_id" python -c \
   'import torch; print(torch.__version__, torch.version.cuda, torch.cuda.get_device_name(0))'
 ```
 
-本机准备好的 A100 输入包位于 `~/.local/share/low-precision-llm/releases/eco-a100-20261201/eco-a100-inputs.tar.gz`。包中含原训练和验证数组、可运行脚本以及逐文件 SHA-256。显存预留脚本采用归档里的最终修订。把输入包和同名 `.sha256` 文件一并放进持久盘后，从该目录运行下例。每次使用新目录保存结果；显存采样需要容器内训练 PID 与宿主机的 `nvidia-smi` 记录对应，因此这项实验使用宿主 PID 命名空间。[原始输入清单](../results/2026-12-01-eco-a100-40g/records/inputs.sha256) · [扩展实验修订](../results/2026-12-01-eco-a100-40g/extended/guard-revision.sha256)
+本机准备好的 A100 输入包位于 `~/.local/share/low-precision-llm/releases/eco-a100-20261201/eco-a100-inputs.tar.gz`。包中含原训练和验证数组、可运行脚本以及逐文件 SHA-256。显存预留脚本采用归档里的最终修订。把输入包和同名 `.sha256` 文件一并放进持久盘后，从该目录运行下例。每次使用新目录保存结果；显存采样需要容器内训练 PID 与宿主机的 `nvidia-smi` 记录对应，因此这项实验使用宿主 PID 命名空间。[原始输入清单](../../results/2026-12-01-eco-a100-40g/records/inputs.sha256) · [扩展实验修订](../../results/2026-12-01-eco-a100-40g/extended/guard-revision.sha256)
 
 ```bash
 set -e
@@ -106,7 +106,7 @@ docker run --rm --pull=never --gpus all --pid=host \
   -v "$run_dir:/workspace" -w /workspace "$(cat eco-a100.image-id)" bash run.sh
 ```
 
-发布目录自带[一键启动脚本](../envs/start-a100)。例如将整套文件放入 `/mnt/eco-a100`，并将已有的 `/mnt/runs` 用作结果父目录后，以下一条命令会按 ID 复用已加载的镜像；首次使用会先核对归档并导入。验卡与输入校验通过后，脚本立即执行这次实验的七档基线筛查。
+发布目录自带[一键启动脚本](../../scripts/deploy/start-a100)。例如将整套文件放入 `/mnt/eco-a100`，并将已有的 `/mnt/runs` 用作结果父目录后，以下一条命令会按 ID 复用已加载的镜像；首次使用会先核对归档并导入。验卡与输入校验通过后，脚本立即执行这次实验的七档基线筛查。
 
 ```bash
 /mnt/eco-a100/start-a100 /mnt/eco-a100 /mnt/runs
@@ -131,4 +131,4 @@ WHEELHOUSE=/mnt/wheels envs/sync envs/eco-a100
 envs/eco-a100/.venv/bin/python -c 'import torch; print(torch.__version__, torch.cuda.get_device_name(0))'
 ```
 
-有网络时可以直接运行 `envs/sync envs/eco-a100`。L4 把目录换成 `envs/nanogpt-l4`，进入 nanoGPT 仓库后用该环境的绝对解释器路径执行原来的训练命令。在线安装、离线安装和 Docker 构建共用同一锁文件，每次同步后执行 `uv sync --locked --check --offline` 检查已安装依赖。[环境安装入口](../envs/sync) · [L4 训练命令](../nanoGPT/README.md)
+有网络时可以直接运行 `envs/sync envs/eco-a100`。L4 把目录换成 `envs/nanogpt-l4`，进入 nanoGPT 仓库后用该环境的绝对解释器路径执行原来的训练命令。在线安装、离线安装和 Docker 构建共用同一锁文件，每次同步后执行 `uv sync --locked --check --offline` 检查已安装依赖。[环境安装入口](../../envs/sync) · [L4 训练命令](../../nanoGPT/README.md)

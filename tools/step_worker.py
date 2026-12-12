@@ -10,7 +10,32 @@ import sys
 from tempfile import TemporaryDirectory
 
 
-def run_worker(prompt, *, repo=None, timeout=None):
+def extract_mcp_config(names):
+    """Extract named [mcp_servers.<name>] sections from the user's Codex config."""
+    if not names:
+        return ""
+    codex_home = Path(os.environ.get("CODEX_HOME") or (Path.home() / ".codex"))
+    src = codex_home / "config.toml"
+    if not src.is_file():
+        raise FileNotFoundError(f"未找到 Codex 配置文件 {src}")
+    wanted = tuple(f"[mcp_servers.{n}" for n in names)
+    kept, copy = [], False
+    for line in src.read_text(encoding="utf-8").splitlines(keepends=True):
+        stripped = line.strip()
+        if stripped.startswith("[") and not stripped.startswith("[["):
+            copy = any(
+                stripped == f"{prefix}]" or stripped.startswith(f"{prefix}.")
+                for prefix in wanted
+            )
+        if copy:
+            kept.append(line)
+    missing = [n for n in names if f"[mcp_servers.{n}]" not in "".join(kept)]
+    if missing:
+        raise ValueError(f"{src} 中未配置 MCP: {', '.join(missing)}")
+    return "".join(kept)
+
+
+def run_worker(prompt, *, repo=None, timeout=None, mcp_servers=(), full_access=False):
     codex = shutil.which("codex")
     if not codex:
         raise RuntimeError("codex CLI is missing from PATH")
@@ -36,6 +61,9 @@ def run_worker(prompt, *, repo=None, timeout=None):
         root = Path(directory)
         config, workspace, answer = root / "config", root / "workspace", root / "answer"
         config.mkdir()
+        mcp_toml = extract_mcp_config(mcp_servers)
+        if mcp_toml:
+            (config / "config.toml").write_text(mcp_toml, encoding="utf-8")
         if repo is None:
             workspace.mkdir()
         else:
@@ -47,9 +75,12 @@ def run_worker(prompt, *, repo=None, timeout=None):
             "https_proxy", "http_proxy", "no_proxy", "SSL_CERT_FILE", "SSL_CERT_DIR",
         }}
         env.update(CODEX_HOME=str(config), STEP_PLAN_API_KEY=token)
-        cmd = [codex, "--no-daemon", "-a", "never", "exec", "--ignore-user-config",
-               "--ephemeral", "--skip-git-repo-check", "-s", "workspace-write" if repo else "read-only", "-C", str(workspace),
-               "-m", "step-5", "-o", str(answer)]
+        sandbox = "danger-full-access" if full_access else ("workspace-write" if repo else "read-only")
+        cmd = [codex, "--no-daemon", "-a", "never", "exec"]
+        if not mcp_toml:
+            cmd.append("--ignore-user-config")
+        cmd += ["--ephemeral", "--skip-git-repo-check", "-s", sandbox, "-C", str(workspace),
+                "-m", "step-5", "-o", str(answer)]
         for setting in settings:
             cmd += ["-c", setting]
         run = subprocess.run(cmd + ["-"], input=prompt, text=True, env=env, cwd=workspace,
@@ -110,10 +141,14 @@ if __name__ == "__main__":
     parser.add_argument("--repo", type=Path, help="允许读写和运行测试的项目目录")
     parser.add_argument("--discussion", type=Path, help="先独立清洗讨论稿，再提供给任务")
     parser.add_argument("--clean-only", action="store_true", help="仅输出清洗后的讨论记录")
+    parser.add_argument("--mcp", action="append", default=[], help="复用 ~/.codex/config.toml 中已配置的 MCP 服务名（可多次指定）")
+    parser.add_argument("--full-access", action="store_true", help="以 danger-full-access 模式运行（用于 SSH/远端 GPU 运维）")
     parser.add_argument("--timeout", type=int, help="单次任务时限（秒）")
     args = parser.parse_args()
-    if args.clean_only and (not args.discussion or args.repo):
-        parser.error("--clean-only 需要 --discussion，须省略 --repo")
+    if args.clean_only and (not args.discussion or args.repo or args.mcp or args.full_access):
+        parser.error("--clean-only 需要 --discussion，须省略 --repo、--mcp 与 --full-access")
+    if args.full_access and not args.repo:
+        parser.error("--full-access 需要配合 --repo 使用")
     if args.timeout is not None and args.timeout <= 0:
         parser.error("--timeout 应为正数")
     try:
@@ -130,6 +165,7 @@ if __name__ == "__main__":
             task = "参考资料（已清洗）\n" + cleaned + "\n\n主代理任务\n" + task
         if args.repo:
             task = IMPLEMENT + "\n\n" + task
-        print(run_worker(task, repo=args.repo, timeout=args.timeout))
+        print(run_worker(task, repo=args.repo, timeout=args.timeout,
+                         mcp_servers=args.mcp, full_access=args.full_access))
     except (ValueError, OSError, RuntimeError, subprocess.SubprocessError) as error:
         sys.exit(str(error))

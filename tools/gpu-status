@@ -10,22 +10,34 @@ from pathlib import Path
 PROBE = """set -eu
 mode=$1
 shift
-if [ "$#" -gt 0 ]; then
-    cd -- "$1"
-    python=.venv/bin/python
-else
-    python=python3
+project=""
+python=""
+releases=""
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        --project) project=$2; shift 2 ;;
+        --python) python=$2; shift 2 ;;
+        --release) releases="${releases}${releases:+
+}$2"; shift 2 ;;
+        *) break ;;
+    esac
+done
+if [ -n "$project" ]; then
+    cd -- "$project"
+    [ -n "$python" ] || python=.venv/bin/python
 fi
 . /etc/os-release
-printf '%s | %s | %s | %s\\n' "$(date -u '+%F %T UTC')" "$(hostname)" "$PRETTY_NAME" "$PWD"
+libc=$(getconf GNU_LIBC_VERSION 2>/dev/null || echo "glibc unknown")
+printf '%s | %s | %s | %s | %s\\n' "$(date -u '+%F %T UTC')" "$(hostname)" "$PRETTY_NAME" "$libc" "$PWD"
 df -hP .
 free -h
-nvidia-smi --query-gpu=index,name,driver_version,memory.used,memory.total,utilization.gpu --format=csv
+nvidia-smi --query-gpu=index,name,driver_version,compute_cap,memory.used,memory.total,utilization.gpu --format=csv
 nvidia-smi --query-compute-apps=pid,process_name,used_gpu_memory --format=csv
 if [ "$mode" = hardware ]; then
     exit 0
 fi
-PYTORCH_NVML_BASED_CUDA_CHECK=1 "$python" -B - <<'PY'
+check_py() {
+    PYTORCH_NVML_BASED_CUDA_CHECK=1 "$1" -B - <<'PY'
 import platform
 import sys
 from importlib.metadata import PackageNotFoundError, version
@@ -33,15 +45,28 @@ from importlib.metadata import PackageNotFoundError, version
 print("Python", platform.python_version(), sys.executable, flush=True)
 import torch
 
-print("PyTorch", torch.__version__, "| CUDA build", torch.version.cuda)
-for package in ("numpy", "torchao"):
+cap = torch.cuda.get_device_capability(0) if torch.cuda.is_available() else None
+bf16 = torch.cuda.is_bf16_supported(including_emulation=False) if torch.cuda.is_available() else False
+print("PyTorch", torch.__version__, "| CUDA build", torch.version.cuda, "| SM", cap, "| native_bf16", bf16)
+for package in ("numpy", "torchao", "vllm", "humming-kernels", "llmcompressor", "transformers"):
     try:
-        print(package, version(package))
+        print(" ", package, version(package))
     except PackageNotFoundError:
-        print(package, "(not installed)")
+        pass
 if not torch.cuda.is_available():
     sys.exit("The selected Python environment cannot see a CUDA device.")
 PY
+}
+if [ -n "$releases" ]; then
+    printf '%s\\n' "$releases" | while IFS= read -r rel; do
+        [ -n "$rel" ] || continue
+        echo "--- release: $rel ---"
+        py=$("$rel/gpu-env-bootstrap" python "$rel")
+        check_py "$py"
+    done
+else
+    check_py "${python:-python3}"
+fi
 """
 
 
@@ -50,14 +75,22 @@ def main():
     parser.add_argument("target", help="OpenSSH destination or named Colab session")
     parser.add_argument("--colab", action="store_true", help="use an existing Colab session")
     parser.add_argument("--project", help="remote directory whose .venv should be checked")
-    parser.add_argument("--hardware-only", action="store_true", help="check the host and NVIDIA devices without importing Python packages")
+    parser.add_argument("--python", help="explicit remote Python executable to check")
+    parser.add_argument("--release", action="append", default=[],
+                        help="remote gpu-env release directory to restore and check (repeatable)")
+    parser.add_argument("--hardware-only", action="store_true",
+                        help="check the host and NVIDIA devices without importing Python packages")
     args = parser.parse_args()
     if not args.target or args.target.startswith("-"):
         parser.error("provide an SSH destination or session name")
 
     remote = ["sh", "-s", "--", "hardware" if args.hardware_only else "torch"]
     if args.project is not None:
-        remote.append(args.project)
+        remote += ["--project", args.project]
+    if args.python is not None:
+        remote += ["--python", args.python]
+    for rel in args.release:
+        remote += ["--release", rel]
     if args.colab:
         cli = Path.home() / ".local/bin/colab"
         key = Path.home() / ".config/colab-cli/ssh/colab_ed25519"

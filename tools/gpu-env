@@ -97,9 +97,10 @@ def pack(args):
         bundle.mkdir()
         if args.uv:
             from gpu_env_native import prepare
-            prepare(args.uv.resolve(), bundle, args.wheel_cache.expanduser().resolve())
-            meta = {"backend": "uv"}
-            python_hash = json.loads((bundle / "manifest.json").read_text())["files"]["python.tar.gz"]
+            prepare(args.uv.resolve(), bundle, args.wheel_cache.expanduser().resolve(), args.glibc)
+            manifest = json.loads((bundle / "manifest.json").read_text())
+            meta = {"backend": "uv", "target": manifest["target"], "python": manifest["python"]}
+            python_hash = manifest["files"]["python.tar.gz"]
             (bundle / "python.sha256").write_text(f"{python_hash}  python.tar.gz\n")
         else:
             archive = bundle / "image.tar"
@@ -170,6 +171,8 @@ def operate(args, command):
         raise ValueError(f"Missing project directory: {work}")
 
     if meta["backend"] == "docker":
+        if args.action == "python":
+            raise ValueError("The 'python' path query applies only to native uv releases")
         docker = docker_client()
         image = docker_image(release, meta, docker)
         prefix = docker + ["run", "--rm", "--pull=never", "--platform", meta["platform"]]
@@ -197,6 +200,9 @@ def operate(args, command):
     elif meta["backend"] == "uv":
         from gpu_env_native import restore
         python = Path(restore(release, STATE))
+        if args.action == "python":
+            print(python)
+            return 0
         env = {**os.environ, "VIRTUAL_ENV": str(python.parent.parent),
                "PATH": str(python.parent) + os.pathsep + os.environ.get("PATH", "")}
         if args.action != "warm":
@@ -233,14 +239,16 @@ def main():
     source.add_argument("--archive", type=Path, help="existing Docker save archive, optionally compressed")
     source.add_argument("--uv", type=Path, help="directory with .python-version, pyproject.toml and uv.lock")
     build.add_argument("--platform", default="linux/amd64", help="target Docker platform")
+    build.add_argument("--glibc", help="minimum Linux glibc floor for uv wheels (e.g. 2.28, 2.31, 2.35); defaults to lockfile minimum")
     build.add_argument("--context", type=Path, help="Docker build context (default: Dockerfile's directory)")
     build.add_argument("--wheel-cache", type=Path, default=STATE / "wheels")
     for action, help_text in [("warm", "load or restore the environment without running a job"),
+                              ("python", "restore a native uv environment and print its Python interpreter path"),
                               ("check", "probe the selected environment"),
                               ("run", "execute the command following --")]:
         p = actions.add_parser(action, help=help_text)
         p.add_argument("release", type=release_path)
-        if action != "warm":
+        if action not in ("warm", "python"):
             p.add_argument("--workdir", type=Path, default=Path.cwd() if action == "run" else None,
                            help="project directory on the execution host (run defaults to the current directory)")
             p.add_argument("--gpus", default="all", help="all, none, or a Docker device selection")
@@ -256,13 +264,19 @@ def main():
     if args.action == "list":
         for path in sorted(STORE.glob("*/release.json")):
             meta = json.loads(path.read_text())
-            print(f"{path.parent.name}\t{meta['backend']}\t{meta.get('platform', 'linux/amd64')}")
+            target = meta.get("target")
+            if not target and meta["backend"] == "uv" and (path.parent / "manifest.json").is_file():
+                target = json.loads((path.parent / "manifest.json").read_text()).get("target")
+            target = target or meta.get("platform", "linux/amd64")
+            print(f"{path.parent.name}\t{meta['backend']}\t{target}")
         return 0
-    if args.action in ("pack", "warm") and command:
+    if args.action in ("pack", "warm", "python") and command:
         parser.error("only run and check accept a command")
     if args.action == "pack":
         if args.context and not args.dockerfile:
             parser.error("--context requires --dockerfile")
+        if args.glibc and not args.uv:
+            parser.error("--glibc applies only to --uv")
         if args.uv and args.platform != "linux/amd64":
             parser.error("the native uv backend targets linux/amd64; use a Docker image for other platforms")
         if args.uv and sys.version_info < (3, 11):

@@ -1,5 +1,7 @@
 """Prepare and restore an offline uv environment for Linux x86_64 glibc."""
 
+from __future__ import annotations
+
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 import fcntl
@@ -24,8 +26,9 @@ import zipfile
 
 
 PROFILE_FILES = (".python-version", "pyproject.toml", "uv.lock")
-MIN_GLIBC = (2, 28)
-TARGET = "x86_64-manylinux_2_28"
+DEFAULT_MIN_GLIBC = (2, 28)
+TARGET_RE = re.compile(r"x86_64-manylinux_(\d+)_(\d+)")
+GLIBC_RE = re.compile(r"(\d+)\.(\d+)")
 MANIFEST = "manifest.json"
 PYTHON_ARCHIVE = "python.tar.gz"
 SHA256 = re.compile(r"[0-9a-f]{64}")
@@ -33,6 +36,32 @@ EXACT_VERSION = re.compile(r"[0-9]+\.[0-9]+\.[0-9]+")
 GENERATION = re.compile(r"generation-[0-9a-f]{32}")
 PINNED_REQUIREMENT = re.compile(r"([\w.-]+)(?:\[[\w.,-]+\])?==([^\s;\\]+)(?:\s|;|$)")
 METADATA_URL = "https://raw.githubusercontent.com/astral-sh/uv/{version}/crates/{crate}/download-metadata.json"
+
+
+def _parse_glibc(value):
+    if value is None:
+        return None
+    if isinstance(value, tuple):
+        return value
+    match = GLIBC_RE.fullmatch(str(value).strip())
+    if not match:
+        raise ValueError(f"Expected glibc floor as 'MAJOR.MINOR' (e.g. '2.35'), got {value!r}")
+    floor = tuple(map(int, match.groups()))
+    if floor < DEFAULT_MIN_GLIBC:
+        raise ValueError(f"glibc floor must be >= 2.28, got {value!r}")
+    return floor
+
+
+def _target_tag(glibc_floor):
+    return f"x86_64-manylinux_{glibc_floor[0]}_{glibc_floor[1]}"
+
+
+def _target_glibc(target):
+    match = TARGET_RE.fullmatch(target or "")
+    if not match:
+        return None
+    floor = tuple(map(int, match.groups()))
+    return floor if floor >= DEFAULT_MIN_GLIBC else None
 
 
 def _digest(path):
@@ -150,7 +179,7 @@ def _manylinux(tag):
     return {"manylinux1_x86_64": (2, 5), "manylinux2010_x86_64": (2, 12), "manylinux2014_x86_64": (2, 17)}.get(tag)
 
 
-def _linux_wheel(name, python_version):
+def _wheel_min_glibc(name, python_version):
     _, python_tags, abi_tags, platform_tags = name[:-4].rsplit("-", 3)
     major, minor, _ = map(int, python_version.split("."))
     abi = set(abi_tags.split("."))
@@ -163,12 +192,20 @@ def _linux_wheel(name, python_version):
         if pure or native_abi or stable_abi:
             break
     else:
-        return False
+        return None
+    floors = []
     for tag in platform_tags.split("."):
+        if tag == "any":
+            return (0, 0)
         floor = _manylinux(tag)
-        if tag == "any" or (floor is not None and floor <= MIN_GLIBC):
-            return True
-    return False
+        if floor is not None:
+            floors.append(floor)
+    return min(floors) if floors else None
+
+
+def _linux_wheel(name, python_version, max_glibc=DEFAULT_MIN_GLIBC):
+    floor = _wheel_min_glibc(name, python_version)
+    return floor is not None and floor <= max_glibc
 
 
 def _uv_environment():
@@ -260,7 +297,34 @@ def _link(source, destination):
         shutil.copyfile(source, destination)
 
 
-def _wheel_records(lock, requirements, python_version):
+def _auto_min_glibc(lock, requirements, python_version):
+    names = set()
+    for line in requirements.splitlines():
+        if not line or line[0].isspace() or line.startswith("#"):
+            continue
+        requirement = PINNED_REQUIREMENT.match(line)
+        if not requirement:
+            raise ValueError("Offline profiles require pinned registry wheels. Paths, source repositories and direct URL requirements are unsupported.")
+        name, version = requirement.groups()
+        names.add((re.sub(r"[-_.]+", "-", name.lower()), version))
+    required = DEFAULT_MIN_GLIBC
+    for package in lock["package"]:
+        if (package["name"], package["version"]) not in names:
+            continue
+        pkg_floors = []
+        for wheel in package.get("wheels", []):
+            name = _wheel_name(wheel["url"])
+            floor = _wheel_min_glibc(name, python_version)
+            if floor is not None:
+                pkg_floors.append(floor)
+        if pkg_floors:
+            pkg_min = min(pkg_floors)
+            if pkg_min > required:
+                required = pkg_min
+    return required
+
+
+def _wheel_records(lock, requirements, python_version, max_glibc=DEFAULT_MIN_GLIBC):
     names = set()
     for line in requirements.splitlines():
         if not line or line[0].isspace() or line.startswith("#"):
@@ -276,7 +340,7 @@ def _wheel_records(lock, requirements, python_version):
             continue
         for wheel in package.get("wheels", []):
             name = _wheel_name(wheel["url"])
-            if not _linux_wheel(name, python_version):
+            if not _linux_wheel(name, python_version, max_glibc):
                 continue
             digest = wheel.get("hash", "").removeprefix("sha256:")
             if name in wheels and wheels[name]["digest"] != digest:
@@ -297,7 +361,7 @@ def _pip_sync(uv, bundle, options):
 def _manifest(bundle):
     with (bundle / MANIFEST).open(encoding="utf-8") as source:
         manifest = json.load(source)
-    if not isinstance(manifest, dict) or manifest.get("schema") != 1 or manifest.get("target") != TARGET:
+    if not isinstance(manifest, dict) or manifest.get("schema") != 1 or _target_glibc(manifest.get("target")) is None:
         raise ValueError("Unsupported offline GPU bundle format or wheel platform.")
     for key in ("python", "uv"):
         version = manifest.get(key)
@@ -323,11 +387,12 @@ def _check_wheels(bundle, manifest):
             raise ValueError(f"Offline bundle wheel checksum failed: {name}")
 
 
-def prepare(profile: Path, bundle: Path, wheel_cache: Path):
+def prepare(profile: Path, bundle: Path, wheel_cache: Path, glibc: str | None = None):
     """Build or verify a portable bundle using public wheel and standalone Python metadata."""
     import tomllib
 
     profile, bundle, wheel_cache = (path.resolve() for path in (profile, bundle, wheel_cache))
+    requested_glibc = _parse_glibc(glibc)
     if sys.platform != "darwin" and (sys.platform != "linux" or platform.machine() != "x86_64"):
         raise RuntimeError("Offline preparation requires macOS or Linux x86_64.")
     bundle.parent.mkdir(parents=True, exist_ok=True)
@@ -337,6 +402,8 @@ def prepare(profile: Path, bundle: Path, wheel_cache: Path):
             manifest = _manifest(bundle)
             if any(_digest(profile / name) != manifest["files"][f"profile/{name}"] for name in PROFILE_FILES):
                 raise ValueError("Offline bundle belongs to a different profile. Choose an empty bundle directory.")
+            if requested_glibc is not None and _target_glibc(manifest["target"]) != requested_glibc:
+                raise ValueError(f"Offline bundle targets {manifest['target']}, not glibc {glibc}. Choose an empty bundle directory.")
             _check_wheels(bundle, manifest)
             return
         if bundle.exists() and (not bundle.is_dir() or any(bundle.iterdir())):
@@ -349,7 +416,9 @@ def prepare(profile: Path, bundle: Path, wheel_cache: Path):
                 shutil.copyfile(profile / name, stage / "profile" / name)
             python_version = (stage / "profile/.python-version").read_text(encoding="utf-8").strip().removeprefix("cpython-")
             config = tomllib.loads((stage / "profile/pyproject.toml").read_text(encoding="utf-8"))
-            required_uv = config.get("tool", {}).get("uv", {}).get("required-version", "")
+            tool_cfg = config.get("tool", {})
+            required_uv = tool_cfg.get("uv", {}).get("required-version", "")
+            cfg_glibc = _parse_glibc(tool_cfg.get("gpu-env", {}).get("min-glibc"))
             uv_version = required_uv[2:].strip() if isinstance(required_uv, str) and required_uv.startswith("==") else ""
             if not EXACT_VERSION.fullmatch(python_version) or not EXACT_VERSION.fullmatch(uv_version):
                 raise ValueError("Set an exact CPython version in .python-version and tool.uv.required-version to '==X.Y.Z'.")
@@ -362,7 +431,15 @@ def prepare(profile: Path, bundle: Path, wheel_cache: Path):
             ], cwd=stage / "profile")
             (stage / "requirements.txt").write_text(requirements + "\n", encoding="utf-8")
             lock = tomllib.loads((stage / "profile/uv.lock").read_text(encoding="utf-8"))
-            wheels = _wheel_records(lock, requirements, python_version)
+            min_required = _auto_min_glibc(lock, requirements, python_version)
+            glibc_floor = requested_glibc or cfg_glibc or min_required
+            if glibc_floor < min_required:
+                raise ValueError(
+                    f"Profile requires at least glibc {min_required[0]}.{min_required[1]} for Linux x86_64 wheels, "
+                    f"cannot pack for {glibc_floor[0]}.{glibc_floor[1]}."
+                )
+            target_tag = _target_tag(glibc_floor)
+            wheels = _wheel_records(lock, requirements, python_version, glibc_floor)
             _link(_get_python(host_uv, uv_version, python_version, wheel_cache), stage / PYTHON_ARCHIVE)
 
             def fetch(item):
@@ -375,13 +452,15 @@ def prepare(profile: Path, bundle: Path, wheel_cache: Path):
                 with tempfile.TemporaryDirectory(prefix=".check-", dir=stage) as target:
                     _pip_sync(host_uv, stage, [
                         "--dry-run", "--python", interpreter, "--python-version", python_version,
-                        "--python-platform", TARGET, "--target", target,
+                        "--python-platform", target_tag, "--target", target,
                     ])
             except RuntimeError as error:
-                raise RuntimeError(f"The lock cannot be installed from Linux x86_64 glibc 2.28 wheels: {error}") from None
+                raise RuntimeError(
+                    f"The lock cannot be installed from Linux x86_64 glibc {glibc_floor[0]}.{glibc_floor[1]} wheels: {error}"
+                ) from None
             (stage / "uv-host").unlink(missing_ok=True)
             files = ["uv", PYTHON_ARCHIVE, "requirements.txt", *(f"profile/{name}" for name in PROFILE_FILES)]
-            manifest = dict(schema=1, target=TARGET, python=python_version, uv=uv_version,
+            manifest = dict(schema=1, target=target_tag, python=python_version, uv=uv_version,
                             files={name: _digest(stage / name) for name in files},
                             wheels={name: wheel["digest"] for name, wheel in wheels.items()})
             (stage / MANIFEST).write_text(json.dumps(manifest, sort_keys=True, indent=2) + "\n", encoding="utf-8")
@@ -447,15 +526,19 @@ def restore(bundle: Path, cache_root: Path) -> Path:
     """Restore the bundle without network access and return its installed Python executable."""
     if sys.platform != "linux" or platform.machine() != "x86_64":
         raise RuntimeError("Offline restoration requires Linux x86_64 with glibc.")
+    bundle, cache_root = bundle.resolve(), cache_root.resolve()
+    manifest = _manifest(bundle)
+    required_glibc = _target_glibc(manifest["target"])
     try:
         libc = os.confstr("CS_GNU_LIBC_VERSION") or ""
     except (ValueError, OSError):
         libc = ""
     match = re.fullmatch(r"glibc (\d+)\.(\d+)", libc)
-    if not match or tuple(map(int, match.groups())) < MIN_GLIBC:
-        raise RuntimeError("Offline restoration requires glibc 2.28 or newer.")
-    bundle, cache_root = bundle.resolve(), cache_root.resolve()
-    manifest = _manifest(bundle)
+    if not match or tuple(map(int, match.groups())) < required_glibc:
+        raise RuntimeError(
+            f"Offline restoration requires glibc {required_glibc[0]}.{required_glibc[1]} or newer "
+            f"(host reported {libc or 'unknown'})."
+        )
     uv = bundle / "uv"
     _check_uv(uv, manifest["uv"])
     key = _digest(bundle / MANIFEST)
