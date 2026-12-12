@@ -6,6 +6,10 @@
 
 ---
 
+## 已有错误与量化的交互（12 月 12 日事后复核）
+
+[24 题配对分析](../docs/experiment-results/14-错误前缀与量化的交互复核.md) · [指标及复算脚本](2026-12-12-literature-prefix-interaction/) · [原始评分](2026-12-10-dev-controlled-correction/scored_trials.jsonl)
+
 ## 自然错步修正与上游残差置换（12 月 12 日完成）
 
 [阶段报告](../docs/experiment-results/13-自然错步修正与上游残差置换.md) · [冻结输入、216 条续写、盲评与复核](2026-12-11-dec18-two-pilots/)

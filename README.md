@@ -1,30 +1,28 @@
-# 低精度语言模型实验
+# 低精度推理效率｜Qwen3-4B 数学解题实验
 
-本仓库研究低精度推理能否在相同时间内交付更多正确答案。当前比较 Qwen3-4B 的 BF16 与数学轨迹校准的 3 位权重量化模型，结合自然解题轨迹和原生内核计时，追踪正确率、思考长度与端到端效率。
+**模型生成得更快，每分钟就能答对更多题吗？** 在 A100 40 GB 上，3 位权重量化让 Qwen3-4B 的固定长度生成吞吐提高了约 32%。在自然解题时，每分钟答对的题数随采样种子而变，一轮下降，另一轮略有上升。
 
-## 现役进展
+[总实验报告](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/总实验报告.md) · [实验方案与阶段报告](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/README.md) · [原始结果](https://github.com/HuangBlac/low-precision-llm/blob/main/results/README.md) · [论文与阅读笔记](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/literature/README.md)
 
-- **干预试验（2026 年 12 月 12 日）。** 修正自然错步与保留错误的等长改写均正确交付 20/24，逐对结果一致。替换上游残差后，复核发现 3 条首步由错转对、3 条由对转错。[两项试验与评分敏感性](docs/experiment-results/13-自然错步修正与上游残差置换.md)
-- **完整解题（2026 年 12 月 11 日）。** 已核对哪些题未能正确交付、哪些题仍答对却花了更多思考 token，并回到同题同种子的原文比较模型卡住的位置。当前问题是模型能否用题设条件排除错误解释，以及能否把已得出的正确中间结果用于下一步。[总实验报告](docs/总实验报告.md) · [投稿里程碑](docs/NeurIPS2027投稿里程碑.md)
-- **Apple GPU 权重量化与吞吐基线（Qwen2.5-0.5B）**：已完成 WikiText-2 INT8 权重量化困惑度/显存对照与 vLLM-Metal / Transformers MPS 吞吐评测，代码见 [src/qwen_w8/](src/README.md)，结果见 [results/README.md](results/README.md)。
+## 生成速度与解题效率
 
-## 目录导航
+我们在同一批 MATH-500 开发题上比较 BF16 和 W3。W3 使用 BF16 数学推理轨迹校准，以 GPTQ 将权重量化到 3 位，激活保留 16 位。每题最多生成 16,384 个 token，模型结束思考且最终答案判对才计入正确完成。
 
-| 目录 | 入口 | 职责 |
-|---|---|---|
-| `docs/` | [实验文档索引](docs/README.md) | 编号实验方案与结果、运维手册、参考文献及阅读笔记 |
-| `src/` | [src/README.md](src/README.md) | 可复用的现役 Python 模块（`src/qwen_w8/`；根目录 `evaluate_w8.py` 仅作兼容转发） |
-| `scripts/` | [scripts/README.md](scripts/README.md) | 现役可执行脚本：评测与校验（`scripts/eval/`）、远端部署与启动（`scripts/deploy/`） |
-| `results/` | [results/README.md](results/README.md) | 现役推理结果索引与原始指标 |
-| `envs/` | [envs/README.md](envs/README.md) | 各卡架构与任务的纯依赖锁文件注册表（`Dockerfile`、`uv.lock`、`fetch-wheels.py`、`sync`） |
-| `tools/` | [tools/GPU环境管理.md](tools/GPU环境管理.md) | 跨项目离线打包 `gpu-env`、一键同步/验卡/跑任意脚本 `gpu-launch`、探针 `gpu-status` 与 `step_review.py` |
-| 智星云运维 | [A100 运维手册](docs/ops/A100.md#codex-的统一智星云入口) | 通过 `aiGalaxyCompute` 查询实例、验证 SSH 和校验回收产物，使用 `gpu-launch` 部署和执行 |
-| `archive/` | [archive/README.md](archive/README.md) | 已暂停课题的只读归档（文档、实验代码、部署脚本与日志） |
+| 采样种子 | 正确完成率（BF16 → W3） | 平均输出长度变化 | 每分钟正确完成题数（BF16 → W3） |
+|---|---:|---:|---:|
+| 135725581 | 93.36% → 86.33% | +10.16% | 11.49 → 10.26 |
+| 174438191 | 93.36% → 89.45% | +3.22% | 11.17 → 11.51 |
 
-## 获取代码与结果
+两轮各测 256 题。W3 每秒能生成更多 token，但每题生成得更长，答对的题也更少。三者共同决定每分钟能答对多少题。[测速设置与完整结果](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/experiment-results/03-双种子基线与前缀续写.md)
 
-本仓库保存研究文档、实验代码、环境配方与轻量结果；大型检查点、原始数据包和本机虚拟环境另存。拥有两个仓库读取权限时，一并克隆子模块：
+## 差距出在哪里？
 
-```bash
-git clone --recurse-submodules https://github.com/HuangBlac/low-precision-llm.git
-```
+- **没解出，还是解出后没答对？** 在 BF16 答对、W3 未通过评测的 33 对回答中，21 条 W3 轨迹未见模型推导并采纳正确答案，11 条已经解出却在后续思考、作答或评分环节失分，1 条无法判定。[逐条复核](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/experiment-results/11-首次解出前后的能力损失与额外思考.md)
+- **额外思考花在哪里？** 在双方都答对、W3 至少多思考 1,024 个 token 且能定位双方首次解出时刻的 73 对回答中，约 61% 的净增思考量发生在解出之前，39% 发生在解出之后。[分段统计](https://github.com/HuangBlac/low-precision-llm/blob/main/results/2026-12-11-first-adopted-answer/summary.json)
+- **前面的推理都正确，下一步呢？** 在另一组 508 道题上，两个模型从完全相同的正确前文继续推理。第一项新数学推断被判错的比例从 BF16 的 6.99% 升至 W3 的 14.57%。[共同前缀实验](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/experiment-results/07-Phase1.5-4-共同正确前缀单步配对.md)
+
+单步错误能解释多少整题损失？在 12 道题、两个种子的小规模试验中，直接修正错步和保留错误的等长改写都答对了 20/24，逐对结果相同。[干预试验](https://github.com/HuangBlac/low-precision-llm/blob/main/docs/experiment-results/13-自然错步修正与上游残差置换.md)
+
+## 复现实验
+
+主实验在 A100 40 GB 上使用 vLLM，W3 通过 Humming 原生内核运行。按[环境说明](https://github.com/HuangBlac/low-precision-llm/blob/main/envs/README.md)准备量化和推理依赖，再查看[评测脚本](https://github.com/HuangBlac/low-precision-llm/blob/main/scripts/eval/run_vllm_overthinking.py)与[结果校验方法](https://github.com/HuangBlac/low-precision-llm/blob/main/scripts/README.md)。模型检查点与大型数据包需另行准备。
