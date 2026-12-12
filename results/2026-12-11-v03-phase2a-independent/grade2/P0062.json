@@ -1,0 +1,1 @@
+["P0062", "C", "Since x and x+3 are coprime, their gcd is 1.", "Consecutive offsets of 3 are not generally coprime; this is an incorrect adopted inference, so the first new step is an error."]

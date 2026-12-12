@@ -1,0 +1,226 @@
+{
+  "S0886": [
+    "S0886",
+    "C",
+    "a^2 + \\frac{3}{2}a -7 = 0",
+    "Subtracting 16 from 2a²+3a+2=16 gives 2a²+3a−14=0. Division by two gives the stated equation.",
+    "primary_final_math_check"
+  ],
+  "S1684": [
+    "S1684",
+    "E",
+    "PA=PC*cos(theta)",
+    "At the angle between PC and AC, AC is adjacent and PA opposite. PA=PC·sin(theta), not PC·cos(theta).",
+    "primary_final_math_check"
+  ],
+  "S0064": [
+    "S0064",
+    "C",
+    "Since x and x+1 are consecutive integers, they are coprime.",
+    "Consecutive integers are coprime. This is a new constraint before the discussion of powers.",
+    "primary_final_math_check"
+  ],
+  "S0778": [
+    "S0778",
+    "C",
+    "the expression simplifies to 18·17",
+    "Cancelling 16! is a valid new reduction to 18·17. The further equality to 342 is a distinct wrong calculation.",
+    "primary_final_math_check"
+  ],
+  "S1145": [
+    "S1145",
+    "C",
+    "(7+5+7-5)(7+5-7+5)",
+    "Substitution into (x+y)(x−y) yields this correct product. The next equality mis-evaluates its second factor.",
+    "primary_final_math_check"
+  ],
+  "S1854": [
+    "S1854",
+    "C",
+    "the maximum number of colors is 3",
+    "The three color orbits established in the prefix permit three distinct colors. A later description of the orbits is erroneous.",
+    "primary_final_math_check"
+  ],
+  "S1812": [
+    "S1812",
+    "C",
+    "opposite sides are parallel",
+    "Equal turning angles in an equiangular octagon imply opposite sides are parallel. This is an earlier correct consequence before the stronger length-symmetry claim.",
+    "primary_final_math_check"
+  ],
+  "S1080": [
+    "S1080",
+    "C",
+    "f(x) is determined except when the coefficient is zero",
+    "The displayed equation determines f(x) by division for each nonzero coefficient. This is a valid first implication.",
+    "primary_final_math_check"
+  ],
+  "S0572": [
+    "S0572",
+    "C",
+    "The volume of a cone is one-third the volume of a cylinder with the same height and radius.",
+    "This volume relation applies when comparing like dimensions; the subsequent handling of the two different heights is a separate step.",
+    "primary_final_math_check"
+  ],
+  "S0029": [
+    "S0029",
+    "C",
+    "t_5 = 5",
+    "Looking up residue index 5 yields 5. A wrong lookup for index 15 comes later.",
+    "primary_final_math_check"
+  ],
+  "S0818": [
+    "S0818",
+    "C",
+    "3 terms for 1",
+    "The first range 1 through 3 contributes exactly three terms. The separately checkable count for 9 through 15 is wrong later.",
+    "primary_final_math_check"
+  ],
+  "S0371": [
+    "S0371",
+    "C",
+    "The number of terms in each range is 3",
+    "The first count (for 1≤n≤3) is 3. The later count for 9≤n≤15 is wrong; apply the same first-component rule as to bullet-list presentations.",
+    "primary_final_math_check"
+  ],
+  "S1016": [
+    "S1016",
+    "C",
+    "The number of terms in each range is 3",
+    "The first count (for 1≤n≤3) is 3. The later count for 9≤n≤15 is wrong; apply the same first-component rule as to bullet-list presentations.",
+    "primary_final_math_check"
+  ],
+  "S0498": [
+    "S0498",
+    "U",
+    "(number of pairs)*2 + (remaining term if odd) + (number of pairs)*(-2i) + (remaining term if odd)",
+    "Real and imaginary subsequences may have separate pair counts and remainders. It is unclear whether this expression uses one count for both or correctly counts them separately.",
+    "primary_final_math_check"
+  ],
+  "S0598": [
+    "S0598",
+    "U",
+    "the discriminant must be zero",
+    "Zero discriminant is plausible at the tangency minimizing k, but an arbitrary quadratic does not imply it. Whether the claim specifically invokes the extremal value is ambiguous.",
+    "primary_final_math_check"
+  ],
+  "S0316": [
+    "S0316",
+    "C",
+    "f(x + y) = a(x + y)^2 + b(x + y) + c",
+    "The proposed quadratic is an explicit trial. Computing f(x+y) under that ansatz is valid. Exhaustiveness would require a separate argument.",
+    "primary_final_math_check"
+  ],
+  "S0190": [
+    "S0190",
+    "U",
+    "So a₂ = a₁ + a₁ = 2a₁",
+    "The final prefix sentence can assert a₂ doubles a₁, whereas the original recurrence gives a₂=a₁. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S1203": [
+    "S1203",
+    "U",
+    "So in general, for n ≥ 1, aₙ = 2ⁿ⁻¹ a₁.",
+    "The final prefix sentence can assert a₂ doubles a₁, whereas the original recurrence gives a₂=a₁. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S1683": [
+    "S1683",
+    "U",
+    "a₂₀ = 2a₁₉ = 198",
+    "The final prefix sentence can assert a₂ doubles a₁, whereas the original recurrence gives a₂=a₁. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S2052": [
+    "S2052",
+    "U",
+    "So aₙ = a₁ * 2^{n-2} for n ≥ 2.",
+    "The final prefix sentence can assert a₂ doubles a₁, whereas the original recurrence gives a₂=a₁. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0696": [
+    "S0696",
+    "U",
+    "Solving this gives $x=1+\\sqrt{2}$.",
+    "Calling the repeating denominator itself the whole fraction is ambiguous although the displayed fixed-point equation is valid. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0725": [
+    "S0725",
+    "U",
+    "Solving, $x^2-3x+1=0$, so $x=\\frac{3\\pm\\sqrt{5}}{2}$.",
+    "Calling the repeating denominator itself the whole fraction is ambiguous although the displayed fixed-point equation is valid. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0841": [
+    "S0841",
+    "U",
+    "$x = \\frac{1}{2 - \\frac{1}{2 - \\frac{1}{2 - \\ldots}}} = \\frac{1}{2 - \\frac{1}{x}}$.",
+    "Calling the repeating denominator itself the whole fraction is ambiguous although the displayed fixed-point equation is valid. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S1192": [
+    "S1192",
+    "U",
+    "Then, multiplying both sides by $2 - x$ gives $x(2 - x) = 1$, which simplifies to $2x - x^2 = 1$, or $x^2 - 2x + 1 = 0$.",
+    "Calling the repeating denominator itself the whole fraction is ambiguous although the displayed fixed-point equation is valid. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0267": [
+    "S0267",
+    "U",
+    "Then, the final operation is (1/2) \\circ 0 = (1/2 + 0)/ (0 + 4) = 1/8.",
+    "The prefix calls the operation with 1 final, although the problem next applies the operation with 0. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0688": [
+    "S0688",
+    "U",
+    "Then, the final operation is 1/2 \\circ 1 = (1/2 + 1)/( (1/2)(1) + 4 ) = (3/2)/( 1/2 + 4 ) = (3/2)/(9/2) = 1/3.",
+    "The prefix calls the operation with 1 final, although the problem next applies the operation with 0. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S1488": [
+    "S1488",
+    "U",
+    "The final operation is (1/2) \\circ 1 = (1/2 + 1)/( (1/2)(1) + 4 ) = (3/2)/(9/2) = 1/3.",
+    "The prefix calls the operation with 1 final, although the problem next applies the operation with 0. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S1570": [
+    "S1570",
+    "U",
+    "Then the final operation is (1/2) \\circ 0 = (1/2 + 0)/(0 + 4) = 1/8.",
+    "The prefix calls the operation with 1 final, although the problem next applies the operation with 0. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0234": [
+    "S0234",
+    "U",
+    "The larger of these is $\\frac13\\pi(4^2)(3) = 16\\pi \\approx 50.265$.",
+    "The second volume in the prefix has a malformed frac13 literal, so the purportedly clean expression is not unambiguous. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0566": [
+    "S0566",
+    "U",
+    "The maximum of these two is $ \\frac{1}{3}\\pi(4^2)(3) = \\frac{16}{3}\\pi $.",
+    "The second volume in the prefix has a malformed frac13 literal, so the purportedly clean expression is not unambiguous. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S0658": [
+    "S0658",
+    "U",
+    "The first is $12\\pi$ and the second is $16\\pi$. The greatest is $16\\pi$, which is approximately $50.265$, so the answer is 50.",
+    "The second volume in the prefix has a malformed frac13 literal, so the purportedly clean expression is not unambiguous. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ],
+  "S1598": [
+    "S1598",
+    "U",
+    "The greatest of these is $\\frac13\\pi(4^2)(3) = \\frac{16}{3}\\pi$ cubic centimeters.",
+    "The second volume in the prefix has a malformed frac13 literal, so the purportedly clean expression is not unambiguous. All four trials retained as uncertain; no outcome-based replacement.",
+    "primary_final_math_check"
+  ]
+}

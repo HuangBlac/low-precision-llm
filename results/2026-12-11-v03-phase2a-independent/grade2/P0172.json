@@ -1,0 +1,1 @@
+["P0172", "C", "So b can be 1, 4, 7. That's 3 values.", "For a = 1, the condition 2 + b ≡ 0 (mod 3) gives exactly b = 1, 4, 7."]

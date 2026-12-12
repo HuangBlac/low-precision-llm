@@ -1,0 +1,1 @@
+["P0892", "C", "The normal vector of the plane P should be an eigenvector of the matrix corresponding to eigenvalue -1", "A plane reflection negates its normal direction, so the normal vector lies in the eigenvalue -1 eigenspace."]

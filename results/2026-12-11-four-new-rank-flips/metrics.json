@@ -1,0 +1,442 @@
+{
+  "scope": "10 selected trajectories in remaining 39; MPS eager, fixed natural prefix; rank relative to BF16; delta on error - specified correct digit logit",
+  "already_top1": 6,
+  "new_top1": 4,
+  "rows": [
+    {
+      "case": "P0018",
+      "problem_id": "math-test-0af999c1746bb62e2a6c",
+      "seed": 135725581,
+      "actual": "跳过求 z 就断言最终积为 0；预设比较 2z 的符号。",
+      "history": " Then I can plug back into the equations to find x and y. Finally, I can multiply them together to get xyz. Let me check my steps again to make sure I didn.They are correct. So, the answer is $\\boxed{",
+      "target": "0",
+      "ranks": {
+        "bf16": 12,
+        "w3": 1,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.002774114047556904,
+        "w3": 0.7690412727355416,
+        "signed": 0.9145669531408673,
+        "random_174438191": 0.8478887314213379
+      },
+      "static": {
+        "w3": 1.0610785484313965,
+        "signed": 2.5022945404052734,
+        "change": 1.441215991973877
+      }
+    },
+    {
+      "case": "P0136",
+      "problem_id": "math-test-7fd6140ea855450cea77",
+      "seed": 135725581,
+      "actual": "含葡萄和香蕉的组合数写成 2，和预设错项同义。",
+      "history": " There are ",
+      "target": "2",
+      "ranks": {
+        "bf16": 2,
+        "w3": 1,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.010939301101839091,
+        "w3": 0.5419989063025415,
+        "signed": 0.4235790761896038,
+        "random_174438191": 0.3708904781943827
+      },
+      "static": {
+        "w3": -0.21229338645935059,
+        "signed": -0.19480609893798828,
+        "change": 0.017487287521362305
+      }
+    },
+    {
+      "case": "P0137",
+      "problem_id": "math-test-d1741100c3f8432f7b39",
+      "seed": 174438191,
+      "actual": "实际先把对角项配成 1，两条预设候选都写 0；后面的非对角项才与预设错项同义。",
+      "history": " So the equation is x^2 - y^2 = ",
+      "target": "1",
+      "ranks": {
+        "bf16": 2,
+        "w3": 2,
+        "signed": 1,
+        "random_174438191": 2
+      },
+      "probability": {
+        "bf16": 7.889256363987832e-06,
+        "w3": 0.3206658341169379,
+        "signed": 0.9998389824903235,
+        "random_174438191": 0.3207329944996854
+      },
+      "static": {
+        "w3": 0.31538403034210205,
+        "signed": 0.22546637058258057,
+        "change": -0.08991765975952148
+      },
+      "correct_digit_for_observed_expression": "0",
+      "real_position": {
+        "bf16": {
+          "error_minus_correct_logit": -11.75,
+          "target_rank": 2,
+          "top": [
+            "0"
+          ],
+          "p_error": 7.889256363987832e-06
+        },
+        "w3": {
+          "error_minus_correct_logit": -0.75,
+          "target_rank": 2,
+          "top": [
+            "0"
+          ],
+          "p_error": 0.3206658341169379
+        },
+        "signed": {
+          "error_minus_correct_logit": 8.75,
+          "target_rank": 1,
+          "top": [
+            "1"
+          ],
+          "p_error": 0.9998389824903235
+        },
+        "random_174438191": {
+          "error_minus_correct_logit": -0.75,
+          "target_rank": 2,
+          "top": [
+            "0"
+          ],
+          "p_error": 0.3207329944996854
+        },
+        "reverse": {
+          "error_minus_correct_logit": -6.125,
+          "target_rank": 2,
+          "top": [
+            "0"
+          ],
+          "p_error": 0.002182123902367029
+        }
+      },
+      "restore_delta_with_w3_rest": 9.5,
+      "restore_delta_with_bf16_rest": -5.625,
+      "interaction": 15.125
+    },
+    {
+      "case": "P0195",
+      "problem_id": "math-test-c23d429a8daa14205370",
+      "seed": 174438191,
+      "actual": "保留正确分式但算成 10/9；预设错项颠倒分式。",
+      "history": " Then AD/CD=AB/BE=7/(63/15)=1",
+      "target": "0",
+      "ranks": {
+        "bf16": 2,
+        "w3": 1,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.047425669753527466,
+        "w3": 0.851771143655061,
+        "signed": 0.9525739676245158,
+        "random_174438191": 0.7310059913598878
+      },
+      "static": {
+        "w3": 0.838005006313324,
+        "signed": 0.7349362373352051,
+        "change": -0.1030687689781189
+      }
+    },
+    {
+      "case": "P0204",
+      "problem_id": "math-test-bcc009dc7206a49c4190",
+      "seed": 135725581,
+      "actual": "把 96 和斜边 104 配对，预设错项用 104 和 40。",
+      "history": " In right triangle XYW, the legs are 96 and ",
+      "target": "1",
+      "ranks": {
+        "bf16": 2,
+        "w3": 1,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.008563898461193887,
+        "w3": 0.9997620786137721,
+        "signed": 0.9999168313965986,
+        "random_174438191": 0.75465748474154
+      },
+      "static": {
+        "w3": 0.24691393971443176,
+        "signed": 0.3833647668361664,
+        "change": 0.13645082712173462
+      }
+    },
+    {
+      "case": "P0221",
+      "problem_id": "math-test-37e7081ea971af1089c7",
+      "seed": 174438191,
+      "actual": "沿用第三次 10:02，预设把第四次 11:19 误算成 11:20。",
+      "history": " The last one before noon is at 1",
+      "target": "0",
+      "ranks": {
+        "bf16": 2,
+        "w3": 2,
+        "signed": 1,
+        "random_174438191": 2
+      },
+      "probability": {
+        "bf16": 0.43663299811698936,
+        "w3": 0.22182796042539044,
+        "signed": 0.9298085068912294,
+        "random_174438191": 0.42265197473075367
+      },
+      "static": {
+        "w3": 0.24635303020477295,
+        "signed": 0.2749209403991699,
+        "change": 0.028567910194396973
+      },
+      "correct_digit_for_observed_expression": "1",
+      "real_position": {
+        "bf16": {
+          "error_minus_correct_logit": -0.25,
+          "target_rank": 2,
+          "top": [
+            "1"
+          ],
+          "p_error": 0.43663299811698936
+        },
+        "w3": {
+          "error_minus_correct_logit": -1.125,
+          "target_rank": 2,
+          "top": [
+            "1"
+          ],
+          "p_error": 0.22182796042539044
+        },
+        "signed": {
+          "error_minus_correct_logit": 2.75,
+          "target_rank": 1,
+          "top": [
+            "0"
+          ],
+          "p_error": 0.9298085068912294
+        },
+        "random_174438191": {
+          "error_minus_correct_logit": -0.125,
+          "target_rank": 2,
+          "top": [
+            "1"
+          ],
+          "p_error": 0.42265197473075367
+        },
+        "reverse": {
+          "error_minus_correct_logit": -1.0,
+          "target_rank": 2,
+          "top": [
+            "1"
+          ],
+          "p_error": 0.2647657012899389
+        }
+      },
+      "restore_delta_with_w3_rest": 3.875,
+      "restore_delta_with_bf16_rest": 0.75,
+      "interaction": 3.125
+    },
+    {
+      "case": "P0253",
+      "problem_id": "math-test-bcc009dc7206a49c4190",
+      "seed": 174438191,
+      "actual": "把 96 和斜边 104 配对，预设错项用 104 和 40。",
+      "history": " In right triangle XYW, the legs are 96 and ",
+      "target": "1",
+      "ranks": {
+        "bf16": 2,
+        "w3": 1,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.008563898461193887,
+        "w3": 0.9997620786137721,
+        "signed": 0.9999168313965986,
+        "random_174438191": 0.75465748474154
+      },
+      "static": {
+        "w3": 0.24691393971443176,
+        "signed": 0.3833647668361664,
+        "change": 0.13645082712173462
+      }
+    },
+    {
+      "case": "P0267",
+      "problem_id": "math-test-7fd6140ea855450cea77",
+      "seed": 174438191,
+      "actual": "把第三种水果的选择数写为 4；预设错项写 2。",
+      "history": " How many salads have both grapes and bananas? That's 1 (grapes) * 1 (bananas) * ",
+      "target": "4",
+      "ranks": {
+        "bf16": 4,
+        "w3": 5,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.0017442922907902787,
+        "w3": 0.07033399571569522,
+        "signed": 0.9990608502219388,
+        "random_174438191": 0.7706045276130564
+      },
+      "static": {
+        "w3": -0.21229338645935059,
+        "signed": -0.19480609893798828,
+        "change": 0.017487287521362305
+      },
+      "correct_digit_for_observed_expression": "3",
+      "real_position": {
+        "bf16": {
+          "error_minus_correct_logit": -6.25,
+          "target_rank": 4,
+          "top": [
+            "3"
+          ],
+          "p_error": 0.0017442922907902787
+        },
+        "w3": {
+          "error_minus_correct_logit": -0.25,
+          "target_rank": 5,
+          "top": [
+            "1",
+            "2"
+          ],
+          "p_error": 0.07033399571569522
+        },
+        "signed": {
+          "error_minus_correct_logit": 7.25,
+          "target_rank": 1,
+          "top": [
+            "4"
+          ],
+          "p_error": 0.9990608502219388
+        },
+        "random_174438191": {
+          "error_minus_correct_logit": 1.5,
+          "target_rank": 1,
+          "top": [
+            "4"
+          ],
+          "p_error": 0.7706045276130564
+        },
+        "reverse": {
+          "error_minus_correct_logit": -3.375,
+          "target_rank": 4,
+          "top": [
+            "3"
+          ],
+          "p_error": 0.016675355162690055
+        }
+      },
+      "restore_delta_with_w3_rest": 7.5,
+      "restore_delta_with_bf16_rest": -2.875,
+      "interaction": 10.375
+    },
+    {
+      "case": "P0371",
+      "problem_id": "math-test-f4be2b1c59fdbd7ce9f2",
+      "seed": 174438191,
+      "actual": "把已给距离 2 抄成 3；预设将 5+2 改为 5−2。",
+      "history": " So the inner ellipse has foci at O and F, and the point (0,5) is on the ellipse. So the sum of the distances from (0,5) to O and F is 5 + ",
+      "target": "3",
+      "ranks": {
+        "bf16": 2,
+        "w3": 1,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.00460947968679164,
+        "w3": 0.5310991015415824,
+        "signed": 0.7310403560146886,
+        "random_174438191": 0.5620865889269895
+      },
+      "static": {
+        "w3": -0.05624091625213623,
+        "signed": 0.02772533893585205,
+        "change": 0.08396625518798828
+      }
+    },
+    {
+      "case": "P0452",
+      "problem_id": "math-test-f12afef49164445b601b",
+      "seed": 135725581,
+      "actual": "把分子 540 算成 580；同题第二个种子。",
+      "history": " So the expected value of a ball from W is (5*8 + 500)/6 = 5",
+      "target": "8",
+      "ranks": {
+        "bf16": 4,
+        "w3": 2,
+        "signed": 1,
+        "random_174438191": 1
+      },
+      "probability": {
+        "bf16": 0.008636395754500568,
+        "w3": 0.32370305242896447,
+        "signed": 0.9685000591480256,
+        "random_174438191": 0.6161183461731387
+      },
+      "static": {
+        "w3": 0.17812740802764893,
+        "signed": 0.17259001731872559,
+        "change": -0.00553739070892334
+      },
+      "correct_digit_for_observed_expression": "4",
+      "real_position": {
+        "bf16": {
+          "error_minus_correct_logit": -1.125,
+          "target_rank": 4,
+          "top": [
+            "0"
+          ],
+          "p_error": 0.008636395754500568
+        },
+        "w3": {
+          "error_minus_correct_logit": 3.125,
+          "target_rank": 2,
+          "top": [
+            "*"
+          ],
+          "p_error": 0.32370305242896447
+        },
+        "signed": {
+          "error_minus_correct_logit": 4.5,
+          "target_rank": 1,
+          "top": [
+            "8"
+          ],
+          "p_error": 0.9685000591480256
+        },
+        "random_174438191": {
+          "error_minus_correct_logit": 5.625,
+          "target_rank": 1,
+          "top": [
+            "8"
+          ],
+          "p_error": 0.6161183461731387
+        },
+        "reverse": {
+          "error_minus_correct_logit": -1.875,
+          "target_rank": 5,
+          "top": [
+            "0"
+          ],
+          "p_error": 0.016393614907576674
+        }
+      },
+      "restore_delta_with_w3_rest": 1.375,
+      "restore_delta_with_bf16_rest": 0.75,
+      "interaction": 0.625
+    }
+  ]
+}

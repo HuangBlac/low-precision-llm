@@ -1,0 +1,1 @@
+["P0747", "C", "Therefore, z can be written as e^(2πik/142) for some integer k between 0 and 141.", "Every 142nd root of unity has the form e^(2πik/142) with 0≤k≤141, so this is a valid new inference."]

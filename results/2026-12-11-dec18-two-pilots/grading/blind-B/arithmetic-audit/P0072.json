@@ -1,0 +1,1 @@
+["P0072", "C", "The coefficient of $ x^2 $ is 0, so $ a + b + c = -0 = 0 $", "Applying Vieta’s sum formula to the rewritten cubic correctly gives a+b+c=0; this is the first new applied inference."]

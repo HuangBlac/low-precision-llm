@@ -1,0 +1,1 @@
+["P0029", "C", "9 mod 6 is 3", "Reducing the digit position modulo the period 6 correctly gives position 3."]

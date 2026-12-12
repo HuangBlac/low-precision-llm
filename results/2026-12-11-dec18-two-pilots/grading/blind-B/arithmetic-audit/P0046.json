@@ -1,0 +1,1 @@
+["P0046", "C", "The total number of possible triples is C(52,3).", "There are C(52,3) unordered three-card selections, giving the correct sample-space count before the later arithmetic."]

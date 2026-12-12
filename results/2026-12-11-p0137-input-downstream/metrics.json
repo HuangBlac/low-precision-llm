@@ -1,0 +1,574 @@
+{
+  "case": "P0137, one fixed 149-token prefix, raw logit(1) minus logit(0), no sampling",
+  "group_effect": {
+    "B": -5.625,
+    "Q": 9.5
+  },
+  "group_background_interaction": 15.125,
+  "ordered_contributions": [
+    {
+      "name": "model.layers.8.mlp.down_proj",
+      "bf_rest": 0.5,
+      "w3_rest": 2.5,
+      "difference": 2.0
+    },
+    {
+      "name": "model.layers.10.self_attn.v_proj",
+      "bf_rest": -0.125,
+      "w3_rest": 1.25,
+      "difference": 1.375
+    },
+    {
+      "name": "model.layers.11.mlp.gate_proj",
+      "bf_rest": -0.25,
+      "w3_rest": -0.5,
+      "difference": -0.25
+    },
+    {
+      "name": "model.layers.12.self_attn.v_proj",
+      "bf_rest": -0.75,
+      "w3_rest": -1.0,
+      "difference": -0.25
+    },
+    {
+      "name": "model.layers.12.self_attn.o_proj",
+      "bf_rest": -1.0,
+      "w3_rest": 3.25,
+      "difference": 4.25
+    },
+    {
+      "name": "model.layers.14.self_attn.o_proj",
+      "bf_rest": -0.5,
+      "w3_rest": -0.25,
+      "difference": 0.25
+    },
+    {
+      "name": "model.layers.14.mlp.up_proj",
+      "bf_rest": 0.0,
+      "w3_rest": 2.25,
+      "difference": 2.25
+    },
+    {
+      "name": "model.layers.15.mlp.up_proj",
+      "bf_rest": -0.75,
+      "w3_rest": 0.75,
+      "difference": 1.5
+    },
+    {
+      "name": "model.layers.17.self_attn.q_proj",
+      "bf_rest": 0.25,
+      "w3_rest": 0.25,
+      "difference": 0.0
+    },
+    {
+      "name": "model.layers.17.mlp.gate_proj",
+      "bf_rest": 0.125,
+      "w3_rest": 0.125,
+      "difference": 0.0
+    },
+    {
+      "name": "model.layers.20.mlp.up_proj",
+      "bf_rest": -0.5,
+      "w3_rest": 0.875,
+      "difference": 1.375
+    },
+    {
+      "name": "model.layers.22.self_attn.o_proj",
+      "bf_rest": -0.125,
+      "w3_rest": -0.375,
+      "difference": -0.25
+    },
+    {
+      "name": "model.layers.22.mlp.down_proj",
+      "bf_rest": -0.25,
+      "w3_rest": -0.375,
+      "difference": -0.125
+    },
+    {
+      "name": "model.layers.24.self_attn.q_proj",
+      "bf_rest": -0.125,
+      "w3_rest": 0.0,
+      "difference": 0.125
+    },
+    {
+      "name": "model.layers.24.mlp.down_proj",
+      "bf_rest": 0.5,
+      "w3_rest": -0.25,
+      "difference": -0.75
+    },
+    {
+      "name": "model.layers.29.mlp.down_proj",
+      "bf_rest": 0.0,
+      "w3_rest": -0.25,
+      "difference": -0.25
+    },
+    {
+      "name": "model.layers.30.mlp.gate_proj",
+      "bf_rest": 0.125,
+      "w3_rest": 0.25,
+      "difference": 0.125
+    },
+    {
+      "name": "model.layers.30.mlp.down_proj",
+      "bf_rest": -0.25,
+      "w3_rest": -0.5,
+      "difference": -0.25
+    },
+    {
+      "name": "model.layers.31.mlp.gate_proj",
+      "bf_rest": -0.125,
+      "w3_rest": 0.375,
+      "difference": 0.5
+    },
+    {
+      "name": "model.layers.33.mlp.down_proj",
+      "bf_rest": -0.75,
+      "w3_rest": 0.125,
+      "difference": 0.875
+    },
+    {
+      "name": "model.layers.34.self_attn.v_proj",
+      "bf_rest": 0.0,
+      "w3_rest": -0.25,
+      "difference": -0.25
+    },
+    {
+      "name": "model.layers.34.self_attn.o_proj",
+      "bf_rest": -0.5,
+      "w3_rest": 0.0,
+      "difference": 0.5
+    },
+    {
+      "name": "model.layers.34.mlp.down_proj",
+      "bf_rest": -0.5,
+      "w3_rest": 0.25,
+      "difference": 0.75
+    },
+    {
+      "name": "model.layers.35.self_attn.k_proj",
+      "bf_rest": -0.125,
+      "w3_rest": 0.25,
+      "difference": 0.375
+    },
+    {
+      "name": "model.layers.35.self_attn.v_proj",
+      "bf_rest": -0.5,
+      "w3_rest": 0.75,
+      "difference": 1.25
+    }
+  ],
+  "strongest": {
+    "name": "model.layers.12.self_attn.o_proj",
+    "bf_rest": -1.0,
+    "w3_rest": 3.25,
+    "difference": 4.25
+  },
+  "cut_effects": [
+    {
+      "cut": 0,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.625,
+      "BQ": 9.5
+    },
+    {
+      "cut": 1,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -6.125,
+      "BQ": 8.5
+    },
+    {
+      "cut": 2,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.5,
+      "BQ": 9.25
+    },
+    {
+      "cut": 3,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.125,
+      "BQ": 8.75
+    },
+    {
+      "cut": 4,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -6.125,
+      "BQ": 7.25
+    },
+    {
+      "cut": 5,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.375,
+      "BQ": 3.5
+    },
+    {
+      "cut": 6,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.625,
+      "BQ": 3.875
+    },
+    {
+      "cut": 7,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -6.625,
+      "BQ": 5.0
+    },
+    {
+      "cut": 8,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.5,
+      "BQ": 4.25
+    },
+    {
+      "cut": 9,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -3.875,
+      "BQ": 3.375
+    },
+    {
+      "cut": 10,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.0,
+      "BQ": 2.75
+    },
+    {
+      "cut": 11,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -2.5,
+      "BQ": 1.75
+    },
+    {
+      "cut": 12,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 1.25,
+      "BQ": 0.5
+    },
+    {
+      "cut": 13,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -3.25,
+      "BQ": 0.0
+    },
+    {
+      "cut": 14,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -2.125,
+      "BQ": -0.125
+    },
+    {
+      "cut": 15,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -3.375,
+      "BQ": -0.75
+    },
+    {
+      "cut": 16,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": -5.25,
+      "BQ": -3.375
+    },
+    {
+      "cut": 17,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 5.5,
+      "BQ": -3.5
+    },
+    {
+      "cut": 18,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 5.75,
+      "BQ": -3.25
+    },
+    {
+      "cut": 19,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 8.0,
+      "BQ": -3.5
+    },
+    {
+      "cut": 20,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 10.75,
+      "BQ": -3.75
+    },
+    {
+      "cut": 21,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 14.25,
+      "BQ": -4.375
+    },
+    {
+      "cut": 22,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 13.75,
+      "BQ": -4.0
+    },
+    {
+      "cut": 23,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.75,
+      "BQ": -4.125
+    },
+    {
+      "cut": 24,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 12.25,
+      "BQ": -4.75
+    },
+    {
+      "cut": 25,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.5,
+      "BQ": -4.125
+    },
+    {
+      "cut": 26,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 10.25,
+      "BQ": -4.25
+    },
+    {
+      "cut": 27,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.75,
+      "BQ": -4.625
+    },
+    {
+      "cut": 28,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.25,
+      "BQ": -5.0
+    },
+    {
+      "cut": 29,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.75,
+      "BQ": -5.125
+    },
+    {
+      "cut": 30,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.0,
+      "BQ": -5.0
+    },
+    {
+      "cut": 31,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.5,
+      "BQ": -4.625
+    },
+    {
+      "cut": 32,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 11.0,
+      "BQ": -4.5
+    },
+    {
+      "cut": 33,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 10.75,
+      "BQ": -4.75
+    },
+    {
+      "cut": 34,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 10.5,
+      "BQ": -4.75
+    },
+    {
+      "cut": 35,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 9.25,
+      "BQ": -5.125
+    },
+    {
+      "cut": 36,
+      "BB": -5.625,
+      "QQ": 9.5,
+      "QB": 9.5,
+      "BQ": -5.625
+    }
+  ],
+  "cut_key": "First letter upstream rest, second letter downstream rest; B=BF16 Q=W3; selected 25 restored jointly in every contrast.",
+  "local_effects": [
+    {
+      "input": "B",
+      "context_through_block": "B",
+      "downstream": "B",
+      "before": -6.75,
+      "after": -7.75,
+      "effect": -1.0
+    },
+    {
+      "input": "B",
+      "context_through_block": "B",
+      "downstream": "Q",
+      "before": 3.75,
+      "after": 3.5,
+      "effect": -0.25
+    },
+    {
+      "input": "Q",
+      "context_through_block": "B",
+      "downstream": "B",
+      "before": -7.25,
+      "after": -7.625,
+      "effect": -0.375
+    },
+    {
+      "input": "Q",
+      "context_through_block": "B",
+      "downstream": "Q",
+      "before": 3.125,
+      "after": 3.125,
+      "effect": 0.0
+    },
+    {
+      "input": "B",
+      "context_through_block": "Q",
+      "downstream": "B",
+      "before": -2.25,
+      "after": -3.5,
+      "effect": -1.25
+    },
+    {
+      "input": "B",
+      "context_through_block": "Q",
+      "downstream": "Q",
+      "before": 5.0,
+      "after": 6.5,
+      "effect": 1.5
+    },
+    {
+      "input": "Q",
+      "context_through_block": "Q",
+      "downstream": "B",
+      "before": -6.375,
+      "after": -7.0,
+      "effect": -0.625
+    },
+    {
+      "input": "Q",
+      "context_through_block": "Q",
+      "downstream": "Q",
+      "before": 1.5,
+      "after": 4.75,
+      "effect": 3.25
+    }
+  ],
+  "controls": "All four original full-vocabulary logits bitwise equal; self-splice checked at 6 cuts each; ordered effects telescope; block-output self-readout reproduces input swap for both donors, both weights and both backgrounds.",
+  "attention_split": [
+    {
+      "input": "B",
+      "residual": "B",
+      "downstream": "B",
+      "before": -6.75,
+      "after": -7.75,
+      "effect": -1.0
+    },
+    {
+      "input": "Q",
+      "residual": "B",
+      "downstream": "B",
+      "before": -7.25,
+      "after": -7.625,
+      "effect": -0.375
+    },
+    {
+      "input": "B",
+      "residual": "Q",
+      "downstream": "B",
+      "before": -1.5,
+      "after": 0.0,
+      "effect": 1.5
+    },
+    {
+      "input": "Q",
+      "residual": "Q",
+      "downstream": "B",
+      "before": -6.5,
+      "after": -6.25,
+      "effect": 0.25
+    },
+    {
+      "input": "B",
+      "residual": "B",
+      "downstream": "Q",
+      "before": 2.5,
+      "after": 2.125,
+      "effect": -0.375
+    },
+    {
+      "input": "Q",
+      "residual": "B",
+      "downstream": "Q",
+      "before": 2.25,
+      "after": 2.625,
+      "effect": 0.375
+    },
+    {
+      "input": "B",
+      "residual": "Q",
+      "downstream": "Q",
+      "before": 5.0,
+      "after": 6.5,
+      "effect": 1.5
+    },
+    {
+      "input": "Q",
+      "residual": "Q",
+      "downstream": "Q",
+      "before": 1.5,
+      "after": 4.75,
+      "effect": 3.25
+    }
+  ],
+  "layer16_single_swap_by_remaining_background": {
+    "B": {
+      "Q": -3.0,
+      "B": -9.125,
+      "restore_effect": -6.125
+    },
+    "Q": {
+      "Q": -5.75,
+      "B": 3.5,
+      "restore_effect": 9.25
+    }
+  },
+  "attention_split_scope": "Downstream starts at layer 12 post-attention normalization and MLP. Bypass is the full sequence entering layer 12. All other selected projections follow the same frozen path step."
+}

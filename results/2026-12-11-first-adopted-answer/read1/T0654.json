@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 12, "quote": "Therefore, tan 100° + 4 sin 100° = -√3.", "reason": "The sought simplification is -√3. Segment 12 first supports it with an exact derivation using sin 20° = sin(30°−10°), giving 2 sin 20° = cos 10° − √3 sin 10° and hence the original expression equals -√3.", "char_end": 8289, "t_ans": 3400}

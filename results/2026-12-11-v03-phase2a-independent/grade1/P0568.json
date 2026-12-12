@@ -1,0 +1,1 @@
+["P0568", "E", "So the inner sum is 1/j^2 * (1/(1 - 1/j)) = 1/(j^2 - j). Then the total sum is sum_{j=2}^∞ 1/(j^2 - j)", "The geometric-sum evaluation is correct, but the next adopted step incorrectly extends the outer sum to infinity instead of stopping at j=2008."]

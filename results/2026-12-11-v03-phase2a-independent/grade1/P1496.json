@@ -1,0 +1,1 @@
+["P1496", "C", "p = (a + d)/2 = (a + (b + c)/2)/2 = (2a + b + c)/4", "The midpoint formula correctly gives P's position vector."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 12, "quote": "So yes, n = 13.", "reason": "The calculation gives 11213141 ≡ 5 (mod 18), so −11213141 ≡ −5 ≡ 13 (mod 18), explicitly adopting n = 13 as the answer.", "char_end": 6597, "t_ans": 2722}

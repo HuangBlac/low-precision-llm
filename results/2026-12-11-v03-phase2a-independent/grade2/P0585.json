@@ -1,0 +1,1 @@
+["P0585", "C", "So the sum is 33*(1 + 2 + 4) + 1 + 2 = 33*7 + 3 = 231 + 3 = 234.", "The 33 complete cycles and two remaining terms correctly give a residue sum of 234."]

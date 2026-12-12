@@ -1,0 +1,1 @@
+["P0196", "C", "a(x - a) + b(x - b) = ax - a^2 + bx - b^2 = (a + b)x - (a^2 + b^2)", "The expansion and collection of terms correctly simplify the left-hand numerator."]

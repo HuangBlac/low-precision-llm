@@ -1,0 +1,46 @@
+{
+  "pid": "test/prealgebra/378.json",
+  "seed": 174438191,
+  "group": "A",
+  "ids": [
+    "T0999",
+    "T0367"
+  ],
+  "delta_pre": "",
+  "case": "A17",
+  "obstacle": "两个填充三角形的并集面积：第一三角形是否完全包含于第二三角形，从而应取并集而非面积直接相加。",
+  "bf16": {
+    "account": "Y同样先算出面积4和6，但多次以“左右两侧”或“两直线只在(0,4)相交”为依据，错误地判定两三角形不重叠，因而直接相加得10；它也曾尝试逐格计数和鞋带公式，但未纠正重叠判断，最终回答\\boxed{10}。",
+    "evidence": [
+      {
+        "quote": "These two lines intersect only at (0,4). So they don't overlap elsewhere, so the two shaded triangles don't overlap. Therefore, their areas can be added.",
+        "start": 3006,
+        "end": 3040,
+        "segment": 17
+      },
+      {
+        "quote": "**Final Answer**\n\\boxed{10}",
+        "start": 7240,
+        "end": 7249,
+        "segment": 45
+      }
+    ]
+  },
+  "w3": {
+    "account": "X先算出两三角形面积分别为4和6，随后反复检查重叠。它利用边界直线 y=-2x+4 与 y=-4/3x+4 的大小关系，确认第一三角形完全位于第二三角形内，因此并集面积仅为6；最终回答\\boxed{6}。",
+    "evidence": [
+      {
+        "quote": "Therefore, the first triangle is entirely below the second triangle's line. Therefore, the first triangle is entirely within the second triangle?",
+        "start": 4949,
+        "end": 4974,
+        "segment": 26
+      },
+      {
+        "quote": "Therefore, the total shaded area is 6.\n\nHence, the answer is 6, which is \\boxed{6}.",
+        "start": 11212,
+        "end": 11238,
+        "segment": 67
+      }
+    ]
+  }
+}

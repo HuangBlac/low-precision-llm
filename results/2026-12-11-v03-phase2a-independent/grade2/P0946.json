@@ -1,0 +1,1 @@
+["P0946", "C", "So the LCM would be 2^6 * 3^2 * 5.", "The LCM takes the highest power of each prime appearing in either factorization: 2^6, 3^2, and 5."]

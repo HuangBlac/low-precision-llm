@@ -1,0 +1,1 @@
+["P0594", "E", "The weighted sum is 1 + 2 + 3 + 4 + 5 + 6 = 21. Therefore, the expected value is 21/21 = 1.", "The expected-value numerator must weight each outcome by its probability, giving the sum of squares, not the sum 21."]

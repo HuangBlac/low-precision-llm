@@ -1,0 +1,27 @@
+loading bf16
+bf16 0 dev nll 5.8249 dev acc 0.481
+initial evaluation seconds 4.8
+bf16 1 {'step': 1, 'train_nll': 6.291155457496643, 'grad_norm': 621.1992797851562, 'lr': 2.5e-06, 'sec': 2.8503778749145567, 'positions': 640, 'mps_gib': 9.331756591796875, 'input_tokens': 559}
+bf16 16 {'step': 16, 'train_nll': 6.609378233551183, 'grad_norm': 552.7347412109375, 'lr': 2e-05, 'sec': 2.1648132499540225, 'positions': 672, 'mps_gib': 10.464584350585938, 'input_tokens': 559}
+bf16 16 dev nll 0.0001 dev acc 1.0
+bf16 32 {'step': 32, 'train_nll': 1.145891098985885e-05, 'grad_norm': 0.0032322530169039965, 'lr': 2e-05, 'sec': 2.0758065830450505, 'positions': 640, 'mps_gib': 9.902069091796875, 'input_tokens': 561}
+bf16 32 dev nll 0.0 dev acc 1.0
+bf16 48 {'step': 48, 'train_nll': 1.162289834155672e-06, 'grad_norm': 0.0002814398321788758, 'lr': 2e-05, 'sec': 2.293700124952011, 'positions': 672, 'mps_gib': 10.448959350585938, 'input_tokens': 557}
+bf16 48 dev nll 0.0 dev acc 1.0
+bf16 64 {'step': 64, 'train_nll': 2.0625237502915468, 'grad_norm': 90.38768768310547, 'lr': 2e-05, 'sec': 2.3184431249974295, 'positions': 704, 'mps_gib': 10.464584350585938, 'input_tokens': 580}
+bf16 64 dev nll 0.0793 dev acc 0.971
+completed bf16 169.2
+{'bf16_dev_step': 64, 'n_reports': 34, 'n_tables': 52, 'n_questions': 104, 'accuracy_by_condition': {'usual': 1.0, 'variant': 0.9423076923076923}, 'overall_accuracy': 0.9711538461538461, 'pass': True}
+loading nvfp4
+nvfp4 0 dev nll 5.8249 dev acc 0.481
+initial evaluation seconds 4.6
+nvfp4 1 {'step': 1, 'train_nll': 5.5688230991363525, 'grad_norm': 419.9876403808594, 'lr': 2.5e-06, 'sec': 2.8389919170876965, 'positions': 640, 'mps_gib': 9.331756591796875, 'input_tokens': 559}
+nvfp4 16 {'step': 16, 'train_nll': 2.1442419438244542e-05, 'grad_norm': 0.00797106884419918, 'lr': 2e-05, 'sec': 2.8316447499673814, 'positions': 672, 'mps_gib': 10.433334350585938, 'input_tokens': 559}
+nvfp4 16 dev nll 0.0001 dev acc 1.0
+nvfp4 32 {'step': 32, 'train_nll': 4.738554139294138e-06, 'grad_norm': 0.001566515420563519, 'lr': 2e-05, 'sec': 2.7058242090279236, 'positions': 640, 'mps_gib': 9.870819091796875, 'input_tokens': 561}
+nvfp4 32 dev nll 0.0 dev acc 1.0
+nvfp4 48 {'step': 48, 'train_nll': 8.046622497204226e-07, 'grad_norm': 0.0002651213144417852, 'lr': 2e-05, 'sec': 3.1394325000001118, 'positions': 672, 'mps_gib': 9.902084350585938, 'input_tokens': 557}
+nvfp4 48 dev nll 0.0 dev acc 1.0
+nvfp4 64 {'step': 64, 'train_nll': 2.53319697662846e-07, 'grad_norm': 7.84850271884352e-05, 'lr': 2e-05, 'sec': 3.078654665965587, 'positions': 704, 'mps_gib': 10.425521850585938, 'input_tokens': 580}
+nvfp4 64 dev nll 0.0 dev acc 1.0
+completed nvfp4 208.7

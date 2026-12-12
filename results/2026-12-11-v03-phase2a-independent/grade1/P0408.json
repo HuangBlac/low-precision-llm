@@ -1,0 +1,1 @@
+["P0408", "C", "P = a^2b - ab^2 + b^2c - bc^2 + c^2a - ca^2\n= ab(a - b) + bc(b - c) + ca(c - a)", "The regrouping and factorization are algebraically valid."]

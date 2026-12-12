@@ -1,0 +1,7 @@
+uv environment ready in 3.49 s
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 6872.29it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 12685.60it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 288/902 [00:00<00:00, 2877.27it/s]Loading weights:  64%|██████▍   | 581/902 [00:00<00:00, 2901.90it/s]Loading weights:  97%|█████████▋| 872/902 [00:00<00:00, 2893.50it/s]Loading weights: 100%|██████████| 902/902 [00:00<00:00, 2895.53it/s]
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 26403.86it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:32,  7.74it/s]Decompressing model:  31%|███       | 77/252 [00:00<00:00, 400.72it/s]Decompressing model:  61%|██████    | 154/252 [00:00<00:00, 556.13it/s]Decompressing model:  92%|█████████▏| 232/252 [00:00<00:00, 640.13it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 551.28it/s]
+eager-w3 69 candidate scores

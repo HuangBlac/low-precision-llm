@@ -1,0 +1,1 @@
+["P0070", "E", "The numerator has (x-3)^2, so that factor is not canceled.", "This is incorrect: two of the three denominator factors cancel, leaving one factor of x-3."]

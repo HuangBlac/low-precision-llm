@@ -1,0 +1,1 @@
+["P0070", "E", "The numerator has (x-3)^2, so that factor is not canceled.", "This adopted explanation is incorrect: one factor of x−3 cancels against the denominator’s (x−3)^3, leaving one factor of x−3 in the denominator."]

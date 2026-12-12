@@ -1,0 +1,14 @@
+# Step 5 实验初读
+
+指标文件 `results/2026-12-04-finqa-row-order-30cg4qkw/summary.json`
+
+字段均相对 `metrics.equal_step`；`differences`：accuracy=BF16−FP4（正利BF16），NLL=FP4−BF16（负利FP4）。以下为95%CI，accuracy差用百分点pp。
+
+- `all`：等步 `bf_correct/fp_correct=918/889`，+2.45pp [1.44,3.45]，NLL −0.0476 [−0.0669,−0.0302]；匹配918/907，+0.93pp [0,1.91]，NLL −0.0350 [−0.0553,−0.0154]；`questions=1184`。
+- 主切片 `matched.opposed_0_usual`：+21.62pp [13.16,30.56]，NLL −0.1430 [−0.2474,−0.0412]；`primary_gap_replicated=true`，下界>0，满足复现条件。等步同名 −10.14pp [−16.89,−4.27]，NLL −0.8822 [−0.9638,−0.8110]，未复现。
+- 其余accuracy差：匹配 `opposed_0_variant` +0.68pp [−9.29,9.87]、`opposed_1_usual` −14.86pp [−26.39,−3.13]、`opposed_1_variant` +0.68pp [−9.87,10.53]；等步分别 −13.51pp [−22.14,−6.08]、+21.62pp [12.18,31.76]、+22.30pp [13.82,30.56]。
+- `first_minus_last_interaction_usual.delta`：等步 −0.3176 [−0.4643,−0.1824]（`bf/fp=−31/16`，单位未知）；匹配 +0.3649 [0.1757,0.5608]（−31/−85）。`robust_both_orders`：等步 −5.07pp [−10.14,0]（120/135，n=296）；匹配 +11.15pp [6.09,16.67]（120/87）。
+- 验收：主切片下界>0；`new_panel_loss_equivalent=true`；整体NLL区间均在±0.10内。`sample.reports/pages/questions/excluded_reports=33/37/1184/230`，`seed=174438191`。`verdict`未提供，未知。
+- 待核：检查点映射及匹配/等步反向；`variant`、交互/robust口径；聚类重抽、排除及 `sample.protocol_sha/source_digests`；完整报告与无选点。
+
+初读归档 `outputs/step-reviews/results/2026-12-04-finqa-row-order-30cg4qkw/summary.json/6a9931c4257ae8f8e97c6dc18daf471e8a3abc782b8ca459951e2cdb68bef0e3.md`

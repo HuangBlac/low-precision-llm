@@ -1,0 +1,1 @@
+["P0019", "E", "However, since the two captains are distinct (they are two different people), we need to multiply by 2! to account for the order of the two captains.", "The initial product C(15,2)C(13,9) is valid, but the first new adopted assertion incorrectly multiplies by 2!; designating two captains does not order them."]

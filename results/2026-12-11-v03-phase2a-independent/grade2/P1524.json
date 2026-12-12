@@ -1,0 +1,1 @@
+["P1524", "C", "The number of ways to arrange these 5 items is 5! = 120. Within the block of daughters, the three daughters can be arranged among themselves in 3! = 6 ways.", "The block method correctly gives 5! arrangements of the units and 3! internal arrangements of the daughters."]

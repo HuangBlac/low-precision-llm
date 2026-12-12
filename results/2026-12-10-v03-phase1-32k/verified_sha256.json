@@ -1,0 +1,12 @@
+{
+  "batches/bf16-close_bias.jsonl": "3309e389cd6a0fa97c6ffa916b4cc765f57657070e0925addff644458c0e1f50",
+  "batches/bf16-natural.jsonl": "0c73179a3555922daf3df717774864f30a17fa250cd41e17581eaf285acf748b",
+  "batches/w3a16_gptq_cot-close_bias.jsonl": "ace81562ead262cb29649baa1b5d51fd3da0c723358002e747dbd5a3f296c31d",
+  "batches/w3a16_gptq_cot-natural.jsonl": "8c61f066730be373db9a7123145016ecba088f62df090cb321021ae5cbc16099",
+  "exit_status.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "launch.log": "0350f5c200b0cba22ea127344079516445bc1beaaa4dee6b4c26d6743a36d3d8",
+  "launch.sh": "e74fb03c22d2f4d91b39de60fb6ee0d9c4cc39380eb837c60bf08e55a1537fc5",
+  "phase1_results.jsonl": "c4907c79f105e3250b08222d35ebdd1fcd706bfe724b053fdce4c9a5b6770186",
+  "phase1_run_config.json": "d4c07eca541ebbc05cbbb863c6d509b67fd7f8e01460b71e76cc170efcb9a86c",
+  "phase1_summary.json": "f18739768bd248ef8c4437f4e1a89fc83d3b5c0427705c2e9af1e3466fa907ff"
+}

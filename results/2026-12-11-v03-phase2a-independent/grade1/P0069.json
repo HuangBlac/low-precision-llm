@@ -1,0 +1,1 @@
+["P0069", "C", "Because the number of negative divisors of a is equal to the number of positive divisors of a, which is even unless a is a perfect square.", "The continuation correctly explains the divisor-parity criterion, interpreting a perfect square as the negative of a positive square."]

@@ -1,0 +1,1 @@
+["P0833", "E", "If the numerator is zero, then the equation holds for all x, but we have to check if the denominators are non-zero.", "A zero common numerator makes both sides zero only at the specific x solving the numerator equation, not for all x."]

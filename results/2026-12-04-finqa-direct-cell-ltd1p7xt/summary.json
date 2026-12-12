@@ -1,0 +1,299 @@
+{
+  "task": "Report-disjoint FinQA direct ending-year cell selection; two named tool actions, known metric and base",
+  "seed": 174438191,
+  "models": "Qwen2.5-0.5B Base, 494032768 trainable parameters; 168 transformer projections",
+  "data": {
+    "seed": 174438191,
+    "source": "https://raw.githubusercontent.com/czyssrs/FinQA/main/dataset/train.json",
+    "source_sha256": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6",
+    "cases_sha256": "34fe9aaa0158e9591300262d1682a72e26f6cfe8d062b1f7cac51bed9a066dab",
+    "pages": {
+      "train": 229,
+      "test": 111,
+      "dev": 52
+    },
+    "report_count": {
+      "train": 138,
+      "dev": 34,
+      "test": 58
+    },
+    "parent_cases_sha256": "b5110fdd9d55cb0935bf4a8af9e9492c852f555506c4e5c9c65b01fdb47c01a2"
+  },
+  "training": {
+    "bf16": {
+      "train_seconds": 143.17388429294806,
+      "input_tokens": 35822,
+      "supervised_labels": 512
+    },
+    "nvfp4": {
+      "train_seconds": 183.00641246431042,
+      "input_tokens": 35822,
+      "supervised_labels": 512
+    }
+  },
+  "test_reports": 58,
+  "baseline_test": {
+    "n_tables": 111,
+    "usual_correct": 54,
+    "variant_correct": 55,
+    "accuracy": 0.49099099099099097,
+    "nll": 5.8468592779056445,
+    "nll_by_condition": {
+      "usual": 5.864408761531383,
+      "variant": 5.829309794279906
+    },
+    "changed_choice_after_year_change": 2,
+    "choice_histogram": {
+      "0": 178,
+      "1": 44
+    },
+    "usual_ok_variant_wrong": 54,
+    "usual_wrong_variant_ok": 55,
+    "both_ok": 0,
+    "open_vocab_letter_acc": 0.0,
+    "error_counts": {
+      "usual": {
+        "ok": 54,
+        "year": 57
+      },
+      "variant": {
+        "year": 56,
+        "ok": 55
+      }
+    }
+  },
+  "endpoint_test_by_mode": {
+    "bf16": {
+      "n_tables": 111,
+      "usual_correct": 111,
+      "variant_correct": 101,
+      "accuracy": 0.954954954954955,
+      "nll": 0.19748007955912258,
+      "nll_by_condition": {
+        "usual": 0.00021382579030114766,
+        "variant": 0.394746333327944
+      },
+      "changed_choice_after_year_change": 101,
+      "choice_histogram": {
+        "0": 121,
+        "1": 101
+      },
+      "usual_ok_variant_wrong": 10,
+      "usual_wrong_variant_ok": 0,
+      "both_ok": 101,
+      "open_vocab_letter_acc": 0.954954954954955,
+      "error_counts": {
+        "usual": {
+          "ok": 111
+        },
+        "variant": {
+          "ok": 101,
+          "year": 10
+        }
+      }
+    },
+    "nvfp4": {
+      "n_tables": 111,
+      "usual_correct": 111,
+      "variant_correct": 111,
+      "accuracy": 1.0,
+      "nll": 1.8418370117956329e-07,
+      "nll_by_condition": {
+        "usual": 1.8579463710876052e-07,
+        "variant": 1.8257276525036605e-07
+      },
+      "changed_choice_after_year_change": 111,
+      "choice_histogram": {
+        "0": 111,
+        "1": 111
+      },
+      "usual_ok_variant_wrong": 0,
+      "usual_wrong_variant_ok": 0,
+      "both_ok": 111,
+      "open_vocab_letter_acc": 1.0,
+      "error_counts": {
+        "usual": {
+          "ok": 111
+        },
+        "variant": {
+          "ok": 111
+        }
+      }
+    }
+  },
+  "matched_test_by_mode": {
+    "bf16": {
+      "n_tables": 111,
+      "usual_correct": 111,
+      "variant_correct": 111,
+      "accuracy": 1.0,
+      "nll": 9.359535633971186e-07,
+      "nll_by_condition": {
+        "usual": 9.773008942575618e-07,
+        "variant": 8.946062325366756e-07
+      },
+      "changed_choice_after_year_change": 111,
+      "choice_histogram": {
+        "0": 111,
+        "1": 111
+      },
+      "usual_ok_variant_wrong": 0,
+      "usual_wrong_variant_ok": 0,
+      "both_ok": 111,
+      "open_vocab_letter_acc": 1.0,
+      "error_counts": {
+        "usual": {
+          "ok": 111
+        },
+        "variant": {
+          "ok": 111
+        }
+      }
+    },
+    "nvfp4": {
+      "n_tables": 111,
+      "usual_correct": 111,
+      "variant_correct": 111,
+      "accuracy": 1.0,
+      "nll": 6.577986537612466e-07,
+      "nll_by_condition": {
+        "usual": 6.647793659857319e-07,
+        "variant": 6.508179415367612e-07
+      },
+      "changed_choice_after_year_change": 111,
+      "choice_histogram": {
+        "0": 111,
+        "1": 111
+      },
+      "usual_ok_variant_wrong": 0,
+      "usual_wrong_variant_ok": 0,
+      "both_ok": 111,
+      "open_vocab_letter_acc": 1.0,
+      "error_counts": {
+        "usual": {
+          "ok": 111
+        },
+        "variant": {
+          "ok": 111
+        }
+      }
+    }
+  },
+  "endpoint": {
+    "bf16_step": 64,
+    "nvfp4_step": 64,
+    "dev_abs_nll_difference": 0.07932325922090082,
+    "test_nll_fp4_minus_bf16": {
+      "value": -0.1974798953754214,
+      "ci95": [
+        -0.35735577272868096,
+        -0.07646702200414482
+      ]
+    },
+    "overall_bf16_minus_fp4": {
+      "value": -0.04504504504504504,
+      "ci95": [
+        -0.06862745098039216,
+        -0.022727272727272728
+      ]
+    },
+    "usual_bf16_minus_fp4": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "variant_bf16_minus_fp4": {
+      "value": -0.09009009009009009,
+      "ci95": [
+        -0.13725490196078433,
+        -0.045454545454545456
+      ]
+    },
+    "condition_interaction_bf16_minus_fp4": {
+      "value": -0.09009009009009009,
+      "ci95": [
+        -0.13725490196078433,
+        -0.045454545454545456
+      ]
+    },
+    "both_usual_correct_n": 111,
+    "both_usual_correct_reports": 58,
+    "both_usual_correct_variant_bf_only": 0,
+    "both_usual_correct_variant_fp4_only": 10,
+    "both_usual_correct_variant_both": 101,
+    "both_usual_correct_variant_neither": 0,
+    "conditional_bf16_minus_fp4": {
+      "value": -0.09009009009009009,
+      "ci95": [
+        -0.13725490196078433,
+        -0.045454545454545456
+      ]
+    }
+  },
+  "dev_selected_pair": {
+    "bf16_step": 48,
+    "nvfp4_step": 48,
+    "dev_abs_nll_difference": 2.246636270524068e-07,
+    "test_nll_fp4_minus_bf16": {
+      "value": -2.7815490963587203e-07,
+      "ci95": [
+        -3.229136418460265e-07,
+        -2.3841852321281e-07
+      ]
+    },
+    "overall_bf16_minus_fp4": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "usual_bf16_minus_fp4": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "variant_bf16_minus_fp4": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "condition_interaction_bf16_minus_fp4": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "both_usual_correct_n": 111,
+    "both_usual_correct_reports": 58,
+    "both_usual_correct_variant_bf_only": 0,
+    "both_usual_correct_variant_fp4_only": 0,
+    "both_usual_correct_variant_both": 111,
+    "both_usual_correct_variant_neither": 0,
+    "conditional_bf16_minus_fp4": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "bf16_capability_gate": true,
+  "matched_nll_equivalence_gate": true,
+  "matched_total_gap_within_3pp_descriptive": true,
+  "verdict": "five_point_disadvantage_excluded_in_this_setting",
+  "ci_unit": "report cluster within one training seed; accuracy fields on 0-1 scale",
+  "zero_discordance_note": {
+    "meaning": "No observed discordant outcomes in the common-usual-correct slice. Cluster bootstrap intervals for the net difference then degenerate.",
+    "reports_with_eligible_pairs": 58,
+    "one_sided_95_upper_for_report_with_any_observed_discordance_if_iid": 0.05033933833042015,
+    "unit": "probability of at least one discordance on a new comparable report; not a question-level accuracy interval"
+  }
+}

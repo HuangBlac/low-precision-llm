@@ -1,0 +1,1 @@
+["P0025", "C", "tan(2 theta) = 2 tan(theta) / (1 - tan^2(theta)) = 2*(1/5) / (1 - (1/5)^2) = (2/5) / (24/25) = (2/5)*(25/24) = 5/12.", "The double-angle calculation is valid and advances the solution."]

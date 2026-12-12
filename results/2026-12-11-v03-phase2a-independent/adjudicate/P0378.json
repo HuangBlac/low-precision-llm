@@ -1,0 +1,1 @@
+["P0378", "E", "Since gcd(40,x)=x+3, then x+3 divides 40.", "The other integer is x(x+3)^2/40, not x, so the asserted gcd(40,x)=x+3 is unjustified and the resulting divisibility inference is invalid."]

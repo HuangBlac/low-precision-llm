@@ -1,0 +1,1 @@
+["P0176", "C", "The number of ways to choose 2 captains is C(15,2) = 105.", "This correctly counts the captain selections; the later erroneous binomial value does not change the first valid step."]

@@ -1,0 +1,16 @@
+{
+  "bf16": {
+    "evaluable": 993,
+    "num_error": 71,
+    "error_percent_of_evaluable": 7.150050352467271,
+    "cap_count": 1010,
+    "starts_in_answer": 0
+  },
+  "w3a16_gptq_cot": {
+    "evaluable": 982,
+    "num_error": 148,
+    "error_percent_of_evaluable": 15.071283095723015,
+    "cap_count": 1001,
+    "starts_in_answer": 0
+  }
+}

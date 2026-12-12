@@ -1,0 +1,1 @@
+["P0045", "C", "Constant term is -5.", "The constant term of x^3-3x-5 is correctly identified as -5, enabling the Vieta inference."]

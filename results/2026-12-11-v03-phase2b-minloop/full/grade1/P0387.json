@@ -1,0 +1,1 @@
+["P0387", "E", "So the expected value is (1k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k)/21.", "This incorrectly divides the already probability-weighted sum by 21 again."]

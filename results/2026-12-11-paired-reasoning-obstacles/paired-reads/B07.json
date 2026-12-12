@@ -1,0 +1,46 @@
+{
+  "pid": "test/number_theory/753.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0192",
+    "T0499"
+  ],
+  "delta_pre": "2514",
+  "case": "B07",
+  "obstacle": "如何由 11213141 的十进制数位准确计算其模 18 余数，再取负得到标准余数；两条路径在“10^k≡10 (mod 18) (k≥1)”处均易混淆个位与其余数位。",
+  "bf16": {
+    "account": "同样先注意 10^k≡10，并多次重述 d_0+10(d_1+…+d_n)，还一度说成“除第一位外的数位和”，但未沿此公式算到底；随后明确改用模 2 与模 9 分别计算：末位为 1，数位和 14≡5 (mod 9)，在 5、14 中由奇偶性选 5，最后取负得 13。最终完成，并避开数位公式的歧义。",
+    "evidence": [
+      {
+        "quote": "Therefore, if I can compute the sum of all digits except the first one, multiply by 10, add the first digit, then take mod 18.",
+        "start": 1617,
+        "end": 1650,
+        "segment": 8
+      },
+      {
+        "quote": "Therefore, N ≡ 14 mod 9. Since 14 divided by 9 is 1 with remainder 5. So N ≡ 5 mod 9.",
+        "start": 2313,
+        "end": 2350,
+        "segment": 11
+      }
+    ]
+  },
+  "w3": {
+    "account": "先推导 10^k≡10，却错误地把所有数位都乘 10，并用 N=19 检验出矛盾；随后反复重写展开式，明确个位 d_0 不应乘 10，得到 N≡10(除末位外的数位和)+末位。实际计算为 10×13+1=131≡5，故 -N≡-5≡13。最终完成，但中间多次重复同一纠正。",
+    "evidence": [
+      {
+        "quote": "19 mod 18 is 1, but according to this formula, 10*(sum of digits) = 10*(1 + 9) = 10*10 = 100.",
+        "start": 2620,
+        "end": 2666,
+        "segment": 10
+      },
+      {
+        "quote": "Therefore, N ≡ 131 mod 18. Therefore, 11213141 ≡ 131 mod 18.",
+        "start": 4971,
+        "end": 5006,
+        "segment": 19
+      }
+    ]
+  }
+}

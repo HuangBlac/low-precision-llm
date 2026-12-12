@@ -1,0 +1,58 @@
+{
+  "pid": "test/precalculus/43.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0180",
+    "T0196"
+  ],
+  "delta_pre": "7203",
+  "case": "B30",
+  "obstacle": "将 t=2 代入参数方程后，x 坐标的基本算术 2³+7=8+7=15 是否成立，以及随后能否继续计算 y 坐标。",
+  "bf16": {
+    "account": "Y 同样采用逐坐标代入的方法，但没有停留在 8+7 的疑问上：直接确认 x=8+7=15，再分项计算 y，得到 -12-12-5=-29，并顺利组合成最终点。",
+    "evidence": [
+      {
+        "quote": "x = 8 + 7 = 15",
+        "start": 177,
+        "end": 187,
+        "segment": 0
+      },
+      {
+        "quote": "-12 -12 is -24, then -24 -5 is -29.",
+        "start": 357,
+        "end": 378,
+        "segment": 1
+      },
+      {
+        "quote": "the point on the curve is (15, -29).",
+        "start": 401,
+        "end": 414,
+        "segment": 2
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 正确识别需代入两个方程，并先算得 2³=8，但在确认 8+7=15 时反复自我质疑，长时间重复同一问题，计算停滞。第18个片段才明确接受 8+7=15，随后计算 y=-12-12-5=-29，最终得到 (15,-29)。",
+    "evidence": [
+      {
+        "quote": "Calculating 2 cubed: 2*2*2 = 8. Then add 7: 8 + 7 = .They get 15? Wait, 8 + 7 is 15?",
+        "start": 275,
+        "end": 321,
+        "segment": 2
+      },
+      {
+        "quote": "2³ is 8. 8 + 7 is 15. So x = 15.",
+        "start": 7464,
+        "end": 7486,
+        "segment": 18
+      },
+      {
+        "quote": "So y = -29. Therefore, the point is (15, -29).",
+        "start": 7598,
+        "end": 7617,
+        "segment": 19
+      }
+    ]
+  }
+}

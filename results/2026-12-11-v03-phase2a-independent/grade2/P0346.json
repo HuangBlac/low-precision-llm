@@ -1,0 +1,1 @@
+["P0346", "C", "x=-1 is not less than -5, so it's rejected. x=1 is also not less than -5, so that's also rejected.", "Both candidates correctly fail the branch condition."]

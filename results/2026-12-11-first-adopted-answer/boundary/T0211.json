@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace has established that √20 lies between 4.47 and 4.48, hence its ceiling is 5, and this unit completes the requested evaluation as 5² = 25. Earlier units only establish intermediate bounds or repeatedly question the ceiling value.", "seg": 19, "quote": "Therefore, the answer is 5 squared, which is 25.", "char_end": 13008, "t_ans": 4726}

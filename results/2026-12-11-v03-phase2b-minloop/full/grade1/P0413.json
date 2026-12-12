@@ -1,0 +1,1 @@
+["P0413", "E", "Then, from the triangle, 2^2 + x^2 = (2 + x)^2.", "This adopts an incorrect Pythagorean relation; the legs should be 2 and 2-x, not 2 and x."]

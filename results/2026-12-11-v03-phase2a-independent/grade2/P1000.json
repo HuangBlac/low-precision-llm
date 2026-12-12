@@ -1,0 +1,1 @@
+["P1000", "C", "The smallest number made of 0s and 1s divisible by 7 is 1001, which is 7*143.", "This is a correct new assertion: 1001 is binary-digit-only and divisible by 7, and no smaller positive such number is divisible by 7."]

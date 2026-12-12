@@ -1,0 +1,1 @@
+["P0133", "E", "So the expression becomes [2(1 - sin(theta) + 1 + sin(theta))]/[1 - sin^2(theta)].", "The combined numerator should be (1−sinθ)+(1+sinθ)=2, not twice that sum; the adopted expression incorrectly gives numerator 4."]

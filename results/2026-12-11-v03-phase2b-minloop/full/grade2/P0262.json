@@ -1,0 +1,1 @@
+["P0262", "C", "A three-digit palindrome has the form 100a + 10b + a = 110a + 10b.", "This validly expresses a three-digit palindrome in terms of its digits."]

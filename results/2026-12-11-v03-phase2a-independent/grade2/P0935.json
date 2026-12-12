@@ -1,0 +1,1 @@
+["P0935", "C", "= ab(a - b) + bc(b - c) + ca(c - a)", "Grouping and factoring each pair of terms is a valid new algebraic step."]

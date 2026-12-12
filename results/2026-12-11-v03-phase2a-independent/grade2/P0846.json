@@ -1,0 +1,1 @@
+["P0846", "C", "So, the population is reset at 504 minutes, which is 8*60. Then, the population is 504 minutes, and then after that, the population is reset.", "Since 504 = 8·60, the latest hourly reset occurs at 504 minutes, leaving 2 minutes of growth before 506 minutes."]

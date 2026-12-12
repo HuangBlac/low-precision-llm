@@ -1,0 +1,25 @@
+balance, hourly CU 359.18 2.33
+[colab] Uploaded '/Users/huangblac/Desktop/low-precision-llm/results/2026-12-02-rare-facts-c4-bY6Emp/corpus/job.tgz' to '/content/rarefacts-job.tgz'
+
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+2.14.1+cu130 NVIDIA L4 3.8.0
+
+{'init_sha256': '2a8df160ddf2452ffd97e45b51de2b619061acc719f260175ba3f377d7afa561', 'parameters': 13012224, 'gpu': 'NVIDIA L4', 'torch': '2.14.1+cu130'}
+bf16 1 10.418394088745117
+
+{'init_sha256': '2a8df160ddf2452ffd97e45b51de2b619061acc719f260175ba3f377d7afa561', 'parameters': 13012224, 'gpu': 'NVIDIA L4', 'torch': '2.14.1+cu130'}
+nvfp4 1 10.417106628417969
+
+step seconds, projected seconds [0.24523583650000091, 0.3433758119999908] 1686.8458201599788
+starting bf16
+starting nvfp4
+Pair downloaded
+[colab] Stopping session 'rarefacts-c4-l4'...
+[colab] Session terminated.
+
+final usage (358.3, 0.0)

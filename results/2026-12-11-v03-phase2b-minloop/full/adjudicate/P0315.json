@@ -1,0 +1,1 @@
+["P0315", "C", "x=-1 is not valid because it's not less than -5.", "This correctly eliminates one candidate using the branch condition. The later claim that x=1 is valid is incorrect, but the first new inference is valid."]

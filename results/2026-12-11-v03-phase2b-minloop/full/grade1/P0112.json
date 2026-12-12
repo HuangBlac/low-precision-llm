@@ -1,0 +1,1 @@
+["P0112", "C", "the equation is equivalent to x^(3/2 * 1/3)=x^(1/2)=7.", "The cube root correctly converts x^(3/2) to x^(1/2), yielding sqrt(x)=7."]

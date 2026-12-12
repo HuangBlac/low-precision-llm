@@ -1,0 +1,1 @@
+["P0129", "C", "Since 5040 is divisible by 10, the tens digit is the same as the tens digit of 40*81 = 3240.", "The reduction and multiplication are valid, and 3240 has tens digit 4."]

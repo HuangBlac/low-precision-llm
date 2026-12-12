@@ -1,0 +1,1 @@
+["P0204", "E", "So the sum becomes sum_{j=2}^\\infty sum_{k=2}^\\infty 1/j^k", "The original outer sum ends at j=2008, not infinity; the first adopted new step incorrectly changes the finite sum to an infinite one."]

@@ -1,0 +1,1 @@
+["P1426", "E", "Adding the terms in the numerator, which is 4*2^20.", "Incorrectly counts the numerator as four copies of 2^20, omitting the contribution of 2^21."]

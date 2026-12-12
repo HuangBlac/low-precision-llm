@@ -1,0 +1,1 @@
+["P0037", "C", "If A = 2B, then A^{-1} = (2B)^{-1} = (1/2)B^{-1}.", "After rejecting the initial misstatement, this correctly applies scalar inverse multiplication."]

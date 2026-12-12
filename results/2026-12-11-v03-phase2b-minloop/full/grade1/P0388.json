@@ -1,0 +1,1 @@
+["P0388", "C", "csc(theta)/sin(theta) is 1/sin^2(theta).", "This correctly rewrites the first quotient using csc(theta)=1/sin(theta)."]

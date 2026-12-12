@@ -1,0 +1,39 @@
+{
+  "spec": {
+    "schema": 1,
+    "model": "/root/lp-ops-smoke/assets/Qwen3-4B",
+    "requested_model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "dataset": "HuggingFaceH4/MATH-500",
+    "dataset_split": "test",
+    "num_problems": 4,
+    "seed": 174438191,
+    "max_model_len": 18432,
+    "dtype": "bfloat16",
+    "gpu_memory_utilization": 0.9,
+    "max_num_seqs": 16,
+    "enforce_eager": false,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 2048,
+    "calib_samples": 16,
+    "calib_seq_len": 2048,
+    "general_calibration_dataset": "Salesforce/wikitext/wikitext-2-raw-v1/train",
+    "cot_calibration_dataset": "SevenAIGmbH/MATH-lighteval/train@a0a04f94eeec05101d92e7c621af0561e3e6e476",
+    "cot_max_problems": 128,
+    "software": {
+      "vllm": "0.34.0",
+      "humming-kernels": "0.1.19",
+      "torch": "2.14.0",
+      "transformers": "5.21.0",
+      "math-verify": "0.9.0"
+    },
+    "dataset_revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+    "calibration_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "dataset_file_sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+    "calibration_file_sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7"
+  },
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "data_hash": "0ee0b65982e68a3d3068fc5c00c93f7f1b2a530d68743457ac6023da781d9b2c",
+  "eos_token_id": 151645
+}

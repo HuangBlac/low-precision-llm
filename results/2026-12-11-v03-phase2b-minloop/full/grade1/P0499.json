@@ -1,0 +1,1 @@
+["P0499", "C", "8 + y = 7 => y = -1.", "Substitution correctly determines y, enabling the product."]

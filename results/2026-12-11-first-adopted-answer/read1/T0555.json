@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 6, "quote": "(8 choose 2) = 28. So that seems straightforward.", "reason": "The assortments correspond to nonnegative integer solutions of c + o + p = 6. Stars and bars gives C(8,2) = 28, explicitly computed here as the final quantity before later restatements.", "char_end": 3000, "t_ans": 763}

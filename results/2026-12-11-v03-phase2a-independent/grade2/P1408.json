@@ -1,0 +1,1 @@
+["P1408", "C", "YZ = sqrt(XZ² - XY²) = sqrt(100 - 64) = sqrt(36) = 6", "The Pythagorean theorem correctly gives the missing leg as 6, a valid new checkable step."]

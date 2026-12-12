@@ -1,0 +1,46 @@
+{
+  "pid": "test/algebra/435.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0133",
+    "T0211"
+  ],
+  "delta_pre": "2826",
+  "case": "B12",
+  "obstacle": "由 4<√20<5 确定 ⌈√20⌉=5，再将结果平方；两条路径都在此反复自我怀疑。",
+  "bf16": {
+    "account": "先用 4.4²=19.36、4.5²=20.25 并作线性插值，得到 √20≈4.472。随后在索引4—8反复质疑 4.472 的上取整，最终在索引9通过区分 floor 与 ceiling 明确“between 4 and 5, the ceiling is 5”，从而得到 5²=25。",
+    "evidence": [
+      {
+        "quote": "Since the square root of 20 is between 4.4 and 4.5, and specifically, it's approximately 4.472, which is still less than 4.5.",
+        "start": 774,
+        "end": 816,
+        "segment": 4
+      },
+      {
+        "quote": "So, for example, if you have 4.1, the floor is 4, and the ceiling is 5. Wait, so that's correct.",
+        "start": 1807,
+        "end": 1839,
+        "segment": 9
+      }
+    ]
+  },
+  "w3": {
+    "account": "更精细地计算 4.47²=19.9809<20、4.48²=20.0704>20，先确定 4.47<√20<4.48。但索引4—18在 ⌈4.1⌉ 上长时间重复质疑，虽多次正确列举候选整数，却未及时脱离；最终在索引19以“4.47 is between 4 and 5, so the ceiling of sqrt(20) is 5”收束，并算出 25。",
+    "evidence": [
+      {
+        "quote": "Wait, so 4.48² is 20.0704, which is more than 20. Therefore sqrt(20) is between 4.47 and 4.48.",
+        "start": 1025,
+        "end": 1071,
+        "segment": 3
+      },
+      {
+        "quote": "Therefore, the ceiling of sqrt(20) is 5. Wait, but sqrt(20) is approximately 4.47, so 4.47 is between 4 and 5, so the ceiling of sqrt(20) is 5.",
+        "start": 4655,
+        "end": 4711,
+        "segment": 19
+      }
+    ]
+  }
+}

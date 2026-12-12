@@ -1,0 +1,178 @@
+{
+  "seed": 174438191,
+  "n_people": 18486,
+  "per_bin": 2054,
+  "model_vocab": 2944,
+  "actual_vocab": 2859,
+  "template_text": [
+    [
+      "{name} was born on",
+      "The birthday of {name} is",
+      "{name} celebrates a birthday on",
+      "The date of birth of {name} is",
+      "Birth records date the birth of {name} to"
+    ],
+    [
+      "{name} was born in",
+      "The birthplace of {name} is",
+      "{name} came into the world in",
+      "Birth records place {name} in",
+      "The birth city of {name} is"
+    ],
+    [
+      "{name} studied at",
+      "The alma mater of {name} is",
+      "{name} graduated from",
+      "The university attended by {name} was",
+      "{name} earned a degree from"
+    ],
+    [
+      "{name} majored in",
+      "{name} completed a degree in",
+      "The academic major of {name} was",
+      "{name} studied the subject of",
+      "The subject chosen by {name} was"
+    ],
+    [
+      "{name} worked at",
+      "The employer of {name} was",
+      "{name} was employed by",
+      "{name} joined the firm",
+      "The company that hired {name} was"
+    ],
+    [
+      "{name} worked in",
+      "The work city of {name} was",
+      "{name} relocated to work in",
+      "The office of {name} was located in",
+      "{name} found a job in"
+    ]
+  ],
+  "train_tokens": 63184576,
+  "steps": 1929,
+  "val_tokens": 120432,
+  "val_bios": 2000,
+  "validation_bin_counts": [
+    2,
+    6,
+    14,
+    43,
+    56,
+    149,
+    252,
+    472,
+    1006
+  ],
+  "train_template_hist": [
+    [
+      210265,
+      209649,
+      210434,
+      209873,
+      209373
+    ],
+    [
+      209894,
+      210119,
+      209616,
+      210049,
+      209916
+    ],
+    [
+      209254,
+      209645,
+      210270,
+      210604,
+      209821
+    ],
+    [
+      209629,
+      210072,
+      210038,
+      209655,
+      210200
+    ],
+    [
+      210300,
+      209600,
+      209626,
+      210462,
+      209606
+    ],
+    [
+      210249,
+      210166,
+      209737,
+      210466,
+      208976
+    ]
+  ],
+  "val_template_hist": [
+    [
+      412,
+      442,
+      381,
+      384,
+      381
+    ],
+    [
+      357,
+      409,
+      397,
+      389,
+      448
+    ],
+    [
+      403,
+      378,
+      395,
+      420,
+      404
+    ],
+    [
+      395,
+      371,
+      401,
+      416,
+      417
+    ],
+    [
+      404,
+      386,
+      372,
+      395,
+      443
+    ],
+    [
+      408,
+      376,
+      423,
+      394,
+      399
+    ]
+  ],
+  "probe_count": 14256,
+  "main_people_per_bin": 200,
+  "cal_people_per_bin": [
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "delay_steps": 16,
+  "cal_last_range": [
+    26,
+    1913
+  ],
+  "hashes": {
+    "train.u16": "bbd7cc93091a2a48c8b1c6638493b7fc81fcfe956074661bb587d8cb64ad8b3c",
+    "val.u16": "3f23de82591d654abb55e6e8cfc7f12a80de22ef0884c8a998e02c8daefedd93",
+    "probes.json": "8752fb1717aad166fcd063ba19dfd4cc7adc8fc2911213cceaf71844f5899893",
+    "lexicon.json": "7e1a9fee40cce72e657a99b31204a2671cc99bbe37d56bef726630091f67a49b"
+  }
+}

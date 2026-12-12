@@ -1,0 +1,1 @@
+["P0000", "C", "3*(-10) + 5 = -30 + 5 = -25.", "Correctly substitutes -10 into the applicable branch and evaluates it."]

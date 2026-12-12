@@ -1,0 +1,1 @@
+["P0378", "E", "Since gcd(40,x)=x+3, then x+3 divides 40.", "The other integer is not x; this incorrectly imposes a divisibility condition on x."]

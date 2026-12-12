@@ -1,0 +1,1 @@
+["P0691", "C", "Since r is a root of x² + 2x -15 = 0, then r² + 2r -15 = 0 ⇒ r² = -2r +15.", "This is a valid new algebraic inference from the root condition and provides a usable reduction for subsequent computations."]

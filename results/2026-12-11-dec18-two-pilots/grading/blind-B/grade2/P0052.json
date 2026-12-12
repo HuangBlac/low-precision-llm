@@ -1,0 +1,1 @@
+["P0052", "E", "which gives k=47.", "Solving $(50-k)/(3(k+1))=1$ gives $k=47/4$, not $47$."]

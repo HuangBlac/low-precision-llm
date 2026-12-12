@@ -1,0 +1,1 @@
+["P1403", "C", "Since g(h(x)) has degree 3*deg(h), and h(f(x)) has degree deg(h)*6.", "The composition-degree rule correctly gives degrees 3d and 6d for h of degree d."]

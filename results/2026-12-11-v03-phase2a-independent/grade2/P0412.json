@@ -1,0 +1,1 @@
+["P0412", "E", "For n from 2 to 3, log₂n is between 1 and 2, so the ceiling of log₂n is 2 for all these n.", "This is false at n=2, where log₂2=1 and its ceiling is 1, not 2."]

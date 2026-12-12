@@ -1,0 +1,1 @@
+["P0185", "C", "sin(theta) = sqrt(1 - cos^2(theta)) or -sqrt(1 - cos^2(theta)).", "The Pythagorean identity correctly gives both possible values of sine."]

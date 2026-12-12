@@ -1,0 +1,1 @@
+["P0239", "C", "Since PBD is an equilateral triangle with side length 6, then the height of this triangle is h = (sqrt(3)/2)*6 = 3*sqrt(3).", "The equilateral-triangle altitude calculation is valid and, by the prefix, gives the pyramid height."]

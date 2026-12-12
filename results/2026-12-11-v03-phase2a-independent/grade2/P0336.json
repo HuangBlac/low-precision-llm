@@ -1,0 +1,1 @@
+["P0336", "C", "LHS: $\\frac{x - a}{b} + \\frac{x - b}{a} = \\frac{a(x - a) + b(x - b)}{ab}$", "Combining the two fractions over the common denominator ab is valid."]

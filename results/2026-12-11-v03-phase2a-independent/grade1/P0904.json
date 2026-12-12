@@ -1,0 +1,1 @@
+["P0904", "C", "x^4 y + x y^4 = xy(x^3 + y^3).", "Factoring out xy is a valid new simplification."]

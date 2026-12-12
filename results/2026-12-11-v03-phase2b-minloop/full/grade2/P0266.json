@@ -1,0 +1,1 @@
+["P0266", "C", "Since x + y = 1, maybe I can substitute y = 1 - x. Then the expression becomes x^4 (1 - x) + x (1 - x)^4.", "The substitution y = 1-x correctly transforms the expression."]

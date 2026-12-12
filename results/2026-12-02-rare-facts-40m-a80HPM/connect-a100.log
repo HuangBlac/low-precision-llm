@@ -1,0 +1,56 @@
+[colab] Creating session 'facts40m-a100'...
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/commands/session.py:167 in new                            │
+│                                                                              │
+│   164 │                                                                      │
+│   165 │   typer.echo(f"[colab] Creating session '{name}'...")                │
+│   166 │   try:                                                               │
+│ ❱ 167 │   │   res = state.client.assign(                                     │
+│   168 │   │   │   uuid.uuid4(), variant=variant, accelerator=accelerator,    │
+│       shape=shape                                                            │
+│   169 │   │   )                                                              │
+│   170 │   except TooManyAssignmentsError:                                    │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:289 in assign                                   │
+│                                                                              │
+│   286 │   │   backoff = max(0.0, float(os.getenv("COLAB_CLI_RETRY_BACKOFF",  │
+│       "10")))                                                                │
+│   287 │   │   for attempt in range(retries + 1):                             │
+│   288 │   │   │   try:                                                       │
+│ ❱ 289 │   │   │   │   res = self._post_assignment(                           │
+│   290 │   │   │   │   │   notebook_hash, assignment.token, variant,          │
+│       accelerator, shape                                                     │
+│   291 │   │   │   │   )                                                      │
+│   292 │   │   │   │   break                                                  │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:358 in _post_assignment                         │
+│                                                                              │
+│   355 │   ) -> PostAssignmentResponse:                                       │
+│   356 │   │   url = self._build_assign_url(notebook_hash, variant,           │
+│       accelerator, shape)                                                    │
+│   357 │   │   headers = {COLAB_XSRF_TOKEN_HEADER["key"]: xsrf_token}         │
+│ ❱ 358 │   │   return self._issue_request(                                    │
+│   359 │   │   │   url, method="POST", headers=headers,                       │
+│       schema=PostAssignmentResponse                                          │
+│   360 │   │   )                                                              │
+│   361                                                                        │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:238 in _issue_request                           │
+│                                                                              │
+│   235 │   │   self.logger.debug(f"Response Headers: {response.headers}")     │
+│   236 │   │   self.logger.debug(f"Response Body: {response.text}")           │
+│   237 │   │   if not response.ok:                                            │
+│ ❱ 238 │   │   │   raise ColabRequestError(                                   │
+│   239 │   │   │   │   f"Failed to issue request {method} {endpoint}:         │
+│       {response.reason}",                                                    │
+│   240 │   │   │   │   request=response.request,                              │
+│   241 │   │   │   │   response=response,                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ColabRequestError: Failed to issue request POST 
+https://colab.research.google.com/tun/m/assign?nbh=b61c8fc7_9469_4c0c_a55b_4895c
+0574d46........&variant=GPU&accelerator=A100: Service Unavailable
+Command '[PosixPath('/Users/huangblac/.local/bin/colab'), 'new', '-s', 'facts40m-a100', '--gpu', 'A100']' returned non-zero exit status 1.

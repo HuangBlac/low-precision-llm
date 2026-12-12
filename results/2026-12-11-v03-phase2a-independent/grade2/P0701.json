@@ -1,0 +1,1 @@
+["P0701", "C", "so a=-1, then b=7.", "In the given branch a=-1, the coefficient equation 2ab=-14 gives -2b=-14, hence b=7, a valid new inference."]

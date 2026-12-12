@@ -1,0 +1,1 @@
+["P1182", "E", "The area is (b * a)/2 = 9.", "The area formula is correct, but substituting ab = 18 gives 9 only for the corner triangle, not the requested triangle AMN."]

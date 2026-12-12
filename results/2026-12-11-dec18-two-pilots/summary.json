@@ -1,0 +1,204 @@
+{
+  "sampling_seeds": [
+    174438191,
+    135725581
+  ],
+  "resampling": "question-level paired percentile bootstrap, 20000 samples; seeds averaged within question",
+  "A": {
+    "counts": {
+      "original": {
+        "C": 19,
+        "F": 5
+      },
+      "paraphrase": {
+        "C": 20,
+        "F": 4
+      },
+      "correct": {
+        "C": 20,
+        "F": 4
+      }
+    },
+    "comparisons": {
+      "original": {
+        "n": 24,
+        "net": 1,
+        "net_by_seed": {
+          "135725581": 0,
+          "174438191": 1
+        },
+        "delta_pp": 4.166666666666667,
+        "ci95_pp": [
+          0.0,
+          12.5
+        ],
+        "transitions": {
+          "C->C": 19,
+          "F->C": 1,
+          "F->F": 4
+        }
+      },
+      "paraphrase": {
+        "n": 24,
+        "net": 0,
+        "net_by_seed": {
+          "135725581": 0,
+          "174438191": 0
+        },
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "transitions": {
+          "C->C": 20,
+          "F->F": 4
+        }
+      }
+    },
+    "required_net": 2,
+    "passed": false,
+    "generation": {
+      "original": {
+        "tokens": 146126,
+        "truncated": 1
+      },
+      "correct": {
+        "tokens": 137587,
+        "truncated": 0
+      },
+      "paraphrase": {
+        "tokens": 141037,
+        "truncated": 0
+      }
+    }
+  },
+  "B": {
+    "counts": {
+      "w3": {
+        "E": 9,
+        "C": 39
+      },
+      "w3_writeback": {
+        "C": 39,
+        "E": 9
+      },
+      "bf16_residual": {
+        "C": 39,
+        "E": 9
+      }
+    },
+    "comparisons": {
+      "w3": {
+        "n": 48,
+        "net": 0,
+        "net_by_seed": {
+          "135725581": 0,
+          "174438191": 0
+        },
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -8.333333333333334,
+          8.333333333333334
+        ],
+        "transitions": {
+          "C->C": 36,
+          "E->E": 6,
+          "C->E": 3,
+          "E->C": 3
+        },
+        "net_uncertainty_range": [
+          0,
+          0
+        ]
+      },
+      "w3_writeback": {
+        "n": 48,
+        "net": 0,
+        "net_by_seed": {
+          "135725581": 0,
+          "174438191": 0
+        },
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -8.333333333333334,
+          8.333333333333334
+        ],
+        "transitions": {
+          "C->C": 36,
+          "E->E": 6,
+          "C->E": 3,
+          "E->C": 3
+        },
+        "net_uncertainty_range": [
+          0,
+          0
+        ]
+      }
+    },
+    "required_net": 3,
+    "passed": false,
+    "scoring_sensitivity": {
+      "initial_blinded": {
+        "n": 48,
+        "net": 6,
+        "net_by_seed": {
+          "135725581": 3,
+          "174438191": 3
+        },
+        "delta_pp": 12.5,
+        "ci95_pp": [
+          4.166666666666667,
+          20.833333333333332
+        ],
+        "transitions": {
+          "C->C": 34,
+          "E->E": 5,
+          "C->E": 1,
+          "N->C": 1,
+          "E->C": 7
+        }
+      },
+      "three_boundary_cases_at_initial_labels": {
+        "n": 48,
+        "net": 3,
+        "net_by_seed": {
+          "135725581": 2,
+          "174438191": 1
+        },
+        "delta_pp": 6.25,
+        "ci95_pp": [
+          -2.0833333333333335,
+          14.583333333333334
+        ],
+        "transitions": {
+          "C->C": 36,
+          "E->E": 7,
+          "C->E": 1,
+          "E->C": 4
+        }
+      },
+      "additional_blinded_read": {
+        "n": 48,
+        "net": 3,
+        "net_by_seed": {
+          "135725581": 1,
+          "174438191": 2
+        },
+        "delta_pp": 6.25,
+        "ci95_pp": [
+          -4.166666666666667,
+          16.666666666666668
+        ],
+        "transitions": {
+          "C->C": 33,
+          "C->N": 2,
+          "E->E": 5,
+          "C->E": 2,
+          "N->C": 1,
+          "E->C": 5
+        }
+      }
+    }
+  }
+}

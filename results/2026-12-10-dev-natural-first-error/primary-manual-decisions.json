@@ -1,0 +1,102 @@
+{
+  "T0692": [
+    "T0692",
+    "error",
+    10,
+    "However, this triangle is not a right triangle.",
+    "The triangle with vertices (2,0), (4,0), and (4,2) is right-angled at (4,0), with perpendicular legs of length 2.",
+    "corrected",
+    25,
+    "Then the triangle is a right triangle with legs of 2 and 2, so area is ½ * 2 * 2 = 2."
+  ],
+  "T0519": [
+    "T0519",
+    "error",
+    5,
+    "So, the tower is of height n. Therefore, for n=4, the tower has height 4.",
+    "The underbrace specifies n! levels, whereas the trajectory adopts height n=4.",
+    "unresolved",
+    -1,
+    ""
+  ],
+  "T0155": [
+    "T0155",
+    "error",
+    16,
+    "Then, a semicircle with diameter AB would have radius 7√2. But that seems larger than the main circle, which is radius 14. So that can't be.",
+    "The comparison 7 sqrt(2) > 14 is false and is used to exclude a proposed configuration.",
+    "uncertain",
+    -1,
+    ""
+  ],
+  "T0043": [
+    "T0043",
+    "uncertain",
+    2,
+    "Therefore, the domain is 0 ≤ x ≤ 1440 insight.",
+    "The malformed 1440 bound is immediately restated as 14400; its status as a substantive adopted bound versus a transcription slip is unclear.",
+    "na",
+    -1,
+    ""
+  ],
+  "T0104": [
+    "T0104",
+    "uncertain",
+    2,
+    "the ceiling of that is 5? Wait, no.",
+    "The positive ceiling statement is correct. Its repeated rejection is equivocal between questioning and adopting the wrong ceiling; the earliest ambiguity occurs here.",
+    "na",
+    -1,
+    ""
+  ],
+  "T0893": [
+    "T0893",
+    "error",
+    6,
+    "For example, if we do (2*3) * (4*5) +1, but that would be different.",
+    "Regrouping only the multiplication leaves 121 unchanged. Later the reasoning explicitly computes another such grouping and recovers 121.",
+    "corrected",
+    30,
+    "Which is 2*(3*20) +1 = 2*60 +1 = 121."
+  ],
+  "T0934": [
+    "T0934",
+    "error",
+    5,
+    "So the possible palindromes are 101, 111, 121, ..., 211, 212, 202, 212, etc.",
+    "211 is not a palindrome. It is included in a list as a live candidate. A later exhaustive list includes only 202 and 212 for leading digit 2, though the mistake recurs.",
+    "corrected",
+    6,
+    "But 222 is over 220, so only 202 and 212."
+  ],
+  "T0027": [
+    "T0027",
+    "error",
+    5,
+    "But since the smaller circle is tangent to both AQ and BQ, which are perpendicular, the center of the smaller circle must be at a distance r from each of these lines.",
+    "The diagram places its diameter along a radius. Simultaneous tangency to both radial lines is now used to place the center at (r,r); earlier mentions were conditional.",
+    "uncertain",
+    -1,
+    ""
+  ],
+  "T0706": [
+    "T0706",
+    "error",
+    65,
+    "i * 4x^3 y - 2i x y^3",
+    "For z=x+iy, the imaginary part of z^4 is 4x^3 y−4x y^3. The trace uses −2 in the second term and carries it into substitution.",
+    "unresolved",
+    -1,
+    ""
+  ],
+  "T0394": [
+    "T0394",
+    "error",
+    33,
+    "If ST || QR, then angle STR and angle QRT are alternate interior angles, so they are equal.",
+    "TS is parallel and codirected with RQ while TR and RT point in opposite directions. The two named angles are supplementary; carrying their equality into the next steps is invalid.",
+    "unresolved",
+    -1,
+    ""
+  ]
+}

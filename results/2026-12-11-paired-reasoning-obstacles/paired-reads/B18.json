@@ -1,0 +1,52 @@
+{
+  "pid": "test/intermediate_algebra/117.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0959",
+    "T0090"
+  ],
+  "delta_pre": "2189",
+  "case": "B18",
+  "obstacle": "由两组余式取值条件确定 a,b：消去 m,n 后仅得 5a+b=-23，必须回代任一未独立使用的方程取得第二关系。",
+  "bf16": {
+    "account": "X 先由前两式得 m=5a+b+21、n=-4a-15，再由后两式得 2m=5a+b+19，联立得 5a+b=-23 和 m=-2。随后明确回代 equation 3，以 n=-4a-15 算出 6a+b=-25.5，与 5a+b=-23 相减得 a=-5/2、b=-21/2，验证四个取值后算得 P(5)=15。",
+    "evidence": [
+      {
+        "quote": "But earlier, we found m = 5a + b + 21.",
+        "start": 1723,
+        "end": 1739,
+        "segment": 7
+      },
+      {
+        "quote": "12a + 2b = -51 => 6a + b = -25.5",
+        "start": 2305,
+        "end": 2327,
+        "segment": 9
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 同样先由前两式得 m=21+5a+b、n=-15-4a，再由后两式得 2m=19+5a+b，得到 5a+b=-23 和 m=-2。此后多次重述已有关系，直到第24段才明确回代 P(2)：用 n=-15-4a 得 -38-8a，再用 b=-23-5a 得 P(2)=-33-6a， equate 后解出 a=-5/2、b=-21/2，最终 P(5)=15。",
+    "evidence": [
+      {
+        "quote": "So, 5a + b = -23",
+        "start": 2612,
+        "end": 2622,
+        "segment": 14
+      },
+      {
+        "quote": "But we also need another equation to solve for a and b. Wait, but how?",
+        "start": 2657,
+        "end": 2674,
+        "segment": 14
+      },
+      {
+        "quote": "-38 - 8a = -33 - 6a => -38 + 33 = -6a + 8a => -5 = 2a => a = -5/2",
+        "start": 4918,
+        "end": 4962,
+        "segment": 25
+      }
+    ]
+  }
+}

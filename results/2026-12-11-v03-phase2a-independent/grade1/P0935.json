@@ -1,0 +1,1 @@
+["P0935", "C", "= ab(a - b) + bc(b - c) + ca(c - a)", "The grouping correctly rewrites each pair of terms as a product, a valid new algebraic step before the later error."]

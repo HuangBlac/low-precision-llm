@@ -1,0 +1,1 @@
+["P0286", "C", "(1 + 4 + 9 + 16 + 25 + 36)/21 = 91/21 = 13/3", "The weighted expected value is correctly computed as the sum of squared rolls divided by 21, giving 91/21 = 13/3."]

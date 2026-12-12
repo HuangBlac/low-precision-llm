@@ -1,0 +1,1 @@
+["P1466", "C", "Hence, discriminant must be zero: (32m)^2 - 4*1*32b = 0. Solving gives 1024m^2 - 128b = 0 => 8m^2 - b = 0 => b = 8m^2.", "The tangency discriminant calculation correctly yields b = 8m²."]

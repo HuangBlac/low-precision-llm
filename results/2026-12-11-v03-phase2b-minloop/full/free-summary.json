@@ -1,0 +1,21 @@
+{
+  "questions": 128,
+  "seeds": [
+    174438191,
+    135725581
+  ],
+  "arms": [
+    "signed",
+    "random_174438191"
+  ],
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 256,
+    "skip_special_tokens": false
+  },
+  "grading": "pending",
+  "metrics": null,
+  "instruction": "Blind-grade the new free.jsonl outputs with the Phase 2A first-verifiable-step rubric, then pass --grades JSONL with problem_id, seed, arm, status (C/E/N/U)."
+}

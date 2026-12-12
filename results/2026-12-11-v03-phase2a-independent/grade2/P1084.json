@@ -1,0 +1,1 @@
+["P1084", "C", "So, the first candidate is 3. Is 3 a prime? Yes. But 3 is not a two-digit number.", "Correctly checks that the smallest candidate is prime but not two-digit."]

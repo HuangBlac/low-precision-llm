@@ -1,0 +1,1 @@
+["P0961", "C", "So the expected value of a ball drawn from Bin W is (5*8 + 500)/6 = (40 + 500)/6 = 540/6 = 90.", "The expected value is correctly computed as the equally likely weighted average, 90."]

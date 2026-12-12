@@ -1,0 +1,1 @@
+["P0545", "E", "(1k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k)/21", "This incorrectly includes k in the numerator despite already dividing by 21; the correct weighted sum is 91k."]

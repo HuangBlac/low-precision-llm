@@ -1,0 +1,1 @@
+["P0254", "C", "First, expand 2x(5 - x): that's 2x*5 - 2x*x = 10x - 2x².", "Distributing 2x across (5-x) correctly yields 10x-2x²."]

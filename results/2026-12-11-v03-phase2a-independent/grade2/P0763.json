@@ -1,0 +1,1 @@
+["P0763", "C", "sqrt(720), we get sqrt(72*10)=sqrt(36*2*10)=sqrt(36*20)=6*sqrt(20).", "The factorization 720=36·20 and simplification to 6√20 are correct."]

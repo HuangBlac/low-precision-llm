@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 13, "quote": "8!/4 = 40320 / 4 = 10080.", "reason": "The trace first adopts the complete requested count here: 8! labeled seatings divided by the square's four rotational symmetries, yielding 10080. This matches the reference calculation.", "char_end": 7944, "t_ans": 1783}

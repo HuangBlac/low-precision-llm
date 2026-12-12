@@ -1,0 +1,27 @@
+Restoring environments at 2026-12-09T01:14:25+08:00
+uv environment ready in 197.21 s
+uv environment ready in 116.69 s
+uv environment ready in 17.33 s
+{'vllm': '0.34.0', 'torch': '2.14.0', 'humming-kernels': '0.1.19', 'transformers': '5.21.0', 'datasets': '5.2.0', 'math-verify': '0.9.0', 'compressed-tensors': '0.17.0'}
+uv environment ready in 6.47 s
+{'llmcompressor': '0.15.0', 'torch': '2.14.0', 'transformers': '5.21.0', 'datasets': '5.2.0', 'compressed-tensors': '0.20.1'}
+Checking model and dataset bytes at 2026-12-09T01:21:02+08:00
+Qwen3-4B/LICENSE: OK
+Qwen3-4B/config.json: OK
+Qwen3-4B/generation_config.json: OK
+Qwen3-4B/merges.txt: OK
+Qwen3-4B/model-00001-of-00003.safetensors: OK
+Qwen3-4B/model-00002-of-00003.safetensors: OK
+Qwen3-4B/model-00003-of-00003.safetensors: OK
+Qwen3-4B/model.safetensors.index.json: OK
+Qwen3-4B/tokenizer.json: OK
+Qwen3-4B/tokenizer_config.json: OK
+Qwen3-4B/vocab.json: OK
+data/math500.jsonl: OK
+data/wikitext.parquet: OK
+uv environment ready in 17.07 s
+Prompts and calibration inputs saved in /root/reasoning-a100-20261209/pilot
+uv environment ready in 14.72 s
+Prompts and calibration inputs saved in /root/reasoning-a100-20261209/full
+uv environment ready in 14.56 s
+Verified the shared 4/64 prompts and both calibration pools.

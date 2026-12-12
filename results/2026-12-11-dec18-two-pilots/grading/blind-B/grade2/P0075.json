@@ -1,0 +1,1 @@
+["P0075", "C", "Then $h(10)=1$ gives $f(1)=10$, and $h(1)=2$ gives $f(2)=1$.", "Both inverse-function implications are correct; the second supplies the needed value of $f(2)$."]

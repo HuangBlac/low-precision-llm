@@ -1,0 +1,1 @@
+["P0082", "E", "tan 3 theta = tan(3 theta) = tan(3 theta) = 3 tan theta - 4 tan^3 theta", "The adopted triple-angle formula is incorrect; the correct formula is (3t-t^3)/(1-3t^2)."]

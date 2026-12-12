@@ -1,0 +1,16 @@
+{
+  "mode": "nvfp4",
+  "initial": "f66e6d98b8ed8b1f51156b5d5e66577383f220729a4eed14d05301ba68417d06",
+  "parameters": 28713472,
+  "count": 8,
+  "cache": false,
+  "seed": 174438191,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA L4",
+  "input_hashes": {
+    "train.u16": "677a92009a182f72c9768985a2c217de6a7f70c367b5f42a46df22612e9e2c72",
+    "val.u16": "6d8fd585e7322a0ef91e768d7f824e670ed3c1fc2a9aac09282d711581280ef2",
+    "probes.json": "665536fbd120c4afe7e4b99e2864323faff19e3743980857b3c14014e7f8b162",
+    "lexicon.json": "7e1a9fee40cce72e657a99b31204a2671cc99bbe37d56bef726630091f67a49b"
+  }
+}

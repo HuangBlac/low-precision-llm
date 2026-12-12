@@ -1,0 +1,1 @@
+["P0646", "C", "r = 2*projection - v = 2*(-2/5,-1/5) - (-2,3) = (-4/5 + 2, -2/5 - 3) = (6/5, -17/5)", "The reflection formula is applied correctly, and the componentwise arithmetic gives the correct reflected vector."]

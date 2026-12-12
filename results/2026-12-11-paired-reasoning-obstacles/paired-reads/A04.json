@@ -1,0 +1,46 @@
+{
+  "pid": "test/counting_and_probability/181.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0413",
+    "T1005"
+  ],
+  "delta_pre": "",
+  "case": "A04",
+  "obstacle": "在3×n点阵中，如何正确计数边长为√2的倾斜正方形，特别是其纵向可选位置数；这决定总数公式能否得到整数n。",
+  "bf16": {
+    "account": "X先误将纵向位置算成2个，得到2(n−2)，并因总数非整数而检查小网格。随后明确顶点纵坐标须为j与j+2，在3行点阵中只能j=0，故纵向仅1个位置，倾斜正方形数为n−2。结合轴对齐正方形的2(n−1)与(n−2)，得到总数4n−6=70，解得n=19。",
+    "evidence": [
+      {
+        "quote": "Therefore, only j=0 is valid.",
+        "start": 5485,
+        "end": 5493,
+        "segment": 34
+      },
+      {
+        "quote": "Therefore, total squares: 2(n - 1) + (n - 2) + (n - 2) = 2n - 2 + n - 2 + n - 2 = 4n - 6.",
+        "start": 10660,
+        "end": 10710,
+        "segment": 64
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y较早得到倾斜正方形数2(n−2)，并反复用总数5n−8=70检验，得到n=15.6后仍坚持该计数。虽也讨论3×3小网格与其他边长，但未纠正纵向位置数；后来靠额外假设“2×2旋转正方形”凑出n=12，且随即承认这种相加不是正确计数，最终未解决该瓶颈。",
+    "evidence": [
+      {
+        "quote": "Therefore, y can be 0 or 1, so there are 2 choices for y.",
+        "start": 5398,
+        "end": 5417,
+        "segment": 35
+      },
+      {
+        "quote": "Total squares: 3n - 4 + 2(n - 2) = 5n - 8.",
+        "start": 9398,
+        "end": 9422,
+        "segment": 59
+      }
+    ]
+  }
+}

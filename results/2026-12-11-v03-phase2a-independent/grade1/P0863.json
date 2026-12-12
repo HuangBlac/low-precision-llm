@@ -1,0 +1,1 @@
+["P0863", "C", "So, a + b + c = abc = a * bc = a * a^2 = a^3.", "Substituting bc=a^2 into abc correctly yields a^3."]

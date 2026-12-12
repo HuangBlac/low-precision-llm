@@ -1,0 +1,1 @@
+["P0443", "C", "BC would be sqrt(AB^2 + AC^2) = sqrt(25 + 1) = sqrt(26).", "The Pythagorean theorem correctly gives BC = √26 for the right triangle with legs 1 and 5."]

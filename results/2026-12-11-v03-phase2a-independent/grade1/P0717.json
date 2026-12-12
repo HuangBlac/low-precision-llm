@@ -1,0 +1,1 @@
+["P0717", "C", "The sum is (2^{101} - 1)/(2 - 1) = 2^{101} - 1.", "The geometric-series formula correctly evaluates the sum through 2^{100}."]

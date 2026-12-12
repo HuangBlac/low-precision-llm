@@ -1,0 +1,1 @@
+["P0445", "C", "The number of such paths is the binomial coefficient $\\dbinom{7}{2}$", "Choosing the 2 up-step positions among the 7 steps uniquely determines each valid path."]

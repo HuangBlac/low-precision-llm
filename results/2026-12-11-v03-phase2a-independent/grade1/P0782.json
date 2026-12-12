@@ -1,0 +1,1 @@
+["P0782", "C", "There are three: (grapes, bananas, apples), (grapes, bananas, strawberries), (grapes,", "This correctly enumerates the three salads containing grapes and bananas, enabling the second restriction to be counted."]

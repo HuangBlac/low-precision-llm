@@ -1,0 +1,1 @@
+["P0614", "C", "for 2, max(4,6)=6, for 3, max(2,2)=2, for 5, max(1,0)=1", "After rejecting the initial tentative expression, this correctly applies the LCM prime-exponent rule."]

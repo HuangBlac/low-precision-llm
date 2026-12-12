@@ -1,0 +1,1 @@
+["P0710", "C", "2x = 360 - 1800/7 = 3600/7 - 1800/7 = 1800/7.", "This correctly solves the established angle-sum equation for 2x; the later value of x is incorrect, but the first new checkable inference is valid."]

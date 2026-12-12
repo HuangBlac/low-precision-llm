@@ -1,0 +1,1 @@
+["P0292", "C", "2*4 is 8 and 3*3 is 9. Then, adding those together, 8 + 9 equals 17.", "Substitution into the defined operation correctly yields 17."]

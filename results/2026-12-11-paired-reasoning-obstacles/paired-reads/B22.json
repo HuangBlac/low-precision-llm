@@ -1,0 +1,46 @@
+{
+  "pid": "test/number_theory/753.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0583",
+    "T0377"
+  ],
+  "delta_pre": "2712",
+  "case": "B22",
+  "obstacle": "利用 10^k≡10 (mod 18)（k≥1）将大数化为数字加权和时，个位项必须单独保留；随后由正数余数转为负数的最小非负剩余。",
+  "bf16": {
+    "account": "X 先验证 10^k≡10，再明确写出 N≡d0+10(d1+…+dk) (mod 18)，没有把个位误乘 10。它算出非个位数字和 S=13，得到 11213141≡1+10·13=131≡5 (mod 18)，再转为 -5≡13，顺利得到 n=13。",
+    "evidence": [
+      {
+        "quote": "So -5 mod 18 is equal to 18 - 5 = 13. Therefore, n = 13.",
+        "start": 2479,
+        "end": 2507,
+        "segment": 10
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 同样发现 10^k≡10，却一度推广为 N≡10·(全部数字和) (mod 18)，据此误得 11213141≡14、答案 4。随后用 mod 2 与 mod 9 的中国剩余定理检验，得到 N≡5，发现矛盾；最终重新检查展开式，识别个位 d0 对应 10^0=1 而非 10，改成 10(d7+…+d1)+d0=131≡5，再得 -N≡13。",
+    "evidence": [
+      {
+        "quote": "Which is equal to 10*(d_7 + d_6 + d_5 + d_4 + d_3 + d_2 + d_1 + d_0) mod 18.",
+        "start": 1629,
+        "end": 1673,
+        "segment": 8
+      },
+      {
+        "quote": "However, the last digit (d_0) is 1*10^0 = 1*1.",
+        "start": 4725,
+        "end": 4748,
+        "segment": 22
+      },
+      {
+        "quote": "Therefore, the original number N ≡ 5 mod 18, so -N ≡ -5 mod 18. Which is equal to 18 - 5 = 13.",
+        "start": 5165,
+        "end": 5206,
+        "segment": 23
+      }
+    ]
+  }
+}

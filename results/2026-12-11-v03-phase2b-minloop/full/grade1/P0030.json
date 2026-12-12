@@ -1,0 +1,1 @@
+["P0030", "C", "x = (a^2 + b^2)/(a + b)", "Solving the zero-numerator case gives this value; a + b ≠ 0 because |a| ≠ |b|."]

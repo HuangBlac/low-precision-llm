@@ -1,0 +1,1 @@
+["P0614", "C", "So for 2, max(4,6)=6, for 3, max(2,2)=2, for 5, max(1,0)=1.", "The maximum prime exponents correctly determine the LCM as 2^6·3^2·5."]

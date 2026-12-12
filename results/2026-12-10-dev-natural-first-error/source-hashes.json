@@ -1,0 +1,6 @@
+{
+  "results/2026-12-09-v03-phase0/full/predictions_bf16.jsonl": "4e0f46630f10262fd21006a4a5ecceb7ab19d903293919a41d4c751e32cc2d5d",
+  "results/2026-12-09-v03-phase0/full/predictions_w3a16_gptq_cot.jsonl": "267cb5bb5f7c8cb94c5316b6df75d39cbc99b708a428fcad1e72282b27aba5c1",
+  "results/2026-12-09-v03-phase0/seed2/predictions_bf16.jsonl": "9b9496e5a4d055f867135b541d0c1e7bffd2d5216247a71bd49581bfed18c987",
+  "results/2026-12-09-v03-phase0/seed2/predictions_w3a16_gptq_cot.jsonl": "0e4251daf55ff4222b2164397b80b6c978bb9400985a6ab1388311322f86e986"
+}

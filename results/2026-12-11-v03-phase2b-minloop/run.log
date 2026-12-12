@@ -1,0 +1,279 @@
+uv environment ready in 4.64 s
+uv environment ready in 3.13 s
+GPU 0: NVIDIA A100-SXM4-40GB (UUID: GPU-526b1bed-3f3d-ce7e-8f9a-877c00a939e7)
+model-00001-of-00003.safetensors: OK
+model-00002-of-00003.safetensors: OK
+model-00003-of-00003.safetensors: OK
+chat_template.jinja: OK
+config.json: OK
+generation_config.json: OK
+model.safetensors: OK
+overthinking_export.json: OK
+recipe.yaml: OK
+tokenizer.json: OK
+tokenizer_config.json: OK
+uv environment ready in 3.14 s
+{
+  "out": "/root/lp-workspace/runs/phase2b/smoke",
+  "attribution": 1,
+  "validation": 1,
+  "strata": {
+    "error_0_flip_0": 197,
+    "error_0_flip_1": 19,
+    "error_1_flip_0": 36,
+    "error_1_flip_1": 4
+  }
+}
+uv environment ready in 2.86 s
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<02:25,  2.73it/s]Loading weights:   4%|▍         | 15/398 [00:00<00:09, 38.67it/s]Loading weights:   7%|▋         | 27/398 [00:00<00:06, 56.04it/s]Loading weights:  10%|█         | 41/398 [00:00<00:04, 77.82it/s]Loading weights:  13%|█▎        | 52/398 [00:00<00:04, 85.04it/s]Loading weights:  16%|█▌        | 64/398 [00:00<00:03, 92.67it/s]Loading weights:  19%|█▉        | 77/398 [00:01<00:03, 100.62it/s]Loading weights:  22%|██▏       | 89/398 [00:01<00:03, 101.21it/s]Loading weights:  26%|██▌       | 102/398 [00:01<00:02, 102.23it/s]Loading weights:  28%|██▊       | 113/398 [00:01<00:02, 103.66it/s]Loading weights:  31%|███▏      | 125/398 [00:01<00:02, 97.48it/s] Loading weights:  34%|███▍      | 137/398 [00:01<00:02, 97.30it/s]Loading weights:  38%|███▊      | 151/398 [00:01<00:02, 108.04it/s]Loading weights:  41%|████      | 163/398 [00:01<00:02, 108.49it/s]Loading weights:  44%|████▍     | 175/398 [00:01<00:02, 107.55it/s]Loading weights:  47%|████▋     | 186/398 [00:02<00:02, 104.00it/s]Loading weights:  50%|█████     | 199/398 [00:02<00:01, 110.40it/s]Loading weights:  53%|█████▎    | 212/398 [00:02<00:01, 108.54it/s]Loading weights:  56%|█████▌    | 223/398 [00:02<00:01, 108.89it/s]Loading weights:  59%|█████▉    | 235/398 [00:02<00:01, 105.01it/s]Loading weights:  62%|██████▏   | 247/398 [00:02<00:01, 98.01it/s] Loading weights:  65%|██████▍   | 258/398 [00:02<00:01, 100.50it/s]Loading weights:  68%|██████▊   | 272/398 [00:02<00:01, 110.66it/s]Loading weights:  71%|███████▏  | 284/398 [00:03<00:01, 110.25it/s]Loading weights:  75%|███████▍  | 297/398 [00:03<00:00, 113.11it/s]Loading weights:  78%|███████▊  | 311/398 [00:03<00:00, 113.48it/s]Loading weights:  81%|████████  | 323/398 [00:03<00:00, 108.98it/s]Loading weights:  84%|████████▍ | 335/398 [00:03<00:00, 106.12it/s]Loading weights:  88%|████████▊ | 350/398 [00:03<00:00, 111.93it/s]Loading weights:  92%|█████████▏| 365/398 [00:03<00:00, 114.96it/s]Loading weights:  95%|█████████▍| 378/398 [00:03<00:00, 112.99it/s]Loading weights:  98%|█████████▊| 390/398 [00:03<00:00, 109.27it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 100.00it/s]
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 8036.10it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 12774.38it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:   0%|          | 1/902 [00:00<04:02,  3.71it/s]Loading weights:  13%|█▎        | 115/902 [00:00<00:01, 395.17it/s]Loading weights:  26%|██▌       | 234/902 [00:00<00:01, 655.34it/s]Loading weights:  39%|███▉      | 356/902 [00:00<00:00, 832.01it/s]Loading weights:  53%|█████▎    | 478/902 [00:00<00:00, 947.67it/s]Loading weights:  65%|██████▌   | 587/902 [00:00<00:00, 990.11it/s]Loading weights:  78%|███████▊  | 706/902 [00:00<00:00, 1044.84it/s]Loading weights:  92%|█████████▏| 828/902 [00:00<00:00, 1083.02it/s]Loading weights: 100%|██████████| 902/902 [00:01<00:00, 869.51it/s] 
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 24464.02it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<01:44,  2.41it/s]Decompressing model:  32%|███▏      | 81/252 [00:00<00:00, 206.53it/s]Decompressing model:  64%|██████▍   | 162/252 [00:00<00:00, 367.44it/s]Decompressing model:  98%|█████████▊| 246/252 [00:00<00:00, 497.94it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 348.39it/s]
+attribution 1/1 math-test-055548c359bb740d8866 elapsed=1.4s
+selection saved
+uv environment ready in 2.79 s
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:37,  4.06it/s]Loading weights:   3%|▎         | 10/398 [00:00<00:11, 34.57it/s]Loading weights:   6%|▌         | 22/398 [00:00<00:06, 61.54it/s]Loading weights:  18%|█▊        | 71/398 [00:00<00:01, 195.23it/s]Loading weights:  29%|██▉       | 115/398 [00:00<00:01, 270.76it/s]Loading weights:  41%|████      | 163/398 [00:00<00:00, 332.90it/s]Loading weights:  54%|█████▎    | 213/398 [00:00<00:00, 378.57it/s]Loading weights:  65%|██████▍   | 258/398 [00:00<00:00, 393.49it/s]Loading weights:  75%|███████▌  | 299/398 [00:01<00:00, 379.85it/s]Loading weights:  85%|████████▌ | 339/398 [00:01<00:00, 384.98it/s]Loading weights:  98%|█████████▊| 389/398 [00:01<00:00, 416.21it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 303.73it/s]
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 8196.51it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 12640.40it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 289/902 [00:00<00:00, 2889.07it/s]Loading weights:  70%|██████▉   | 629/902 [00:00<00:00, 3188.90it/s]Loading weights: 100%|██████████| 902/902 [00:00<00:00, 3223.59it/s]
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 23933.70it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:42,  5.95it/s]Decompressing model:  31%|███       | 78/252 [00:00<00:00, 356.42it/s]Decompressing model:  62%|██████▏   | 157/252 [00:00<00:00, 526.78it/s]Decompressing model:  93%|█████████▎| 235/252 [00:00<00:00, 617.39it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 512.70it/s]
+bf16_to_w3 baseline scored 1
+bf16_to_w3 signed scored 1
+bf16_to_w3 reconstruction scored 1
+bf16_to_w3 ce scored 1
+bf16_to_w3 random_174438191 scored 1
+bf16_to_w3 random_135725581 scored 1
+bf16_to_w3 random_192268709 scored 1
+w3_to_bf16 baseline scored 1
+w3_to_bf16 signed scored 1
+w3_to_bf16 reconstruction scored 1
+w3_to_bf16 ce scored 1
+w3_to_bf16 random_174438191 scored 1
+w3_to_bf16 random_135725581 scored 1
+w3_to_bf16 random_192268709 scored 1
+{
+  "forward_vs_random_pass": true,
+  "forward_recovery_fraction": 0.8120748225619054,
+  "reverse_displacement_negative": true,
+  "reverse_vs_random": -0.2363737424214681,
+  "normal_change": {
+    "n": 1,
+    "mean": -0.5312988758087158,
+    "ci95": [
+      -0.5312988758087158,
+      -0.5312988758087158
+    ],
+    "bootstrap_samples": 20000,
+    "bootstrap_seed": 174438191
+  }
+}
+uv environment ready in 2.94 s
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   7%|▋         | 26/398 [00:00<00:01, 209.20it/s]Loading weights:  12%|█▏        | 47/398 [00:00<00:02, 145.27it/s]Loading weights:  16%|█▌        | 63/398 [00:00<00:02, 128.18it/s]Loading weights:  19%|█▉        | 77/398 [00:00<00:02, 124.56it/s]Loading weights:  23%|██▎       | 90/398 [00:00<00:02, 125.60it/s]Loading weights:  26%|██▌       | 103/398 [00:00<00:02, 111.64it/s]Loading weights:  29%|██▉       | 115/398 [00:00<00:02, 110.95it/s]Loading weights:  32%|███▏      | 127/398 [00:01<00:02, 111.07it/s]Loading weights:  35%|███▌      | 140/398 [00:01<00:02, 115.63it/s]Loading weights:  38%|███▊      | 152/398 [00:01<00:02, 113.81it/s]Loading weights:  41%|████▏     | 165/398 [00:01<00:02, 115.70it/s]Loading weights:  45%|████▍     | 178/398 [00:01<00:01, 111.89it/s]Loading weights:  48%|████▊     | 190/398 [00:01<00:01, 113.81it/s]Loading weights:  51%|█████     | 202/398 [00:01<00:01, 108.42it/s]Loading weights:  54%|█████▍    | 214/398 [00:01<00:01, 104.83it/s]Loading weights:  57%|█████▋    | 225/398 [00:01<00:01, 104.27it/s]Loading weights:  60%|██████    | 239/398 [00:02<00:01, 113.63it/s]Loading weights:  63%|██████▎   | 251/398 [00:02<00:01, 112.57it/s]Loading weights:  66%|██████▋   | 264/398 [00:02<00:01, 114.54it/s]Loading weights:  69%|██████▉   | 276/398 [00:02<00:01, 115.80it/s]Loading weights:  73%|███████▎  | 289/398 [00:02<00:00, 112.28it/s]Loading weights:  76%|███████▌  | 301/398 [00:02<00:00, 105.83it/s]Loading weights:  79%|███████▊  | 313/398 [00:02<00:00, 103.81it/s]Loading weights:  82%|████████▏ | 328/398 [00:02<00:00, 113.24it/s]Loading weights:  86%|████████▌ | 341/398 [00:02<00:00, 115.69it/s]Loading weights:  89%|████████▊ | 353/398 [00:03<00:00, 114.30it/s]Loading weights:  92%|█████████▏| 366/398 [00:03<00:00, 112.31it/s]Loading weights:  95%|█████████▍| 378/398 [00:03<00:00, 108.43it/s]Loading weights:  98%|█████████▊| 390/398 [00:03<00:00, 106.67it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 115.60it/s]
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 7985.71it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 12824.44it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:   0%|          | 1/902 [00:00<03:30,  4.28it/s]Loading weights:  12%|█▏        | 109/902 [00:00<00:01, 411.60it/s]Loading weights:  26%|██▌       | 231/902 [00:00<00:00, 686.92it/s]Loading weights:  40%|███▉      | 359/902 [00:00<00:00, 875.10it/s]Loading weights:  53%|█████▎    | 478/902 [00:00<00:00, 958.90it/s]Loading weights:  66%|██████▋   | 599/902 [00:00<00:00, 1035.57it/s]Loading weights:  81%|████████  | 728/902 [00:00<00:00, 1101.66it/s]Loading weights:  94%|█████████▍| 852/902 [00:00<00:00, 1142.83it/s]Loading weights: 100%|██████████| 902/902 [00:00<00:00, 905.06it/s] 
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 24383.93it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:30,  8.16it/s]Decompressing model:  32%|███▏      | 81/252 [00:00<00:00, 434.01it/s]Decompressing model:  63%|██████▎   | 159/252 [00:00<00:00, 582.48it/s]Decompressing model:  96%|█████████▋| 243/252 [00:00<00:00, 678.83it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 578.21it/s]
+free signed seed=174438191 records=1 elapsed=0.8s
+free signed seed=135725581 records=2 elapsed=0.9s
+free random_174438191 seed=174438191 records=3 elapsed=1.1s
+free random_174438191 seed=135725581 records=4 elapsed=1.2s
+uv environment ready in 2.75 s
+{
+  "out": "/root/lp-workspace/runs/phase2b/full",
+  "attribution": 128,
+  "validation": 128,
+  "strata": {
+    "error_0_flip_0": 197,
+    "error_0_flip_1": 19,
+    "error_1_flip_0": 36,
+    "error_1_flip_1": 4
+  }
+}
+uv environment ready in 2.74 s
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   9%|▉         | 35/398 [00:00<00:01, 348.63it/s]Loading weights:  23%|██▎       | 91/398 [00:00<00:00, 461.61it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:00, 491.46it/s]Loading weights:  49%|████▉     | 196/398 [00:00<00:00, 494.74it/s]Loading weights:  62%|██████▏   | 247/398 [00:00<00:00, 499.10it/s]Loading weights:  76%|███████▌  | 301/398 [00:00<00:00, 509.75it/s]Loading weights:  88%|████████▊ | 352/398 [00:00<00:00, 509.62it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 498.91it/s]
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 8054.78it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 12859.55it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:  34%|███▎      | 303/902 [00:00<00:00, 2951.29it/s]Loading weights:  70%|██████▉   | 629/902 [00:00<00:00, 3126.99it/s]Loading weights: 100%|██████████| 902/902 [00:00<00:00, 3165.81it/s]
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 25184.52it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:43,  5.72it/s]Decompressing model:  32%|███▏      | 80/252 [00:00<00:00, 358.07it/s]Decompressing model:  62%|██████▏   | 156/252 [00:00<00:00, 513.53it/s]Decompressing model:  94%|█████████▍| 237/252 [00:00<00:00, 616.09it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 507.77it/s]
+attribution 1/128 math-test-055548c359bb740d8866 elapsed=1.1s
+attribution 2/128 math-test-06b8a3d699c022fadf81 elapsed=1.9s
+attribution 3/128 math-test-0812ab2be3c4a650fa85 elapsed=2.4s
+attribution 4/128 math-test-0898f5724bcc8bb09d1c elapsed=2.9s
+attribution 5/128 math-test-0ab549c8df1d77e58df0 elapsed=3.4s
+attribution 6/128 math-test-0ae30809fe0a4bbff8e5 elapsed=4.0s
+attribution 7/128 math-test-0bb2180813406e329139 elapsed=4.5s
+attribution 8/128 math-test-0bf3d14ee3035b7c30cb elapsed=5.0s
+attribution 9/128 math-test-0d938f63cf7bba734465 elapsed=5.5s
+attribution 10/128 math-test-0f32603eb273e683d0f7 elapsed=6.0s
+attribution 11/128 math-test-10049075a268da6681ba elapsed=6.5s
+attribution 12/128 math-test-12bb05bb024f2038dedb elapsed=7.1s
+attribution 13/128 math-test-1497c52e8fa5767a997b elapsed=7.6s
+attribution 14/128 math-test-1a8ef02f0ddfc04b5e26 elapsed=8.1s
+attribution 15/128 math-test-1bb8d0bb2cf0f04f671e elapsed=8.6s
+attribution 16/128 math-test-1c81f5cc5c74a5cf415a elapsed=9.1s
+attribution 17/128 math-test-1d0ad0d3d08988649f24 elapsed=9.7s
+attribution 18/128 math-test-1e12d00c6db7fd810f47 elapsed=10.2s
+attribution 19/128 math-test-1e8d6b39db8a3e00eaaf elapsed=10.7s
+attribution 20/128 math-test-1ec7fd377de3703de28b elapsed=11.2s
+attribution 21/128 math-test-1f97ac26750cb654a1c2 elapsed=11.8s
+attribution 22/128 math-test-20438567a21ebbc64fa8 elapsed=12.3s
+attribution 23/128 math-test-20664deaa06957733c83 elapsed=13.0s
+attribution 24/128 math-test-20916492fefee7633e82 elapsed=13.6s
+attribution 25/128 math-test-2154ec1bef4c5924ced8 elapsed=14.1s
+attribution 26/128 math-test-21ef196ecd43dc14376d elapsed=14.7s
+attribution 27/128 math-test-22893c7d2b4773fa8a3b elapsed=15.3s
+attribution 28/128 math-test-22a6cd452461483030d0 elapsed=15.8s
+attribution 29/128 math-test-24a2fcff43a8646146c8 elapsed=16.3s
+attribution 30/128 math-test-25750afc163d6a67fcab elapsed=16.9s
+attribution 31/128 math-test-2840d5343f19410f13c3 elapsed=17.4s
+attribution 32/128 math-test-2c7afdc2085898eb008e elapsed=17.9s
+attribution 33/128 math-test-34ecb6ca8f5911d471e7 elapsed=18.5s
+attribution 34/128 math-test-37e217b04de44b5c9b34 elapsed=19.0s
+attribution 35/128 math-test-387a575b65810fa3f285 elapsed=19.5s
+attribution 36/128 math-test-387c8e1ffcbb5f2ee8f0 elapsed=20.0s
+attribution 37/128 math-test-39a54c66f55bcaa4cd06 elapsed=20.6s
+attribution 38/128 math-test-3aa88dbca9ba8615ab40 elapsed=21.1s
+attribution 39/128 math-test-3bd73aed58dbf88cedd3 elapsed=21.6s
+attribution 40/128 math-test-42573233b3549b296f46 elapsed=22.4s
+attribution 41/128 math-test-440e6cef8ff8a9716981 elapsed=22.9s
+attribution 42/128 math-test-471945cd9c4b7882b562 elapsed=23.4s
+attribution 43/128 math-test-49eeced1d5b106a8fc86 elapsed=23.9s
+attribution 44/128 math-test-4a578d6659629f8c880a elapsed=24.4s
+attribution 45/128 math-test-4a7e78d1451b1dc94f92 elapsed=25.1s
+attribution 46/128 math-test-4d1bd65489fda38b1077 elapsed=25.6s
+attribution 47/128 math-test-4e1cdb0f2dcea88a51a1 elapsed=26.1s
+attribution 48/128 math-test-4efddd2fa90b2a34a967 elapsed=26.6s
+attribution 49/128 math-test-4fd8d749573d6dab6b15 elapsed=27.1s
+attribution 50/128 math-test-50a6ee03bf040e28e4dc elapsed=27.6s
+attribution 51/128 math-test-50e3864384055de7568f elapsed=28.2s
+attribution 52/128 math-test-53a0c310eadc32b08039 elapsed=28.7s
+attribution 53/128 math-test-569e8b98a1d140a74402 elapsed=29.2s
+attribution 54/128 math-test-58f8a53e573775ff1e6f elapsed=29.7s
+attribution 55/128 math-test-6139a0fd88c8ba878edf elapsed=30.4s
+attribution 56/128 math-test-6351bf27f98ea1f0f4dc elapsed=30.9s
+attribution 57/128 math-test-666a324cfa018904331c elapsed=31.4s
+attribution 58/128 math-test-671b9ba6a412312d9967 elapsed=31.9s
+attribution 59/128 math-test-69d8d3c1c15c820f616f elapsed=32.4s
+attribution 60/128 math-test-6a1d634360813f3ba28d elapsed=32.9s
+attribution 61/128 math-test-6bd8320cf1a256357d34 elapsed=33.4s
+attribution 62/128 math-test-6edca5ef9f62d3e135af elapsed=34.0s
+attribution 63/128 math-test-7274764b7696569ee255 elapsed=34.5s
+attribution 64/128 math-test-74739faaac934d42554d elapsed=35.0s
+attribution 65/128 math-test-7548fff1df278a35bda9 elapsed=35.5s
+attribution 66/128 math-test-78ba548141bee93a9331 elapsed=36.0s
+attribution 67/128 math-test-7965a2a417bc8732e550 elapsed=36.5s
+attribution 68/128 math-test-79d7906115eafc3141e7 elapsed=37.1s
+attribution 69/128 math-test-82984a5ead744f4ebfc4 elapsed=37.6s
+attribution 70/128 math-test-8420f99054eafbb4adbf elapsed=38.1s
+attribution 71/128 math-test-880f362215ff6fa11696 elapsed=38.6s
+attribution 72/128 math-test-8bd47d79bf715fb47e8d elapsed=39.2s
+attribution 73/128 math-test-8e45c4bf3af6a7b28310 elapsed=39.7s
+attribution 74/128 math-test-900a5bb1ea1153eedd7a elapsed=40.2s
+attribution 75/128 math-test-90903b9e674ce8623fce elapsed=40.8s
+attribution 76/128 math-test-90f6956cd8cb82da3c71 elapsed=41.3s
+attribution 77/128 math-test-9145f7a0da383d507146 elapsed=42.0s
+attribution 78/128 math-test-946c535bf72f33a074f8 elapsed=42.5s
+attribution 79/128 math-test-94d4d128065714dbc5f8 elapsed=43.0s
+attribution 80/128 math-test-94f45159e34e89df9efd elapsed=43.4s
+attribution 81/128 math-test-9a66f585eb5ae3431022 elapsed=43.9s
+attribution 82/128 math-test-9af3168c12e604aa3ad9 elapsed=44.5s
+attribution 83/128 math-test-9b1f7d5b45fc957f0e2d elapsed=45.0s
+attribution 84/128 math-test-a2681d5933ee388258f6 elapsed=45.6s
+attribution 85/128 math-test-a2a030069c4898b615a1 elapsed=46.1s
+attribution 86/128 math-test-a47f6f0e86ec515a9dd9 elapsed=46.7s
+attribution 87/128 math-test-a7406275268f2a19949e elapsed=47.3s
+attribution 88/128 math-test-a828e019d20e5024ca6b elapsed=47.8s
+attribution 89/128 math-test-aab35edca1dee79c0773 elapsed=48.3s
+attribution 90/128 math-test-ab3bbc5656facbe8f512 elapsed=48.9s
+attribution 91/128 math-test-ab68706845482e818966 elapsed=49.4s
+attribution 92/128 math-test-af075fbca4ecdd947c3d elapsed=50.1s
+attribution 93/128 math-test-af5f6dd9dbf7daaf2b63 elapsed=50.6s
+attribution 94/128 math-test-b05eb1532df8e5ce6f52 elapsed=51.2s
+attribution 95/128 math-test-b1e8e30b29c465676323 elapsed=51.7s
+attribution 96/128 math-test-b24fa506b93e9b028973 elapsed=52.2s
+attribution 97/128 math-test-b27038a4cb4d3785f4bc elapsed=52.7s
+attribution 98/128 math-test-b610dadc09d8dba0109e elapsed=53.2s
+attribution 99/128 math-test-b64c71847eb38323a538 elapsed=53.7s
+attribution 100/128 math-test-b6ee4e718a72e32c5113 elapsed=54.2s
+attribution 101/128 math-test-b801848c90283067ab5a elapsed=54.8s
+attribution 102/128 math-test-baead72e260919e53877 elapsed=55.3s
+attribution 103/128 math-test-bce00dee988e8b908cea elapsed=55.8s
+attribution 104/128 math-test-bdfae6498e59c88e5658 elapsed=56.3s
+attribution 105/128 math-test-c173f7cddef41170f60c elapsed=56.8s
+attribution 106/128 math-test-c17fb3ba2ab96edc1a35 elapsed=57.4s
+attribution 107/128 math-test-c26e14a84dfe947c8ee7 elapsed=57.9s
+attribution 108/128 math-test-c2756a21c1b4f12a7c59 elapsed=58.4s
+attribution 109/128 math-test-c4d574e991f92400538f elapsed=58.9s
+attribution 110/128 math-test-c6ce17d960f8df4b08d5 elapsed=59.5s
+attribution 111/128 math-test-c74139ee831479722fc1 elapsed=60.0s
+attribution 112/128 math-test-ca0e19180c2328a18499 elapsed=60.5s
+attribution 113/128 math-test-cbd43473bc5d4e73f3fe elapsed=61.0s
+attribution 114/128 math-test-cdeda15b5533900bf445 elapsed=61.6s
+attribution 115/128 math-test-cf7576cc4f741ece23c9 elapsed=62.3s
+attribution 116/128 math-test-cff46979fcf5166970e0 elapsed=62.9s
+attribution 117/128 math-test-d9ee45aa6cb966f79177 elapsed=63.4s
+attribution 118/128 math-test-e790c9fdd781e73fc935 elapsed=64.0s
+attribution 119/128 math-test-e87b2e486c34f9798f9b elapsed=64.5s
+attribution 120/128 math-test-ea9a9d8e5de5e06f2c8e elapsed=65.0s
+attribution 121/128 math-test-eb2ce6e6cc28bf67a27e elapsed=65.5s
+attribution 122/128 math-test-ebe56e9e70102141b16d elapsed=66.1s
+attribution 123/128 math-test-efa32d114a79bce35aef elapsed=66.8s
+attribution 124/128 math-test-f00a45ab3295a9eb61ec elapsed=67.4s
+attribution 125/128 math-test-f0fa5104b450b1d21dae elapsed=67.9s
+attribution 126/128 math-test-f1d20522659060029d25 elapsed=68.5s
+attribution 127/128 math-test-f689fb8122859d3549f1 elapsed=69.2s
+attribution 128/128 math-test-ff4bedaef11470ccf5e4 elapsed=69.7s
+selection saved
+uv environment ready in 2.92 s
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:48,  3.66it/s]Loading weights:   2%|▏         | 9/398 [00:00<00:13, 29.84it/s]Loading weights:   6%|▌         | 22/398 [00:00<00:06, 61.28it/s]Loading weights:   8%|▊         | 33/398 [00:00<00:04, 75.21it/s]Loading weights:  11%|█         | 44/398 [00:00<00:04, 84.57it/s]Loading weights:  14%|█▍        | 56/398 [00:00<00:03, 94.53it/s]Loading weights:  17%|█▋        | 69/398 [00:00<00:03, 98.37it/s]Loading weights:  20%|██        | 81/398 [00:01<00:03, 98.14it/s]Loading weights:  23%|██▎       | 93/398 [00:01<00:03, 97.59it/s]Loading weights:  27%|██▋       | 107/398 [00:01<00:02, 108.65it/s]Loading weights:  30%|██▉       | 119/398 [00:01<00:02, 109.05it/s]Loading weights:  33%|███▎      | 131/398 [00:01<00:02, 111.31it/s]Loading weights:  36%|███▌      | 143/398 [00:01<00:02, 107.66it/s]Loading weights:  39%|███▊      | 154/398 [00:01<00:02, 106.42it/s]Loading weights:  41%|████▏     | 165/398 [00:01<00:02, 107.28it/s]Loading weights:  44%|████▍     | 177/398 [00:01<00:02, 110.20it/s]Loading weights:  47%|████▋     | 189/398 [00:02<00:01, 112.48it/s]Loading weights:  51%|█████     | 201/398 [00:02<00:01, 107.59it/s]Loading weights:  53%|█████▎    | 212/398 [00:02<00:01, 108.22it/s]Loading weights:  56%|█████▌    | 223/398 [00:02<00:01, 107.69it/s]Loading weights:  59%|█████▉    | 234/398 [00:02<00:01, 107.51it/s]Loading weights:  62%|██████▏   | 245/398 [00:02<00:01, 107.13it/s]Loading weights:  64%|██████▍   | 256/398 [00:02<00:01, 106.43it/s]Loading weights:  67%|██████▋   | 267/398 [00:02<00:01, 106.41it/s]Loading weights:  70%|██████▉   | 278/398 [00:02<00:01, 105.87it/s]Loading weights:  73%|███████▎  | 289/398 [00:02<00:01, 106.16it/s]Loading weights:  76%|███████▌  | 301/398 [00:03<00:00, 103.15it/s]Loading weights:  79%|███████▊  | 313/398 [00:03<00:00, 101.55it/s]Loading weights:  82%|████████▏ | 328/398 [00:03<00:00, 111.86it/s]Loading weights:  86%|████████▌ | 341/398 [00:03<00:00, 114.67it/s]Loading weights:  89%|████████▉ | 355/398 [00:03<00:00, 114.20it/s]Loading weights:  92%|█████████▏| 367/398 [00:03<00:00, 107.47it/s]Loading weights:  95%|█████████▌| 379/398 [00:03<00:00, 105.04it/s]Loading weights:  99%|█████████▉| 394/398 [00:03<00:00, 114.34it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 101.70it/s]
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 8543.68it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 13162.86it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:   0%|          | 1/902 [00:00<03:54,  3.83it/s]Loading weights:  11%|█▏        | 103/902 [00:00<00:02, 361.63it/s]Loading weights:  25%|██▍       | 223/902 [00:00<00:01, 641.00it/s]Loading weights:  38%|███▊      | 339/902 [00:00<00:00, 803.14it/s]Loading weights:  51%|█████     | 459/902 [00:00<00:00, 921.85it/s]Loading weights:  65%|██████▍   | 584/902 [00:00<00:00, 1012.66it/s]Loading weights:  78%|███████▊  | 706/902 [00:00<00:00, 1072.09it/s]Loading weights:  92%|█████████▏| 828/902 [00:00<00:00, 1116.29it/s]Loading weights: 100%|██████████| 902/902 [00:01<00:00, 877.32it/s] 
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 24984.58it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:48,  5.16it/s]Decompressing model:  32%|███▏      | 81/252 [00:00<00:00, 342.57it/s]Decompressing model:  64%|██████▍   | 161/252 [00:00<00:00, 514.04it/s]Decompressing model:  97%|█████████▋| 245/252 [00:00<00:00, 627.60it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 501.08it/s]
+bf16_to_w3 baseline scored 128
+bf16_to_w3 signed scored 128
+bf16_to_w3 reconstruction scored 128
+bf16_to_w3 ce scored 128
+bf16_to_w3 random_174438191 scored 128
+bf16_to_w3 random_135725581 scored 128
+bf16_to_w3 random_192268709 scored 128
+w3_to_bf16 baseline scored 128
+w3_to_bf16 signed scored 128
+w3_to_bf16 reconstruction scored 128
+w3_to_bf16 ce scored 128
+w3_to_bf16 random_174438191 scored 128
+w3_to_bf16 random_135725581 scored 128
+w3_to_bf16 random_192268709 scored 128
+{
+  "forward_vs_random_pass": true,
+  "forward_recovery_fraction": 1.0049351541096763,
+  "reverse_displacement_negative": true,
+  "reverse_vs_random": -0.1652399603529678,
+  "normal_change": {
+    "n": 128,
+    "mean": 0.18981370236724615,
+    "ci95": [
+      0.13682465016900097,
+      0.2409761292539769
+    ],
+    "bootstrap_samples": 20000,
+    "bootstrap_seed": 174438191
+  }
+}
+uv environment ready in 2.86 s
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<02:22,  2.80it/s]Loading weights:   3%|▎         | 12/398 [00:00<00:11, 33.34it/s]Loading weights:   6%|▌         | 23/398 [00:00<00:06, 55.30it/s]Loading weights:   8%|▊         | 32/398 [00:00<00:05, 62.73it/s]Loading weights:  11%|█         | 44/398 [00:00<00:04, 78.99it/s]Loading weights:  14%|█▍        | 55/398 [00:00<00:03, 85.90it/s]Loading weights:  16%|█▋        | 65/398 [00:00<00:03, 88.57it/s]Loading weights:  19%|█▉        | 77/398 [00:01<00:03, 97.29it/s]Loading weights:  22%|██▏       | 88/398 [00:01<00:03, 99.84it/s]Loading weights:  25%|██▍       | 99/398 [00:01<00:02, 100.85it/s]Loading weights:  28%|██▊       | 111/398 [00:01<00:02, 105.79it/s]Loading weights:  31%|███       | 122/398 [00:01<00:02, 104.96it/s]Loading weights:  34%|███▍      | 135/398 [00:01<00:02, 105.10it/s]Loading weights:  37%|███▋      | 146/398 [00:01<00:02, 96.17it/s] Loading weights:  39%|███▉      | 157/398 [00:01<00:02, 98.34it/s]Loading weights:  42%|████▏     | 168/398 [00:01<00:02, 100.06it/s]Loading weights:  45%|████▌     | 180/398 [00:02<00:02, 99.00it/s] Loading weights:  48%|████▊     | 192/398 [00:02<00:02, 98.49it/s]Loading weights:  52%|█████▏    | 206/398 [00:02<00:01, 109.14it/s]Loading weights:  55%|█████▍    | 218/398 [00:02<00:01, 109.61it/s]Loading weights:  58%|█████▊    | 231/398 [00:02<00:01, 112.40it/s]Loading weights:  61%|██████    | 243/398 [00:02<00:01, 114.07it/s]Loading weights:  64%|██████▍   | 255/398 [00:02<00:01, 115.42it/s]Loading weights:  67%|██████▋   | 267/398 [00:02<00:01, 103.91it/s]Loading weights:  70%|██████▉   | 278/398 [00:02<00:01, 105.25it/s]Loading weights:  73%|███████▎  | 290/398 [00:03<00:01, 102.85it/s]Loading weights:  76%|███████▌  | 302/398 [00:03<00:00, 101.76it/s]Loading weights:  80%|███████▉  | 317/398 [00:03<00:00, 109.18it/s]Loading weights:  84%|████████▎ | 333/398 [00:03<00:00, 115.72it/s]Loading weights:  87%|████████▋ | 345/398 [00:03<00:00, 111.22it/s]Loading weights:  90%|████████▉ | 357/398 [00:03<00:00, 107.77it/s]Loading weights:  93%|█████████▎| 372/398 [00:03<00:00, 116.26it/s]Loading weights:  97%|█████████▋| 385/398 [00:03<00:00, 118.05it/s]Loading weights: 100%|█████████▉| 397/398 [00:04<00:00, 116.96it/s]Loading weights: 100%|██████████| 398/398 [00:04<00:00, 98.54it/s] 
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 8135.69it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 12838.93it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:   0%|          | 1/902 [00:00<03:52,  3.88it/s]Loading weights:  12%|█▏        | 108/902 [00:00<00:02, 378.98it/s]Loading weights:  25%|██▌       | 229/902 [00:00<00:01, 654.97it/s]Loading weights:  39%|███▉      | 353/902 [00:00<00:00, 832.89it/s]Loading weights:  52%|█████▏    | 470/902 [00:00<00:00, 937.69it/s]Loading weights:  65%|██████▍   | 584/902 [00:00<00:00, 994.79it/s]Loading weights:  78%|███████▊  | 706/902 [00:00<00:00, 1054.21it/s]Loading weights:  92%|█████████▏| 828/902 [00:00<00:00, 1096.93it/s]Loading weights: 100%|██████████| 902/902 [00:01<00:00, 873.77it/s] 
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 24869.75it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:47,  5.26it/s]Decompressing model:  32%|███▏      | 80/252 [00:00<00:00, 342.05it/s]Decompressing model:  63%|██████▎   | 159/252 [00:00<00:00, 510.95it/s]Decompressing model:  96%|█████████▌| 241/252 [00:00<00:00, 618.41it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 498.33it/s]
+free signed seed=174438191 records=128 elapsed=67.9s
+free signed seed=135725581 records=256 elapsed=135.7s
+free random_174438191 seed=174438191 records=384 elapsed=203.2s
+free random_174438191 seed=135725581 records=512 elapsed=271.2s

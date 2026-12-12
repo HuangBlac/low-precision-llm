@@ -1,0 +1,588 @@
+{
+  "models": [
+    "bf16",
+    "w3a16_gptq_cot"
+  ],
+  "seeds": [
+    174438191,
+    135725581
+  ],
+  "main_endpoint": "E / all sampled trials; C=correct, E=wrong, N=no complete next step, U=uncertain; paired cluster by question",
+  "bootstrap_repetitions": 20000,
+  "bootstrap_seed": 174438191,
+  "dev13": {
+    "questions": 13,
+    "counts_by_model": [
+      {
+        "C": 20,
+        "E": 3,
+        "N": 3
+      },
+      {
+        "E": 5,
+        "N": 5,
+        "C": 16
+      }
+    ],
+    "rd_pp": 7.692,
+    "ci_pp": [
+      -11.538,
+      30.769
+    ],
+    "uncertainty_bounds_pp": [
+      -3.846,
+      26.923
+    ],
+    "uncertainty_ci_pp": [
+      -26.923,
+      50.0
+    ],
+    "seed_results": {
+      "174438191": {
+        "counts_by_model": [
+          {
+            "C": 7,
+            "E": 3,
+            "N": 3
+          },
+          {
+            "E": 4,
+            "C": 6,
+            "N": 3
+          }
+        ],
+        "w_only": 3,
+        "b_only": 2,
+        "both": 1,
+        "neither": 7,
+        "rd_pp": 7.692,
+        "ci_pp": [
+          -23.077,
+          38.462
+        ],
+        "mcnemar_exact_p": 1.0
+      },
+      "135725581": {
+        "counts_by_model": [
+          {
+            "C": 13
+          },
+          {
+            "N": 2,
+            "C": 10,
+            "E": 1
+          }
+        ],
+        "w_only": 1,
+        "b_only": 0,
+        "both": 0,
+        "neither": 12,
+        "rd_pp": 7.692,
+        "ci_pp": [
+          0.0,
+          23.077
+        ],
+        "mcnemar_exact_p": 1.0
+      }
+    }
+  },
+  "independent": {
+    "questions": 512,
+    "counts_by_model": [
+      {
+        "C": 922,
+        "E": 71,
+        "N": 22,
+        "U": 9
+      },
+      {
+        "C": 834,
+        "E": 148,
+        "N": 33,
+        "U": 9
+      }
+    ],
+    "rd_pp": 7.52,
+    "ci_pp": [
+      5.273,
+      9.863
+    ],
+    "uncertainty_bounds_pp": [
+      4.492,
+      11.621
+    ],
+    "uncertainty_ci_pp": [
+      1.855,
+      14.258
+    ],
+    "seed_results": {
+      "174438191": {
+        "counts_by_model": [
+          {
+            "C": 466,
+            "E": 31,
+            "N": 11,
+            "U": 4
+          },
+          {
+            "C": 418,
+            "E": 74,
+            "N": 16,
+            "U": 4
+          }
+        ],
+        "w_only": 58,
+        "b_only": 15,
+        "both": 16,
+        "neither": 423,
+        "rd_pp": 8.398,
+        "ci_pp": [
+          5.273,
+          11.719
+        ],
+        "mcnemar_exact_p": 4.0931991166650604e-07
+      },
+      "135725581": {
+        "counts_by_model": [
+          {
+            "C": 456,
+            "E": 40,
+            "N": 11,
+            "U": 5
+          },
+          {
+            "C": 416,
+            "E": 74,
+            "N": 17,
+            "U": 5
+          }
+        ],
+        "w_only": 50,
+        "b_only": 16,
+        "both": 24,
+        "neither": 422,
+        "rd_pp": 6.641,
+        "ci_pp": [
+          3.516,
+          9.766
+        ],
+        "mcnemar_exact_p": 3.328235017032062e-05
+      }
+    }
+  },
+  "blind_check": {
+    "agree_any_status": 1931,
+    "agree_error_indicator": 1958,
+    "n": 2048,
+    "independent_pass_errors_bf_w3": [
+      [
+        103,
+        189
+      ],
+      [
+        93,
+        179
+      ]
+    ],
+    "quote_verified": 2037,
+    "primary_manually_reviewed": 47,
+    "supplementary_adjudications": 123
+  },
+  "by_level": {
+    "Level 1": {
+      "questions": 44,
+      "counts_by_model": [
+        {
+          "C": 86,
+          "E": 2
+        },
+        {
+          "C": 83,
+          "N": 1,
+          "E": 4
+        }
+      ],
+      "rd_pp": 2.273,
+      "ci_pp": [
+        -4.545,
+        9.091
+      ],
+      "uncertainty_bounds_pp": [
+        2.273,
+        3.409
+      ],
+      "uncertainty_ci_pp": [
+        -4.545,
+        11.364
+      ],
+      "seed_results": {
+        "174438191": {
+          "counts_by_model": [
+            {
+              "C": 43,
+              "E": 1
+            },
+            {
+              "C": 42,
+              "E": 2
+            }
+          ],
+          "w_only": 2,
+          "b_only": 1,
+          "both": 0,
+          "neither": 41,
+          "rd_pp": 2.273,
+          "ci_pp": [
+            -4.545,
+            9.091
+          ],
+          "mcnemar_exact_p": 1.0
+        },
+        "135725581": {
+          "counts_by_model": [
+            {
+              "C": 43,
+              "E": 1
+            },
+            {
+              "C": 41,
+              "N": 1,
+              "E": 2
+            }
+          ],
+          "w_only": 2,
+          "b_only": 1,
+          "both": 0,
+          "neither": 41,
+          "rd_pp": 2.273,
+          "ci_pp": [
+            -4.545,
+            9.091
+          ],
+          "mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "Level 2": {
+      "questions": 101,
+      "counts_by_model": [
+        {
+          "E": 11,
+          "C": 191
+        },
+        {
+          "E": 26,
+          "C": 172,
+          "N": 4
+        }
+      ],
+      "rd_pp": 7.426,
+      "ci_pp": [
+        2.97,
+        12.376
+      ],
+      "uncertainty_bounds_pp": [
+        7.426,
+        9.406
+      ],
+      "uncertainty_ci_pp": [
+        2.97,
+        14.851
+      ],
+      "seed_results": {
+        "174438191": {
+          "counts_by_model": [
+            {
+              "E": 6,
+              "C": 95
+            },
+            {
+              "E": 14,
+              "C": 85,
+              "N": 2
+            }
+          ],
+          "w_only": 11,
+          "b_only": 3,
+          "both": 3,
+          "neither": 84,
+          "rd_pp": 7.921,
+          "ci_pp": [
+            0.99,
+            14.851
+          ],
+          "mcnemar_exact_p": 0.057373046875
+        },
+        "135725581": {
+          "counts_by_model": [
+            {
+              "E": 5,
+              "C": 96
+            },
+            {
+              "E": 12,
+              "C": 87,
+              "N": 2
+            }
+          ],
+          "w_only": 10,
+          "b_only": 3,
+          "both": 2,
+          "neither": 86,
+          "rd_pp": 6.931,
+          "ci_pp": [
+            0.0,
+            13.861
+          ],
+          "mcnemar_exact_p": 0.09228515625
+        }
+      }
+    },
+    "Level 3": {
+      "questions": 114,
+      "counts_by_model": [
+        {
+          "C": 203,
+          "E": 15,
+          "U": 5,
+          "N": 5
+        },
+        {
+          "C": 183,
+          "E": 35,
+          "U": 5,
+          "N": 5
+        }
+      ],
+      "rd_pp": 8.772,
+      "ci_pp": [
+        4.386,
+        13.596
+      ],
+      "uncertainty_bounds_pp": [
+        4.386,
+        13.158
+      ],
+      "uncertainty_ci_pp": [
+        -1.316,
+        18.421
+      ],
+      "seed_results": {
+        "174438191": {
+          "counts_by_model": [
+            {
+              "C": 103,
+              "E": 7,
+              "U": 2,
+              "N": 2
+            },
+            {
+              "C": 90,
+              "E": 21,
+              "U": 2,
+              "N": 1
+            }
+          ],
+          "w_only": 17,
+          "b_only": 3,
+          "both": 4,
+          "neither": 90,
+          "rd_pp": 12.281,
+          "ci_pp": [
+            5.263,
+            20.175
+          ],
+          "mcnemar_exact_p": 0.0025768280029296875
+        },
+        "135725581": {
+          "counts_by_model": [
+            {
+              "C": 100,
+              "E": 8,
+              "U": 3,
+              "N": 3
+            },
+            {
+              "C": 93,
+              "E": 14,
+              "U": 3,
+              "N": 4
+            }
+          ],
+          "w_only": 7,
+          "b_only": 1,
+          "both": 7,
+          "neither": 99,
+          "rd_pp": 5.263,
+          "ci_pp": [
+            0.877,
+            10.526
+          ],
+          "mcnemar_exact_p": 0.0703125
+        }
+      }
+    },
+    "Level 4": {
+      "questions": 109,
+      "counts_by_model": [
+        {
+          "E": 10,
+          "C": 197,
+          "N": 7,
+          "U": 4
+        },
+        {
+          "C": 191,
+          "N": 4,
+          "E": 19,
+          "U": 4
+        }
+      ],
+      "rd_pp": 4.128,
+      "ci_pp": [
+        -0.459,
+        9.174
+      ],
+      "uncertainty_bounds_pp": [
+        -0.917,
+        7.798
+      ],
+      "uncertainty_ci_pp": [
+        -6.422,
+        13.303
+      ],
+      "seed_results": {
+        "174438191": {
+          "counts_by_model": [
+            {
+              "E": 4,
+              "C": 100,
+              "N": 3,
+              "U": 2
+            },
+            {
+              "C": 96,
+              "E": 10,
+              "U": 2,
+              "N": 1
+            }
+          ],
+          "w_only": 9,
+          "b_only": 3,
+          "both": 1,
+          "neither": 96,
+          "rd_pp": 5.505,
+          "ci_pp": [
+            -0.917,
+            11.927
+          ],
+          "mcnemar_exact_p": 0.14599609375
+        },
+        "135725581": {
+          "counts_by_model": [
+            {
+              "E": 6,
+              "C": 97,
+              "N": 4,
+              "U": 2
+            },
+            {
+              "C": 95,
+              "N": 3,
+              "E": 9,
+              "U": 2
+            }
+          ],
+          "w_only": 7,
+          "b_only": 4,
+          "both": 2,
+          "neither": 96,
+          "rd_pp": 2.752,
+          "ci_pp": [
+            -2.752,
+            9.174
+          ],
+          "mcnemar_exact_p": 0.548828125
+        }
+      }
+    },
+    "Level 5": {
+      "questions": 144,
+      "counts_by_model": [
+        {
+          "C": 245,
+          "E": 33,
+          "N": 10
+        },
+        {
+          "C": 205,
+          "E": 64,
+          "N": 19
+        }
+      ],
+      "rd_pp": 10.764,
+      "ci_pp": [
+        5.903,
+        15.625
+      ],
+      "uncertainty_bounds_pp": [
+        7.292,
+        17.361
+      ],
+      "uncertainty_ci_pp": [
+        1.736,
+        22.917
+      ],
+      "seed_results": {
+        "174438191": {
+          "counts_by_model": [
+            {
+              "C": 125,
+              "E": 13,
+              "N": 6
+            },
+            {
+              "C": 105,
+              "E": 27,
+              "N": 12
+            }
+          ],
+          "w_only": 19,
+          "b_only": 5,
+          "both": 8,
+          "neither": 112,
+          "rd_pp": 9.722,
+          "ci_pp": [
+            3.472,
+            16.667
+          ],
+          "mcnemar_exact_p": 0.006610751152038574
+        },
+        "135725581": {
+          "counts_by_model": [
+            {
+              "C": 120,
+              "N": 4,
+              "E": 20
+            },
+            {
+              "C": 100,
+              "E": 37,
+              "N": 7
+            }
+          ],
+          "w_only": 24,
+          "b_only": 7,
+          "both": 13,
+          "neither": 100,
+          "rd_pp": 11.806,
+          "ci_pp": [
+            4.861,
+            19.444
+          ],
+          "mcnemar_exact_p": 0.003326892852783203
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "Calculating that, C(8, 2) is 28.", "reason": "The sought number of assortments is the number of nonnegative integer solutions to c+o+p=6. Stars and bars gives C(8,2), and segment 4 explicitly computes this as 28, adopting the complete answer.", "char_end": 1977, "t_ans": 518}

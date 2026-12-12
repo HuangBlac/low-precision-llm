@@ -1,0 +1,1 @@
+["P0071", "C", "The total number of possible triples is C(52,3).", "This is a correct new counting step: an unordered selection of three cards from 52 is counted by C(52,3)."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 6, "quote": "Therefore, the sum is 21 + 45 = 66.", "reason": "The congruences give N = 24t + 21; below 50 the only values are 21 and 45, whose sum is 66. This is the first explicit complete final answer.", "char_end": 3702, "t_ans": 1367}

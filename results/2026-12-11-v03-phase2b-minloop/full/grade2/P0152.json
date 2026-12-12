@@ -1,0 +1,1 @@
+["P0152", "C", "x=-1 is not valid since it's not less than -5.", "Correctly rejects -1 using the branch condition x<-5."]

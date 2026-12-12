@@ -1,0 +1,1 @@
+["P0822", "C", "So the area of the region is the sum over all such (m, n) pairs of the area of the rectangle [m, m + 1) × [n, n + 1).", "The solution region is validly decomposed into rectangles indexed by integer factor pairs."]

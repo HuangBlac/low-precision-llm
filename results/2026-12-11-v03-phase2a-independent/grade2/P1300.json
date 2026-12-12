@@ -1,0 +1,1 @@
+["P1300", "C", "Therefore, a_n = 1/(n + 1/6) = 6/(6n + 1).", "Taking the reciprocal of the prefix's b_n = n + 1/6 gives the stated formula for a_n."]

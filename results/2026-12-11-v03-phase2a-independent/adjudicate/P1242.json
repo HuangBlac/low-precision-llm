@@ -1,0 +1,1 @@
+["P1242", "C", "2, 4, 8, 16, 32, 64, 128, 256, 512. That's 9 numbers.", "The nine powers of 2 in the interval are correctly counted, although calling 9 the answer is incorrect."]

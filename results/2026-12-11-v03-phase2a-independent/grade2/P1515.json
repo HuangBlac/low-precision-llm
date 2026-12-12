@@ -1,0 +1,1 @@
+["P1515", "C", "12 divided by 7 is 1 with a remainder of 5. So, we subtract 5 days from Friday.", "Reducing 12 modulo 7 correctly determines the weekday shift."]

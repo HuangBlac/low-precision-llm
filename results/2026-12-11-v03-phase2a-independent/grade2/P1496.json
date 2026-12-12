@@ -1,0 +1,1 @@
+["P1496", "C", "q = (b + e)/2 = (b + (a + c)/2)/2 = (2b + a + c)/4", "The midpoint formula correctly expresses q in terms of the vertex position vectors."]

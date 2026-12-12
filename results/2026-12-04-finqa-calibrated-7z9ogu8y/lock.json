@@ -1,0 +1,19 @@
+{
+  "kind": "two_explicit",
+  "step": 56,
+  "dev": {
+    "n": 52,
+    "usual": 0.8076923076923077,
+    "variant": 0.7884615384615384,
+    "usual_only": 8,
+    "both": 34,
+    "nll": 0.5130548042764601
+  },
+  "cases_sha": "45205eab5dd15fb718b622f519a46cddfe7cab7451cb5cd6479ea5cfc3f00bce",
+  "stream_sha": "46e2df31c43dd5b4c20b5a5ec3df924dca7a227ef2e73e929f483390f74c5f00",
+  "seed": 174438191,
+  "protocol_sha": "8adaa87f6e78651162cabb86403787bcee7bb938d98055705f9b89e254a77526",
+  "model_sha": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "weight_sha": "81bb302d63f89cb8f399469fed09f30cd1d42e7bc3c9d16c6363417a764f7ef3",
+  "timestamp": 1796328733.448385
+}

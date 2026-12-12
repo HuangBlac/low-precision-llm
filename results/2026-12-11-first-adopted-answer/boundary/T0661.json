@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The trace repeatedly adopts 48 by treating hair as mandatory with 3 choices. It never accounts for the bald option, which makes 4 hair choices and yields 2·1·2·2·2·4 = 64. Thus no supported correct answer to the complete question is attained."}

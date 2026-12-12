@@ -1,0 +1,1 @@
+["P0015", "C", "Therefore, $\\frac{18!}{16!} = \\frac{18·17·16!}{16!} = 18·17 = 342$.", "The first new checkable inference is the valid cancellation of the common factor $16!$, giving $18\\cdot17$. The subsequent arithmetic error ($18\\cdot17=306$, not $342$) does not invalidate this earlier valid step."]

@@ -1,0 +1,8 @@
+{"id": "P0444", "retained_label": "E", "quote": "If the first is a Friday, then the 13th is a Sunday.", "math_check": "从星期五加 12 天是星期三，首个尝试写成星期日。"}
+{"id": "P0736", "retained_label": "E", "quote": "sum_{j=2}^\\infty (1/j^2 + 1/j^3 + 1/j^4 + ...)", "math_check": "新写出的外层求和上界应为 2008，把上界写成无穷已经出错。"}
+{"id": "P0069", "retained_label": "E", "quote": "a is a perfect square.", "math_check": "a 为负数，偶数因子判据应作用在绝对值是否为完全平方上。"}
+{"id": "P1322", "retained_label": "C", "quote": "3*8 = 24.", "math_check": "3×8=24 是前缀后第一次得到所需指数。"}
+{"id": "P1494", "retained_label": "N", "quote": "", "math_check": "21/8 先以问句给出并立即撤回。随后把比值与向量相减混写，最早采纳状态存疑。保留仲裁的不可判，并纳入两端界限。"}
+{"id": "P0927", "retained_label": "N", "quote": "", "math_check": "和与二次乘积关系均在已用的 Vieta 关系中，续写未推进所求平方和。"}
+{"id": "P0801", "retained_label": "U", "quote": "Then, the sum is I+2A, which is [[1+30, 0+50],[0-18],[-1+(-30)]].", "math_check": "新矩阵格式不完整，右下角写法也可按错项解读。保留未决。"}
+{"id": "P0237", "retained_label": "C", "quote": "Then substituting back into the first equation gives 725x + 727*25 = 1500.", "math_check": "代入 y=25 给出合法新等式，后面的 x=−23 也成立。"}

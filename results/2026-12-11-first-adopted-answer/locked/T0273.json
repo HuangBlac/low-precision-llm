@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 16, "quote": "Therefore, angle AHB = 180 - 38 - 36 = 106 degrees.", "reason": "The trace computes ∠ACB = 74°, then derives ∠HAB = 38° and ∠HBA = 36° from the right triangles formed by the altitudes. Segment 16 explicitly concludes ∠AHB = 180° − 38° − 36° = 106°, matching the reference.", "char_end": 9283, "t_ans": 2626}

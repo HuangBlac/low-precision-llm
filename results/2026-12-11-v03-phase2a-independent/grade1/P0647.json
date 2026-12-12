@@ -1,0 +1,1 @@
+["P0647", "C", "However, the problem does not specify that the digit before the last is even, so we cannot be certain that the number is divisible by 4.", "A number ending in 30 satisfies the hypotheses but is not divisible by 4, so divisibility by 4 is not necessary."]

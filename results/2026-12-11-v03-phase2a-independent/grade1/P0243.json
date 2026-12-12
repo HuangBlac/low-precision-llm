@@ -1,0 +1,1 @@
+["P0243", "C", "The total number of students is 106 + 109 - 85 = 130.", "Inclusion-exclusion correctly subtracts the overlap once and evaluates the total."]

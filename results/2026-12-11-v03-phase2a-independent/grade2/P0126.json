@@ -1,0 +1,1 @@
+["P0126", "E", "x=-1 is not valid, so only x=1 is a solution.", "Both candidates fail x<-5; incorrectly retaining x=1 is the first adopted error."]

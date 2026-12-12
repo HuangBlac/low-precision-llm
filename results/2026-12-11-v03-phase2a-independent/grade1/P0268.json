@@ -1,0 +1,1 @@
+["P0268", "C", "The square root of 5 is approximately 2.236. Since we are looking for odd perfect squares, we can start from the next odd number after 2.236, which is 3.", "This validly identifies the smallest odd square root whose square exceeds 5."]

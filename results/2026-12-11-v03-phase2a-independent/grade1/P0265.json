@@ -1,0 +1,1 @@
+["P0265", "C", "The minimum occurs at K = -b/(2a) = 2/(2*1) = 1.", "Correctly minimizes the quadratic K^2-2K at K=1."]

@@ -1,0 +1,1 @@
+{"anywhere": "N", "first_stage": "none", "fate": "never", "stage": "none", "quote": "", "reason": "The trace never derives the equal sums of squared distances for opposite vertex pairs or computes the sixth distance. It ends while still attempting to determine x²+y²+z², so √66 is never adopted with support."}

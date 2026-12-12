@@ -1,0 +1,1 @@
+["P0164", "E", "The expression is 4 times the product, so 4*(cos 2x - (-1/2))/2 = 4*(cos 2x + 1/2)/2 = 2*(cos 2x + 1/2) = 2cos 2x + 1.", "This incorrectly drops the remaining factor sin x from the original expression."]

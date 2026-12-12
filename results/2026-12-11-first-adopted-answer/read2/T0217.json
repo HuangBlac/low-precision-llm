@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 14, "quote": "Since the interest rate can't be negative, we take x = 0.1, which is 10%.", "reason": "The three end-of-year deposits give the equation x² + 3x − 0.31 = 0, whose roots are 0.1 and −3.1. Rejecting the negative root yields the minimal rate 10%, explicitly adopted here and verified in the next segment.", "char_end": 7871, "t_ans": 2761}

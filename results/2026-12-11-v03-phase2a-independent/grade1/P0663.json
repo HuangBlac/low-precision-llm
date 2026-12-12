@@ -1,0 +1,1 @@
+["P0663", "C", "Therefore, a_n = 1/(n + 1/6).", "Taking the reciprocal of the established relation b_n = n + 1/6 gives a_n = 1/(n + 1/6), a valid new inference."]

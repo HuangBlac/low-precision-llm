@@ -1,0 +1,20 @@
+[
+  {
+    "server_absent": false,
+    "failed_polls": 8,
+    "stop_calls": 1,
+    "stop_calls_while_observer_disconnected": 0,
+    "normal_release_after_confirmed_exit": true,
+    "confirmed_exit_poll": 10,
+    "polls": 10
+  },
+  {
+    "server_absent": true,
+    "failed_polls": 8,
+    "stop_calls": 0,
+    "stop_calls_while_observer_disconnected": 0,
+    "normal_release_after_confirmed_exit": false,
+    "confirmed_exit_poll": null,
+    "polls": 8
+  }
+]

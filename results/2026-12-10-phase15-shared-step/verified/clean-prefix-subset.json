@@ -1,0 +1,29 @@
+{
+  "questions": 508,
+  "counts": [
+    [
+      31,
+      74
+    ],
+    [
+      40,
+      74
+    ]
+  ],
+  "rd_by_seed": [
+    8.465,
+    6.693
+  ],
+  "rd_pp": 7.578740157480316,
+  "ci95": [
+    5.315,
+    9.941
+  ],
+  "both_seed_bf_correct_w3_error": 12,
+  "invalid_ids": [
+    "math-test-230bc3393f3c46828146",
+    "math-test-61be30a6d253c48fb01c",
+    "math-test-628d45cb22dba65b80bb",
+    "math-test-d64fed8bf02636878241"
+  ]
+}

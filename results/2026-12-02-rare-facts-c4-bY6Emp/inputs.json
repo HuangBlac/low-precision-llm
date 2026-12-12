@@ -1,0 +1,22 @@
+{
+  "people": 1728,
+  "final_steps": [
+    1568,
+    1632,
+    1696,
+    1760,
+    1824,
+    1888,
+    1952,
+    2016
+  ],
+  "fact_tokens": 1466663,
+  "natural_tokens": 32087769,
+  "sha256": {
+    "train.npy": "bbad2f5fd824897fa915917d83a7065ee4a0e37fabfde15140bd6a5f9321c20f",
+    "validation.npy": "87a0cf2f6b74ca0bf45687e83cb90b0c62a6da3fa63edb7399d322014ff98bf2",
+    "mixed.npy": "1f7dd63d51de0f2773538952a773cc2fa3a7206a4fbcd735599692e4030723f4",
+    "facts.json": "f2daf1db8765ad19a65abaa2ff71fbe08acde30f12f3a8d841bd6ecc76f34911",
+    "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+  }
+}

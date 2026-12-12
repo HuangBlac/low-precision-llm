@@ -1,0 +1,1 @@
+{'bf16': {'step': 16, 'adam_states': 51, 'model_entries': 54}, 'nvfp4': {'step': 16, 'adam_states': 51, 'model_entries': 54}, 'bytes': 1019863040, 'archive_sha256_matches_source': True}

@@ -1,0 +1,1 @@
+["P0070", "C", "So the expression is at least 3a+3b + something positive.", "The bracketed terms are positive, so dropping them gives a valid lower bound, though not the sharp one."]

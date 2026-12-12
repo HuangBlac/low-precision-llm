@@ -1,0 +1,1 @@
+["P0407", "C", "Since there are 7 days in a week, 12 days is 1 week and 5 days.", "The decomposition 12=7+5 is a valid new inference, preceding the later directional error."]

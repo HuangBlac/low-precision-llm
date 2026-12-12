@@ -1,0 +1,1 @@
+["P1309", "C", "Sum_{i=1}^{215} a_i = Sum_{i=1}^{215} 1/2^i = 1 - 1/2^{215}", "The geometric-series sum is correct, and adding the final term gives total 1."]

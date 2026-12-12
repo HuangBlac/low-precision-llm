@@ -1,0 +1,1 @@
+["P0339", "C", "So the inner sum is 1/j^2 * (1/(1 - 1/j)) = 1/j^2 * j/(j - 1) = 1/(j(j - 1)).", "The geometric series is evaluated correctly."]

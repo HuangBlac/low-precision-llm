@@ -1,0 +1,1 @@
+["P0318", "C", "But the product is (a/b)(5b/a) = 5. So the minimum is 2*sqrt(5).", "The product is 5, and AM-GM gives the attainable lower bound 2√5."]

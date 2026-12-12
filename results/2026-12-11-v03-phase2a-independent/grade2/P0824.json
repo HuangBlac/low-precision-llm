@@ -1,0 +1,1 @@
+["P0824", "C", "Since ab is 8, that becomes (a - b) + 16/(a - b).", "Using ab=8 in the derived expression correctly gives (a-b)+16/(a-b)."]

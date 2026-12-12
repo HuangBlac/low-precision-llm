@@ -1,0 +1,8 @@
+{
+  "protocol_sha256": "291f31631f8b69969397cc806410fe873276e7cfd3a7ab2215a5227c7bfaf750",
+  "manifest_sha256": "1a1123196787f6781170f1483b84119f6e08a782ae46a843d5e598f2ead9f7ef",
+  "source_prompts": "results/2026-12-09-v03-phase0/full/prompts.jsonl",
+  "baseline_open_tokens": "baseline_open_tokens.jsonl contains only the problem ID, group and first generated token ID of each selected BF16 baseline prediction",
+  "source_predictions": "results/2026-12-09-v03-phase0/full/predictions_bf16.jsonl",
+  "comments": "24 dev questions; grading blind to model/seed/condition, possible inferability from text. Evidence refers to continuation alone."
+}

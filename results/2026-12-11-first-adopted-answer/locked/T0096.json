@@ -1,0 +1,1 @@
+{"status": "N", "seg": -1, "quote": "", "reason": "The trace never derives the equal sums of squared distances for opposite vertex pairs or computes the sixth distance. It ends while still attempting to determine x²+y²+z², so the requested distance √66 is never adopted with support.", "t_ans": null}

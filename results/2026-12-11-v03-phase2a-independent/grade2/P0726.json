@@ -1,0 +1,1 @@
+["P0726", "C", "The coefficient of y^2 is C(4,2) * (2)^2 = 6 * 4 = 24.", "Correctly computes the x^2y^2 coefficient in (x+2y)^4."]

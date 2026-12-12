@@ -1,0 +1,1 @@
+["P1273", "C", "[(a - b)^2 + 2ab]/(a - b) = (a - b) + 2ab/(a - b)", "Correctly divides the rewritten numerator by a-b."]

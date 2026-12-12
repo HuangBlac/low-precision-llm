@@ -1,0 +1,1 @@
+["P1486", "E", "The answer is R(x) = 3x^2 - 12x + 2.", "This adopted polynomial is incorrect; the prefix equations imply a=-2, b=1, c=-3, hence R(x)=-2x^2+x-3."]

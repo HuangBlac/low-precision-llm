@@ -1,0 +1,51 @@
+{
+  "scope": "Exploratory primary reading (one main observation per pair); directional occurrence counts in an outcome-selected sample, not causal attribution.",
+  "pairs": {
+    "A": 21,
+    "B": 30
+  },
+  "unique_tasks": {
+    "A": 17,
+    "B": 25,
+    "union": 40
+  },
+  "shared_tasks": [
+    "test/algebra/661.json",
+    "test/prealgebra/378.json"
+  ],
+  "primary_counts": {
+    "A": {
+      "对象和条件": 11,
+      "解法未能收束": 5,
+      "中间推算失效": 4,
+      "局部确认停滞": 1
+    },
+    "B": {
+      "中间推算失效": 5,
+      "解法未能收束": 5,
+      "不同可行路线": 3,
+      "两边同样核对": 3,
+      "对象和条件": 6,
+      "局部确认停滞": 8
+    }
+  },
+  "examples": {
+    "A13": {
+      "literal": "47 - 5 is 42?",
+      "bf16": 0,
+      "w3": 1220
+    },
+    "B30": {
+      "literal": "8 + 7 is 15?",
+      "bf16": 0,
+      "w3": 592
+    }
+  },
+  "B_by_existing_error_label": {
+    "error_repaired_by_answer": 10,
+    "no_confirmed_first_error_by_answer": 13,
+    "error_seen_repair_not_demonstrated_by_answer": 5,
+    "repair_after_answer": 1,
+    "first_error_uncertain": 1
+  }
+}

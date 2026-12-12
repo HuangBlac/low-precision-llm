@@ -1,0 +1,1 @@
+["P0173", "E", "= (91k)/21", "The probabilities are already k,2k,...,6k, so the weighted sum is 91k; dividing by 21 again is incorrect."]

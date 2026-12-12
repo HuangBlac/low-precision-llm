@@ -1,0 +1,1 @@
+["P0237", "C", "5040*81 = 5040*80 + 5040 = 403200 + 5040 = 408240.", "The multiplication and addition correctly evaluate the relevant factorial sum."]

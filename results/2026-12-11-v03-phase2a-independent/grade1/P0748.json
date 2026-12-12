@@ -1,0 +1,1 @@
+["P0748", "E", "The number of qualifying pairs is 2C2 + 2C2 + 2C1*2C1 = 1 + 1 + 4 = 6.", "This undercounts qualifying pairs: a twenty paired with any of the six smaller bills gives 12 pairs, so the total is 14, not 6."]

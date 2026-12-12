@@ -1,0 +1,1 @@
+["P0044", "C", "Total number of ways to assign offices: 20 members, 3 offices. Each officer is a distinct role, so the number of ways is 20 * 19 * 18.", "The unrestricted assignments to three distinct offices correctly number 20·19·18."]

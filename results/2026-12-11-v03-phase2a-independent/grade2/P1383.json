@@ -1,0 +1,1 @@
+["P1383", "C", "So the expression is at least 12 - 3c + something positive.", "Using a+b+c=4, the valid lower bound 3a+3b=12-3c follows; the later minimization claim is not needed for this step."]

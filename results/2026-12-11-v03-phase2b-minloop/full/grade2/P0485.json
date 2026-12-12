@@ -1,0 +1,1 @@
+["P0485", "N", "", "The continuation only restates the prefix's sum and simplification, then recomputes the same value x+y+z=40; no new checkable inference advances the solution."]

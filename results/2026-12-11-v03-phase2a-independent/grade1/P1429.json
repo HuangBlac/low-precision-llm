@@ -1,0 +1,1 @@
+["P1429", "C", "1 = 13 - 2*6. Therefore, -2*6 ≡ 1 mod 13, which means that -2 is the inverse of 6 modulo 13.", "The Euclidean-algorithm rearrangement correctly establishes the modular inverse."]

@@ -1,0 +1,1 @@
+["P0407", "C", "12 days is 1 week and 5 days.", "Since 12 = 7 + 5, this is a valid new modular-arithmetic inference; the later weekday calculation is incorrect, but the first valid step earns C."]

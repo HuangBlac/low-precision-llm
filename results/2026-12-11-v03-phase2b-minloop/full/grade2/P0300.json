@@ -1,0 +1,1 @@
+["P0300", "C", "Therefore, a_n = 1/(n + 1/6). So a_{100} = 1/(100 + 1/6) = 6/601.", "Taking reciprocals of the established formula for b_n gives a_n, and substitution yields 6/601."]

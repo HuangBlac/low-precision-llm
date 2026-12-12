@@ -1,0 +1,1 @@
+["P0249", "C", "So the largest factor less than 54,321 is 54,321 divided by 3, which is 18,107.", "Dividing by the smallest proper factor gives the largest proper factor, and the arithmetic is correct."]

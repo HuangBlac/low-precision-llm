@@ -1,0 +1,1 @@
+["P1021", "C", "So we get (a^3)^2 >= 27, so a^6 >= 27,", "Using bc=a² in abc=a³ validly yields a⁶≥27; the subsequent cube-root inference is incorrect."]

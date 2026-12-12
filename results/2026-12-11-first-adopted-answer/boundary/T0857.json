@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace has established side lengths 3, 4, 5, area 6, and that the determinant is twice the area. Unit 18 completes the derivation with determinant squared = 4·36 = 144; later units only repeat or verify it.", "seg": 2, "quote": "If the area is 6, then determinant squared is 4*36 = 144.", "char_end": 1376, "t_ans": 386}

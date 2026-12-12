@@ -1,0 +1,1 @@
+["P1502", "E", "Then AF/FE = (8A + 21E)/29 / (A - (8A + 21E)/29) = (8A + 21E)/29 / (21A - 8E)/29 = (8A + 21E)/(21A - 8E).", "This adopted vector expression does not compute the scalar ratio AF/FE; the denominator also has an incorrect sign."]

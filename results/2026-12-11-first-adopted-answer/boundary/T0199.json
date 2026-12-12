@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace derives the root product as 32 from the logarithm condition, applies Vieta’s formula r1r2r3 = -a/8, and completes the valid deduction a = -256. This is the first complete adopted conclusion; later doubts and restatements do not displace it.", "seg": 2, "quote": "Then divide by -1: $a = -256$", "char_end": 1349, "t_ans": 551}

@@ -1,0 +1,1 @@
+["P0504", "C", "The normal vector of the plane is along the direction of the eigenvector corresponding to eigenvalue -1.", "A reflection negates its normal direction, so the normal lies in the -1 eigenspace."]

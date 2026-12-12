@@ -1,0 +1,1 @@
+["P0511", "C", "$ \\binom{5 + 2}{5} = \\binom{7}{2} = 21 $", "The five right and two up steps can be arranged in binomial(7,2)=21 ways."]

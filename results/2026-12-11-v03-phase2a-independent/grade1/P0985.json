@@ -1,0 +1,1 @@
+["P0985", "C", "if a = 1, then 2a = 2. We need b ≡ 1 mod 3. So b can be 1, 4, 7. That's 3 values.", "For a=1, the condition 2+b≡0 (mod 3) gives b≡1 (mod 3), yielding exactly 1,4,7."]

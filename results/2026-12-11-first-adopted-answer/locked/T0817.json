@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 43, "quote": "Therefore, the measure of angle AHB is 106 degrees.", "reason": "The sought angle is 106°. Segment 43 first adopts this as the answer, using the orthocenter relation ∠AHB = 180° − ∠ACB with ∠ACB = 180° − 54° − 52° = 74°, supported by the preceding coordinate calculation.", "char_end": 25207, "t_ans": 8398}

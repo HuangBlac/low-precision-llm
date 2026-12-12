@@ -1,0 +1,1 @@
+["P0493", "C", "(5*8 + 500)/6 = (40 + 500)/6 = 540/6 = 90.", "This correctly computes the expected value of a draw from bin W."]

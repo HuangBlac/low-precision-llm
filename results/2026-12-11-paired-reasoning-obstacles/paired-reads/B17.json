@@ -1,0 +1,58 @@
+{
+  "pid": "test/algebra/1837.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0052",
+    "T0337"
+  ],
+  "delta_pre": "3148",
+  "case": "B17",
+  "obstacle": "把两种情形中的人数比转化为同一比例方程，并处理“分组”措辞是否额外限制总数或倍数；随后交叉相乘并排除 x=0。",
+  "bf16": {
+    "account": "Y 较早直接确定两种情形的人数，建立同一比例方程；虽也重读“groups of x”并考虑是否要求各人数为 x 的倍数，但选择先解方程，交叉相乘后得到 4x(x-5)=0，排除 x=0 得 x=5。",
+    "evidence": [
+      {
+        "quote": "Therefore, we can write:\n\n(16 + 4x)/12 = (16 + x)/(12 - x)",
+        "start": 606,
+        "end": 633,
+        "segment": 4
+      },
+      {
+        "quote": "maybe we need to check that 16 + 4x, 12, 16 + x, and 12 - x are all multiples of x?",
+        "start": 1242,
+        "end": 1277,
+        "segment": 9
+      },
+      {
+        "quote": "Factor:\n\n4x(x - 5) = 0\n\nTherefore, solutions are x = 0 or x = 5.\n\nBut the problem says x ≠ 0, so x = 5.",
+        "start": 1682,
+        "end": 1723,
+        "segment": 11
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 长时间在“总狗数是否固定”“各组人数是否为 x 的倍数”上反复猜测，甚至因第一情形总数变为 28+4x 而怀疑模型；最终允许两情形总数不同，回到 (16+4x)/12=(16+x)/(12-x)，交叉相乘、展开并因式分解，排除 x=0 得 x=5。",
+    "evidence": [
+      {
+        "quote": "28 + 4x must be equal to 28? Which would imply that 4x = 0, which contradicts x ≠ 0.",
+        "start": 3638,
+        "end": 3670,
+        "segment": 29
+      },
+      {
+        "quote": "Therefore, setting them equal:\n\n(16 + 4x)/12 = (16 + x)/(12 - x)",
+        "start": 4405,
+        "end": 4432,
+        "segment": 34
+      },
+      {
+        "quote": "Solutions: x = 0 or x = 5. But x ≠ 0, so x = 5.",
+        "start": 4847,
+        "end": 4871,
+        "segment": 36
+      }
+    ]
+  }
+}

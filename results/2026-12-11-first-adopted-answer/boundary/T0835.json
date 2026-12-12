@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The trace never derives the correct target of 8 meals. It repeatedly adopts 12 meals based on conflating oversized restaurant meals with standard portions; the correct calculation is 12 × (12/18) = 8."}

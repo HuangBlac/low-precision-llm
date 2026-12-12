@@ -1,0 +1,1 @@
+["P0617", "C", "r²s² + s²t² + t²r² = (rs + st + tr)^2 - 2(rst)(r + s + t)", "This is the correct expansion of the square, with the cross terms combining into 2rst(r+s+t)."]

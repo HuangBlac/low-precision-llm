@@ -1,0 +1,1 @@
+["P0580", "C", "123 ÷ 5 = 24 with a remainder of 3. So the units place is 3.", "The division algorithm correctly gives 123=5·24+3, establishing the units digit."]

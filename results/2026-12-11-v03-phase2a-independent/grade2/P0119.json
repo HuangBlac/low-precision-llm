@@ -1,0 +1,1 @@
+["P0119", "E", "The number of qualifying pairs is 2C2 + 2C2 + 2C1*2C1 = 1 + 1 + 4 = 6.", "This undercounts twenty–smaller-bill pairs: there are 2·6=12 such pairs, not 4."]

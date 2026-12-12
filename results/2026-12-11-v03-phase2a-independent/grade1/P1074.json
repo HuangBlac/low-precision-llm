@@ -1,0 +1,1 @@
+["P1074", "C", "Since k<1000, m can be 0,1,2. The largest possible is when m=2, so 420*2+1=841.", "The bound on k restricts m to 0, 1, 2, and m=2 gives the largest value."]

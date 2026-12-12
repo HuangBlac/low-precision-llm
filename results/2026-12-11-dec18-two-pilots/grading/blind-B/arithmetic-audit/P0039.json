@@ -1,0 +1,1 @@
+["P0039", "C", "2 · 3 = 6", "The first new arithmetic step is correct: $2\\cdot3=6$. The later computations $6\\cdot4=24$, $24\\cdot5=120$, $1+120=121$, and $121\\div11=11$ are also correct."]

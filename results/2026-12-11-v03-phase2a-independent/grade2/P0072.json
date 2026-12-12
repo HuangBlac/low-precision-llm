@@ -1,0 +1,1 @@
+["P0072", "E", "4*5^2 + 2*5 + 3", "This equals 113, not 123; the correct decomposition is 4*25+4*5+3."]

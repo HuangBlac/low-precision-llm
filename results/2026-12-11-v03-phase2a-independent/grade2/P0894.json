@@ -1,0 +1,1 @@
+["P0894", "C", "Similarly, g(h(x)) is degree 3*deg(h).", "The composition degree is correctly computed as 3 times the degree of h."]

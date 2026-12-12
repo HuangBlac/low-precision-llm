@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 9, "quote": "Therefore, |12| + |14| + |0| + | -1| = 12 +14 +0 +1=27.", "reason": "The derivation gives the integer cubic 12x³ + 14x² − 1 = 0, and this segment explicitly computes the requested coefficient sum as 27; later doubts do not erase that adoption.", "char_end": 5099, "t_ans": 1825}

@@ -1,0 +1,1 @@
+["P0253", "E", "Then I+2A is [[1+30, 0+50],[0+(-18), 0+(-30)]], which is [[31,50],[-18,-30]].", "The lower-right entry should be 1+(-30)=-29, not -30."]

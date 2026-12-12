@@ -1,0 +1,46 @@
+{
+  "pid": "test/number_theory/483.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0904",
+    "T0956"
+  ],
+  "delta_pre": "1461",
+  "case": "B08",
+  "obstacle": "如何由模4余数序列的重复严格推出 F(n+6)≡F(n) (mod 4)，并处理 n mod 6=0 与题目从 F(1)=1 开始的编号。",
+  "bf16": {
+    "account": "同样逐项列出模4序列并确认六项循环，但额外讨论标准 F(0)=0 编号是否影响周期。先由 F(n+6)≡F(n) 计算 100 mod 6=4，再因 n=6 时余0的编号问题重列循环，最终以 100−6·16=4 落在首周期第4项，得余数3。",
+    "evidence": [
+      {
+        "quote": "Therefore, for n ≥ 1, F(n) mod 4 = F(n + 6) mod 4.",
+        "start": 1495,
+        "end": 1519,
+        "segment": 7
+      },
+      {
+        "quote": "Therefore, 100 = 6*16 + 4. Therefore, F(100) mod 4 is equal to F(4) mod 4.",
+        "start": 2114,
+        "end": 2151,
+        "segment": 10
+      }
+    ]
+  },
+  "w3": {
+    "account": "先逐项计算到 F(20) mod 4，确认 1,1,2,3,1,0 重复；随后反复核对 Pisano 周期为6，并明确 n≡0 mod6 时对应 F(6)。最后用 100=6·16+4 得 F(100)≡F(4)=3。",
+    "evidence": [
+      {
+        "quote": "So, the pattern seems to repeat every 6 terms? Let me check:",
+        "start": 1630,
+        "end": 1645,
+        "segment": 5
+      },
+      {
+        "quote": "Therefore, for n=100, compute 100 divided by 6.",
+        "start": 3494,
+        "end": 3512,
+        "segment": 13
+      }
+    ]
+  }
+}

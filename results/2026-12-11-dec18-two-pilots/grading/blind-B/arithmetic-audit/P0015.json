@@ -1,0 +1,1 @@
+["P0015", "C", "= 18·17", "Cancelling 16! correctly yields 18·17=306; the later equality to 342 is an arithmetic error, but the first new valid step is the cancellation."]

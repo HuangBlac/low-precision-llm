@@ -1,0 +1,1 @@
+["P0067", "C", "Since $10^6 = 1,000,000$, we have $S = \\frac{1,000,000 - 1}{9} = \\frac{999,999}{9} = 111,111$.", "The geometric-series expression is evaluated correctly."]

@@ -1,0 +1,1 @@
+["P0129", "C", "Since 5040 is divisible by 10, the tens digit is the same as the tens digit of 40*81 = 3240. Therefore, the tens digit is 4.", "Reducing 5040·81 modulo 100 to 40·81=3240 correctly shows that the tens digit is 4."]

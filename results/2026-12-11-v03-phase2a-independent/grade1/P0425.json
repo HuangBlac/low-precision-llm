@@ -1,0 +1,1 @@
+["P0425", "E", "Substituting back, x = 1500 - 725*25 = 1500 - 18125 = -16625.", "Substitution into 725x+727y=1500 should give 725x=1500-727(25), not 1500-725(25)."]

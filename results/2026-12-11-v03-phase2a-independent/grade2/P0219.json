@@ -1,0 +1,1 @@
+["P0219", "E", "The area of the region between the two circles is the area of the larger circle minus the area of the smaller circle.", "Incorrectly treats the region as an annulus; the circles have equal radii and the region is their symmetric difference."]

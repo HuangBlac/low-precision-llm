@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 6, "quote": "So then the total number of integer points strictly inside would be 9 * 7 = 63.", "reason": "The strictly interior integer x-values are −4 through 4 (9 values), and the interior integer y-values are −3 through 3 (7 values), giving 9×7=63. This complete supported conclusion first appears in segment 6.", "char_end": 3120, "t_ans": 944}

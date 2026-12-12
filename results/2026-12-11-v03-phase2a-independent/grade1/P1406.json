@@ -1,0 +1,1 @@
+["P1406", "C", "u is in [-1, 1], since cos(theta) ranges between -1 and 1", "The substitution u=cos(theta) correctly restricts u to [-1,1]."]

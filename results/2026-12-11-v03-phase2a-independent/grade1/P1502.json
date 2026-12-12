@@ -1,0 +1,1 @@
+["P1502", "E", "Then AF/FE = (8A + 21E)/29 / (A - (8A + 21E)/29)", "This vector expression does not validly compute the segment ratio AF/FE; the correct ratio is 21/8."]

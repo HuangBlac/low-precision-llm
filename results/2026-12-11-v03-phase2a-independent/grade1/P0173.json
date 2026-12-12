@@ -1,0 +1,1 @@
+["P0173", "E", "So, the expected value is (1k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k)/21 = (k + 4k + 9k + 16k + 25k + 36k)/21 = (91k)/21.", "Since k,2k,...,6k are already probabilities summing to 1, the expectation is 91k, not 91k/21."]

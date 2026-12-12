@@ -1,0 +1,1 @@
+["P0137", "E", "So the equation is x^2 - y^2 = 1 and 2xy = -1.", "Comparing the squared matrix with A should give x²-y²=0 and 2xy=1, not the adopted equations."]

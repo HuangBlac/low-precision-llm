@@ -1,0 +1,1 @@
+["P0458", "C", "8 + y = 7, so y = -1", "Correctly determines y from the given sum and x=8."]

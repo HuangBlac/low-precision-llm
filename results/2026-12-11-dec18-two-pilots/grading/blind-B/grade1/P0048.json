@@ -1,0 +1,1 @@
+["P0048", "C", "Since φ(1000) = 400, and 11 and 1000 are coprime. So 11^400 ≡ 1 mod 1000.", "Euler's theorem is correctly applied to the coprime bases 11 and 1000."]

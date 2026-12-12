@@ -1,0 +1,52 @@
+{
+  "pid": "test/geometry/965.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0245",
+    "T0364"
+  ],
+  "delta_pre": "3671",
+  "case": "B09",
+  "obstacle": "如何把 AC 平分 ∠BAD 转化为坐标关系，并与 AC⊥CD、梯形面积联立以确定 [ACD]。",
+  "bf16": {
+    "account": "X 用向量夹角公式正确表达角平分条件，得到 y=(xy+h²)/√(x²+h²)，平方后推出 y=x+a/2，从而 BC=a/2。随后由面积得 ah=56，再用坐标行列式计算 [ABC]=ah/4=14，最终 [ACD]=42-14=28。中间虽多次重访同一组方程，但未改变正确路线。",
+    "evidence": [
+      {
+        "quote": "y sqrt(x² + h²) = xy + h²",
+        "start": 2005,
+        "end": 2017,
+        "segment": 12
+      },
+      {
+        "quote": "2 y - 2 x - a = 0 => 2 y = 2 x + a => y = x + a/2.",
+        "start": 2518,
+        "end": 2547,
+        "segment": 14
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 起初错误地把“AC 与 DA 的角”等同于“BA 与 DA 的角”，由此得到 b=±a 并排除 b=a，形成 b=-a 的坐标路线。之后虽重访角关系并发现冲突，但改用斜率夹角公式，得到 |1-h²/a²|=2，从而 h=a√3；再代入面积方程得 a²√3=14，最终 [ACD]=42-14=28。其关键变化是从错误的余弦等式转为斜率夹角等式。",
+    "evidence": [
+      {
+        "quote": "The angle between AC and DA is equal to the angle between BA and DA.",
+        "start": 2918,
+        "end": 2933,
+        "segment": 17
+      },
+      {
+        "quote": "2 = |1 - h²/a²|",
+        "start": 8363,
+        "end": 8372,
+        "segment": 44
+      },
+      {
+        "quote": "Therefore, [ACD] = 42 - 14 = 28",
+        "start": 8884,
+        "end": 8901,
+        "segment": 46
+      }
+    ]
+  }
+}

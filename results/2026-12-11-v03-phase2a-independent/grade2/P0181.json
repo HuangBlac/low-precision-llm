@@ -1,0 +1,1 @@
+["P0181", "C", "The proper divisors would be the product of all divisors divided by n. Therefore, the product of proper divisors is n^{x/2} / n = n^{(x/2 - 1)}.", "Correctly adjusts the divisor product by dividing by n."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 2, "quote": "Therefore, the value of the entire expression is 8000.", "reason": "The trace computes 26² − 24² = 100, then (100 − 10)² − 10² = 80 × 100 = 8000, explicitly adopting 8000 as the value of the entire expression.", "char_end": 1209, "t_ans": 484}

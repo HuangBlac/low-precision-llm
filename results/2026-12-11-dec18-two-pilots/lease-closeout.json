@@ -1,0 +1,20 @@
+{
+  "cpu": {
+    "Status": 8,
+    "DueMode": 1,
+    "DiskReleaseTime": 0,
+    "Total_cost": 0.31679999999999997,
+    "ReturnMoney": 1.2934
+  },
+  "gpu": {
+    "Status": 0,
+    "DueMode": -1,
+    "DiskReleaseTime": 1797005134,
+    "Total_cost": 0.8853000000000009,
+    "ReturnMoney": 4.5059
+  },
+  "total_compute_yuan": 1.2021,
+  "remaining_task_kept_disks": 0,
+  "automatic_renewal": false,
+  "hash_verified_files": 12
+}

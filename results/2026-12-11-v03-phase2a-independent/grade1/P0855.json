@@ -1,0 +1,1 @@
+["P0855", "C", "n! / (n! * 0!) = 1 / 0! = 1 / 1 = 1", "The factorial expression is correctly simplified using 0!=1."]

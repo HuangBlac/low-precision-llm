@@ -1,0 +1,1 @@
+["P0235", "C", "If the numerator is zero, then both sides are equal.", "With the original denominators nonzero, a zero common numerator makes both sides zero, so this correctly identifies the first case to consider."]

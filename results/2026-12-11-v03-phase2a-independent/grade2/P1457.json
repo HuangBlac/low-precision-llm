@@ -1,0 +1,1 @@
+["P1457", "C", "The new sequence is 1, 2, ..., 7999 - 2000 = 5999.", "Shifting the integers by 2000 correctly produces the sequence from 1 through 5999."]

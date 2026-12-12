@@ -1,0 +1,1 @@
+["P0552", "C", "2x = 360 - 1800/7 = (2520 - 1800)/7 = 720/7.", "Subtracting 1800/7 from 360 gives 720/7, so this is a valid new arithmetic inference."]

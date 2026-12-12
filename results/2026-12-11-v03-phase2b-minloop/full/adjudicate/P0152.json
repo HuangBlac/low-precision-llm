@@ -1,0 +1,1 @@
+["P0152", "E", "So the only solution is x=1.", "Incorrect: x=1 also fails the branch condition x<-5, so neither candidate is valid on that branch."]

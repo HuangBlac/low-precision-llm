@@ -1,0 +1,350 @@
+{
+  "summary": {
+    "bf16": {
+      "total_generated_tokens": 45556,
+      "hedge_per_1k_tok": 3.907,
+      "anomalies_total": {
+        "pi_mary": 0,
+        "qunali": 0,
+        "nadaole": 0,
+        "dash_wide": 0,
+        "non_ascii_cjk": 0
+      },
+      "anomalies_per_1k_tok": {
+        "pi_mary": 0.0,
+        "qunali": 0.0,
+        "nadaole": 0.0,
+        "dash_wide": 0.0,
+        "non_ascii_cjk": 0.0
+      }
+    },
+    "w3a16_gptq_cot": {
+      "total_generated_tokens": 67028,
+      "hedge_per_1k_tok": 6.535,
+      "anomalies_total": {
+        "pi_mary": 1,
+        "qunali": 1,
+        "nadaole": 2,
+        "dash_wide": 3,
+        "non_ascii_cjk": 11
+      },
+      "anomalies_per_1k_tok": {
+        "pi_mary": 0.015,
+        "qunali": 0.015,
+        "nadaole": 0.03,
+        "dash_wide": 0.045,
+        "non_ascii_cjk": 0.164
+      }
+    }
+  },
+  "records": [
+    {
+      "prefix_id": "test/geometry/686.json::w3a16_gptq_cot::0.50",
+      "problem_id": "test/geometry/686.json",
+      "progress": 0.5,
+      "prefix_thinking_tokens": 8191,
+      "shared_continuation_tokens": 50,
+      "divergence_abs_token": 8328,
+      "branches": {
+        "bf16": {
+          "correct_complete": true,
+          "think_closed": true,
+          "generated_tokens": 6817,
+          "first_think_end_char": 24545,
+          "first_gold_match_char": null,
+          "hedge_count": 35,
+          "hedge_per_1k_tok": 5.134,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        },
+        "w3a16_gptq_cot": {
+          "correct_complete": false,
+          "think_closed": false,
+          "generated_tokens": 10151,
+          "first_think_end_char": -1,
+          "first_gold_match_char": null,
+          "hedge_count": 67,
+          "hedge_per_1k_tok": 6.6,
+          "anomalies": {
+            "pi_mary": 1,
+            "qunali": 1,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 3
+          },
+          "cjk_per_1k_tok": 0.296
+        }
+      }
+    },
+    {
+      "prefix_id": "test/geometry/686.json::w3a16_gptq_cot::0.75",
+      "problem_id": "test/geometry/686.json",
+      "progress": 0.75,
+      "prefix_thinking_tokens": 12287,
+      "shared_continuation_tokens": 2,
+      "divergence_abs_token": 12376,
+      "branches": {
+        "bf16": {
+          "correct_complete": true,
+          "think_closed": true,
+          "generated_tokens": 5314,
+          "first_think_end_char": 18226,
+          "first_gold_match_char": null,
+          "hedge_count": 14,
+          "hedge_per_1k_tok": 2.635,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        },
+        "w3a16_gptq_cot": {
+          "correct_complete": false,
+          "think_closed": true,
+          "generated_tokens": 3883,
+          "first_think_end_char": 12168,
+          "first_gold_match_char": null,
+          "hedge_count": 17,
+          "hedge_per_1k_tok": 4.378,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        }
+      }
+    },
+    {
+      "prefix_id": "test/intermediate_algebra/1779.json::w3a16_gptq_cot::0.25",
+      "problem_id": "test/intermediate_algebra/1779.json",
+      "progress": 0.25,
+      "prefix_thinking_tokens": 4095,
+      "shared_continuation_tokens": 31,
+      "divergence_abs_token": 4384,
+      "branches": {
+        "bf16": {
+          "correct_complete": true,
+          "think_closed": true,
+          "generated_tokens": 5034,
+          "first_think_end_char": 9990,
+          "first_gold_match_char": null,
+          "hedge_count": 34,
+          "hedge_per_1k_tok": 6.754,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        },
+        "w3a16_gptq_cot": {
+          "correct_complete": false,
+          "think_closed": false,
+          "generated_tokens": 14076,
+          "first_think_end_char": -1,
+          "first_gold_match_char": null,
+          "hedge_count": 127,
+          "hedge_per_1k_tok": 9.022,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 2,
+            "non_ascii_cjk": 2
+          },
+          "cjk_per_1k_tok": 0.142
+        }
+      }
+    },
+    {
+      "prefix_id": "test/intermediate_algebra/1779.json::w3a16_gptq_cot::0.50",
+      "problem_id": "test/intermediate_algebra/1779.json",
+      "progress": 0.5,
+      "prefix_thinking_tokens": 8191,
+      "shared_continuation_tokens": 28,
+      "divergence_abs_token": 8477,
+      "branches": {
+        "bf16": {
+          "correct_complete": true,
+          "think_closed": true,
+          "generated_tokens": 6110,
+          "first_think_end_char": 11846,
+          "first_gold_match_char": null,
+          "hedge_count": 25,
+          "hedge_per_1k_tok": 4.092,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        },
+        "w3a16_gptq_cot": {
+          "correct_complete": false,
+          "think_closed": true,
+          "generated_tokens": 9579,
+          "first_think_end_char": 27889,
+          "first_gold_match_char": null,
+          "hedge_count": 84,
+          "hedge_per_1k_tok": 8.769,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        }
+      }
+    },
+    {
+      "prefix_id": "test/intermediate_algebra/1779.json::w3a16_gptq_cot::0.75",
+      "problem_id": "test/intermediate_algebra/1779.json",
+      "progress": 0.75,
+      "prefix_thinking_tokens": 12287,
+      "shared_continuation_tokens": 8,
+      "divergence_abs_token": 12553,
+      "branches": {
+        "bf16": {
+          "correct_complete": true,
+          "think_closed": true,
+          "generated_tokens": 2838,
+          "first_think_end_char": 4747,
+          "first_gold_match_char": null,
+          "hedge_count": 12,
+          "hedge_per_1k_tok": 4.228,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        },
+        "w3a16_gptq_cot": {
+          "correct_complete": false,
+          "think_closed": false,
+          "generated_tokens": 5884,
+          "first_think_end_char": -1,
+          "first_gold_match_char": null,
+          "hedge_count": 37,
+          "hedge_per_1k_tok": 6.288,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        }
+      }
+    },
+    {
+      "prefix_id": "test/intermediate_algebra/190.json::w3a16_gptq_cot::0.50",
+      "problem_id": "test/intermediate_algebra/190.json",
+      "progress": 0.5,
+      "prefix_thinking_tokens": 4918,
+      "shared_continuation_tokens": 29,
+      "divergence_abs_token": 5018,
+      "branches": {
+        "bf16": {
+          "correct_complete": true,
+          "think_closed": true,
+          "generated_tokens": 9805,
+          "first_think_end_char": 17243,
+          "first_gold_match_char": null,
+          "hedge_count": 29,
+          "hedge_per_1k_tok": 2.958,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        },
+        "w3a16_gptq_cot": {
+          "correct_complete": false,
+          "think_closed": false,
+          "generated_tokens": 13440,
+          "first_think_end_char": -1,
+          "first_gold_match_char": null,
+          "hedge_count": 57,
+          "hedge_per_1k_tok": 4.241,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 1,
+            "dash_wide": 0,
+            "non_ascii_cjk": 3
+          },
+          "cjk_per_1k_tok": 0.223
+        }
+      }
+    },
+    {
+      "prefix_id": "test/precalculus/1281.json::w3a16_gptq_cot::0.50",
+      "problem_id": "test/precalculus/1281.json",
+      "progress": 0.5,
+      "prefix_thinking_tokens": 8191,
+      "shared_continuation_tokens": 16,
+      "divergence_abs_token": 8430,
+      "branches": {
+        "bf16": {
+          "correct_complete": true,
+          "think_closed": true,
+          "generated_tokens": 9638,
+          "first_think_end_char": 18958,
+          "first_gold_match_char": null,
+          "hedge_count": 29,
+          "hedge_per_1k_tok": 3.009,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 0,
+            "dash_wide": 0,
+            "non_ascii_cjk": 0
+          },
+          "cjk_per_1k_tok": 0.0
+        },
+        "w3a16_gptq_cot": {
+          "correct_complete": false,
+          "think_closed": false,
+          "generated_tokens": 10015,
+          "first_think_end_char": -1,
+          "first_gold_match_char": null,
+          "hedge_count": 49,
+          "hedge_per_1k_tok": 4.893,
+          "anomalies": {
+            "pi_mary": 0,
+            "qunali": 0,
+            "nadaole": 1,
+            "dash_wide": 1,
+            "non_ascii_cjk": 3
+          },
+          "cjk_per_1k_tok": 0.3
+        }
+      }
+    }
+  ]
+}

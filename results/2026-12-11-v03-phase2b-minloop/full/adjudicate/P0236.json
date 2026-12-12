@@ -1,0 +1,1 @@
+["P0236", "E", "So the expected value of a ball from W is (5*8 + 500)/6 = 580/6 ≈ 96.67.", "The correct numerator is 540, not 580, so the first new computed expectation is incorrect."]

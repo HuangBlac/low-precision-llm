@@ -1,0 +1,1 @@
+["P1244", "C", "Each pair is of the form x^3 + (-x)^3 = 0. Therefore, the total value is 0 + 0 = 0.", "Opposite cubes cancel, so the sum is correctly evaluated as zero."]

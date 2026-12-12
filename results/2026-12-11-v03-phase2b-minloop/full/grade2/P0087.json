@@ -1,0 +1,1 @@
+["P0087", "E", "The positive difference is (3 - (-10)) = 13.", "This incorrectly uses the raw coordinate difference instead of the difference of the two midpoint x-coordinates, which is 2."]

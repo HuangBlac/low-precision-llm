@@ -1,0 +1,1 @@
+["P0204", "E", "So the sum becomes sum_{j=2}^\\infty sum_{k=2}^\\infty 1/j^k", "The outer sum incorrectly extends to infinity; the original definition restricts j to 2 through 2008."]

@@ -1,0 +1,1 @@
+["P0337", "C", "First, expand 2x(5 - x): that's 10x - 2x^2. Then expand (5 - x)^2: that's 25 - 10x + x^2.", "Both polynomial expansions are correct and advance the simplification."]

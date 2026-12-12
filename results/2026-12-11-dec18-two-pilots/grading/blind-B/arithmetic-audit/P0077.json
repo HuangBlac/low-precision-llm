@@ -1,0 +1,1 @@
+["P0077", "C", "This implies $x+45^\\circ=180^\\circ k$, where $k$ is an integer.", "The first new inference correctly solves sin(x+45°)=0 as x+45°=180°k."]

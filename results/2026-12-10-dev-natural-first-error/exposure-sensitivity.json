@@ -1,0 +1,102 @@
+{
+  "fixed_window_sensitivity": {
+    "2048": {
+      "natural": {
+        "RD_bounds_pp": [
+          4.102,
+          4.492
+        ],
+        "CI95_pp": [
+          0.195,
+          8.398
+        ]
+      },
+      "common_token_exposure": {
+        "RD_bounds_pp": [
+          3.516,
+          3.906
+        ],
+        "CI95_pp": [
+          -0.391,
+          8.008
+        ]
+      },
+      "mean_observed_tokens_BF16_W3": [
+        1852.5,
+        1879.4
+      ]
+    },
+    "4096": {
+      "natural": {
+        "RD_bounds_pp": [
+          5.469,
+          5.859
+        ],
+        "CI95_pp": [
+          1.172,
+          10.352
+        ]
+      },
+      "common_token_exposure": {
+        "RD_bounds_pp": [
+          4.102,
+          4.492
+        ],
+        "CI95_pp": [
+          0.0,
+          8.594
+        ]
+      },
+      "mean_observed_tokens_BF16_W3": [
+        2886.1,
+        2943.5
+      ]
+    },
+    "8192": {
+      "natural": {
+        "RD_bounds_pp": [
+          6.641,
+          7.031
+        ],
+        "CI95_pp": [
+          2.344,
+          11.328
+        ]
+      },
+      "common_token_exposure": {
+        "RD_bounds_pp": [
+          5.664,
+          6.055
+        ],
+        "CI95_pp": [
+          1.562,
+          10.352
+        ]
+      },
+      "mean_observed_tokens_BF16_W3": [
+        3850.9,
+        3982.5
+      ]
+    }
+  },
+  "descriptive": {
+    "bf16": {
+      "conditional_first_error_position_quartiles": [
+        761.5,
+        1888.0,
+        2928.0
+      ],
+      "early_error_corrected": 91,
+      "ended_before_4096": 320
+    },
+    "w3a16_gptq_cot": {
+      "conditional_first_error_position_quartiles": [
+        848.0,
+        1864.0,
+        3156.5
+      ],
+      "early_error_corrected": 100,
+      "ended_before_4096": 313
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "unit": "paired question and seed, 256 questions x 2 seeds; delta=W3 minus BF16 thinking_tokens; thresholds descriptive",
+  "A": {
+    "n": 33,
+    "unique": 26,
+    "by_seed": {
+      "135725581": 20,
+      "174438191": 13
+    },
+    "status": {
+      "error": 30,
+      "none": 3
+    },
+    "recovery": {
+      "unresolved": 15,
+      "corrected": 15,
+      "na": 3
+    },
+    "early_recovery": {
+      "unresolved": 10,
+      "corrected": 11
+    },
+    "finish": {
+      "closed_incorrect": 12,
+      "unclosed": 17,
+      "post_close_truncated": 4
+    },
+    "literal_gold_match": {
+      "false": 20,
+      "true": 13
+    }
+  },
+  "reverse": 5,
+  "both": {
+    "n": 445,
+    "unique": 231,
+    "by_seed": {
+      "135725581": 219,
+      "174438191": 226
+    },
+    "status": {
+      "none": 329,
+      "error": 114,
+      "uncertain": 2
+    },
+    "recovery": {
+      "na": 331,
+      "unresolved": 23,
+      "corrected": 88,
+      "uncertain": 3
+    },
+    "early_recovery": {
+      "corrected": 75,
+      "unresolved": 22,
+      "uncertain": 2
+    }
+  },
+  "B": {
+    "1": {
+      "n": 233,
+      "unique": 171,
+      "by_seed": {
+        "135725581": 118,
+        "174438191": 115
+      },
+      "status": {
+        "none": 162,
+        "error": 69,
+        "uncertain": 2
+      },
+      "recovery": {
+        "na": 164,
+        "unresolved": 13,
+        "corrected": 53,
+        "uncertain": 3
+      },
+      "early_recovery": {
+        "corrected": 45,
+        "unresolved": 12,
+        "uncertain": 2
+      }
+    },
+    "1024": {
+      "n": 75,
+      "unique": 64,
+      "by_seed": {
+        "135725581": 38,
+        "174438191": 37
+      },
+      "status": {
+        "error": 42,
+        "none": 32,
+        "uncertain": 1
+      },
+      "recovery": {
+        "unresolved": 9,
+        "corrected": 31,
+        "na": 33,
+        "uncertain": 2
+      },
+      "early_recovery": {
+        "corrected": 25,
+        "unresolved": 8,
+        "uncertain": 2
+      }
+    },
+    "2048": {
+      "n": 33,
+      "unique": 29,
+      "by_seed": {
+        "135725581": 16,
+        "174438191": 17
+      },
+      "status": {
+        "error": 25,
+        "none": 7,
+        "uncertain": 1
+      },
+      "recovery": {
+        "unresolved": 4,
+        "corrected": 20,
+        "na": 8,
+        "uncertain": 1
+      },
+      "early_recovery": {
+        "corrected": 14,
+        "unresolved": 3,
+        "uncertain": 1
+      }
+    }
+  },
+  "both_total_extra": 57644
+}

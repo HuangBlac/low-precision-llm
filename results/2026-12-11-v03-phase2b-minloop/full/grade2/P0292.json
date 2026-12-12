@@ -1,0 +1,1 @@
+["P0292", "C", "Factor the left side: 2x^2y^3 + 4y^3 = 2y^3(x^2 + 2).", "Factoring out 2y^3 correctly gives 2y^3(x^2 + 2)."]

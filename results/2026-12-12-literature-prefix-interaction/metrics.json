@@ -1,0 +1,81 @@
+{
+  "source": "2026-12-10-dev-controlled-correction/scored_trials.jsonl",
+  "sha256": "2aa76052abae656379a975235241d9842d62d9afb1ff3000b705534e9af8f28d",
+  "design": "Post hoc. 24 selected dev questions (20 constructed, 4 natural), 2 seeds each. 1024 new tokens. No new generations. Excludes located. Each cell n=48. Positive interaction = added W3 failure penalty with wrong vs clean prefix. use=adopts correct relation, final=correct delivery. Neither labels fresh errors. trunc=budget reached.",
+  "order": [
+    [
+      "bf16",
+      "clean"
+    ],
+    [
+      "w3a16_gptq_cot",
+      "clean"
+    ],
+    [
+      "bf16",
+      "wrong"
+    ],
+    [
+      "w3a16_gptq_cot",
+      "wrong"
+    ]
+  ],
+  "seeds": [
+    174438191,
+    135725581
+  ],
+  "bootstrap": "paired by question, two seeds averaged, random.Random(174438191), 20000 draws, nearest rank percentile 95%",
+  "use": {
+    "counts": [
+      46,
+      44,
+      42,
+      41
+    ],
+    "failure_interaction_pp": -2.0833333333333335,
+    "ci95_pp": [
+      -14.583333333333334,
+      8.333333333333334
+    ],
+    "by_seed_pp": [
+      0.0,
+      -4.166666666666667
+    ],
+    "question_counts_by_sum_of_two_seed_contrasts": {
+      "0": 20,
+      "1": 2,
+      "-2": 1,
+      "-1": 1
+    }
+  },
+  "final": {
+    "counts": [
+      22,
+      19,
+      14,
+      17
+    ],
+    "failure_interaction_pp": -12.5,
+    "ci95_pp": [
+      -22.916666666666668,
+      -2.0833333333333335
+    ],
+    "by_seed_pp": [
+      0.0,
+      -25.0
+    ],
+    "question_counts_by_sum_of_two_seed_contrasts": {
+      "-1": 7,
+      "0": 16,
+      "1": 1
+    }
+  },
+  "trunc": {
+    "counts": [
+      24,
+      29,
+      32,
+      29
+    ]
+  }
+}

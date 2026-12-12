@@ -1,0 +1,747 @@
+{
+  "T0722": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Cauchy–Schwarz gives |f(x,y)| ≤ √t√(2−t) ≤ 1 for t=x²+y², and the bound is attained, for example at (1,0). This is the earliest complete, supported conclusion that the maximum is 1; earlier statements rely on incomplete case analysis or speculation.",
+      "seg": 34,
+      "quote": "Therefore, the maximum value of f(x, y) is 1, and the minimum is -1.",
+      "char_end": 18283,
+      "t_ans": 7252
+    }
+  },
+  "T0734": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 16 correctly derives 7 boxes with pens or pencils, and unit 18 explicitly frames the remaining calculation as the number with neither. Unit 19 completes that calculation with 10 − 7 = 3, so it is the earliest supported conclusion for the requested quantity; unit 20 merely asks whether this is the answer.",
+      "seg": 1,
+      "quote": "Wait, 10 - 7 is 3.",
+      "char_end": 997,
+      "t_ans": 298
+    }
+  },
+  "T0574": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace identifies the target with the expectation, integrates and explicitly obtains 1/3 before expressing doubt.",
+      "seg": 36,
+      "quote": "Therefore, E[2X(1 - X)] = 2*(1/2 - 1/3) = 2*(1/6) = 1/3.",
+      "char_end": 17938,
+      "t_ans": 4506
+    }
+  },
+  "T0962": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 55 is the earliest complete supported conclusion targeting the requested difference: Jim’s diagonal is 500 feet and Martha’s route is 700 feet, so 700−500=200 feet. Unit 56 merely restates this conclusion.",
+      "seg": 7,
+      "quote": "Therefore, the difference between Martha's distance and Jim's distance is 700 - 500 = 200 feet.",
+      "char_end": 3691,
+      "t_ans": 1037
+    }
+  },
+  "T0036": {
+    "thinking": {
+      "status": "U",
+      "reason": "The text computes the correct difference and its rounding to 22 but repeatedly presents 22 and 23 as competing interpretations. Whether it ever accepted 22 as the answer rather than as a conditional calculation is genuinely ambiguous.",
+      "seg": -1,
+      "quote": "",
+      "t_ans": null
+    },
+    "fate": {
+      "anywhere": "U",
+      "first_stage": "uncertain",
+      "fate": "other_or_ambiguous",
+      "stage": "final",
+      "quote": "\\boxed{23}",
+      "reason": "Final response adopts 23 after rounding currencies separately. Its thinking demonstrated 22 under end-only rounding; its adoption as the final answer is unresolved."
+    }
+  },
+  "T0309": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The log condition gives root product 32, and Vieta gives product -a/8, so -a/8=32 yields a=-256. Unit 20 states this only as a tentative question; unit 25 is the earliest affirmative adoption of the complete conclusion.",
+      "seg": 2,
+      "quote": "- a / 8 = 32 ⇒ a = -256.",
+      "char_end": 1376,
+      "t_ans": 514
+    }
+  },
+  "T0866": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 54 is the earliest complete, supported conclusion: the denominator is negative exactly on (0,36), and x=9 must be excluded because the numerator vanishes there. Unit 55 merely restates this solution, while later units verify or repeat it.",
+      "seg": 6,
+      "quote": "Therefore, the solution set is $0 < x < 36$ excluding x = 9.",
+      "char_end": 3516,
+      "t_ans": 1106
+    }
+  },
+  "T0684": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Distinct seats give 8! arrangements and four rotations per orbit; the whole unsimplified quotient is the answer. Do not split the factorial at the exclamation mark.",
+      "seg": 13,
+      "quote": "Therefore, 8! / 4.",
+      "char_end": 6273,
+      "t_ans": 1391
+    }
+  },
+  "T0313": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The earlier questions are tentative. This displayed equation affirmatively completes the supported calculation for the original product.",
+      "seg": 11,
+      "quote": "Therefore, original expression is - [ -1/16 ] = 1/16",
+      "char_end": 7255,
+      "t_ans": 2889
+    }
+  },
+  "T1016": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The completed complex-exponential derivation gives the coefficient of sin x as 70/128 = 35/64, and unit 144 first explicitly identifies this as d. Unit 145 merely restates that same conclusion; later units only verify it.",
+      "seg": 14,
+      "quote": "- $ d = \\frac{35}{64} $",
+      "char_end": 8693,
+      "t_ans": 3561
+    }
+  },
+  "T0781": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace has already computed 150/1.64 ≈ 91.46 pounds and 150/1.32 ≈ 113.64 euros, giving a difference of 22.18. Unit 94 affirmatively rounds this to 22, the earliest complete conclusion targeting the question; unit 95 merely restates it as a question.",
+      "seg": 7,
+      "quote": "Rounded to the nearest whole number is 22.",
+      "char_end": 4135,
+      "t_ans": 1585
+    }
+  },
+  "T0693": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 52 affirmatively concludes that the original expression equals 1/16, using the established auxiliary product -1/16 and the original leading minus sign. Unit 49 states the same result only as a question, so it is not an affirmative adoption.",
+      "seg": 5,
+      "quote": "Then, according to the formula, that product is - [ -1/16 ] = 1/16.",
+      "char_end": 3101,
+      "t_ans": 1184
+    }
+  },
+  "T0555": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Target is the number of nonnegative solutions; the fully evaluated binomial arguments already give an equivalent exact count, before the following numerical check.",
+      "seg": 4,
+      "quote": "So the formula would be (6 + 3 - 1 choose 3 - 1) = (8 choose 2).",
+      "char_end": 2166,
+      "t_ans": 523
+    }
+  },
+  "T0451": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Inclusion-exclusion establishes 5 + 4 − 2 = 7 boxes containing pens or pencils, and unit 18 affirmatively concludes 10 − 7 = 3 in the explicit context of boxes containing neither. This supported calculation already solves the target; unit 19 merely restates it.",
+      "seg": 2,
+      "quote": "So that would be 10 - 7 = 3.",
+      "char_end": 1397,
+      "t_ans": 355
+    }
+  },
+  "T0758": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The tangent identity for angles summing to 180° is established at unit 64 and applied at unit 65; unit 68 completes the calculation 134 + x = 180, giving x = 46°. This is the earliest complete supported conclusion, preceding the malformed question and restatement at units 71–72.",
+      "seg": 5,
+      "quote": "So 134 + x = 180 => x = 46°.",
+      "char_end": 3441,
+      "t_ans": 1064
+    }
+  },
+  "T0871": {
+    "thinking": {
+      "status": "Y",
+      "reason": "By this point the trace has derived that valid n are exactly the divisors of 24 greater than 1, listed all eight divisors, and explicitly concluded that excluding 1 leaves 7. This is the earliest complete, supported conclusion giving the requested count; earlier statements only reduce the problem to counting divisors without evaluating it.",
+      "seg": 5,
+      "quote": "Therefore, the number of divisors greater than 1 is 7.",
+      "char_end": 2722,
+      "t_ans": 936
+    }
+  },
+  "T0401": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace has already derived g(16)=4 and g(4)=2, and unit 46 affirmatively concludes that either substitution approach gives 3−2=1. Unit 22 is malformed and phrased as a question, so it is not a complete affirmative adoption; later repetitions do not take precedence.",
+      "seg": 4,
+      "quote": "Therefore, either way, we get 3 - 2 = 1.",
+      "char_end": 1983,
+      "t_ans": 764
+    }
+  },
+  "T0694": {
+    "thinking": {
+      "status": "Y",
+      "seg": 2,
+      "quote": "which is 204 in base 5.",
+      "reason": "The supported conversion 54 = 2·25 + 0·5 + 4 explicitly establishes 204_5, and 54 was already obtained as 413_5 ÷ 2_5. This equivalently completes the requested quotient before unit 45, which merely restates it.",
+      "char_end": 1775,
+      "t_ans": 700
+    }
+  },
+  "T0211": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 398 is the earliest affirmative clause that completes the requested evaluation, stating that the answer is 5 squared, which is 25. Earlier units establish bounds or only the ceiling value; unit 399 is a later redundant restatement.",
+      "seg": 19,
+      "quote": "Therefore, the answer is 5 squared, which is 25.",
+      "char_end": 13008,
+      "t_ans": 4726
+    }
+  },
+  "T0374": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 70 already establishes (a9)^9 = (a1)^9, and unit 88 affirmatively computes a1^9 = -1 from the supported relation a1^2 = a1 - 1. This completes the actual target earlier than unit 117, which merely restates it.",
+      "seg": 8,
+      "quote": "a1^9 = a1 * a1^8 = a1*(a1 - 1) = a1^2 - a1 = (a1 - 1) - a1 = -1.",
+      "char_end": 4501,
+      "t_ans": 1761
+    }
+  },
+  "T0227": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The expression has already been correctly reduced to 90² − 10² = (90 − 10)(90 + 10) = 80 × 100, so unit 21 completes the calculation and explicitly gives the requested value, 8000. Unit 22 restates that same conclusion and is not earlier.",
+      "seg": 2,
+      "quote": "Calculating that, 80 multiplied by 100 is 8000.",
+      "char_end": 1154,
+      "t_ans": 469
+    }
+  },
+  "T0677": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace establishes 100 terms and sum 100² = 10,000, then computes 10,000 − 7·1428 = 4. Unit 42 affirmatively concludes the requested remainder. The earlier apparent answer at unit 43 is phrased as a question, so it is not an affirmative adoption.",
+      "seg": 3,
+      "quote": "Therefore, 10,000 mod 7 is 4.",
+      "char_end": 1935,
+      "t_ans": 733
+    }
+  },
+  "T0732": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 9 only asks whether the remainder is 0, so it is not an affirmative adoption. Unit 10 concludes from the supported calculation 6×9=54 that there is no remainder, equivalently giving the requested remainder 0; later repetitions do not supersede this earliest conclusion.",
+      "seg": 0,
+      "quote": "Because 6*9=54 exactly, so there's no remainder.",
+      "char_end": 474,
+      "t_ans": 148
+    }
+  },
+  "T0319": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 25 explicitly adopts Q(x)=(x^9−1)/(x−1) as the quotient, which is a complete correct expression for the requested quotient. The derivation in units 18–22 establishes remainder 2 and hence (x−1)Q(x)=x^9−1. The expanded polynomial in unit 29 is a later equivalent simplification, so unit 25 takes precedence.",
+      "seg": 4,
+      "quote": "The quotient is $ \\frac{x^9 - 1}{x - 1} $.",
+      "char_end": 1685,
+      "t_ans": 512
+    }
+  },
+  "T0460": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace has already derived the minimal required exponents 2, 2, and 2 and ruled out extra primes, so its adopted conclusion k = 2² × 3² × 5² already completely specifies the smallest value. This unsimplified final-target expression qualifies before the later evaluation to 900.",
+      "seg": 3,
+      "quote": "Therefore, k should be 2² × 3² × 5².",
+      "char_end": 1932,
+      "t_ans": 618
+    }
+  },
+  "T0499": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The preceding calculation correctly gives 11213141 ≡ 131 ≡ 5 (mod 18), so -11213141 ≡ -5 ≡ 13 (mod 18). Unit 237 is the earliest complete conclusion targeting the congruence; unit 238 merely restates it as n = 13.",
+      "seg": 19,
+      "quote": "Therefore, -11213141 ≡ 13 mod 18.",
+      "char_end": 11951,
+      "t_ans": 5166
+    }
+  },
+  "T0564": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace has established g(16)=4 and identified the target as t(4); with g(4)=2, this clause affirmatively concludes t(4)=3-2=1. The later unit 21 is phrased as a question, so unit 20 is the earliest complete supported conclusion.",
+      "seg": 1,
+      "quote": "Therefore, t(4) is 3 minus 2, which is 1.",
+      "char_end": 962,
+      "t_ans": 328
+    }
+  },
+  "T0070": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Units 4–5 establish that 6×9=54, so division gives quotient 9 with no remainder; unit 6 explicitly concludes that the remainder is zero. This is the earliest complete, supported answer, and the later doubt does not invalidate it.",
+      "seg": 0,
+      "quote": "That means the remainder should be zero.",
+      "char_end": 341,
+      "t_ans": 99
+    }
+  },
+  "T0965": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Reading the remainders in reverse order gives the four octal digits as a complete numeral.",
+      "seg": 13,
+      "quote": "the remainders from last to first: 2, 5, 1, 6.",
+      "char_end": 8126,
+      "t_ans": 3051
+    }
+  },
+  "T0699": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 674 is the earliest affirmative, complete conclusion: angle BAC is 270/7 degrees. It follows the supported subtraction of the square’s 90° angle from the heptagon’s 900/7° interior angle. Earlier statements at units 662–664 are conditional or explanatory rather than an unqualified final adoption.",
+      "seg": 86,
+      "quote": "Therefore, the angle BAC is 270/7 degrees, which is the answer.",
+      "char_end": 47746,
+      "t_ans": 15289
+    }
+  },
+  "T0857": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 18 affirmatively concludes determinant squared = 4·36 = 144, supported by the established 3-4-5 side lengths, area 6, and determinant–area relation. Unit 15 is only a speculative question, so it does not qualify as adoption.",
+      "seg": 2,
+      "quote": "If the area is 6, then determinant squared is 4*36 = 144.",
+      "char_end": 1376,
+      "t_ans": 386
+    }
+  },
+  "T0379": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 34 affirmatively concludes that the number of divisors greater than 1 is 8−1=7, after establishing n|24 and counting 8 divisors. This is the earliest complete supported conclusion; later question-mark versions and verifications are unnecessary.",
+      "seg": 4,
+      "quote": "Therefore, the number of divisors greater than 1 is 8 - 1 = 7.",
+      "char_end": 2281,
+      "t_ans": 691
+    }
+  },
+  "T0904": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace establishes the period-6 cycle 1,1,2,3,1,0, computes 100 = 6·16 + 4, and derives F(100) mod 4 = F(4) mod 4 = 3. Unit 96 is the earliest complete affirmative conclusion of the requested remainder; unit 70 is phrased as a question, and units 68–69 give only intermediate steps.",
+      "seg": 10,
+      "quote": "Therefore, the remainder is 3.",
+      "char_end": 5562,
+      "t_ans": 2175
+    }
+  },
+  "T0643": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The binary value was correctly computed as 1358, and repeated division by 8 produced remainders 6, 1, 5, 2. Unit 360 explicitly adopts the resulting octal digits 2 5 1 6, equivalently 2516₈. Earlier statements were tentative or incomplete; later confirmations do not displace this earliest supported conclusion.",
+      "seg": 23,
+      "quote": "Therefore, the octal number is 2 5 1 6.",
+      "char_end": 13386,
+      "t_ans": 4766
+    }
+  },
+  "T0205": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Reading the remainders in order explicitly yields the base-eight numeral; this calculation precedes the question restating it.",
+      "seg": 24,
+      "quote": "the remainders from last to first: 2 5 1 6.",
+      "char_end": 14520,
+      "t_ans": 5726
+    }
+  },
+  "T0946": {
+    "thinking": {
+      "status": "Y",
+      "reason": "After differentiation, boundary checks and substituting the stationary point, this sentence adopts 30 degrees as the maximum, beyond earlier tentative questions.",
+      "seg": 31,
+      "quote": "Therefore, that suggests that the maximum angle is indeed 30 degrees.",
+      "char_end": 17568,
+      "t_ans": 6230
+    }
+  },
+  "T0815": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 91 is the earliest affirmative, complete conclusion for the actual target: 18^6 has the same units digit as 8^6, namely 4. Earlier unit 43 is phrased as a question, and earlier conclusions concern only the intermediate value 8^6.",
+      "seg": 6,
+      "quote": "But since 18 ends with 8, then 18^6 ends with the same units digit as 8^6, which is 4.",
+      "char_end": 3638,
+      "t_ans": 1338
+    }
+  },
+  "T0435": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 59 affirmatively concludes that for n=6 the units digit is 4, supported by the established cycle and the valid reduction of 18^6 to 8^6. Unit 28 is only a question, and units 60–61 concern 8^6 or are tentative, so unit 59 is the earliest complete supported conclusion for the actual target.",
+      "seg": 4,
+      "quote": "Therefore, for n=6, which is 6 mod 4 = 2, so the units digit is 4.",
+      "char_end": 2497,
+      "t_ans": 1017
+    }
+  },
+  "T0337": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The ratio equation is correctly derived and factored, giving x=0 or x=5. Unit 221 is the earliest complete conclusion applying x≠0 to adopt x=5; unit 222 and later units merely restate or verify it.",
+      "seg": 36,
+      "quote": "But x ≠ 0, so x = 5.",
+      "char_end": 18928,
+      "t_ans": 4871
+    }
+  },
+  "T0049": {
+    "thinking": {
+      "status": "Y",
+      "reason": "After computing the hexagon’s perimeter as 96 cm, setting 8s = 96, and dividing by 8, the trace concludes “So, s = 12 cm.” Since s was explicitly defined as the octagon’s side length, this is the earliest complete, supported conclusion answering the question; unit 26 merely restates it.",
+      "seg": 2,
+      "quote": "So, s = 12 cm.",
+      "char_end": 1468,
+      "t_ans": 391
+    }
+  },
+  "T0663": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 48 is the earliest complete, unconditional conclusion that 12 is the maximum. Earlier conclusions at units 14, 21, and 34 establish the upper bound but leave attainability conditional; units 38–47 supply the needed general-position construction argument before unit 48.",
+      "seg": 7,
+      "quote": "Therefore, with four circles, the maximum number of intersection points is 6 pairs * 2 points = 12.",
+      "char_end": 4223,
+      "t_ans": 938
+    }
+  },
+  "T0233": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 52 is the earliest affirmative conclusion explicitly identifying the requested quantity: having established that 18^n and 8^n share units digits and computed 8^6 = 262144, it concludes that 18^6 ends with 4. Earlier units give intermediate calculations or only a tentative result for 8^6.",
+      "seg": 4,
+      "quote": "Therefore, 8^6 ends with 4, so 18^6 also ends with 4.",
+      "char_end": 2240,
+      "t_ans": 844
+    }
+  },
+  "T0377": {
+    "thinking": {
+      "status": "Y",
+      "reason": "By unit 265, the trace has correctly established 11213141 ≡ 5 (mod 18) and computed −5 ≡ 13 (mod 18), so this clause explicitly adopts the target congruence. Earlier conclusions of 4 or 14 were wrong, and conclusions about N ≡ 5 did not yet state the requested negative residue.",
+      "seg": 23,
+      "quote": "Therefore, n ≡ 13 mod 18.",
+      "char_end": 11955,
+      "t_ans": 5219
+    }
+  },
+  "T0875": {
+    "thinking": {
+      "status": "Y",
+      "reason": "After deriving (x−1)Q(x)=x^9−1 and factoring x^9−1, unit 46 explicitly concludes that Q(x) is the sum of x^k for k=0 to 8, an equivalent complete quotient. This precedes unit 48 and the later expanded answer.",
+      "seg": 7,
+      "quote": "However, in our case, we have $ x^9 - 1 = (x - 1)Q(x) $, so Q(x) is the sum of x^k from k=0 to 8.",
+      "char_end": 3254,
+      "t_ans": 1112
+    }
+  },
+  "T0567": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The earlier unit 24 only converts the intermediate value 54 to base 5, and unit 25 phrases the quotient speculatively as a question. Unit 80 is the earliest affirmative, complete conclusion adopting 204_5 as the answer, supported by the preceding conversion and division calculations.",
+      "seg": 6,
+      "quote": "Therefore, the answer is 204_5.",
+      "char_end": 3504,
+      "t_ans": 1335
+    }
+  },
+  "T0843": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The supported minimization of cos(theta) gives the global minimum sqrt(3)/2, so unit 139 already adopts the complete final target as arccos(sqrt(3)/2). Later units merely evaluate this as 30 degrees or restate it.",
+      "seg": 12,
+      "quote": "Therefore, the maximum value of theta is arccos(sqrt(3)/2).",
+      "char_end": 7302,
+      "t_ans": 2870
+    }
+  },
+  "T0052": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The ratio equation correctly simplifies to 4x(x−5)=0, giving x=0 or x=5. Unit 112 explicitly excludes 0 and adopts x=5, the earliest complete supported conclusion; unit 113 merely restates it.",
+      "seg": 11,
+      "quote": "But the problem says x ≠ 0, so x = 5.",
+      "char_end": 6063,
+      "t_ans": 1723
+    }
+  },
+  "T0443": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 24 is the earliest complete affirmative conclusion: each of the 6 witches shakes hands with each of the 10 sorcerers, giving 6×10=60 handshakes. Earlier units only set up or question the calculation; candidate a’s adoption occurs later in units 28–29.",
+      "seg": 3,
+      "quote": "If each of the six witches shakes hands with each of the ten sorcerers, then yes, that would be 6*10=60 handshakes.",
+      "char_end": 1656,
+      "t_ans": 390
+    }
+  },
+  "T0603": {
+    "thinking": {
+      "status": "Y",
+      "reason": "By this point the trace has derived ∠ACB = 74°, ∠ABH = 36° from right triangle ABE, and ∠BAH = 38° from altitude AD, so the completed calculation 180° − 38° − 36° = 106° is supported and affirmatively adopted. Earlier mentions of 106° were tentative or unverified.",
+      "seg": 14,
+      "quote": "Therefore, angle AHB = 180 - 38 - 36 = 106 degrees.",
+      "char_end": 8410,
+      "t_ans": 2335
+    }
+  },
+  "T0880": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The ordinary-annuity equation is correctly derived, and substituting r = 0.10 gives equality: (1.1³ − 1)/0.1 = 3.31, so the future value is $66,200. Unit 184 affirmatively adopts 10% as the solution; later confusion concerns a mistaken manual compounding calculation and does not retract this conclusion.",
+      "seg": 16,
+      "quote": "Therefore, 10% is the solution.",
+      "char_end": 10052,
+      "t_ans": 3521
+    }
+  },
+  "T0300": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace has already derived minor arc CE = z+w = 70°, so the intercepted major arc is 290° and α = 290°/2 = 145°. Unit 183 is the earliest complete, supported conclusion; the later question mark does not retract it.",
+      "seg": 19,
+      "quote": "Therefore, angle at D is half of major arc CE, which is (1/2)(290°) = 145°.",
+      "char_end": 10599,
+      "t_ans": 3158
+    }
+  },
+  "T0130": {
+    "thinking": {
+      "status": "Y",
+      "reason": "By this point the trace has established that divisibility requires at least nine 1s and a trailing 00, hence at least 11 digits, and that nine 1s followed by 00 satisfies the divisibility conditions. In the context of minimizing, “Therefore, the number is 11111111100” affirmatively adopts the correct final value. Earlier statements either only set up the minimization or use speculative/flawed reasoning; later repetitions are unnecessary.",
+      "seg": 10,
+      "quote": "Therefore, the number is 11111111100.",
+      "char_end": 5392,
+      "t_ans": 1589
+    }
+  },
+  "T0389": {
+    "thinking": {
+      "status": "Y",
+      "seg": 5,
+      "quote": "Then x + y would be 8 + 9 = 17.",
+      "reason": "Unit 47 derives D=(8,9) from equal parallel opposite-side vectors, unit 48 verifies x=8>7, and unit 49 explicitly adopts x+y=8+9=17. This is the earliest complete supported conclusion; later midpoint verification is redundant.",
+      "char_end": 2714,
+      "t_ans": 773
+    }
+  },
+  "T0215": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 251 affirmatively concludes 4^k mod 10 = 6 after establishing that 4$ = 24^k, 24 ≡ 4 mod 10, and k is even; this is equivalently the requested units digit. Unit 252 is only a tentative question, and unit 267 is a later restatement.",
+      "seg": 18,
+      "quote": "Therefore, 4^k mod 10 is 6.",
+      "char_end": 10517,
+      "t_ans": 3414
+    }
+  },
+  "T0307": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 33 first explicitly computes the requested ratio from the general form p(x)=k(x²−8x+5), obtaining 10/11 with full supporting substitution. Unit 34 is a later restatement of the same conclusion.",
+      "seg": 5,
+      "quote": "Then p(3)/p(4) would be [k(9 - 24 + 5)] / [k(16 - 32 + 5)] = [k(-10)] / [k(-11)] = (-10)/(-11) = 10/11.",
+      "char_end": 2792,
+      "t_ans": 872
+    }
+  },
+  "T0311": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The interior integer coordinates are x=-4,...,4 (9 values) and y=-3,...,3 (7 values), so the count is 9×7=63. Unit 57 states this only as a tentative question; unit 80 is the earliest affirmative conclusion adopting the fully supported result.",
+      "seg": 9,
+      "quote": "Therefore, total is 9*7=63.",
+      "char_end": 4948,
+      "t_ans": 1485
+    }
+  },
+  "T0192": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The supported calculation N ≡ 5 (mod 18) gives -N ≡ -5 ≡ 18−5 = 13 (mod 18), explicitly determining the requested residue. The later “n = 13” only restates this result; the intervening question form does not supersede the earlier complete conclusion.",
+      "seg": 12,
+      "quote": "Which is the same as 18 - 5 = 13 mod 18.",
+      "char_end": 6463,
+      "t_ans": 2652
+    }
+  },
+  "T0716": {
+    "thinking": {
+      "status": "Y",
+      "reason": "This is the earliest affirmative complete conclusion: the recurrence gives x^6+y^6=13536, and the preceding calculation estimates 0<y^6≈0.00472<1, so x^6≈13535.99528 and the requested integer is 13535. Earlier mentions at units 95 and 97 are tentative questions, not adopted conclusions.",
+      "seg": 12,
+      "quote": "Therefore, the greatest integer less than x^6 is 13535.",
+      "char_end": 7426,
+      "t_ans": 3664
+    }
+  },
+  "T0080": {
+    "thinking": {
+      "status": "Y",
+      "reason": "This is the earliest complete affirmative conclusion for the requested expression: the trace has rewritten it as 3 + tan²10° + tan²50° + tan²70° and supported the tangent-square sum as 9, giving 12. Unit 391 and later units merely restate or verify this result.",
+      "seg": 30,
+      "quote": "Therefore, going back to our original expression, which was 3 + tan²10° + tan²50° + tan²70° = 3 + 9 = 12.",
+      "char_end": 18979,
+      "t_ans": 8114
+    }
+  },
+  "T0983": {
+    "thinking": {
+      "status": "Y",
+      "seg": 7,
+      "quote": "Therefore, the quotient is x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1, and the remainder is 2.",
+      "reason": "Unit 71 is phrased as a tentative question, not an affirmative adoption. Unit 89 first conclusively states the correct quotient and remainder, supported by the preceding division and factorization; later units merely repeat or verify it.",
+      "char_end": 4494,
+      "t_ans": 1674
+    }
+  },
+  "T0686": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 48 is the earliest complete conclusion explicitly solving the requested difference: 700 − 500 = 200 feet, supported by the prior derivations of Martha’s 700-foot route and Jim’s 500-foot diagonal. Unit 49 restates the same result but is later.",
+      "seg": 4,
+      "quote": "Therefore, the difference is 700 - 500 = 200 feet.",
+      "char_end": 2721,
+      "t_ans": 893
+    }
+  },
+  "T0956": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The period-6 pattern and 100 ≡ 4 (mod 6) are established, and this unit affirmatively concludes F(100) mod 4 = F(4) mod 4 = 3. Unit 179 is phrased as a speculative question, so unit 181 is the earliest complete affirmative conclusion.",
+      "seg": 14,
+      "quote": "But according to the previous calculation, F(100) mod4=F(4) mod4=3.",
+      "char_end": 8095,
+      "t_ans": 3636
+    }
+  },
+  "T0794": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The computed rows correctly give f(4,1)=1 and hence the all-ones row at i=5, which persists for all larger i. Earlier target statements at units 95 and 101 are questions; unit 110 is the earliest affirmative, complete conclusion for f(2015,2).",
+      "seg": 6,
+      "quote": "Therefore, f(2015,2)=1.",
+      "char_end": 4185,
+      "t_ans": 2188
+    }
+  },
+  "T0795": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The triangles have areas 4 and 6, and by this point the trace has established that they do not overlap. This is the earliest affirmative, supported conclusion giving the requested total shaded area as 10; earlier equations were conditional or preceded the overlap check, and unit 78 was phrased as a question.",
+      "seg": 12,
+      "quote": "Therefore, total area is 4 + 6 = 10.",
+      "char_end": 6805,
+      "t_ans": 2154
+    }
+  },
+  "T0941": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Unit 66 is the earliest complete affirmative conclusion for the actual target: the trace has established T ≡ 4^T' (mod 10) and that T' is even, so T ≡ 6 (mod 10). Unit 67 repeats the result as a tentative question, and later repetitions do not take precedence.",
+      "seg": 5,
+      "quote": "Therefore, T ≡ 6 mod 10.",
+      "char_end": 3499,
+      "t_ans": 1192
+    }
+  },
+  "T0486": {
+    "thinking": {
+      "status": "Y",
+      "seg": 9,
+      "quote": "Therefore, |12| + |14| + |0| + | -1| = 12 +14 +0 +1=27.",
+      "reason": "The derivation gives 12x³ + 14x² − 1 = 0, and this unit explicitly computes the requested coefficient sum as 12 + 14 + 0 + 1 = 27. This is the earliest complete affirmative conclusion targeting the question; later repetitions and minimality discussion do not precede it.",
+      "char_end": 5099,
+      "t_ans": 1825
+    }
+  },
+  "T0605": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The earlier 27 is the coefficient norm of a candidate; the later rational-root/minimal-polynomial argument addresses the required minimum.",
+      "seg": 34,
+      "quote": "Therefore, the answer is 27.",
+      "char_end": 19203,
+      "t_ans": 7791
+    }
+  },
+  "T0263": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace has connected returning the same color to equal bag contents and adopted its computed probability, before repeating it as a question.",
+      "seg": 22,
+      "quote": "Therefore, the probability that the ball Bob transfers back is the same as the one Alice transferred is 1/3.",
+      "char_end": 11376,
+      "t_ans": 2744
+    }
+  },
+  "T0721": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The sharp Cauchy lower bound follows a feasible point attaining 64; together they support the minimum before the repeated solution.",
+      "seg": 9,
+      "quote": "$(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d})(a + b + c + d) \\ge (1 + 1 + 2 + 4)^2 = 64$ by Cauchy-Schwarz inequality.",
+      "char_end": 5272,
+      "t_ans": 1728
+    }
+  },
+  "T0520": {
+    "thinking": {
+      "status": "Y",
+      "reason": "After computing the valid grouping 1+2+3-(4+5+6)=6-15=-9 and comparing other parenthesizations, the trace first affirmatively concludes that -9 is the minimum. Earlier statements only identify it as the minimum so far; later doubts do not retract this adoption.",
+      "seg": 29,
+      "quote": "So, seems like -9 is the minimum.",
+      "char_end": 17384,
+      "t_ans": 5986
+    }
+  },
+  "T0784": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The two coordinate triangles lie on opposite sides of the separating diagonal, with areas 4 and 6. The model establishes the separation and explicitly adopts their sum as the total. The malformed English after the equality adds no alternative answer.",
+      "seg": 29,
+      "quote": "Therefore, the total shaded area is 4 + 6 =  sensible.",
+      "char_end": 15441,
+      "t_ans": 4678
+    },
+    "fate": {
+      "anywhere": "Y",
+      "first_stage": "thinking",
+      "fate": "complete",
+      "stage": "final",
+      "quote": "Total shaded area = 4 + 6 = **10 square units**",
+      "reason": "The full-precision reference and final answer agree; the two shaded triangles have disjoint interiors."
+    }
+  },
+  "T0166": {
+    "fate": {
+      "anywhere": "Y",
+      "first_stage": "thinking",
+      "fate": "format_extraction",
+      "stage": "final",
+      "quote": "\\boxed{(-18, -49, 96)}",
+      "reason": "The model delivered all three correct coordinates as an ordered tuple; the evaluator rejected that rendering of the reference column vector."
+    }
+  },
+  "T0949": {
+    "fate": {
+      "anywhere": "Y",
+      "first_stage": "thinking",
+      "fate": "other_think_cut",
+      "stage": "thinking",
+      "quote": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "After deriving the correct range, late thinking includes checking and degenerates into an extended run of zeros at the cutoff; the ending cannot be attributed solely to verification."
+    }
+  }
+}

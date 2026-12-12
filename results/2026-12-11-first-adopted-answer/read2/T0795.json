@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 10, "quote": "So total shaded area is 4 + 6 = 10.", "reason": "The two filled triangles have areas 4 and 6 and do not overlap, so their total shaded area is 10; this is the earliest complete supported conclusion.", "char_end": 5727, "t_ans": 1822}

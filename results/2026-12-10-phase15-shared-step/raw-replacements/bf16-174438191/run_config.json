@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "script_sha256": "22d98348cc2b27d7354cc9a430d50f2699fcd0f8bc79bc52ac4bc3bfcaca5060",
+  "manifest": {
+    "path": "/root/lp-workspace/runs/shared_first_step_20261210_b/manifest.jsonl",
+    "sha256": "5a6383117eeccf5d8de9eace723a894f08cf6634310088b0b1c605a9d01ee8d1"
+  },
+  "base": "/root/lp-workspace/assets/Qwen3-4B",
+  "checkpoint": "/root/lp-workspace/assets/Qwen3-4B",
+  "model": "bf16",
+  "dtype": "bfloat16",
+  "quantization": null,
+  "seed": 174438191,
+  "max_tokens": 256,
+  "max_model_len": 18432,
+  "batch_size": 32,
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": 174438191,
+    "max_tokens": 256,
+    "skip_special_tokens": false
+  },
+  "think_open_token_id": 151667,
+  "requests_sha256": "0e60fe99cce4aff462552f9964c41e1afbbba949c9b2ca5f69970e39463ecf7d",
+  "field_definitions": {
+    "prompt_tokens": "complete vLLM input token count, including prefix",
+    "input_sha256": "sha256 of json.dumps(input_token_ids).encode('utf-8')",
+    "output": "completion text with special tokens retained",
+    "token_ids": "generated token ids"
+  },
+  "run_fingerprint": "08a6ab7e9521990a86badd1324c21cb4644709aa29083a88bfb9a1e65efc4951"
+}

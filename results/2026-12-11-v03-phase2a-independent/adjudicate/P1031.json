@@ -1,0 +1,1 @@
+["P1031", "C", "So the expression is at least 3a + 3b + something positive.", "The prefix's decomposition leaves 3a+3b plus positive bracketed terms, so this lower-bound inference is valid."]

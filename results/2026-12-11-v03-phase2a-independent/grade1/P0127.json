@@ -1,0 +1,1 @@
+["P0127", "C", "Then, (A + I)v = 0, where I is the identity matrix.", "The normal is a -1 eigenvector, so solving (A+I)v=0 is a valid new step."]

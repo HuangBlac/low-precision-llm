@@ -1,0 +1,73 @@
+{
+  "2048": {
+    "n": 64,
+    "primary_vs_fresh_reread": {
+      "00": 52,
+      "01": 1,
+      "11": 9,
+      "10": 2
+    },
+    "matching_rate": 0.953125,
+    "n_both_errors": 9,
+    "median_abs_position_disagreement": 45.0,
+    "within_128_tokens": 8
+  },
+  "4096": {
+    "n": 64,
+    "primary_vs_fresh_reread": {
+      "00": 45,
+      "11": 14,
+      "10": 4,
+      "01": 1
+    },
+    "matching_rate": 0.921875,
+    "n_both_errors": 14,
+    "median_abs_position_disagreement": 37.0,
+    "within_128_tokens": 12
+  },
+  "8192": {
+    "n": 64,
+    "primary_vs_fresh_reread": {
+      "00": 40,
+      "11": 19,
+      "10": 4,
+      "01": 1
+    },
+    "matching_rate": 0.921875,
+    "n_both_errors": 19,
+    "median_abs_position_disagreement": 45.0,
+    "within_128_tokens": 15
+  },
+  "100000": {
+    "n": 64,
+    "primary_vs_fresh_reread": {
+      "00": 39,
+      "11": 19,
+      "10": 4,
+      "01": 2
+    },
+    "matching_rate": 0.90625,
+    "n_both_errors": 19,
+    "median_abs_position_disagreement": 45.0,
+    "within_128_tokens": 15
+  },
+  "all_candidates_4096_sensitivity": {
+    "RD_bounds_pp": [
+      -3.906,
+      11.719
+    ],
+    "CI95_bounds_pp": [
+      -8.3984375,
+      16.6015625
+    ],
+    "interpretation": "Extreme sensitivity: allow every mathematically disputed candidate from every review, including ones subsequently rejected."
+  },
+  "main_challenge_cross_counts": {
+    "('error', 'error')": 135,
+    "('error', 'none')": 39,
+    "('none', 'none')": 166,
+    "('error', 'confirm')": 137,
+    "('none', 'confirm')": 516,
+    "('none', 'error')": 31
+  }
+}

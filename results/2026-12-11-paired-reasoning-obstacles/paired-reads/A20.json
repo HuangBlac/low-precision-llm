@@ -1,0 +1,58 @@
+{
+  "pid": "test/algebra/1787.json",
+  "seed": 174438191,
+  "group": "A",
+  "ids": [
+    "T0382",
+    "T0835"
+  ],
+  "delta_pre": "",
+  "case": "A20",
+  "obstacle": "关键是把“12份大餐足以供18人”换算为每份大餐相当于18/12=3/2份标准餐，再求供12人所需的大餐数12÷(3/2)=8；两条路径在这一换算上明显不同。",
+  "bf16": {
+    "account": "X先识别每份大餐可供1.5人，用12÷1.5得到8，再用比例12/18=x/12复核。此后多次重述同一换算，并一度混淆“每人得到1.5份餐”与“每份大餐含1.5份标准餐”，但最终仍确认8。",
+    "evidence": [
+      {
+        "quote": "each meal provides enough food for 18/12 = 1.5 people",
+        "start": 182,
+        "end": 199,
+        "segment": 1
+      },
+      {
+        "quote": "12/18 = x/12",
+        "start": 506,
+        "end": 515,
+        "segment": 3
+      },
+      {
+        "quote": "So, \\boxed{8} is the answer.",
+        "start": 1931,
+        "end": 1941,
+        "segment": 13
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y长期把“12份大餐足以供18人”误当成原本订了18份餐，反复在12与18之间调整，未能稳定建立大餐与标准餐的换算。第11段虽算出所需食物为原来的2/3，却未将其作用于原来的12份大餐；第20段算出每人可分1.5份餐后仍回到12，最终给出12。",
+    "evidence": [
+      {
+        "quote": "12 people need (12/18)X = (2/3)X",
+        "start": 1462,
+        "end": 1480,
+        "segment": 11
+      },
+      {
+        "quote": "each person would get 18/12 = 1.5 meals",
+        "start": 2659,
+        "end": 2674,
+        "segment": 20
+      },
+      {
+        "quote": "So, \\boxed{12} is the answer.",
+        "start": 2891,
+        "end": 2902,
+        "segment": 21
+      }
+    ]
+  }
+}

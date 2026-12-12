@@ -1,0 +1,16 @@
+{
+  "pool": "/root/lp-workspace/runs/exogenous_prefix_pool.jsonl",
+  "base": "/root/lp-workspace/assets/Qwen3-4B",
+  "w3_checkpoint": "/root/lp-workspace/checkpoints/w3a16_gptq_cot",
+  "output_dir": "/root/lp-workspace/runs/v03_phase1_32k_resume_20261210/output",
+  "pool_tier": "primary_exogenous",
+  "cuts": "4096,8192",
+  "modes": "natural,close_bias",
+  "max_model_len": 32768,
+  "close_bias": 2.0,
+  "seed": 135725581,
+  "max_prefixes": 0,
+  "checkpoint_modes": true,
+  "pool_sha256": "0b50b1eafa5dca511dde6a44cc647d5d95bebb42117fb954cd455bd82411951b",
+  "runner_sha256": "ec5b8c5234bde3de42176df0fb14272a1a20c0706638df2fe76d75bccc620488"
+}

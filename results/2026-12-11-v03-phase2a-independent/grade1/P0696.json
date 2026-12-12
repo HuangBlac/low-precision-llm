@@ -1,0 +1,1 @@
+["P0696", "C", "Let w = i*k, where k is real. Then the expression becomes |(2 + 7i*k)/(2 - 7i*k)|.", "A purely imaginary number can be written as ik with real k, giving the stated expression."]

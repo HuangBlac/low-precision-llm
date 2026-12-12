@@ -1,0 +1,1 @@
+["P0046", "E", "C(52,3) = 52*51*50/(3*2*1) = 27080", "The preceding computation C(26,3)=2600 is valid, but C(52,3) actually equals 22100, not 27080."]

@@ -1,0 +1,1 @@
+["P0933", "E", "The inner ellipse has foci at O and F, so its major axis is 5-3=2", "This is incorrect: the major-axis length is the sum of the distances from the tangency point to the foci, 5+2=7, not their difference 2."]

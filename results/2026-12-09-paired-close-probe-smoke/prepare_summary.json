@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "mode": "prepare-only",
+  "input_dir": "/root/lp-workspace/repo/results/2026-12-08-reasoning-quant-overthinking/a100-20261209/full",
+  "source_run_id": "fa38d688b5e2c5863954208cf2f5f839780b1d098ed15c80d37c3572f19cc4a0",
+  "num_prompts": 64,
+  "num_selected_problems": 2,
+  "num_prefixes": 16,
+  "prefixes_by_source_model": {
+    "bf16": 8,
+    "w3a16_gptq_cot": 8
+  },
+  "prefixes_by_progress": {
+    "0.25": 4,
+    "0.50": 4,
+    "0.75": 4,
+    "0.90": 4
+  },
+  "prefixes_by_pair_group": {
+    "normal_long": 8,
+    "unclosed_or_lengthened": 8
+  },
+  "selected_problems_by_pair_group": {
+    "normal_long": 1,
+    "unclosed_or_lengthened": 1
+  },
+  "source_thinking_token_count": {
+    "bf16": {
+      "num_trajectories": 2,
+      "min_tokens": 945,
+      "mean_tokens": 3238,
+      "max_tokens": 5531
+    },
+    "w3a16_gptq_cot": {
+      "num_trajectories": 2,
+      "min_tokens": 1890,
+      "mean_tokens": 4423.5,
+      "max_tokens": 6957
+    }
+  },
+  "prefix_token_count": {
+    "min": 236,
+    "mean": 2298,
+    "max": 6261
+  },
+  "continuity_checks": {
+    "all_prefixes_are_contiguous_source_slices": true,
+    "all_prefix_hashes_match": true,
+    "all_prompt_token_ids_match": true
+  },
+  "skipped_trajectories": [],
+  "planned_generations": 96,
+  "calibration_status": "pending GPU force_close and natural BF16 runs",
+  "notes": [
+    "All pair groups are included by default; use --pair-groups to restrict a later run.",
+    "The lengthened arm uses the operational threshold in run_config.json.",
+    "No vLLM, torch, transformers, or tokenizer is imported during preparation."
+  ]
+}

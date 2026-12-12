@@ -1,0 +1,1 @@
+["P0128", "E", "Since a, b, c are collinear, c must be a scalar multiple of a.", "This is incorrect: collinearity of three vectors does not require c to be a scalar multiple of a."]

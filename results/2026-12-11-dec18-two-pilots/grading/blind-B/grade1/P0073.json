@@ -1,0 +1,1 @@
+["P0073", "E", "Then x = 5.7 / 99 = 57/99 = 19/33.", "The first equality is valid, but 5.7/99 equals 57/990=19/330, not 57/99=19/33."]

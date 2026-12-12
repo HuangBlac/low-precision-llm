@@ -1,0 +1,1 @@
+["P0119", "E", "The number of qualifying pairs is 2C2 + 2C2 + 2C1*2C1 = 1 + 1 + 4 = 6.", "The twenty-plus-smaller-bill term is incorrect: there are 2 twenties and 6 smaller bills, giving 12 such pairs, not 4."]

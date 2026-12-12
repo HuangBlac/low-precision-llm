@@ -1,0 +1,1 @@
+["P0872", "E", "The area is (2sqrt(3))^2 = 12.", "The first new checkable assertion incorrectly treats the rectangle as a square with both sides 2√3; its horizontal side is 2, so the area is 4√3."]

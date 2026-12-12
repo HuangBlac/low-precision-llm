@@ -1,0 +1,1 @@
+["P1267", "C", "\\frac{\\frac{1}{\\sin \\theta}}{\\sin \\theta} = \\frac{1}{\\sin \\theta} \\times \\frac{1}{\\sin \\theta} = \\frac{1}{\\sin^2 \\theta}", "Substituting csc θ = 1/sin θ correctly simplifies the first term."]

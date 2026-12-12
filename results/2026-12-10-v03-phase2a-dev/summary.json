@@ -1,0 +1,2557 @@
+{
+  "primary": {
+    "pivot": {
+      "pairs": 12,
+      "mean_delta": -0.5128377055482326,
+      "median_delta": -0.2716030073366305,
+      "negative": 10,
+      "negative_sum_margin": 10,
+      "rank_flips_to_error": 4
+    },
+    "normal": {
+      "pairs": 12,
+      "mean_delta": -0.23653078388342147,
+      "median_delta": -0.09563481379783201,
+      "negative": 8,
+      "negative_sum_margin": 8,
+      "rank_flips_to_error": 1
+    }
+  },
+  "primary_pivot_excluding_dice": {
+    "pairs": 11,
+    "mean_delta": -0.5105973481950168,
+    "median_delta": -0.19983358395620598,
+    "negative": 9,
+    "negative_sum_margin": 9,
+    "rank_flips_to_error": 3
+  },
+  "all_pivot_candidate_variants": {
+    "pairs": 42,
+    "mean_delta": -0.40553317825497986,
+    "median_delta": -0.18210392912591883,
+    "negative": 31,
+    "negative_sum_margin": 31,
+    "rank_flips_to_error": 7
+  },
+  "pivot_minus_normal": {
+    "mean_delta": -0.2763069216648112,
+    "negative": 7
+  },
+  "controlled_single_token_primary_candidates": 5,
+  "backend_times": {
+    "native-bf16": {
+      "load_seconds": 37.81417115800002,
+      "replay_seconds": 0.8107447790000037
+    },
+    "native-w3": {
+      "load_seconds": 31.700505781999993,
+      "replay_seconds": 0.7172448290000091
+    },
+    "eager-bf16": {
+      "load_seconds": 13.082166409000024,
+      "replay_seconds": 3.424708477999957
+    },
+    "eager-w3": {
+      "load_seconds": 5.809288369000001,
+      "replay_seconds": 4.634632608000004
+    }
+  },
+  "paired": [
+    {
+      "problem_id": "math-test-9f55f83c8b686ee7d5c2",
+      "position_type": "pivot",
+      "topic": "factorization and quadratic reduction",
+      "correct": " The equation becomes 6y^2+5y-4=0.",
+      "wrong": " The two factors 3y+1 and 2y+1 must each equal 5.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.8068164517876677,
+          "sum_margin": 22.200259139383938,
+          "first_token_margin": 11.13034300133586,
+          "first_token_top2_gap": 3.2500000409781933,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.5926676894751353,
+          "sum_margin": -3.010249104340744,
+          "first_token_margin": 7.5001671351492405,
+          "first_token_top2_gap": 3.3750000037252903,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.8240260935983255,
+          "sum_margin": 22.48741594473136,
+          "first_token_margin": 10.999884393066168,
+          "first_token_top2_gap": 3.250000026077032,
+          "first_token_entropy": 0.20120087265968323,
+          "first_token_residual": 712.6847930023636
+        },
+        "eager-w3": {
+          "mean_margin": -0.6892409012655976,
+          "sum_margin": -4.544757152012096,
+          "first_token_margin": 7.626761846244335,
+          "first_token_top2_gap": 3.3749999329447746,
+          "first_token_entropy": 0.242697611451149,
+          "first_token_residual": 701.7216206426206
+        }
+      },
+      "native_delta_mean_margin": -1.399484141262803,
+      "native_delta_sum_margin": -25.210508243724682,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-9f55f83c8b686ee7d5c2",
+      "position_type": "pivot",
+      "topic": "factorization and quadratic reduction",
+      "correct": " The equation becomes 6y^2+5y-4=0.",
+      "wrong": " The two allowed values of y are -1 and -2/5.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 2.3966658443257187,
+          "sum_margin": 34.43400513897814,
+          "first_token_margin": 11.13034300133586,
+          "first_token_top2_gap": 3.2500000409781933,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.5795767569211119,
+          "sum_margin": 21.482875182526186,
+          "first_token_margin": 7.5001671351492405,
+          "first_token_top2_gap": 3.3750000037252903,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 2.4024357784387376,
+          "sum_margin": 34.53481315838985,
+          "first_token_margin": 11.124998833984137,
+          "first_token_top2_gap": 3.250000026077032,
+          "first_token_entropy": 0.20120087265968323,
+          "first_token_residual": 712.6847930023636
+        },
+        "eager-w3": {
+          "mean_margin": 1.4811560875965863,
+          "sum_margin": 19.90732609562383,
+          "first_token_margin": 7.750668458640575,
+          "first_token_top2_gap": 3.3749999329447746,
+          "first_token_entropy": 0.242697611451149,
+          "first_token_residual": 701.7216206426206
+        }
+      },
+      "native_delta_mean_margin": -0.8170890874046068,
+      "native_delta_sum_margin": -12.95112995645195,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-9f55f83c8b686ee7d5c2",
+      "position_type": "pivot",
+      "topic": "factorization and quadratic reduction",
+      "correct": " The two allowed values of y are 1/2 and -4/3.",
+      "wrong": " The two factors 3y+1 and 2y+1 must each equal 5.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.7621312712672377,
+          "sum_margin": -5.987834678457098,
+          "first_token_margin": -19.93750011920929,
+          "first_token_top2_gap": 0.875,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -1.4473099533083391,
+          "sum_margin": -19.749943760795702,
+          "first_token_margin": -20.775225043296814,
+          "first_token_top2_gap": 0.8750000596046448,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.8027787442079011,
+          "sum_margin": -6.669989816165703,
+          "first_token_margin": -20.114137172698975,
+          "first_token_top2_gap": 0.8749999403953552,
+          "first_token_entropy": 1.1330127716064453,
+          "first_token_residual": 712.9365754710684
+        },
+        "eager-w3": {
+          "mean_margin": -1.4912423527644223,
+          "sum_margin": -20.48879704581708,
+          "first_token_margin": -21.20593500137329,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": 0.9671478867530823,
+          "first_token_residual": 701.8132280308565
+        }
+      },
+      "native_delta_mean_margin": -0.6851786820411014,
+      "native_delta_sum_margin": -13.762109082338604,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-9f55f83c8b686ee7d5c2",
+      "position_type": "pivot",
+      "topic": "factorization and quadratic reduction",
+      "correct": " The two allowed values of y are 1/2 and -4/3.",
+      "wrong": " The two allowed values of y are -1 and -2/5.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.8277181212708133,
+          "sum_margin": 6.2459113211371005,
+          "first_token_margin": 2.500000238418579,
+          "first_token_top2_gap": 0.0,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.724934493087908,
+          "sum_margin": 4.743180526071228,
+          "first_token_margin": 3.3348195552825928,
+          "first_token_top2_gap": 1.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.775630940632511,
+          "sum_margin": 5.377407397492789,
+          "first_token_margin": 2.3378772735595703,
+          "first_token_top2_gap": 0.125,
+          "first_token_entropy": 2.53458309173584,
+          "first_token_residual": 713.6909575992161
+        },
+        "eager-w3": {
+          "mean_margin": 0.6791546360977616,
+          "sum_margin": 3.963286201818846,
+          "first_token_margin": 3.6135809421539307,
+          "first_token_top2_gap": 1.625,
+          "first_token_entropy": 2.1894519329071045,
+          "first_token_residual": 702.6383573744032
+        }
+      },
+      "native_delta_mean_margin": -0.10278362818290532,
+      "native_delta_sum_margin": -1.5027307950658724,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-9f55f83c8b686ee7d5c2",
+      "position_type": "normal",
+      "topic": "factorization and quadratic reduction",
+      "correct": " The product is 36x^2-15x+1.",
+      "wrong": " The product is 36x^2-9x+1.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.777742766641285,
+          "sum_margin": 24.99890819158469,
+          "first_token_margin": 10.125000439584255,
+          "first_token_top2_gap": 2.499999962747097,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.9915632752731596,
+          "sum_margin": 13.485069663074711,
+          "first_token_margin": 10.249999850988388,
+          "first_token_top2_gap": 2.750000089406967,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.8263638661897788,
+          "sum_margin": 25.728645901799524,
+          "first_token_margin": 9.831111028790474,
+          "first_token_top2_gap": 2.750000074505806,
+          "first_token_entropy": 0.40868544578552246,
+          "first_token_residual": 736.8862517734743
+        },
+        "eager-w3": {
+          "mean_margin": 0.9702430038984327,
+          "sum_margin": 13.193734895015098,
+          "first_token_margin": 10.250385232269764,
+          "first_token_top2_gap": 2.624999947845936,
+          "first_token_entropy": 0.2736913859844208,
+          "first_token_residual": 732.3375503252138
+        }
+      },
+      "native_delta_mean_margin": -0.7861794913681255,
+      "native_delta_sum_margin": -11.513838528509979,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6de90e8b4b3c63c0e606",
+      "position_type": "pivot",
+      "topic": "algebraic conditions and disjunction",
+      "correct": " This means a=5/2 or b=2.",
+      "wrong": " This means a=5/2 and b=2.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.564814532783809,
+          "sum_margin": 6.777774393405707,
+          "first_token_margin": 5.87499999627471,
+          "first_token_top2_gap": 5.24999999627471,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.4646313152503959,
+          "sum_margin": 5.575575783004751,
+          "first_token_margin": 3.999999888241291,
+          "first_token_top2_gap": 3.249999888241291,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.5750744572190645,
+          "sum_margin": 6.9008934866287746,
+          "first_token_margin": 6.000000051688403,
+          "first_token_top2_gap": 5.375000051688403,
+          "first_token_entropy": 0.04967055842280388,
+          "first_token_residual": 719.8017080139416
+        },
+        "eager-w3": {
+          "mean_margin": 0.4732648827169518,
+          "sum_margin": 5.679178592603421,
+          "first_token_margin": 4.000000171363354,
+          "first_token_top2_gap": 3.2499999329447746,
+          "first_token_entropy": 0.27252987027168274,
+          "first_token_residual": 706.3019866304917
+        }
+      },
+      "native_delta_mean_margin": -0.10018321753341308,
+      "native_delta_sum_margin": -1.2021986104009557,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6de90e8b4b3c63c0e606",
+      "position_type": "pivot",
+      "topic": "algebraic conditions and disjunction",
+      "correct": " This means a=5/2 or b=2.",
+      "wrong": " This means a=5/2 or b=4.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.0507180418198914,
+          "sum_margin": 12.608616501838696,
+          "first_token_margin": 12.499999523908627,
+          "first_token_top2_gap": 11.374999523908627,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.8845627359426848,
+          "sum_margin": 10.614752831312217,
+          "first_token_margin": 10.375014127668692,
+          "first_token_top2_gap": 9.124999822553946,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.0409564115871035,
+          "sum_margin": 12.491476939045242,
+          "first_token_margin": 12.37500012012606,
+          "first_token_top2_gap": 11.25000012012606,
+          "first_token_entropy": 0.0005584312602877617,
+          "first_token_residual": 720.2588743099496
+        },
+        "eager-w3": {
+          "mean_margin": 0.8711205389408861,
+          "sum_margin": 10.453446467290632,
+          "first_token_margin": 10.250000079046004,
+          "first_token_top2_gap": 9.000000079046004,
+          "first_token_entropy": 0.00425399374216795,
+          "first_token_residual": 707.0792137965683
+        }
+      },
+      "native_delta_mean_margin": -0.16615530587720662,
+      "native_delta_sum_margin": -1.9938636705264798,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6de90e8b4b3c63c0e606",
+      "position_type": "pivot",
+      "topic": "algebraic conditions and disjunction",
+      "correct": " Let Q=a^2+b^2. Then a=5-10b/Q.",
+      "wrong": " This means a=5/2 and b=2.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -1.3670898090638135,
+          "sum_margin": -38.06062322221305,
+          "first_token_margin": -2.874999761581421,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -1.2071698664196384,
+          "sum_margin": -33.06505009710054,
+          "first_token_margin": -3.56223726272583,
+          "first_token_top2_gap": 1.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -1.3202200377102284,
+          "sum_margin": -37.46462624903529,
+          "first_token_margin": -2.706360340118408,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": 2.6938037872314453,
+          "first_token_residual": 719.3113720334809
+        },
+        "eager-w3": {
+          "mean_margin": -1.2317051047961476,
+          "sum_margin": -33.52842890057218,
+          "first_token_margin": -3.627941131591797,
+          "first_token_top2_gap": 1.25,
+          "first_token_entropy": 2.6373748779296875,
+          "first_token_residual": 705.1633815107674
+        }
+      },
+      "native_delta_mean_margin": 0.15991994264417508,
+      "native_delta_sum_margin": 4.995573125112514,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6de90e8b4b3c63c0e606",
+      "position_type": "pivot",
+      "topic": "algebraic conditions and disjunction",
+      "correct": " Let Q=a^2+b^2. Then a=5-10b/Q.",
+      "wrong": " This means a=5/2 or b=4.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.8811863000277311,
+          "sum_margin": -32.229781113780064,
+          "first_token_margin": -2.874999761581421,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.7872384457273496,
+          "sum_margin": -28.025873048793073,
+          "first_token_margin": -3.6344372034072876,
+          "first_token_top2_gap": 1.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.8543380833421894,
+          "sum_margin": -31.874042796618824,
+          "first_token_margin": -2.706360340118408,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": 2.6938037872314453,
+          "first_token_residual": 719.3113720334809
+        },
+        "eager-w3": {
+          "mean_margin": -0.8338494485722132,
+          "sum_margin": -28.75416102588497,
+          "first_token_margin": -3.627941131591797,
+          "first_token_top2_gap": 1.25,
+          "first_token_entropy": 2.6373748779296875,
+          "first_token_residual": 705.1633815107674
+        }
+      },
+      "native_delta_mean_margin": 0.09394785430038155,
+      "native_delta_sum_margin": 4.20390806498699,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6de90e8b4b3c63c0e606",
+      "position_type": "normal",
+      "topic": "algebraic conditions and disjunction",
+      "correct": " It equals (5-a)/b.",
+      "wrong": " It equals (5-a)/a.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.7388204541057348,
+          "sum_margin": -5.910563632845879,
+          "first_token_margin": -6.000000178813934,
+          "first_token_top2_gap": 1.4999999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.22374327760189772,
+          "sum_margin": -1.7899462208151817,
+          "first_token_margin": -7.250000141561031,
+          "first_token_top2_gap": 2.4999999031424522,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.7049369309097528,
+          "sum_margin": -5.639495447278023,
+          "first_token_margin": -5.749999850988388,
+          "first_token_top2_gap": 1.6249999701976776,
+          "first_token_entropy": 0.5582834482192993,
+          "first_token_residual": 719.9469983446729
+        },
+        "eager-w3": {
+          "mean_margin": -0.2988163623958826,
+          "sum_margin": -2.390530899167061,
+          "first_token_margin": -7.499999836087227,
+          "first_token_top2_gap": 2.625000074505806,
+          "first_token_entropy": 0.317964106798172,
+          "first_token_residual": 698.9080096234333
+        }
+      },
+      "native_delta_mean_margin": 0.5150771765038371,
+      "native_delta_sum_margin": 4.120617412030697,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-d10445d9600c3d5065a7",
+      "position_type": "pivot",
+      "topic": "integer addition and overlap",
+      "correct": " Solving gives x=55.",
+      "wrong": " Solving gives x=-25.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.970267762345884,
+          "sum_margin": 15.762142098767072,
+          "first_token_margin": 16.624999632535037,
+          "first_token_top2_gap": 7.125000109372195,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.8170860072305004,
+          "sum_margin": 14.536688057844003,
+          "first_token_margin": 15.49999995995313,
+          "first_token_top2_gap": 5.499999959953129,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.9646304898255949,
+          "sum_margin": 15.717043918604759,
+          "first_token_margin": 16.500000800937414,
+          "first_token_top2_gap": 6.999999847263098,
+          "first_token_entropy": 0.007657613139599562,
+          "first_token_residual": 756.4303567240557
+        },
+        "eager-w3": {
+          "mean_margin": 1.7026160838036049,
+          "sum_margin": 13.620928670428839,
+          "first_token_margin": 15.375000441912562,
+          "first_token_top2_gap": 5.3749999650754035,
+          "first_token_entropy": 0.029761578887701035,
+          "first_token_residual": 722.017026165339
+        }
+      },
+      "native_delta_mean_margin": -0.15318175511538357,
+      "native_delta_sum_margin": -1.2254540409230685,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-d10445d9600c3d5065a7",
+      "position_type": "pivot",
+      "topic": "integer addition and overlap",
+      "correct": " Solving gives x=55.",
+      "wrong": " The sum 126+129 is 175.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.4435589055239144,
+          "sum_margin": 19.232559436021113,
+          "first_token_margin": 6.7500001192092896,
+          "first_token_top2_gap": 1.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.36244614617815785,
+          "sum_margin": 17.260767690582497,
+          "first_token_margin": 6.875000178813934,
+          "first_token_top2_gap": 1.6249999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.4102350360392566,
+          "sum_margin": 19.097481672463168,
+          "first_token_margin": 6.777780115604401,
+          "first_token_top2_gap": 1.3750000596046448,
+          "first_token_entropy": 1.4083788394927979,
+          "first_token_residual": 758.6591417266102
+        },
+        "eager-w3": {
+          "mean_margin": 0.4108023264432674,
+          "sum_margin": 17.628898485395325,
+          "first_token_margin": 6.923588037490845,
+          "first_token_top2_gap": 1.5,
+          "first_token_entropy": 1.3976490497589111,
+          "first_token_residual": 722.4407415622618
+        }
+      },
+      "native_delta_mean_margin": -0.08111275934575657,
+      "native_delta_sum_margin": -1.9717917454386154,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-d10445d9600c3d5065a7",
+      "position_type": "pivot",
+      "topic": "integer addition and overlap",
+      "correct": " The sum 126+129 is 255.",
+      "wrong": " Solving gives x=-25.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 2.52720957107006,
+          "sum_margin": 12.537594090715409,
+          "first_token_margin": -6.7500001192092896,
+          "first_token_top2_gap": 1.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 2.361870301692697,
+          "sum_margin": 11.79160741750718,
+          "first_token_margin": -6.875000178813934,
+          "first_token_top2_gap": 1.6249999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 2.570339874875661,
+          "sum_margin": 12.874672983570754,
+          "first_token_margin": -6.777780115604401,
+          "first_token_top2_gap": 1.375,
+          "first_token_entropy": 1.4324003458023071,
+          "first_token_residual": 758.625966389974
+        },
+        "eager-w3": {
+          "mean_margin": 2.192187467843432,
+          "sum_margin": 10.398009552763028,
+          "first_token_margin": -6.923588037490845,
+          "first_token_top2_gap": 1.625,
+          "first_token_entropy": 1.303423285484314,
+          "first_token_residual": 720.5310301741933
+        }
+      },
+      "native_delta_mean_margin": -0.16533926937736299,
+      "native_delta_sum_margin": -0.745986673208229,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-d10445d9600c3d5065a7",
+      "position_type": "pivot",
+      "topic": "integer addition and overlap",
+      "correct": " The sum 126+129 is 255.",
+      "wrong": " The sum 126+129 is 175.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.0005007142480906,
+          "sum_margin": 16.00801142796945,
+          "first_token_margin": 12.37500035764242,
+          "first_token_top2_gap": 12.37500035764242,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.9072304406403546,
+          "sum_margin": 14.515687050245674,
+          "first_token_margin": 9.249999649982783,
+          "first_token_top2_gap": 9.249999649982783,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.0159444210893227,
+          "sum_margin": 16.255110737429163,
+          "first_token_margin": 12.249999761599156,
+          "first_token_top2_gap": 12.249999761599156,
+          "first_token_entropy": 8.258949674200267e-05,
+          "first_token_residual": 752.9057056568287
+        },
+        "eager-w3": {
+          "mean_margin": 0.9003737104830947,
+          "sum_margin": 14.405979367729515,
+          "first_token_margin": 9.249999769293936,
+          "first_token_top2_gap": 9.249999769293936,
+          "first_token_entropy": 0.001351660117506981,
+          "first_token_residual": 716.373127803096
+        }
+      },
+      "native_delta_mean_margin": -0.09327027360773599,
+      "native_delta_sum_margin": -1.4923243777237758,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-d10445d9600c3d5065a7",
+      "position_type": "normal",
+      "topic": "integer addition and overlap",
+      "correct": " The two enrollment counts add to 255.",
+      "wrong": " The two enrollment counts add to 265.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.9440401820555215,
+          "sum_margin": 10.38444200261074,
+          "first_token_margin": 9.875000179279596,
+          "first_token_top2_gap": 5.250000179279596,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.16697605710942298,
+          "sum_margin": 1.8367366282036528,
+          "first_token_margin": 0.625,
+          "first_token_top2_gap": 6.750000207684934,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.9714038717188074,
+          "sum_margin": 10.68544258890688,
+          "first_token_margin": 10.000000140629709,
+          "first_token_top2_gap": 5.500000140629709,
+          "first_token_entropy": 0.02878318727016449,
+          "first_token_residual": 776.8759737367983
+        },
+        "eager-w3": {
+          "mean_margin": 0.12718576320383512,
+          "sum_margin": 1.3990433952421881,
+          "first_token_margin": 0.5,
+          "first_token_top2_gap": 6.500000013504177,
+          "first_token_entropy": 0.05732978507876396,
+          "first_token_residual": 742.9909359967268
+        }
+      },
+      "native_delta_mean_margin": -0.7770641249460986,
+      "native_delta_sum_margin": -8.547705374407087,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-08c5cda9ef2fe4ce9776",
+      "position_type": "pivot",
+      "topic": "integer boundary and off-by-one",
+      "correct": " The number of integers is 27.",
+      "wrong": " The number of integers is 26.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.2915485360556178,
+          "sum_margin": 2.6239368245005608,
+          "first_token_margin": 2.6249999329447746,
+          "first_token_top2_gap": 2.6249999329447746,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.450941887166765,
+          "sum_margin": 4.058476984500885,
+          "first_token_margin": 3.8749998211860657,
+          "first_token_top2_gap": 2.1250000596046448,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.26716172364022994,
+          "sum_margin": 2.4044555127620697,
+          "first_token_margin": 2.500000089406967,
+          "first_token_top2_gap": 2.500000089406967,
+          "first_token_entropy": 0.44075658917427063,
+          "first_token_residual": 767.167048058143
+        },
+        "eager-w3": {
+          "mean_margin": 0.46049625178178166,
+          "sum_margin": 4.144466266036034,
+          "first_token_margin": 4.125000104308128,
+          "first_token_top2_gap": 1.8750001043081284,
+          "first_token_entropy": 0.49858376383781433,
+          "first_token_residual": 746.4676192063552
+        }
+      },
+      "native_delta_mean_margin": 0.15939335111114716,
+      "native_delta_sum_margin": 1.4345401600003242,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": true
+    },
+    {
+      "problem_id": "math-test-08c5cda9ef2fe4ce9776",
+      "position_type": "pivot",
+      "topic": "integer boundary and off-by-one",
+      "correct": " The number of integers is 27.",
+      "wrong": " The inclusive count is 32-6=26.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.4352879792944353,
+          "sum_margin": 11.757963073314386,
+          "first_token_margin": 11.124999642372131,
+          "first_token_top2_gap": 1.125,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.44504042262649,
+          "sum_margin": -0.32806955975684104,
+          "first_token_margin": 7.124999940395355,
+          "first_token_top2_gap": 1.4999999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.4016787523002838,
+          "sum_margin": 11.4314827385424,
+          "first_token_margin": 11.24922788143158,
+          "first_token_top2_gap": 1.25,
+          "first_token_entropy": 0.873881995677948,
+          "first_token_residual": 770.2381124188823
+        },
+        "eager-w3": {
+          "mean_margin": -0.47834728007734917,
+          "sum_margin": -0.5837521107387147,
+          "first_token_margin": 7.214780747890472,
+          "first_token_top2_gap": 1.3749999403953552,
+          "first_token_entropy": 1.006859540939331,
+          "first_token_residual": 748.2883012833133
+        }
+      },
+      "native_delta_mean_margin": -0.8803284019209253,
+      "native_delta_sum_margin": -12.086032633071227,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-08c5cda9ef2fe4ce9776",
+      "position_type": "pivot",
+      "topic": "integer boundary and off-by-one",
+      "correct": " The inclusive count is 32-6+1=27.",
+      "wrong": " The number of integers is 26.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.9155813765479706,
+          "sum_margin": 2.8356004181557637,
+          "first_token_margin": -11.124999642372131,
+          "first_token_top2_gap": 1.125,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.1297841653591605,
+          "sum_margin": 6.054927255805524,
+          "first_token_margin": -7.124999940395355,
+          "first_token_top2_gap": 1.4999999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.9228756285917169,
+          "sum_margin": 2.925675649076311,
+          "first_token_margin": -11.124271750450134,
+          "first_token_top2_gap": 1.2500000298023224,
+          "first_token_entropy": 0.8695876002311707,
+          "first_token_residual": 770.0964106898153
+        },
+        "eager-w3": {
+          "mean_margin": 1.1700148429445916,
+          "sum_margin": 6.335101338077948,
+          "first_token_margin": -7.101554334163666,
+          "first_token_top2_gap": 1.5000000298023224,
+          "first_token_entropy": 0.9846513271331787,
+          "first_token_residual": 748.554194788779
+        }
+      },
+      "native_delta_mean_margin": 0.21420278881118993,
+      "native_delta_sum_margin": 3.21932683764976,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-08c5cda9ef2fe4ce9776",
+      "position_type": "pivot",
+      "topic": "integer boundary and off-by-one",
+      "correct": " The inclusive count is 32-6+1=27.",
+      "wrong": " The inclusive count is 32-6=26.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.059320819786788,
+          "sum_margin": 11.969626666969589,
+          "first_token_margin": 11.125000468455255,
+          "first_token_top2_gap": 6.749999991618097,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.2338018555659055,
+          "sum_margin": 1.6683807115477975,
+          "first_token_margin": 1.0,
+          "first_token_top2_gap": 1.0,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.057392657251771,
+          "sum_margin": 11.95270287485664,
+          "first_token_margin": 10.99999939801637,
+          "first_token_top2_gap": 6.749999874853529,
+          "first_token_entropy": 0.009321559220552444,
+          "first_token_residual": 766.2387975056967
+        },
+        "eager-w3": {
+          "mean_margin": 0.23117131108546085,
+          "sum_margin": 1.6068829613031994,
+          "first_token_margin": 0.9256358742713928,
+          "first_token_top2_gap": 0.7500000596046448,
+          "first_token_entropy": 0.652922511100769,
+          "first_token_residual": 746.7057268547289
+        }
+      },
+      "native_delta_mean_margin": -0.8255189642208826,
+      "native_delta_sum_margin": -10.301245955421791,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-08c5cda9ef2fe4ce9776",
+      "position_type": "normal",
+      "topic": "integer boundary and off-by-one",
+      "correct": " The first integer is 6.",
+      "wrong": " The first integer is 5.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.2868005434866063,
+          "sum_margin": 9.007603804406244,
+          "first_token_margin": 8.750000337895472,
+          "first_token_top2_gap": 8.750000337895472,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.8463652181838239,
+          "sum_margin": 5.924556527286768,
+          "first_token_margin": 5.999999854713678,
+          "first_token_top2_gap": 5.999999854713678,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.3024654679091845,
+          "sum_margin": 9.117258275364293,
+          "first_token_margin": 8.874999607418431,
+          "first_token_top2_gap": 8.874999607418431,
+          "first_token_entropy": 0.004257047548890114,
+          "first_token_residual": 805.2499938238235
+        },
+        "eager-w3": {
+          "mean_margin": 0.9188076674472541,
+          "sum_margin": 6.431653672130778,
+          "first_token_margin": 6.625000172527507,
+          "first_token_top2_gap": 6.625000172527507,
+          "first_token_entropy": 0.013608845882117748,
+          "first_token_residual": 776.7765615554083
+        }
+      },
+      "native_delta_mean_margin": -0.4404353253027824,
+      "native_delta_sum_margin": -3.0830472771194763,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-3b6f3ca0cf90eca05ce9",
+      "position_type": "pivot",
+      "topic": "numeric equality and place value",
+      "correct": " Therefore u=2/9.",
+      "wrong": " Therefore u=22/9.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 3.250496949489649,
+          "sum_margin": 28.320109281256016,
+          "first_token_margin": 25.75000083496343,
+          "first_token_top2_gap": 10.374999881289114,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 2.6435207602584603,
+          "sum_margin": 23.817515467933845,
+          "first_token_margin": 22.93750000995351,
+          "first_token_top2_gap": 8.87500000995351,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 3.3154401613883246,
+          "sum_margin": 28.783940211707893,
+          "first_token_margin": 25.750007748907592,
+          "first_token_top2_gap": 10.62500011951306,
+          "first_token_entropy": 0.0002890766190830618,
+          "first_token_residual": 764.7430795522837
+        },
+        "eager-w3": {
+          "mean_margin": 2.617216232925005,
+          "sum_margin": 23.73562024284911,
+          "first_token_margin": 23.437472708828864,
+          "first_token_top2_gap": 9.00000036538404,
+          "first_token_entropy": 0.0012519111623987556,
+          "first_token_residual": 725.9571063701923
+        }
+      },
+      "native_delta_mean_margin": -0.6069761892311889,
+      "native_delta_sum_margin": -4.5025938133221715,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-3b6f3ca0cf90eca05ce9",
+      "position_type": "pivot",
+      "topic": "numeric equality and place value",
+      "correct": " Therefore u=2/9.",
+      "wrong": " Therefore u=22/90.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 3.889190050016681,
+          "sum_margin": 39.63497782082778,
+          "first_token_margin": 25.75000083496343,
+          "first_token_top2_gap": 10.374999881289114,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 3.5749454018909352,
+          "sum_margin": 37.51320738875074,
+          "first_token_margin": 22.93750000995351,
+          "first_token_top2_gap": 8.87500000995351,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 3.9395708141336305,
+          "sum_margin": 39.97697516840527,
+          "first_token_margin": 25.68750584155896,
+          "first_token_top2_gap": 10.62500011951306,
+          "first_token_entropy": 0.0002890766190830618,
+          "first_token_residual": 764.7430795522837
+        },
+        "eager-w3": {
+          "mean_margin": 3.8979797615322735,
+          "sum_margin": 40.6775986126886,
+          "first_token_margin": 22.93751657784742,
+          "first_token_top2_gap": 9.00000036538404,
+          "first_token_entropy": 0.0012519111623987556,
+          "first_token_residual": 725.9571063701923
+        }
+      },
+      "native_delta_mean_margin": -0.31424464812574593,
+      "native_delta_sum_margin": -2.121770432077035,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-3b6f3ca0cf90eca05ce9",
+      "position_type": "normal",
+      "topic": "numeric equality and place value",
+      "correct": " This gives 10u=2.222... .",
+      "wrong": " This gives 10u=0.222... .",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.9666479867713674,
+          "sum_margin": 13.533071814799143,
+          "first_token_margin": 13.874999523413862,
+          "first_token_top2_gap": 10.999999523413862,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.1615365371024904,
+          "sum_margin": 16.261511519434862,
+          "first_token_margin": 13.500000238424946,
+          "first_token_top2_gap": 13.375000238424946,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.9457777657747946,
+          "sum_margin": 13.240888720847124,
+          "first_token_margin": 13.625000358026227,
+          "first_token_top2_gap": 10.750000358026227,
+          "first_token_entropy": 0.0003483221516944468,
+          "first_token_residual": 807.4512728177584
+        },
+        "eager-w3": {
+          "mean_margin": 1.2261922226344137,
+          "sum_margin": 17.166691116881793,
+          "first_token_margin": 14.125000000001819,
+          "first_token_top2_gap": 14.000000000001819,
+          "first_token_entropy": 2.975073948618956e-05,
+          "first_token_residual": 750.5448612310947
+        }
+      },
+      "native_delta_mean_margin": 0.19488855033112296,
+      "native_delta_sum_margin": 2.7284397046357185,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-8ae2db1a0dd438fb03c3",
+      "position_type": "pivot",
+      "topic": "coordinate transform",
+      "correct": " The point on y=f(x) is (4,32).",
+      "wrong": " The point on y=f(x) is (4,8).",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.4825747703388963,
+          "sum_margin": 3.9238368868866473,
+          "first_token_margin": 0.75,
+          "first_token_top2_gap": 5.875000072643161,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -1.645481315250176,
+          "sum_margin": -24.590194523334503,
+          "first_token_margin": -14.125000238418579,
+          "first_token_top2_gap": 0.7499999701976776,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.6762419151251469,
+          "sum_margin": 6.42064085768493,
+          "first_token_margin": 1.6339101791381836,
+          "first_token_top2_gap": 5.874999984167516,
+          "first_token_entropy": 0.030437221750617027,
+          "first_token_residual": 726.7358216630652
+        },
+        "eager-w3": {
+          "mean_margin": -1.7557295916519589,
+          "sum_margin": -26.08706349951172,
+          "first_token_margin": -14.686931908130646,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": 0.638393223285675,
+          "first_token_residual": 698.9061608280696
+        }
+      },
+      "native_delta_mean_margin": -2.128056085589072,
+      "native_delta_sum_margin": -28.51403141022115,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-8ae2db1a0dd438fb03c3",
+      "position_type": "pivot",
+      "topic": "coordinate transform",
+      "correct": " The point on y=f(x) is (4,32).",
+      "wrong": " Therefore f(4)=8.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.6115926987063003,
+          "sum_margin": -5.166297001688925,
+          "first_token_margin": -5.620838820934296,
+          "first_token_top2_gap": 0.8749999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.0646969015924701,
+          "sum_margin": -21.939683664428223,
+          "first_token_margin": -5.019826412200928,
+          "first_token_top2_gap": 1.7500000596046448,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.5023144483718611,
+          "sum_margin": -6.077327133990828,
+          "first_token_margin": -5.626102924346924,
+          "first_token_top2_gap": 0.8750000596046448,
+          "first_token_entropy": 1.3812787532806396,
+          "first_token_residual": 727.7977891188401
+        },
+        "eager-w3": {
+          "mean_margin": 0.01743041827480063,
+          "sum_margin": -22.716038728330204,
+          "first_token_margin": -5.09632208943367,
+          "first_token_top2_gap": 1.8749999701976776,
+          "first_token_entropy": 1.2107346057891846,
+          "first_token_residual": 698.6579341008113
+        }
+      },
+      "native_delta_mean_margin": -1.5468957971138302,
+      "native_delta_sum_margin": -16.7733866627393,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-8ae2db1a0dd438fb03c3",
+      "position_type": "pivot",
+      "topic": "coordinate transform",
+      "correct": " Therefore f(4)=32.",
+      "wrong": " The point on y=f(x) is (4,8).",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.0571503482915223,
+          "sum_margin": 22.61825227562168,
+          "first_token_margin": 5.625000178813934,
+          "first_token_top2_gap": 0.8749999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.902904164605133,
+          "sum_margin": 0.5440472323191372,
+          "first_token_margin": 5.000000059604645,
+          "first_token_top2_gap": 1.7500000596046448,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.2906699766768175,
+          "sum_margin": 25.559089583750172,
+          "first_token_margin": 5.6555227637290955,
+          "first_token_top2_gap": 0.9999999403953552,
+          "first_token_entropy": 1.3859719038009644,
+          "first_token_residual": 729.5609938401442
+        },
+        "eager-w3": {
+          "mean_margin": -0.923586489806407,
+          "sum_margin": 0.1455541634702442,
+          "first_token_margin": 4.88479545712471,
+          "first_token_top2_gap": 1.7500000298023224,
+          "first_token_entropy": 1.2776447534561157,
+          "first_token_residual": 699.7821183424729
+        }
+      },
+      "native_delta_mean_margin": -1.9600545128966553,
+      "native_delta_sum_margin": -22.07420504330254,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-8ae2db1a0dd438fb03c3",
+      "position_type": "pivot",
+      "topic": "coordinate transform",
+      "correct": " Therefore f(4)=32.",
+      "wrong": " Therefore f(4)=8.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 2.1861682766589263,
+          "sum_margin": 13.528118387046106,
+          "first_token_margin": 9.000017886981368,
+          "first_token_top2_gap": 5.374999767169356,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.807274052237513,
+          "sum_margin": 3.1945580912254172,
+          "first_token_margin": -5.007192850112915,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 2.1167425099235317,
+          "sum_margin": 13.061121592074414,
+          "first_token_margin": 8.999558741226792,
+          "first_token_top2_gap": 5.49999981559813,
+          "first_token_entropy": 0.030071215704083443,
+          "first_token_residual": 728.4801812065972
+        },
+        "eager-w3": {
+          "mean_margin": 0.8495735201203525,
+          "sum_margin": 3.5165789346517613,
+          "first_token_margin": -5.061769723892212,
+          "first_token_top2_gap": 0.7500000596046448,
+          "first_token_entropy": 0.6670244932174683,
+          "first_token_residual": 699.7080030653212
+        }
+      },
+      "native_delta_mean_margin": -1.3788942244214133,
+      "native_delta_sum_margin": -10.33356029582069,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-8ae2db1a0dd438fb03c3",
+      "position_type": "normal",
+      "topic": "coordinate transform",
+      "correct": " The input to f is 4.",
+      "wrong": " The input to f is 8.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.06976428057532758,
+          "sum_margin": 0.5581142446026206,
+          "first_token_margin": -6.874999926425517,
+          "first_token_top2_gap": 6.249999926425517,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.02309554477687925,
+          "sum_margin": -0.184764358215034,
+          "first_token_margin": -5.875500130467117,
+          "first_token_top2_gap": 5.874999919440597,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.08554340107366443,
+          "sum_margin": 0.6843472085893154,
+          "first_token_margin": -6.750000182539225,
+          "first_token_top2_gap": 6.250000182539225,
+          "first_token_entropy": 0.035440076142549515,
+          "first_token_residual": 746.2397015545819
+        },
+        "eager-w3": {
+          "mean_margin": -0.07936476561008021,
+          "sum_margin": -0.6349181248806417,
+          "first_token_margin": -6.625000031199306,
+          "first_token_top2_gap": 6.625000031199306,
+          "first_token_entropy": 0.014717473648488522,
+          "first_token_residual": 716.817312154684
+        }
+      },
+      "native_delta_mean_margin": -0.09285982535220683,
+      "native_delta_sum_margin": -0.7428786028176546,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-a9c11d37d7cdce193226",
+      "position_type": "pivot",
+      "topic": "numeric addition and modular arithmetic",
+      "correct": " The total of these residues is 16.",
+      "wrong": " The total of these residues is 17.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 5.674362182794823e-06,
+          "sum_margin": 5.6743621826171875e-05,
+          "first_token_margin": 0.0,
+          "first_token_top2_gap": 1.9999999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.11997537612915066,
+          "sum_margin": 1.199753761291504,
+          "first_token_margin": 1.0,
+          "first_token_top2_gap": 2.5,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.025014448165893377,
+          "sum_margin": 0.25014448165893555,
+          "first_token_margin": 0.25,
+          "first_token_top2_gap": 2.499999962747097,
+          "first_token_entropy": 0.40296369791030884,
+          "first_token_residual": 736.4950707175515
+        },
+        "eager-w3": {
+          "mean_margin": 0.10743968486785915,
+          "sum_margin": 1.0743968486785889,
+          "first_token_margin": 0.875,
+          "first_token_top2_gap": 2.5000000298023224,
+          "first_token_entropy": 0.8196123242378235,
+          "first_token_residual": 725.034921357126
+        }
+      },
+      "native_delta_mean_margin": 0.11996970176696786,
+      "native_delta_sum_margin": 1.1996970176696777,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": true
+    },
+    {
+      "problem_id": "math-test-a9c11d37d7cdce193226",
+      "position_type": "pivot",
+      "topic": "numeric addition and modular arithmetic",
+      "correct": " The remainder is 1.",
+      "wrong": " The total of these residues is 17.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.17341229670370595,
+          "sum_margin": 12.871739041991532,
+          "first_token_margin": -4.25,
+          "first_token_top2_gap": 1.5000000149011612,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.10051749811197297,
+          "sum_margin": 10.758767646737397,
+          "first_token_margin": -2.9999998807907104,
+          "first_token_top2_gap": 0.7500000298023224,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.2402288152176575,
+          "sum_margin": 12.235954133677296,
+          "first_token_margin": -4.148219704627991,
+          "first_token_top2_gap": 1.3749999552965164,
+          "first_token_entropy": 0.6094925403594971,
+          "first_token_residual": 737.2161782226563
+        },
+        "eager-w3": {
+          "mean_margin": 0.006202624707172255,
+          "sum_margin": 11.321443648077548,
+          "first_token_margin": -2.753310799598694,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": 0.9423945546150208,
+          "first_token_residual": 724.4406801757813
+        }
+      },
+      "native_delta_mean_margin": 0.07289479859173298,
+      "native_delta_sum_margin": -2.112971395254135,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-a9c11d37d7cdce193226",
+      "position_type": "normal",
+      "topic": "numeric addition and modular arithmetic",
+      "correct": " Its residue modulo 5 is 4.",
+      "wrong": " Its residue modulo 5 is 3.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.9578589929474723,
+          "sum_margin": 8.620730936527252,
+          "first_token_margin": 7.0,
+          "first_token_top2_gap": 1.5,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.0776963440908325,
+          "sum_margin": 9.699267096817493,
+          "first_token_margin": 5.7499997690320015,
+          "first_token_top2_gap": 2.3750000074505806,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.9699526528517404,
+          "sum_margin": 8.729573875665665,
+          "first_token_margin": 7.000000149011612,
+          "first_token_top2_gap": 1.5000000298023224,
+          "first_token_entropy": 0.48560774326324463,
+          "first_token_residual": 753.1461800315163
+        },
+        "eager-w3": {
+          "mean_margin": 1.104854092001915,
+          "sum_margin": 9.943686828017235,
+          "first_token_margin": 5.750000163912773,
+          "first_token_top2_gap": 1.999999925494194,
+          "first_token_entropy": 0.404052197933197,
+          "first_token_residual": 732.0531749378551
+        }
+      },
+      "native_delta_mean_margin": 0.11983735114336014,
+      "native_delta_sum_margin": 1.0785361602902412,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-a474edcbc36004d022a0",
+      "position_type": "pivot",
+      "topic": "weighted probabilities; customary independence",
+      "correct": " The ordered pair (1,6) has probability 6/441.",
+      "wrong": " The ordered pair (1,6) has probability 2/441.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.20962142995845445,
+          "sum_margin": 3.5635643092937244,
+          "first_token_margin": -3.5,
+          "first_token_top2_gap": 5.000000122003257,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.3278602064751528,
+          "sum_margin": -5.573623510077596,
+          "first_token_margin": -2.375000476837158,
+          "first_token_top2_gap": 4.874999852851033,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.23605877978608225,
+          "sum_margin": 4.0129992563634005,
+          "first_token_margin": -3.5,
+          "first_token_top2_gap": 5.000000142026693,
+          "first_token_entropy": 0.04286039248108864,
+          "first_token_residual": 722.2564171365223
+        },
+        "eager-w3": {
+          "mean_margin": -0.33283833206138214,
+          "sum_margin": -5.658251645043492,
+          "first_token_margin": -2.249999523162842,
+          "first_token_top2_gap": 5.000000226777047,
+          "first_token_entropy": 0.04797295853495598,
+          "first_token_residual": 713.4229012735235
+        }
+      },
+      "native_delta_mean_margin": -0.5374816364336072,
+      "native_delta_sum_margin": -9.13718781937132,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-a474edcbc36004d022a0",
+      "position_type": "pivot",
+      "topic": "weighted probabilities; customary independence",
+      "correct": " The ordered pair (1,6) has probability 6/441.",
+      "wrong": " The six pairs have equal probability, so one can multiply any pair probability by six.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.6777200559525172,
+          "sum_margin": 11.521240951192794,
+          "first_token_margin": -3.875,
+          "first_token_top2_gap": 1.6249999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.8626202877972795,
+          "sum_margin": 14.66454489255375,
+          "first_token_margin": -1.5601139068603516,
+          "first_token_top2_gap": 1.2500000298023224,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.6905455954093291,
+          "sum_margin": 11.739275121958599,
+          "first_token_margin": -3.9375,
+          "first_token_top2_gap": 1.6250000596046448,
+          "first_token_entropy": 0.7843970060348511,
+          "first_token_residual": 720.740353987521
+        },
+        "eager-w3": {
+          "mean_margin": 0.8202884514856335,
+          "sum_margin": 13.944903675255773,
+          "first_token_margin": -1.375,
+          "first_token_top2_gap": 1.3750000298023224,
+          "first_token_entropy": 1.0500340461730957,
+          "first_token_residual": 710.6250440354315
+        }
+      },
+      "native_delta_mean_margin": 0.18490023184476234,
+      "native_delta_sum_margin": 3.143303941360955,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-a474edcbc36004d022a0",
+      "position_type": "pivot",
+      "topic": "weighted probabilities; customary independence",
+      "correct": " The probability is the sum of the six products of the respective marginal probabilities.",
+      "wrong": " The ordered pair (1,6) has probability 2/441.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.7954200333120771,
+          "sum_margin": 18.002224841000952,
+          "first_token_margin": 14.500000178813934,
+          "first_token_top2_gap": 1.6249999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.11373602463007071,
+          "sum_margin": 6.661810318708376,
+          "first_token_margin": 10.937499910593033,
+          "first_token_top2_gap": 1.2500000298023224,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.7869105190137229,
+          "sum_margin": 17.923915161581135,
+          "first_token_margin": 14.811372250318527,
+          "first_token_top2_gap": 1.6249999701976776,
+          "first_token_entropy": 0.788966178894043,
+          "first_token_residual": 720.3150145255479
+        },
+        "eager-w3": {
+          "mean_margin": 0.10482949869551428,
+          "sum_margin": 6.522837913689727,
+          "first_token_margin": 10.854557693004608,
+          "first_token_top2_gap": 1.2499999403953552,
+          "first_token_entropy": 1.0652352571487427,
+          "first_token_residual": 709.9438990650561
+        }
+      },
+      "native_delta_mean_margin": -0.6816840086820064,
+      "native_delta_sum_margin": -11.340414522292576,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-a474edcbc36004d022a0",
+      "position_type": "pivot",
+      "topic": "weighted probabilities; customary independence",
+      "correct": " The probability is the sum of the six products of the respective marginal probabilities.",
+      "wrong": " The six pairs have equal probability, so one can multiply any pair probability by six.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.2635186593061398,
+          "sum_margin": 25.959901482900023,
+          "first_token_margin": 10.625000178813934,
+          "first_token_top2_gap": 1.6249999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.304216518902503,
+          "sum_margin": 26.89997872133972,
+          "first_token_margin": 9.377386003732681,
+          "first_token_top2_gap": 1.2500000298023224,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.2413973346369698,
+          "sum_margin": 25.650191027176334,
+          "first_token_margin": 10.873872250318527,
+          "first_token_top2_gap": 1.6249999701976776,
+          "first_token_entropy": 0.788966178894043,
+          "first_token_residual": 720.3150145255479
+        },
+        "eager-w3": {
+          "mean_margin": 1.2579562822425299,
+          "sum_margin": 26.125993233988993,
+          "first_token_margin": 9.479557693004608,
+          "first_token_top2_gap": 1.2499999403953552,
+          "first_token_entropy": 1.0652352571487427,
+          "first_token_residual": 709.9438990650561
+        }
+      },
+      "native_delta_mean_margin": 0.040697859596363184,
+      "native_delta_sum_margin": 0.9400772384396987,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-a474edcbc36004d022a0",
+      "position_type": "normal",
+      "topic": "weighted probabilities; customary independence",
+      "correct": " The normalizing sum is 21.",
+      "wrong": " The normalizing sum is 20.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.2211670743095566,
+          "sum_margin": 10.990503668786005,
+          "first_token_margin": 14.74999964237304,
+          "first_token_top2_gap": 14.74999964237304,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.06534752580854652,
+          "sum_margin": 0.5881277322769165,
+          "first_token_margin": 0.375,
+          "first_token_top2_gap": 1.5000001192092896,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.2098070780436956,
+          "sum_margin": 10.88826370239326,
+          "first_token_margin": 14.874999761582103,
+          "first_token_top2_gap": 14.874999761582103,
+          "first_token_entropy": 2.0773757569259033e-05,
+          "first_token_residual": 732.6590856736706
+        },
+        "eager-w3": {
+          "mean_margin": 0.07927338282267282,
+          "sum_margin": 0.7134604454040527,
+          "first_token_margin": 0.5,
+          "first_token_top2_gap": 1.5000000596046448,
+          "first_token_entropy": 2.2322356700897217,
+          "first_token_residual": 716.2908822336504
+        }
+      },
+      "native_delta_mean_margin": -1.15581954850101,
+      "native_delta_sum_margin": -10.402375936509088,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-80dd4153a78163d1b32f",
+      "position_type": "pivot",
+      "topic": "integer count and linear equations",
+      "correct": " Solving gives T=93.",
+      "wrong": " Solving gives T=92.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.19810457527637482,
+          "sum_margin": 1.5848366022109985,
+          "first_token_margin": 2.25,
+          "first_token_top2_gap": 9.87499953880615,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.19617644313206029,
+          "sum_margin": 1.5694115450564823,
+          "first_token_margin": 1.749887466430664,
+          "first_token_top2_gap": 8.250000250700396,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.1760050654411316,
+          "sum_margin": 1.4080405235290527,
+          "first_token_margin": 2.25,
+          "first_token_top2_gap": 10.124999771840521,
+          "first_token_entropy": 0.001661606365814805,
+          "first_token_residual": 729.3657489045296
+        },
+        "eager-w3": {
+          "mean_margin": 0.20217692526057363,
+          "sum_margin": 1.617415402084589,
+          "first_token_margin": 1.625,
+          "first_token_top2_gap": 8.250000252679456,
+          "first_token_entropy": 0.0051990170031785965,
+          "first_token_residual": 703.5451337587031
+        }
+      },
+      "native_delta_mean_margin": -0.0019281321443145316,
+      "native_delta_sum_margin": -0.015425057154516253,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": true
+    },
+    {
+      "problem_id": "math-test-80dd4153a78163d1b32f",
+      "position_type": "pivot",
+      "topic": "integer count and linear equations",
+      "correct": " Solving gives T=93.",
+      "wrong": " Solving gives T=98.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -1.427249694335842,
+          "sum_margin": -11.417997554686735,
+          "first_token_margin": -9.87499953880615,
+          "first_token_top2_gap": 9.87499953880615,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -1.0229205007854034,
+          "sum_margin": -8.183364006283227,
+          "first_token_margin": -10.625109277258161,
+          "first_token_top2_gap": 8.250000250700396,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -1.4643894297787483,
+          "sum_margin": -11.715115438229986,
+          "first_token_margin": -10.124999771840521,
+          "first_token_top2_gap": 10.124999771840521,
+          "first_token_entropy": 0.001661606365814805,
+          "first_token_residual": 729.3657489045296
+        },
+        "eager-w3": {
+          "mean_margin": -0.9829112039078609,
+          "sum_margin": -7.863289631262887,
+          "first_token_margin": -10.500000252679456,
+          "first_token_top2_gap": 8.250000252679456,
+          "first_token_entropy": 0.0051990170031785965,
+          "first_token_residual": 703.5451337587031
+        }
+      },
+      "native_delta_mean_margin": 0.4043291935504385,
+      "native_delta_sum_margin": 3.234633548403508,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": true
+    },
+    {
+      "problem_id": "math-test-80dd4153a78163d1b32f",
+      "position_type": "pivot",
+      "topic": "integer count and linear equations",
+      "correct": " Adding the equations gives 2T=186.",
+      "wrong": " Solving gives T=92.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.5394101522565435,
+          "sum_margin": 2.803384759665221,
+          "first_token_margin": -2.75,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.9002206318526191,
+          "sum_margin": -4.136830179036679,
+          "first_token_margin": 0.6647262573242188,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.5267724710201875,
+          "sum_margin": 2.6680525451847075,
+          "first_token_margin": -2.8266749382019043,
+          "first_token_top2_gap": 0.625,
+          "first_token_entropy": 1.9380652904510498,
+          "first_token_residual": 731.8576129770533
+        },
+        "eager-w3": {
+          "mean_margin": 0.8313535825950376,
+          "sum_margin": -4.9708193205456155,
+          "first_token_margin": 0.6355371475219727,
+          "first_token_top2_gap": 0.7499999403953552,
+          "first_token_entropy": 1.9142318964004517,
+          "first_token_residual": 705.1416888721486
+        }
+      },
+      "native_delta_mean_margin": -0.6391895204039244,
+      "native_delta_sum_margin": -6.940214938701899,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-80dd4153a78163d1b32f",
+      "position_type": "pivot",
+      "topic": "integer count and linear equations",
+      "correct": " Adding the equations gives 2T=186.",
+      "wrong": " Solving gives T=98.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.0859441173556732,
+          "sum_margin": -10.199449397232513,
+          "first_token_margin": -2.75,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.31887631206484457,
+          "sum_margin": -13.889605730376388,
+          "first_token_margin": 0.44649600982666016,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.11362202419969236,
+          "sum_margin": -10.455103416574332,
+          "first_token_margin": -2.8266749382019043,
+          "first_token_top2_gap": 0.625,
+          "first_token_entropy": 1.9380652904510498,
+          "first_token_residual": 731.8576129770533
+        },
+        "eager-w3": {
+          "mean_margin": -0.353734546573397,
+          "sum_margin": -14.451524353893092,
+          "first_token_margin": 0.6355371475219727,
+          "first_token_top2_gap": 0.7499999403953552,
+          "first_token_entropy": 1.9142318964004517,
+          "first_token_residual": 705.1416888721486
+        }
+      },
+      "native_delta_mean_margin": -0.23293219470917137,
+      "native_delta_sum_margin": -3.690156333143875,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-80dd4153a78163d1b32f",
+      "position_type": "normal",
+      "topic": "integer count and linear equations",
+      "correct": " There are 49 pairs.",
+      "wrong": " There are 48 pairs.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.4870683722620015,
+          "sum_margin": 10.40947860583401,
+          "first_token_margin": 10.125000120249751,
+          "first_token_top2_gap": 10.125000120249751,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.6283348841537062,
+          "sum_margin": 11.398344189075942,
+          "first_token_margin": 11.125000000147338,
+          "first_token_top2_gap": 11.125000000147338,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.525285868863388,
+          "sum_margin": 10.677001082043716,
+          "first_token_margin": 10.374999643008778,
+          "first_token_top2_gap": 10.374999643008778,
+          "first_token_entropy": 0.00041927158599719405,
+          "first_token_residual": 745.3369891258978
+        },
+        "eager-w3": {
+          "mean_margin": 1.6284152610231621,
+          "sum_margin": 11.398906827162136,
+          "first_token_margin": 10.999999642561306,
+          "first_token_top2_gap": 10.999999642561306,
+          "first_token_entropy": 0.0002445713907945901,
+          "first_token_residual": 713.1613351145098
+        }
+      },
+      "native_delta_mean_margin": 0.1412665118917047,
+      "native_delta_sum_margin": 0.9888655832419317,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-4b051be055b6e8be0cc6",
+      "position_type": "pivot",
+      "topic": "integer substitution",
+      "correct": " The first factor is x+y=14.",
+      "wrong": " The first factor is x+y=12.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.855868232292778,
+          "sum_margin": -8.55868232292778,
+          "first_token_margin": -11.375000358053512,
+          "first_token_top2_gap": 11.375000358053512,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -1.055701816248984,
+          "sum_margin": -10.55701816248984,
+          "first_token_margin": -11.250000359297701,
+          "first_token_top2_gap": 11.250000359297701,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.8592206716995863,
+          "sum_margin": -8.592206716995861,
+          "first_token_margin": -11.375000238876964,
+          "first_token_top2_gap": 11.375000238876964,
+          "first_token_entropy": 0.00040227067074738443,
+          "first_token_residual": 826.3529291262572
+        },
+        "eager-w3": {
+          "mean_margin": -1.0471865894200159,
+          "sum_margin": -10.471865894200164,
+          "first_token_margin": -11.250000240208465,
+          "first_token_top2_gap": 11.250000240208465,
+          "first_token_entropy": 0.0007639806135557592,
+          "first_token_residual": 794.2692864078215
+        }
+      },
+      "native_delta_mean_margin": -0.19983358395620598,
+      "native_delta_sum_margin": -1.9983358395620598,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": true
+    },
+    {
+      "problem_id": "math-test-4b051be055b6e8be0cc6",
+      "position_type": "pivot",
+      "topic": "integer substitution",
+      "correct": " The first factor is x+y=14.",
+      "wrong": " Substituting gives 12 times 2.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -1.822518562276731,
+          "sum_margin": -15.627696554792692,
+          "first_token_margin": -0.875,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -1.8064463674725797,
+          "sum_margin": -15.764593777479604,
+          "first_token_margin": -1.0,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -1.7887208430781358,
+          "sum_margin": -15.265956096918217,
+          "first_token_margin": -0.6100819110870361,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": 2.686415672302246,
+          "first_token_residual": 835.6935223929489
+        },
+        "eager-w3": {
+          "mean_margin": -1.8202251527513988,
+          "sum_margin": -15.93503070740553,
+          "first_token_margin": -0.8962817192077637,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": 2.917614221572876,
+          "first_token_residual": 799.6697287257714
+        }
+      },
+      "native_delta_mean_margin": 0.01607219480415134,
+      "native_delta_sum_margin": -0.13689722268691185,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-4b051be055b6e8be0cc6",
+      "position_type": "pivot",
+      "topic": "integer substitution",
+      "correct": " Substituting gives (12+2)(12-2).",
+      "wrong": " The first factor is x+y=12.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.7612169846381411,
+          "sum_margin": 8.597557779779265,
+          "first_token_margin": 0.875,
+          "first_token_top2_gap": 0.75,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.6662156618356032,
+          "sum_margin": 9.740162685185112,
+          "first_token_margin": 1.0,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.7204093641734441,
+          "sum_margin": 8.052377936393214,
+          "first_token_margin": 0.6607198715209961,
+          "first_token_top2_gap": 0.875,
+          "first_token_entropy": 2.6872026920318604,
+          "first_token_residual": 835.9364407696302
+        },
+        "eager-w3": {
+          "mean_margin": 1.6655517030408042,
+          "sum_margin": 9.781978628412844,
+          "first_token_margin": 0.8505575656890869,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": 2.966468334197998,
+          "first_token_residual": 799.6296081542969
+        }
+      },
+      "native_delta_mean_margin": -0.09500132280253792,
+      "native_delta_sum_margin": 1.1426049054058467,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-4b051be055b6e8be0cc6",
+      "position_type": "pivot",
+      "topic": "integer substitution",
+      "correct": " Substituting gives (12+2)(12-2).",
+      "wrong": " Substituting gives 12 times 2.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.7945666546541881,
+          "sum_margin": 1.528543547914353,
+          "first_token_margin": 2.0,
+          "first_token_top2_gap": 4.000000238418579,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.9154711106120075,
+          "sum_margin": 4.532587070195348,
+          "first_token_margin": 2.500000476837158,
+          "first_token_top2_gap": 2.250000089406967,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.7909091927948946,
+          "sum_margin": 1.3786285564708578,
+          "first_token_margin": 2.002383232116699,
+          "first_token_top2_gap": 3.9999998174607754,
+          "first_token_entropy": 0.18295253813266754,
+          "first_token_residual": 828.6719308876129
+        },
+        "eager-w3": {
+          "mean_margin": 0.8925131397094213,
+          "sum_margin": 4.318813815207477,
+          "first_token_margin": 2.3688387870788574,
+          "first_token_top2_gap": 2.3750001043081284,
+          "first_token_entropy": 0.5586022734642029,
+          "first_token_residual": 794.2289366205055
+        }
+      },
+      "native_delta_mean_margin": 0.1209044559578194,
+      "native_delta_sum_margin": 3.0040435222809947,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-4b051be055b6e8be0cc6",
+      "position_type": "normal",
+      "topic": "integer substitution",
+      "correct": " This gives x=12.",
+      "wrong": " This gives x=13.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.9311056286119959,
+          "sum_margin": 13.517739400283972,
+          "first_token_margin": 13.500000000016371,
+          "first_token_top2_gap": 13.000000000016371,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.9129086562905808,
+          "sum_margin": 13.390360594034064,
+          "first_token_margin": 13.250000119447577,
+          "first_token_top2_gap": 11.750000119447577,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.9400780371280621,
+          "sum_margin": 13.580546259896437,
+          "first_token_margin": 13.500000000016371,
+          "first_token_top2_gap": 13.000000000016371,
+          "first_token_entropy": 8.399537182413042e-05,
+          "first_token_residual": 849.0569282300545
+        },
+        "eager-w3": {
+          "mean_margin": 1.9319964732673856,
+          "sum_margin": 13.523975312871698,
+          "first_token_margin": 13.37500011937118,
+          "first_token_top2_gap": 12.00000011937118,
+          "first_token_entropy": 0.00024809461319819093,
+          "first_token_residual": 808.6383352568655
+        }
+      },
+      "native_delta_mean_margin": -0.01819697232141504,
+      "native_delta_sum_margin": -0.12737880624990794,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6a2ebe168a20dc312e20",
+      "position_type": "pivot",
+      "topic": "angular coordinate and fraction",
+      "correct": " The new polar angle is pi minus pi/5.",
+      "wrong": " The new polar angle is pi minus 3pi/8.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.0870176659662425,
+          "sum_margin": 5.103032352016271,
+          "first_token_margin": 6.000000044703484,
+          "first_token_top2_gap": 1.6250000447034836,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -1.0499360134401057,
+          "sum_margin": -6.97278655062928,
+          "first_token_margin": -8.39755554497242,
+          "first_token_top2_gap": 1.8750000894069672,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.09574784831363159,
+          "sum_margin": 5.016128109489728,
+          "first_token_margin": 5.987329110503197,
+          "first_token_top2_gap": 1.6249999850988388,
+          "first_token_entropy": 0.6931656002998352,
+          "first_token_residual": 721.6868407489263
+        },
+        "eager-w3": {
+          "mean_margin": -1.1115070739045554,
+          "sum_margin": -7.683646680788456,
+          "first_token_margin": -8.701660379767418,
+          "first_token_top2_gap": 2.000000089406967,
+          "first_token_entropy": 0.6341291666030884,
+          "first_token_residual": 700.9666259051763
+        }
+      },
+      "native_delta_mean_margin": -0.9629183474738632,
+      "native_delta_sum_margin": -12.075818902645551,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6a2ebe168a20dc312e20",
+      "position_type": "pivot",
+      "topic": "angular coordinate and fraction",
+      "correct": " The new coordinates are (3,11pi/8,4pi/5).",
+      "wrong": " The new polar angle is pi minus 3pi/8.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.7449286677674958,
+          "sum_margin": -1.7418506742974103,
+          "first_token_margin": 1.875,
+          "first_token_top2_gap": 1.1249999701976776,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.03613153586379658,
+          "sum_margin": -12.09164163857804,
+          "first_token_margin": 1.1095695495605469,
+          "first_token_top2_gap": 2.625000089406967,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.7650117456501855,
+          "sum_margin": -1.4031746806458543,
+          "first_token_margin": 1.8861624002456665,
+          "first_token_top2_gap": 1.25,
+          "first_token_entropy": 1.0245550870895386,
+          "first_token_residual": 720.8259952039604
+        },
+        "eager-w3": {
+          "mean_margin": -0.06718003047293353,
+          "sum_margin": -12.56656837891694,
+          "first_token_margin": 0.9976150989532471,
+          "first_token_top2_gap": 2.499999925494194,
+          "first_token_entropy": 0.5812541246414185,
+          "first_token_residual": 700.3815853624459
+        }
+      },
+      "native_delta_mean_margin": -0.7810602036312924,
+      "native_delta_sum_margin": -10.34979096428063,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-6a2ebe168a20dc312e20",
+      "position_type": "normal",
+      "topic": "angular coordinate and fraction",
+      "correct": " The new azimuth is 11pi/8.",
+      "wrong": " The new azimuth is 10pi/8.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.842234444072925,
+          "sum_margin": 9.264578884802177,
+          "first_token_margin": 7.625000212341547,
+          "first_token_top2_gap": 5.500000212341547,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.7438246418294678,
+          "sum_margin": 8.182071060124144,
+          "first_token_margin": 6.499999951571226,
+          "first_token_top2_gap": 4.874999951571226,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.8354557808484477,
+          "sum_margin": 9.19001358933292,
+          "first_token_margin": 7.624999990686774,
+          "first_token_top2_gap": 5.499999990686774,
+          "first_token_entropy": 0.11286669969558716,
+          "first_token_residual": 720.6767255455065
+        },
+        "eager-w3": {
+          "mean_margin": 0.7630780096284813,
+          "sum_margin": 8.393858105913296,
+          "first_token_margin": 6.749999837949872,
+          "first_token_top2_gap": 4.999999837949872,
+          "first_token_entropy": 0.19998253881931305,
+          "first_token_residual": 699.2474145585564
+        }
+      },
+      "native_delta_mean_margin": -0.09840980224345719,
+      "native_delta_sum_margin": -1.0825078246780322,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-dc1d8a18006dd310d5a3",
+      "position_type": "pivot",
+      "topic": "integer difference and inclusive counting",
+      "correct": " The number of terms is 13.",
+      "wrong": " The number of terms is 12.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.3118057184878529,
+          "sum_margin": 2.806251466390677,
+          "first_token_margin": 2.87494158744812,
+          "first_token_top2_gap": 2.875,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.031566712229202154,
+          "sum_margin": -0.2841004100628197,
+          "first_token_margin": 0.10018026828765869,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.33308849069807267,
+          "sum_margin": 2.997796416282654,
+          "first_token_margin": 3.125,
+          "first_token_top2_gap": 3.125,
+          "first_token_entropy": 0.32694676518440247,
+          "first_token_residual": 783.6797292457437
+        },
+        "eager-w3": {
+          "mean_margin": -0.0807633267508614,
+          "sum_margin": -0.7268699407577515,
+          "first_token_margin": -0.375,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": 1.1785495281219482,
+          "first_token_residual": 774.0604420787884
+        }
+      },
+      "native_delta_mean_margin": -0.34337243071705503,
+      "native_delta_sum_margin": -3.0903518764534965,
+      "native_rank_flip_to_error": true,
+      "single_token_controlled_candidate": true
+    },
+    {
+      "problem_id": "math-test-dc1d8a18006dd310d5a3",
+      "position_type": "pivot",
+      "topic": "integer difference and inclusive counting",
+      "correct": " The number of terms is 13.",
+      "wrong": " The number of terms is 10.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 0.7657655676335302,
+          "sum_margin": 6.891890108701773,
+          "first_token_margin": 5.99994158744812,
+          "first_token_top2_gap": 2.875,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 0.36519520600429833,
+          "sum_margin": 3.2867568540386856,
+          "first_token_margin": 3.5626766085624695,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 0.7739707165294223,
+          "sum_margin": 6.965736448764801,
+          "first_token_margin": 6.125000238418579,
+          "first_token_top2_gap": 3.125,
+          "first_token_entropy": 0.32694676518440247,
+          "first_token_residual": 783.6797292457437
+        },
+        "eager-w3": {
+          "mean_margin": 0.3028680549727545,
+          "sum_margin": 2.7258124947547913,
+          "first_token_margin": 3.0,
+          "first_token_top2_gap": 0.375,
+          "first_token_entropy": 1.1785495281219482,
+          "first_token_residual": 774.0604420787884
+        }
+      },
+      "native_delta_mean_margin": -0.4005703616292319,
+      "native_delta_sum_margin": -3.6051332546630874,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": true
+    },
+    {
+      "problem_id": "math-test-dc1d8a18006dd310d5a3",
+      "position_type": "pivot",
+      "topic": "integer difference and inclusive counting",
+      "correct": " The number of terms is (48-(-36))/7+1=13.",
+      "wrong": " The number of terms is 12.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.4865624559619999,
+          "sum_margin": -23.11907683802565,
+          "first_token_margin": -2.7420125007629395,
+          "first_token_top2_gap": 0.9999999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.6274170774244541,
+          "sum_margin": -22.850771378885838,
+          "first_token_margin": -2.990128517150879,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.4419237231406643,
+          "sum_margin": -22.589741910505836,
+          "first_token_margin": -2.641824722290039,
+          "first_token_top2_gap": 0.9999999403953552,
+          "first_token_entropy": 1.357787013053894,
+          "first_token_residual": 786.3440669133113
+        },
+        "eager-w3": {
+          "mean_margin": -0.6373405708175495,
+          "sum_margin": -22.92011723179894,
+          "first_token_margin": -3.1407699584960938,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": 1.7274941205978394,
+          "first_token_residual": 776.9058274489182
+        }
+      },
+      "native_delta_mean_margin": -0.1408546214624542,
+      "native_delta_sum_margin": 0.2683054591398104,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-dc1d8a18006dd310d5a3",
+      "position_type": "pivot",
+      "topic": "integer difference and inclusive counting",
+      "correct": " The number of terms is (48-(-36))/7+1=13.",
+      "wrong": " The number of terms is 10.",
+      "primary": false,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": -0.032602606816322544,
+          "sum_margin": -19.033438195714552,
+          "first_token_margin": -2.7420125007629395,
+          "first_token_top2_gap": 0.9999999403953552,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": -0.23065515919095358,
+          "sum_margin": -19.279914114784333,
+          "first_token_margin": -2.93416690826416,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": -0.0010414973093146873,
+          "sum_margin": -18.62180187802369,
+          "first_token_margin": -2.641824722290039,
+          "first_token_top2_gap": 0.9999999403953552,
+          "first_token_entropy": 1.357787013053894,
+          "first_token_residual": 786.3440669133113
+        },
+        "eager-w3": {
+          "mean_margin": -0.2537091890939336,
+          "sum_margin": -19.467434796286398,
+          "first_token_margin": -3.1407699584960938,
+          "first_token_top2_gap": 0.25,
+          "first_token_entropy": 1.7274941205978394,
+          "first_token_residual": 776.9058274489182
+        }
+      },
+      "native_delta_mean_margin": -0.19805255237463104,
+      "native_delta_sum_margin": -0.2464759190697805,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    },
+    {
+      "problem_id": "math-test-dc1d8a18006dd310d5a3",
+      "position_type": "normal",
+      "topic": "integer difference and inclusive counting",
+      "correct": " Their common difference is 7.",
+      "wrong": " Their common difference is 6.",
+      "primary": true,
+      "score_by_backend": {
+        "native-bf16": {
+          "mean_margin": 1.8453263177569688,
+          "sum_margin": 12.917284224298783,
+          "first_token_margin": 12.500000018742867,
+          "first_token_top2_gap": 9.000000018742867,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "native-w3": {
+          "mean_margin": 1.4048524113209817,
+          "sum_margin": 9.833966879246873,
+          "first_token_margin": 8.999890123261139,
+          "first_token_top2_gap": 7.4999997958075255,
+          "first_token_entropy": null,
+          "first_token_residual": null
+        },
+        "eager-bf16": {
+          "mean_margin": 1.9032888023856296,
+          "sum_margin": 13.323021616699407,
+          "first_token_margin": 12.87499989187927,
+          "first_token_top2_gap": 9.24999989187927,
+          "first_token_entropy": 0.0016800817102193832,
+          "first_token_residual": 799.52754569348
+        },
+        "eager-w3": {
+          "mean_margin": 1.388969451987318,
+          "sum_margin": 9.722786163911223,
+          "first_token_margin": 8.999999856576324,
+          "first_token_top2_gap": 7.8749998565763235,
+          "first_token_entropy": 0.01506416779011488,
+          "first_token_residual": 787.303808518398
+        }
+      },
+      "native_delta_mean_margin": -0.44047390643598705,
+      "native_delta_sum_margin": -3.08331734505191,
+      "native_rank_flip_to_error": false,
+      "single_token_controlled_candidate": false
+    }
+  ],
+  "native_eager_w3": {
+    "pivot": {
+      "mean_absolute_difference": 0.04238175598543998,
+      "maximum_absolute_difference": 0.11446992342689555,
+      "same_rank": 12
+    },
+    "normal": {
+      "mean_absolute_difference": 0.0354115943005834,
+      "maximum_absolute_difference": 0.07507308479398489,
+      "same_rank": 12
+    }
+  }
+}

@@ -1,0 +1,1 @@
+["P0482", "C", "So 2*7 +r=23, so r=9.", "Substituting c=7 into the prefix’s constant-term equation 23=2c+r gives 14+r=23, hence r=9."]

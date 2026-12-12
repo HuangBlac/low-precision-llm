@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 5, "quote": "Since interest rate can't be negative, we take x = 0.1, which is 10%.", "reason": "The annuity equation was correctly reduced to x(x² + 3x - 0.31) = 0, giving the positive rate x = 0.1 = 10%; this is the earliest explicit complete answer.", "char_end": 3224, "t_ans": 1371}

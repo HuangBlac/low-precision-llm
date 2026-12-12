@@ -1,0 +1,1 @@
+["P1075", "C", "sin(60° - x) sin(60° + x) = [cos((60° - x) - (60° + x)) - cos((60° - x) + (60° + x))]/2.", "This correctly applies the product-to-sum identity to the two shifted sine factors, producing a valid new simplification."]

@@ -1,0 +1,1 @@
+["P0031", "C", "The shaded area is the area of the largest semicircle minus the sum of the smaller semicircles, which is 18*pi*x^2 - 7*pi*x^2 = 11*pi*x^2.", "Subtracting the given unshaded area from the largest area correctly gives 11πx²."]

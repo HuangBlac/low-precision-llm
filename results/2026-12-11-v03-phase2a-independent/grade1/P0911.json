@@ -1,0 +1,1 @@
+["P0911", "C", "The number of ways to choose the two captains is C(15,2). Then, the number of ways to choose the other nine starters is C(13,9).", "This correctly counts the captains and then the remaining starters."]

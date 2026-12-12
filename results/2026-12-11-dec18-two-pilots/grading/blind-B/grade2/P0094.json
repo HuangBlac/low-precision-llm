@@ -1,0 +1,1 @@
+["P0094", "C", "A(n) = \\frac{n^2 + n + 4030}{2(n + 2)}", "Combining the numerator terms over denominator $2(n+2)$ is correct."]

@@ -1,0 +1,46 @@
+{
+  "pid": "test/intermediate_algebra/128.json",
+  "seed": 174438191,
+  "group": "A",
+  "ids": [
+    "T0715",
+    "T0878"
+  ],
+  "delta_pre": "",
+  "case": "A21",
+  "obstacle": "计算 H(-x) 时，最内层 f(-x)=-f(x) 经 g 的偶性消去负号后，是否完整保留外层复合结构并得到 H(-x)=H(x)。",
+  "bf16": {
+    "account": "X 从内向外替换，先用 f(-x)=-f(x)，再用 g(-f(x))=g(f(x))，直接恢复整个 H(x)。随后多次重算、举例并讨论一般性，最终明确 h(-x)=h(x)，答案为 even。",
+    "evidence": [
+      {
+        "quote": "h(-x) = f(f(g(f(g(f(x))))))",
+        "start": 498,
+        "end": 511,
+        "segment": 2
+      },
+      {
+        "quote": "But that is exactly h(x). Therefore, h(-x) = h(x), so h is even.",
+        "start": 2914,
+        "end": 2935,
+        "segment": 12
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 在完成内层替换后，错误地把 H(-x) 写成少了一个外层 f 的 f(g(f(g(f(x)))))，并据此长期讨论 H(-x)=K(x)、H(x)=f(K(x))。它曾用 f(x)=x 得到偶函数的例子，却又用 f(x)=x^3 的算例把 H(-x) 算成 x^108、H(x) 算成 x^324，最终误答 neither。",
+    "evidence": [
+      {
+        "quote": "Therefore, H(-x) = f(g(f(g(f(x))))).",
+        "start": 4227,
+        "end": 4241,
+        "segment": 19
+      },
+      {
+        "quote": "Therefore, H(-x) = x^108, while H(x) = x^324.",
+        "start": 10699,
+        "end": 10722,
+        "segment": 48
+      }
+    ]
+  }
+}

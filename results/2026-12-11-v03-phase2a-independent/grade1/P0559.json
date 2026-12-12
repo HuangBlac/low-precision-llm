@@ -1,0 +1,1 @@
+["P0559", "C", "a^2 * (a^2)^2 >= 27 => a^6 >= 27 => a^2 >= 3.", "Using abc = a·bc = a³ correctly converts (abc)² ≥ 27 into a⁶ ≥ 27 and hence a² ≥ 3."]

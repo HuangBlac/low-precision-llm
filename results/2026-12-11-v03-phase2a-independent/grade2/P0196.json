@@ -1,0 +1,1 @@
+["P0196", "C", "Since sqrt(200) is approximately 14.14, so x must be between -14.14 and 14.14.", "This correctly translates x^2<200 into the required interval."]

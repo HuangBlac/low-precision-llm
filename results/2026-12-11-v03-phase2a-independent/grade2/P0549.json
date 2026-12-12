@@ -1,0 +1,1 @@
+["P0549", "C", "the coefficient of x^2y^2 is also 4 choose 2 = 6, but the term is (2y)^2 = 4y^2, so the coefficient is 6 * 4 = 24.", "The binomial coefficient is 6 and the y-coefficient contributes 4, giving 24."]

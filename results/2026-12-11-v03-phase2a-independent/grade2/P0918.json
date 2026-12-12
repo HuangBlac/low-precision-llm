@@ -1,0 +1,1 @@
+["P0918", "C", "multiplying both sides by the inverse of 6 modulo 13 gives n is congruent to (-6) * (6^{-1}) modulo 13", "Since 6 is invertible modulo 13, multiplying the congruence by its inverse is valid."]

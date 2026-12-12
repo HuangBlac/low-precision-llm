@@ -1,0 +1,25 @@
+{
+  "scope": "Exploratory sensitivity filter: both frozen prefixes end in period, exclamation point, or question mark. This reduces cut-off phrasing but is not a full semantic test.",
+  "questions": 218,
+  "target": {
+    "mean": -0.16289668349216227,
+    "ci95": [
+      -0.20191556977324945,
+      -0.12495311528301144
+    ]
+  },
+  "normal": {
+    "mean": -0.1650913332750242,
+    "ci95": [
+      -0.2104758339124024,
+      -0.11891243415129571
+    ]
+  },
+  "target_minus_normal": {
+    "mean": 0.0021946497828619557,
+    "ci95": [
+      -0.05885072093668651,
+      0.06175364367596029
+    ]
+  }
+}

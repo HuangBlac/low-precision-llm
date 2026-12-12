@@ -1,0 +1,1 @@
+["P1397", "C", "2a + b ≡ 0 mod 3 => b ≡ -2a mod 3.", "The divisibility condition is correctly converted into a congruence for b."]

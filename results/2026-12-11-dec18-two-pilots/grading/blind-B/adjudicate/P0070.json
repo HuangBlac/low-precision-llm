@@ -1,0 +1,1 @@
+["P0070", "E", "The numerator has (x-3)^2, so that factor is not canceled.", "This is incorrect: two factors of x-3 cancel, leaving one in the denominator and hence a vertical asymptote at x=3."]

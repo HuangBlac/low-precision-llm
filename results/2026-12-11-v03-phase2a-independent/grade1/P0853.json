@@ -1,0 +1,1 @@
+["P0853", "E", "In triangle XYW, the base is 96 and the height is 104, so the area is (96*104)/2 = 5056.", "The side XW = 104 is not the height relative to base XY; the adopted area calculation is incorrect."]

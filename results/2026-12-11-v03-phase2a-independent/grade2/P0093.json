@@ -1,0 +1,1 @@
+["P0093", "C", "5*7*9 = 315", "The pairwise coprime moduli have product 315, so CRT gives uniqueness modulo 315."]

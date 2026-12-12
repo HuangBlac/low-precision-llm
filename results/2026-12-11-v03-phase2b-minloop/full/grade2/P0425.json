@@ -1,0 +1,1 @@
+["P0425", "C", "D is the midpoint of BC: coordinates are ((2b + 2c)/2, (0 + 2d)/2) = (b + c, d)", "The midpoint formula correctly gives D=(b+c,d) from B=(2b,0) and C=(2c,2d)."]

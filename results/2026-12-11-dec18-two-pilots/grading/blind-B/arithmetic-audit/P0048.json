@@ -1,0 +1,1 @@
+["P0048", "E", "C(2011,1)*10^1*1^1 + C(2011,2)*10^0*1^2 + ...", "The binomial expansion is misstated: the term with binomial coefficient C(2011,2) is multiplied by 10^2, not 10^0."]

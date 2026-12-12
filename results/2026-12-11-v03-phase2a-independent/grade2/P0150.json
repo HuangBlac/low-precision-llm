@@ -1,0 +1,1 @@
+["P0150", "C", "(5^(1/2))^x = 5^(x/2)", "The power-of-a-power rule correctly rewrites the left side."]

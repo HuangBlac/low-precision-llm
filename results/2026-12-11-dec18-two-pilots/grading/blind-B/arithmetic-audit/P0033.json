@@ -1,0 +1,1 @@
+["P0033", "C", "abc = -r = -(-5) = 5", "The constant term is r=-5, so Vieta's formula gives abc=-(-5)=5."]

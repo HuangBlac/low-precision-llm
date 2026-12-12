@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 12, "quote": "Therefore, tan 100° + 4 sin 100° = -√3.", "reason": "The exact identity -cos 10° + 2 sin 20° = -√3 sin 10° is proved using the sine difference formula, establishing the requested simplification; the earlier numerical match was not an exact proof.", "char_end": 8289, "t_ans": 3400}

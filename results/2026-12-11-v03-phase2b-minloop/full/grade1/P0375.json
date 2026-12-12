@@ -1,0 +1,1 @@
+["P0375", "C", "The sum of each cycle is 1 + 2 + 4 = 7, so 33 cycles contribute 33 * 7.", "Each complete residue cycle sums to 7, giving the stated contribution."]

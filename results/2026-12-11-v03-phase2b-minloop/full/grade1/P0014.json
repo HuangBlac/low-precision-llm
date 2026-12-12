@@ -1,0 +1,1 @@
+["P0014", "C", "sqrt(2) sin(θ + 45°) = sin θ + cos θ.", "This correctly verifies the amplitude-shift identity, enabling the substitution θ = 41°."]

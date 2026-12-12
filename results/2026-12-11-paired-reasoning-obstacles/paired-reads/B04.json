@@ -1,0 +1,58 @@
+{
+  "pid": "test/precalculus/190.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0652",
+    "T0083"
+  ],
+  "delta_pre": "4243",
+  "case": "B04",
+  "obstacle": "将原式化为 (sin20° sin40° sin60° sin80°)^2 后，如何精确求出 P=sin20° sin40° sin60° sin80°。",
+  "bf16": {
+    "account": "X 先尝试把 sin20°sin80° 与 sin40°sin60° 配对，展开后认为表达式变复杂；随后改用三角恒等式 sinθ sin(60°−θ) sin(60°+θ)=sin3θ/4，直接得到 sin20°sin40°sin80°=√3/8，再乘 sin60°=√3/2 得 P=3/16，最终平方为 9/256。",
+    "evidence": [
+      {
+        "quote": "Let me try pairing sin20° with sin80°, and sin40° with sin60°, or something like that.",
+        "start": 907,
+        "end": 936,
+        "segment": 3
+      },
+      {
+        "quote": "Alternatively, I remember that the product sinθ sin(60° - θ) sin(60° + θ) = (sin3θ)/4.",
+        "start": 1102,
+        "end": 1136,
+        "segment": 5
+      },
+      {
+        "quote": "Therefore, the original product is (3/16)^2 = 9/256.",
+        "start": 2064,
+        "end": 2084,
+        "segment": 8
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 先绕行到余弦表示，随后回到正弦对称化。对 P 采用 (sin20°sin40°)(sin60°sin80°) 的积化和差，得到 P=[(cos20−0.5)(cos20+cos40)]/4。Y 多次重算分子，区分“分子为 3/4”与“整个 P 为 3/4”，最终确认 P=(3/4)/4=3/16，并平方得 9/256。",
+    "evidence": [
+      {
+        "quote": "So then P = [ (cos20 - cos60)/2 ] * [ (cos20 - cos140)/2 ].",
+        "start": 2819,
+        "end": 2849,
+        "segment": 12
+      },
+      {
+        "quote": "Therefore, P = 3/4 divided by 4? Wait, no.",
+        "start": 5995,
+        "end": 6011,
+        "segment": 24
+      },
+      {
+        "quote": "Therefore, P = (3/4) / 4 = 3/16. So that is correct. Therefore, P = 3/16. Therefore, the original product is [P]^2 = (3/16)^2 = 9/256.",
+        "start": 6268,
+        "end": 6327,
+        "segment": 26
+      }
+    ]
+  }
+}

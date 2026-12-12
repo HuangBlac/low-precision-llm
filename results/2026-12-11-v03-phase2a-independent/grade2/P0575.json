@@ -1,0 +1,1 @@
+["P0575", "C", "Let x = a - b, so that a = b + x.", "The substitution is valid, and it correctly yields c=4-2b-x from the constraint."]

@@ -1,0 +1,25 @@
+{
+  "independent": {
+    "min_prefix_tokens": 17,
+    "median_prefix_tokens": 50.0,
+    "max_prefix_tokens": 165,
+    "by_level": {
+      "Level 3": 114,
+      "Level 1": 44,
+      "Level 5": 144,
+      "Level 4": 109,
+      "Level 2": 101
+    }
+  },
+  "dev13": {
+    "min_prefix_tokens": 24,
+    "median_prefix_tokens": 28,
+    "max_prefix_tokens": 45,
+    "by_level": {
+      "2": 1,
+      "5": 5,
+      "3": 3,
+      "4": 4
+    }
+  }
+}

@@ -1,0 +1,1 @@
+["P1058", "C", "8 + 38 = 46. 46 divided by 2 is 23.", "The first new checkable step correctly adds the coordinates of P and C, giving 46; dividing by 2 then correctly gives D = 23."]

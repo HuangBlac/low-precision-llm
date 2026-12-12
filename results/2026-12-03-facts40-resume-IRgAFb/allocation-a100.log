@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-facts40-resume-IRgAFb/trial.py", line 119, in <module>
+    run(sys.argv[1],sys.argv[2])
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-facts40-resume-IRgAFb/trial.py", line 61, in run
+    if proc.returncode:raise RuntimeError(f'{card} allocation failed before test')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: A100 allocation failed before test

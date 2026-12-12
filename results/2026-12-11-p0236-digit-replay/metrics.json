@@ -1,0 +1,114 @@
+{
+  "case": "P0236",
+  "problem_id": "math-test-f12afef49164445b601b",
+  "seed": 174438191,
+  "sample_arm": "signed",
+  "backend": "Apple MPS BF16 eager replay; original free sample A100 HF eager",
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": 174438191,
+    "max_tokens": 256,
+    "skip_special_tokens": false
+  },
+  "frozen_candidates": {
+    "correct": " Its expected payout is (5/6)(8) + (1/6)(500) = $90.",
+    "wrong": " Its expected payout is (5/6)(8) + (1/6)(500) = $80."
+  },
+  "prefix": "Bin W contains five balls worth $8 and one ball worth $500, each equally likely to be drawn.",
+  "free_history_after_prefix": " So the expected value of a ball from W is (5*8 + 500)/6 = 5",
+  "observed_next": "8",
+  "arithmetic_expected_next": "4",
+  "zero_based_output_token_index": 24,
+  "accompanying_logits": "full vocabulary raw BF16 logits at this one next-token prediction",
+  "arms": {
+    "bf16": {
+      "raw_entropy_nat": 0.5652378399850233,
+      "raw_top_token": "0",
+      "raw_mass_outside_own_top1": 0.1190636836012876,
+      "raw_mass_outside_bf16_top1": 0.1190636836012876,
+      "digits": {
+        "4": {
+          "raw": 0.026601971716936804,
+          "sample": 0.0,
+          "raw_rank": 3
+        },
+        "8": {
+          "raw": 0.008636395754500568,
+          "sample": 0.0,
+          "raw_rank": 4
+        }
+      },
+      "sample_top": {
+        "0": 1.0
+      }
+    },
+    "w3": {
+      "raw_entropy_nat": 1.3465646140608685,
+      "raw_top_token": "*",
+      "raw_mass_outside_own_top1": 0.6331963868871091,
+      "raw_mass_outside_bf16_top1": 0.7478998092857185,
+      "digits": {
+        "4": {
+          "raw": 0.014222519528265781,
+          "sample": 0.0,
+          "raw_rank": 5
+        },
+        "8": {
+          "raw": 0.32370305242896447,
+          "sample": 0.3459173125131817,
+          "raw_rank": 2
+        }
+      },
+      "sample_top": {
+        "*": 0.4260399403883855,
+        "8": 0.3459173125131817,
+        "0": 0.2280427470984327
+      }
+    },
+    "signed": {
+      "raw_entropy_nat": 0.19409070195982417,
+      "raw_top_token": "8",
+      "raw_mass_outside_own_top1": 0.031499940851974384,
+      "raw_mass_outside_bf16_top1": 0.9949177781200125,
+      "digits": {
+        "4": {
+          "raw": 0.010759063804362885,
+          "sample": 0.0,
+          "raw_rank": 2
+        },
+        "8": {
+          "raw": 0.9685000591480256,
+          "sample": 1.0,
+          "raw_rank": 1
+        }
+      },
+      "sample_top": {
+        "8": 1.0
+      }
+    },
+    "random_174438191": {
+      "raw_entropy_nat": 1.0231727006001918,
+      "raw_top_token": "8",
+      "raw_mass_outside_own_top1": 0.38388165382686135,
+      "raw_mass_outside_bf16_top1": 0.9055151914500662,
+      "digits": {
+        "4": {
+          "raw": 0.0022220697147310206,
+          "sample": 0.0,
+          "raw_rank": 7
+        },
+        "8": {
+          "raw": 0.6161183461731387,
+          "sample": 0.8112776300997292,
+          "raw_rank": 1
+        }
+      },
+      "sample_top": {
+        "8": 0.8112776300997292,
+        "*": 0.18872236990027086
+      }
+    }
+  }
+}

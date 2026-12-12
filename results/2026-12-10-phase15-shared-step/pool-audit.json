@@ -1,0 +1,19 @@
+{
+  "version": "SevenAIGmbH/MATH-lighteval@a0a04f94eeec05101d92e7c621af0561e3e6e476",
+  "parquet_sha256": "7dca8d6e41af88ecf82f2b5f36eb5530e083aaaa86ee325f62bd5c31535178c6",
+  "pool_size": 5000,
+  "excluded": [
+    [
+      "excluded_text_match",
+      500
+    ],
+    [
+      "excluded_12gram",
+      80
+    ]
+  ],
+  "available": 4420,
+  "math500_excluded_ids": 500,
+  "cot_observed_questions": 91,
+  "seed": 174438191
+}

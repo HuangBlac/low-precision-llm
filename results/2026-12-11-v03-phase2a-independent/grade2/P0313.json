@@ -1,0 +1,1 @@
+["P0313", "C", "The minimum occurs at u = -1/4. Then, since u = cos(theta), the minimum x is (-1/4)^2 + (-1/4)/2 = 1/16 - 1/8 = -1/16.", "Correctly evaluates the quadratic at its minimizing value."]

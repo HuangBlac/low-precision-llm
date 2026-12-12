@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-facts40-resume-IRgAFb/coordinator_drive.py", line 26, in <module>
+    if __name__=='__main__':provision(int(sys.argv[1]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-facts40-resume-IRgAFb/coordinator_drive.py", line 15, in provision
+    with req(api+'?fields=id,name', 'POST',dict(name=p.name,mimeType='application/vnd.google-apps.folder')) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-facts40-resume-IRgAFb/coordinator_drive.py", line 10, in req
+    return urllib.request.urlopen(obj,timeout=50)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/Users/huangblac/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden

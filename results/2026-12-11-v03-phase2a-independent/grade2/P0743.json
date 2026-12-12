@@ -1,0 +1,1 @@
+["P0743", "C", "But sum_{i=1}^4 x_i = 0, so the sum of y-coordinates is sum_{i=1}^4 x_i^2.", "Using the given zero sum of roots, the y-coordinate sum validly reduces to the sum of squared roots."]

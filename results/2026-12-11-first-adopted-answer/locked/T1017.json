@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 6, "quote": "Therefore, expressed as sqrt(a)/b, a is 10 and b is 2, so a + b is 12.", "reason": "The trace minimizes the squared distance, checks the critical points and second derivative, and obtains minimum distance sqrt(10)/2, hence a=10, b=2 and a+b=12.", "char_end": 3985, "t_ans": 1522}

@@ -1,0 +1,1 @@
+["P0413", "C", "g(-1) = 1/(-1+2) = 1/1 = 1", "Substitution into g(x)=1/(x+2) correctly gives 1."]

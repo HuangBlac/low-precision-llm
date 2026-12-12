@@ -1,0 +1,17 @@
+{
+  "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+  "shards": [
+    0,
+    1
+  ],
+  "tokens": [
+    999981057,
+    524289
+  ],
+  "documents": [
+    899410,
+    495
+  ],
+  "tokenizer_sha256": "dc38b78e7f84217ea697816af925329a92a6652e0dba9154b84114769b11c00a",
+  "split": "SHA256(document UTF8), first little-endian uint16 modulo 256 equals zero for validation"
+}

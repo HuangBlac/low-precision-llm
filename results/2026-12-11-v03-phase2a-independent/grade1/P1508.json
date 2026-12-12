@@ -1,0 +1,1 @@
+["P1508", "C", "the sum is sum (x_i^2 - 3x_i) = sum x_i^2 - 3 sum x_i", "This correctly expresses the desired sum of y-coordinates in terms of the intersection roots."]

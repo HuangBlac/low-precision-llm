@@ -1,0 +1,1 @@
+["P0177", "C", "The largest number less than 1000 is 420*2 + 1 = 841.", "Correctly applies k = 420n + 1 and checks the next multiple exceeds 1000."]

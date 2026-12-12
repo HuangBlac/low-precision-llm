@@ -1,0 +1,52 @@
+{
+  "pid": "test/intermediate_algebra/1849.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0437",
+    "T0463"
+  ],
+  "delta_pre": "3806",
+  "case": "B23",
+  "obstacle": "核心瓶颈是：二次方程 x²+(4-k)x+4=0 有两个实根时，如何由定义域 x>-2、kx>0 判定原对数方程究竟保留几个解；尤其 k<0 时为何恰有一个根落在 (-2,0)。",
+  "bf16": {
+    "account": "Y 同样先分离判别式为零与判别式为正但定义域筛去一根两种情形，并用 k=-1、k=-2、k=-8 的例子检验负 k。其关键推进在 [16]–[18]：若两个负根都在 (-2,0)，其绝对值均小于 2，乘积便小于 4，与 x₁x₂=4 矛盾，因此负 k 下只能一根在 (-2,0)、另一根小于 -2。之后检查 k→0⁻ 的近似根，确认有效根从 -2 上方趋近；再排除 k>8 的两个正根，最后计数为 501。",
+    "evidence": [
+      {
+        "quote": "Therefore, for k < 0, discriminant is positive, so two distinct roots. Therefore, one of them is in (-2, 0) and the other is less than -2.",
+        "start": 3093,
+        "end": 3132,
+        "segment": 18
+      },
+      {
+        "quote": "Total: 500 + 1 = 501.",
+        "start": 4955,
+        "end": 4969,
+        "segment": 29
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 先由判别式得到 k=8，随后反复讨论“两根但仅一个有效”。它用根的乘积 4 和 f(-2)=2k 作符号分析，却在 [26]–[30] 错误地把“一根小于 -2、另一根大于 -2”判为与正根积矛盾，陷入重复自我否定。直到 [31] 代入 k=-1 得到根 -1,-4，才具体识别出一根在 (-2,0)、另一根小于 -2；随后推广到所有 k<0，并结合 k>8 时两根均正、k=8 为重根，最终得到 501。",
+    "evidence": [
+      {
+        "quote": "Also, if f(-2) is negative, then since the quadratic equation has two real roots, then one root is less than -2, and the other is between -2 and 0?",
+        "start": 3966,
+        "end": 4005,
+        "segment": 26
+      },
+      {
+        "quote": "Which factors as (x + 1)(x + 4) = 0. Therefore, roots are x = -1 and x = -4.",
+        "start": 4657,
+        "end": 4688,
+        "segment": 31
+      },
+      {
+        "quote": "Then, adding k = 8, which is one more. Therefore, total is 500 + 1 = 501.",
+        "start": 8746,
+        "end": 8775,
+        "segment": 52
+      }
+    ]
+  }
+}

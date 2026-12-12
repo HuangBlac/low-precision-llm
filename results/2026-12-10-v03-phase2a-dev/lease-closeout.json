@@ -1,0 +1,13 @@
+{
+  "checkpoint_bundle_sha256_verified": true,
+  "checkpoint_path": "/Users/huangblac/.local/share/low-precision-llm/releases/reasoning-a100-20261209/checkpoints/w3a16_gptq_cot",
+  "previous_disk_run_archive": "/Users/huangblac/.local/share/low-precision-llm/releases/reasoning-a100-20261209/archives/v3-phase2a-disk-runs-20261210.tar.gz",
+  "previous_disk_run_archive_integrity_verified": true,
+  "provider_status_code": 0,
+  "provider_due_mode": -1,
+  "provider_disk_release_at": "2026-12-10T23:50:57+08:00",
+  "provider_retained_disk_list_count": 0,
+  "final_total_cost_yuan": 0.7228,
+  "refund_yuan": 1.9491,
+  "auto_renew": false
+}

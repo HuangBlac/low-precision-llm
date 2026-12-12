@@ -1,0 +1,1 @@
+["P0236", "E", "So the numerator must be divisible by the denominator.", "This is false: cancelling just one denominator factor suffices to leave a quotient of linear functions."]

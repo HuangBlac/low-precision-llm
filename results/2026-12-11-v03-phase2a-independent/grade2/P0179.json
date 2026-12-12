@@ -1,0 +1,1 @@
+["P0179", "C", "So the expected value from bin W is (5/6)(8) + (1/6)(500) = 40/6 + 500/6 = 540/6 = 90.", "The weighted average correctly computes the expected value of a draw from bin W."]

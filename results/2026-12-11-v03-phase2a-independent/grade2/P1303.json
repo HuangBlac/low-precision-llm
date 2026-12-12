@@ -1,0 +1,1 @@
+["P1303", "C", "But since x+2 must be at least 3 and y+3 must be at least 4, the only possible factor pairs are (11, 11) and (121, 1).", "The positivity bounds validly restrict the factor pairs of 121 to these two ordered pairs."]

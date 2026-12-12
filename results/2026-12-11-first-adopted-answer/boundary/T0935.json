@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace derives f(x,y)=sin(α+β), establishes the upper bound 1, and then constructs α+β=π/2 with x=sin α, y=cos α and verifies f=1. Unit 42 is the first complete adopted conclusion that the maximum value is 1.", "seg": 6, "quote": "Therefore, the maximum value is 1.", "char_end": 3235, "t_ans": 1049}

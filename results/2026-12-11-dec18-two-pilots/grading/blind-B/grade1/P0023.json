@@ -1,0 +1,1 @@
+["P0023", "C", "Therefore, the probability is 1 - [2*C(26, 3)/C(52, 3)].", "This correctly applies the complement rule using the counts established in the prefix."]

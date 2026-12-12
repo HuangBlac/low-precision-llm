@@ -1,0 +1,1 @@
+["P0194", "C", "Solving these equations, we get x = y from the first equation.", "Since x and y are positive, x² − y² = 0 implies x = y; this is a valid new inference."]

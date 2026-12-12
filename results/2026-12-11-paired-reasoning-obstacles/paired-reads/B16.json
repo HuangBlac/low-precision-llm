@@ -1,0 +1,64 @@
+{
+  "pid": "test/geometry/965.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0416",
+    "T0345"
+  ],
+  "delta_pre": "1479",
+  "case": "B16",
+  "obstacle": "如何由 AC 平分 ∠BAD 确定 B 的位置，并把梯形面积化为 [ACD] 的固定倍数；两条路径都采用坐标与向量夹角等式，但后续代数推进方式不同。",
+  "bf16": {
+    "account": "X 先由 AC⊥CD 得 k=a cosθ，再用向量夹角等式确定 B 的横坐标 p=(a/2)cos2θ，进而算得 BC=a/2。于是梯形面积为 (3a²/4)cosθsinθ，而 [ACD]=(1/2)a²cosθsinθ，直接得到 [ACD]=42/3=28。关键推进是把角平分条件解成明确的底边长度关系。",
+    "evidence": [
+      {
+        "quote": "p + a sin²θ = sqrt(p² + a² cos²θ sin²θ)",
+        "start": 2478,
+        "end": 2497,
+        "segment": 13
+      },
+      {
+        "quote": "BC length = a cos²θ - (a / 2)(2 cos²θ - 1) = a cos²θ - a cos²θ + a/2 = a/2",
+        "start": 3008,
+        "end": 3047,
+        "segment": 15
+      },
+      {
+        "quote": "Therefore, [ACD] = (1/2) * 56 = 28",
+        "start": 3474,
+        "end": 3493,
+        "segment": 17
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 同样先由垂直条件得 c²+b²=cd，再由夹角等式 (ac+b²)/√(a²+b²)=c 平方化简出 a=(c²-b²)/(2c)。随后将 d=c+b²/c 代入梯形面积式，经整理得到 3b(c²+b²)/(2c)=84，再利用 c²+b²=cd 化为 bd=56。最后 [ACD]=db/2=28。其推进依赖更长的代数代换，但最终建立同一面积关系。",
+    "evidence": [
+      {
+        "quote": "2a c + b² - c² = 0 => 2a c = c² - b² => a = (c² - b²)/(2c)",
+        "start": 3446,
+        "end": 3481,
+        "segment": 20
+      },
+      {
+        "quote": "[3b(c² + b²)] / (2c) = 84",
+        "start": 4246,
+        "end": 4263,
+        "segment": 22
+      },
+      {
+        "quote": "Simplify: [3b*d]/2 = 84 => 3b*d = 168 => b*d = 56",
+        "start": 4324,
+        "end": 4353,
+        "segment": 23
+      },
+      {
+        "quote": "Therefore, area of triangle ACD is 56 / 2 = 28.",
+        "start": 4954,
+        "end": 4972,
+        "segment": 25
+      }
+    ]
+  }
+}

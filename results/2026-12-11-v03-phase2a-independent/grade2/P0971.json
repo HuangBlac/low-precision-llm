@@ -1,0 +1,1 @@
+["P0971", "C", "the answer is R divided by 7.", "Since T=10R, divisibility by 14 reduces to divisibility of R by 7, and T/14=R/7."]

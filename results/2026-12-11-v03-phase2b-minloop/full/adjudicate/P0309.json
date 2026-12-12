@@ -1,0 +1,1 @@
+["P0309", "E", "So the expected value is (1k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k)/21.", "Since k = 1/21, the weighted sum should not be divided by 21 again."]

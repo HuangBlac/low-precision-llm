@@ -1,0 +1,1 @@
+["P0080", "E", "2400 = 2^4 * 3 * 5^2.", "This factorization is incorrect: 2^4·3·5^2 = 1200, not 2400."]

@@ -1,0 +1,1 @@
+["P1097", "C", "The sum of each cycle is 1 + 2 + 4 = 7, which is 0 mod 7.", "Each complete three-term cycle contributes 7, hence 0 modulo 7, correctly reducing the sum to its final two terms."]

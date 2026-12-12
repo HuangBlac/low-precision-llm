@@ -1,0 +1,59 @@
+{
+  "pid": "test/prealgebra/1003.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0330",
+    "T0262"
+  ],
+  "delta_pre": "",
+  "case": "A10",
+  "obstacle": "如何由公共边 AD 正确确定 ∠BAD 与 ∠CAD 的夹角关系，并计算 ∠BAC=∠BAD−∠CAD；关键是不能把图中构造正方形的点 D 与七边形顶点混淆。",
+  "bf16": {
+    "account": "X 先正确识别七边形内角为 900/7、正方形相邻边夹角为 90°，但长期困于 Asymptote 中 F 与标注 D 的对应关系，反复重述同一疑问。随后改用复数坐标，算出 AC/AB=e^{-i3π/14}，得到 270/7°；最后又回到角度差 900/7−90，确认结果。",
+    "evidence": [
+      {
+        "quote": "Therefore, this seems conflicting.",
+        "start": 4156,
+        "end": 4161,
+        "segment": 24
+      },
+      {
+        "quote": "Therefore, AC / AB = e^{-i3π/14}",
+        "start": 9123,
+        "end": 9137,
+        "segment": 48
+      },
+      {
+        "quote": "Wait, 900/7 - 90 = 900/7 - 630/7 = 270/7 degrees, which is exactly what we found earlier.",
+        "start": 10037,
+        "end": 10079,
+        "segment": 53
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 同样知道七边形内角 900/7°及 AC⊥AD，但错误地把 D 设为 A 的前一个七边形顶点，进而与 B 重合，导致坐标计算中 AB 与 AD 混用。数值点积得到约 90.43°，随后又猜测精确值可能是 90°；截至摘录仍未回到正确的内角减直角关系，也未得到答案。",
+    "anchks": [],
+    "evidence": [
+      {
+        "quote": "Therefore, point D is the previous vertex to A, which is at 90 + 2*(360/7) degrees.",
+        "start": 6202,
+        "end": 6230,
+        "segment": 42
+      },
+      {
+        "quote": "Therefore, θ ≈ arccos(-0.0077) ≈ 90.43 degrees.",
+        "start": 15178,
+        "end": 15204,
+        "segment": 85
+      },
+      {
+        "quote": "Wait, but if AC is perpendicular to AD, and AB is a vector from A to B, which is a vertex of the heptagon, then the angle between AB and AC might not be 90°, but in our approximate calculation, it was very close.",
+        "start": 15856,
+        "end": 15911,
+        "segment": 90
+      }
+    ]
+  }
+}

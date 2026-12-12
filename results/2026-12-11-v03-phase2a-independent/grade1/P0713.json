@@ -1,0 +1,1 @@
+["P0713", "E", "the numerator must be a multiple of the denominator.", "Cancellation of just one linear factor suffices; the numerator need not be a multiple of the entire denominator."]

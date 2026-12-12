@@ -1,0 +1,1 @@
+["P0257", "C", "Therefore, the units digit is the same as 7^1, which is 7.", "The prefix establishes a remainder of 1 modulo 4, so the units digit matches that of \\(7^1\\), namely 7."]

@@ -1,0 +1,1 @@
+["P0125", "E", "480 + 480 + 62 + 62 = 1084 feet.", "The adopted arithmetic result is incorrect: the sum is 1084, but the expression omits two sides; the correct perimeter is 1208."]

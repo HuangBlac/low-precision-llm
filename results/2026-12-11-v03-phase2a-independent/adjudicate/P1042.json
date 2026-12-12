@@ -1,0 +1,1 @@
+["P1042", "C", "(1/2)(3/103)/(1 - 3/103)", "Applying the geometric-series formula with first term 3/103 and ratio 3/103 is valid; the subsequent arithmetic is erroneous."]

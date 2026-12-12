@@ -1,0 +1,1 @@
+{"status": "N", "seg": -1, "quote": "", "reason": "The trace never derives 80° from the given angle labels and trisection conditions. It relies on approximate coordinate calculations yielding about 81.3°, then repeatedly guesses between 80° and 81°; the boxed 80 in segment 81 is unsupported.", "t_ans": null}

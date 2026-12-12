@@ -1,0 +1,1 @@
+["P0825", "C", "= ab(a - b) + bc(b - c) + ca(c - a)", "The grouping correctly rewrites the polynomial by factoring each pair of terms."]

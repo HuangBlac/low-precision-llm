@@ -1,0 +1,64 @@
+{
+  "pid": "test/geometry/615.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0273",
+    "T0817"
+  ],
+  "delta_pre": "5772",
+  "case": "B21",
+  "obstacle": "确定两条高线在H处所成角与∠ACB的关系，并给出严格的角度推导。",
+  "bf16": {
+    "account": "先由三角形角和得∠ACB=74°，随后在直角三角形ABD中确认∠BAD=90°−52°=38°，即∠HAB=38°。求∠HBA时多次重复垂直关系，最终在三角形BEC中算出∠EBC=180°−90°−74°=16°，再用∠ABE=52°−16°=36°得到∠HBA。于是∠AHB=180°−38°−36°=106°，以局部角度计算完成验证。",
+    "evidence": [
+      {
+        "quote": "Therefore, in triangle ABD, angle BAD = 90 - 52 = 38 degrees. Therefore, angle HAB is angle BAD, since H is on AD.",
+        "start": 987,
+        "end": 1024,
+        "segment": 6
+      },
+      {
+        "quote": "Therefore, angle EBC = 16 degrees? Therefore, angle ABE is angle ABC - angle EBC = 52 - 16 = 36 degrees.",
+        "start": 2404,
+        "end": 2440,
+        "segment": 15
+      },
+      {
+        "quote": "Therefore, angle AHB = 180 - 38 - 36 = 106 degrees.",
+        "start": 2602,
+        "end": 2626,
+        "segment": 16
+      }
+    ]
+  },
+  "w3": {
+    "account": "同样先得∠ACB=74°，但主要尝试回忆或验证∠AHB=180°−∠ACB。曾用等边三角形检验，又提出∠AHB=180°−(∠BAC+∠ABC)的竞争公式，并反复回到106°的猜想。之后转入坐标法，经正弦定理、点积和斜率求H，数值得到约108°；因与106°接近，将其归因于舍入误差，最终仍以公式∠AHB=180°−74°=106°作答，但摘录中未完成严格几何证明。",
+    "evidence": [
+      {
+        "quote": "angle AHB = 180° - (angle BAC + angle ABC)",
+        "start": 2068,
+        "end": 2085,
+        "segment": 14
+      },
+      {
+        "quote": "Therefore, theta ≈ arccos(-0.305) ≈ 108 degrees",
+        "start": 6556,
+        "end": 6577,
+        "segment": 32
+      },
+      {
+        "quote": "But according to our earlier assumption, angle AHB was supposed to be 180 - angle ACB = 180 - 74 = 106°, which is close to 108°",
+        "start": 6737,
+        "end": 6783,
+        "segment": 33
+      },
+      {
+        "quote": "Therefore, the measure of angle AHB is 106 degrees.",
+        "start": 8384,
+        "end": 8398,
+        "segment": 43
+      }
+    ]
+  }
+}

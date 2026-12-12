@@ -1,0 +1,1 @@
+["P0062", "E", "Since x and x+3 are coprime, their gcd is 1.", "This is false in general; for example, x=3 gives gcd(3,6)=3."]

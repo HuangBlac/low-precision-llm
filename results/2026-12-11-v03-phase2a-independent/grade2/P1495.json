@@ -1,0 +1,1 @@
+["P1495", "C", "So the other root is 3 - (3+sqrt(5)) = -sqrt(5). Then the product of the roots is b. So (3+sqrt(5))*(-sqrt(5)) = -3sqrt(5) -5.", "Vieta's formulas correctly determine the other root and the product b."]

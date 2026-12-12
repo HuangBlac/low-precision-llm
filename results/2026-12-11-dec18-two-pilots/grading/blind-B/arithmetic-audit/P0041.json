@@ -1,0 +1,1 @@
+["P0041", "C", "Then G is at ((0 + 2 + p)/3, (0 + 0 + q)/3) = ((2 + p)/3, q/3).", "The centroid coordinates are correctly computed as the average of the three vertices' coordinates."]

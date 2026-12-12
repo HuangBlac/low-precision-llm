@@ -1,0 +1,56 @@
+[
+  {
+    "exposures": 1,
+    "person": 64,
+    "realized_birth_statements": 1,
+    "last_step": 29597
+  },
+  {
+    "exposures": 2,
+    "person": 256,
+    "realized_birth_statements": 2,
+    "last_step": 30501
+  },
+  {
+    "exposures": 4,
+    "person": 448,
+    "realized_birth_statements": 4,
+    "last_step": 23949
+  },
+  {
+    "exposures": 8,
+    "person": 640,
+    "realized_birth_statements": 8,
+    "last_step": 29371
+  },
+  {
+    "exposures": 16,
+    "person": 832,
+    "realized_birth_statements": 16,
+    "last_step": 26208
+  },
+  {
+    "exposures": 32,
+    "person": 1024,
+    "realized_birth_statements": 32,
+    "last_step": 26434
+  },
+  {
+    "exposures": 64,
+    "person": 1216,
+    "realized_birth_statements": 64,
+    "last_step": 28467
+  },
+  {
+    "exposures": 128,
+    "person": 1408,
+    "realized_birth_statements": 128,
+    "last_step": 28467
+  },
+  {
+    "exposures": 256,
+    "person": 1600,
+    "realized_birth_statements": 256,
+    "last_step": 25305
+  }
+]

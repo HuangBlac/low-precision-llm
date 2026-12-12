@@ -1,0 +1,1 @@
+["P1042", "E", "(1/2)(3/103)/(1 - 3/103) = (3/206)/(97/103) = 3/(2*97) = 3/194.", "The denominator should be 100/103, not 97/103, so the adopted sum is incorrect."]

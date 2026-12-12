@@ -1,0 +1,1 @@
+["P0824", "C", "Since ab is 8, that becomes (a - b) + 16/(a - b).", "The rewrite correctly uses 2ab=16."]

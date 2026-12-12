@@ -1,0 +1,1 @@
+["P0114", "E", "So tan20=tan70, but tan70=1/tan20. So tan20=tan70=1/tan20.", "This incorrectly asserts tan20 = tan70; the valid relation is tan20 tan70 = 1."]

@@ -1,0 +1,9 @@
+facts40-proof-a connected 353.73 2.73
+Fault injection: eight observer misses, job left running
+Released facts40-proof-a usage (353.67, 0.0)
+Traceback (most recent call last):
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-facts40-resume-IRgAFb/trial.py", line 98, in <module>
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-facts40-resume-IRgAFb/trial.py", line 79, in run
+    for file in ['reference.json','persisted-16.json']:down(n,file,p/file)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Confirmed worker error: 1

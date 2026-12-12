@@ -1,0 +1,1 @@
+["P0792", "E", "So tan20=tan(90-70)=tan70, which is tan70.", "The adopted equality tan20=tan70 is false; tan(90-70)=cot70, not tan70."]

@@ -1,0 +1,1 @@
+["P0112", "E", "So, since a, b, c are collinear, that means that c is a scalar multiple of a.", "This is incorrect: the vectors a,b,c are not all scalar multiples of one another. The intended condition is that their endpoints are collinear, as in the reference parameterization c=a+t(b-a)."]

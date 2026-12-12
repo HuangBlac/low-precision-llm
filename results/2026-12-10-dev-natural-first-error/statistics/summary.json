@@ -1,0 +1,1505 @@
+{
+  "bootstrap": {
+    "cluster_unit": "problem",
+    "draws": 20000,
+    "interval": "95% conservative percentile envelope",
+    "seed": 174438191,
+    "seeds_averaged_within_problem": true
+  },
+  "definitions": {
+    "bootstrap": "Problems are resampled with replacement; the two seeds are summed within each sampled problem and divided by two. The interval envelope uses the 2.5th percentile of lower bounds and the 97.5th percentile of upper bounds.",
+    "early_error": "A confirmed error_token is at or before the observed window limit.",
+    "error_precedence": "A confirmed error in the window takes precedence over uncertainty.",
+    "full_denominator": "All 512 trajectories per model or all 512 same-seed model pairs.",
+    "later_corrected": "Counts labels with recovery=corrected whose error_token is in the window; the correction time itself is not supplied.",
+    "none_within_window": "Neither a confirmed error nor an unresolved start is in the window.",
+    "paired_rd": "W3 minus BF16 in percentage points; B-only contributes -1, W-only +1, both and neither 0 per seed pair.",
+    "truncated_observed": "finish_reason=length and n_tokens at or before the window limit.",
+    "uncertain": "No confirmed error is in the window and uncertain_token is within it.",
+    "uncertainty_bounds": "Each uncertain trajectory may be an early error or not; pair bounds use the most adverse and most favorable feasible assignments.",
+    "window_roles": {
+      "2048": "sensitivity",
+      "4096": "main",
+      "8192": "sensitivity",
+      "full": "sensitivity"
+    }
+  },
+  "inputs": {
+    "key": "results/2026-12-10-dev-natural-first-error/pairing-key.jsonl",
+    "labels": "results/2026-12-10-dev-natural-first-error/labels.jsonl"
+  },
+  "observation_counts": {
+    "bf16": {
+      "annotated_status_counts": {
+        "error": 139,
+        "none": 373,
+        "uncertain": 0
+      },
+      "errors_later_corrected_total": 101,
+      "finish_reason_counts": {
+        "length": 22,
+        "stop": 490
+      },
+      "recovery_counts": {
+        "corrected": 101,
+        "na": 373,
+        "uncertain": 8,
+        "unresolved": 30
+      },
+      "trajectories": 512,
+      "truncated_total": 22
+    },
+    "w3a16_gptq_cot": {
+      "annotated_status_counts": {
+        "error": 175,
+        "none": 335,
+        "uncertain": 2
+      },
+      "errors_later_corrected_total": 118,
+      "finish_reason_counts": {
+        "length": 35,
+        "stop": 477
+      },
+      "recovery_counts": {
+        "corrected": 118,
+        "na": 337,
+        "uncertain": 7,
+        "unresolved": 50
+      },
+      "trajectories": 512,
+      "truncated_total": 35
+    }
+  },
+  "schema_version": 1,
+  "validation": {
+    "complete_grid": true,
+    "duplicate_records": 0,
+    "key_rows": 1024,
+    "label_rows": 1024,
+    "missing_records": 0,
+    "models": [
+      "bf16",
+      "w3a16_gptq_cot"
+    ],
+    "problems": 256,
+    "seeds": [
+      174438191,
+      135725581
+    ],
+    "trajectories_per_model": 512
+  },
+  "windows": {
+    "2048": {
+      "models": {
+        "bf16": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              11.523,
+              18.164
+            ],
+            "confirmed_count": 76,
+            "lower_pp": 14.844,
+            "upper_bound_count": 76,
+            "upper_pp": 14.844
+          },
+          "later_corrected_errors": {
+            "count": 60,
+            "percent_of_all_trajectories_pp": 11.719,
+            "percent_of_confirmed_early_errors_pp": 78.947
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 38,
+                "lower_pp": 14.844,
+                "upper_bound_count": 38,
+                "upper_pp": 14.844
+              },
+              "later_corrected_errors": {
+                "count": 30,
+                "percent_of_all_trajectories_pp": 11.719,
+                "percent_of_confirmed_early_errors_pp": 78.947
+              },
+              "status_counts": {
+                "early_error": 38,
+                "none_within_window": 218,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 14.844,
+                "none_within_window": 85.156,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 38,
+                "lower_pp": 14.844,
+                "upper_bound_count": 38,
+                "upper_pp": 14.844
+              },
+              "later_corrected_errors": {
+                "count": 30,
+                "percent_of_all_trajectories_pp": 11.719,
+                "percent_of_confirmed_early_errors_pp": 78.947
+              },
+              "status_counts": {
+                "early_error": 38,
+                "none_within_window": 218,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 14.844,
+                "none_within_window": 85.156,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 76,
+            "none_within_window": 436,
+            "uncertain": 0
+          },
+          "status_proportions_pp": {
+            "early_error": 14.844,
+            "none_within_window": 85.156,
+            "uncertain": 0.0
+          },
+          "truncated_observed": {
+            "count": 0,
+            "percent_of_all_trajectories_pp": 0.0
+          }
+        },
+        "w3a16_gptq_cot": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              15.43,
+              23.047
+            ],
+            "confirmed_count": 97,
+            "lower_pp": 18.945,
+            "upper_bound_count": 99,
+            "upper_pp": 19.336
+          },
+          "later_corrected_errors": {
+            "count": 73,
+            "percent_of_all_trajectories_pp": 14.258,
+            "percent_of_confirmed_early_errors_pp": 75.258
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 45,
+                "lower_pp": 17.578,
+                "upper_bound_count": 46,
+                "upper_pp": 17.969
+              },
+              "later_corrected_errors": {
+                "count": 34,
+                "percent_of_all_trajectories_pp": 13.281,
+                "percent_of_confirmed_early_errors_pp": 75.556
+              },
+              "status_counts": {
+                "early_error": 45,
+                "none_within_window": 210,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 17.578,
+                "none_within_window": 82.031,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 52,
+                "lower_pp": 20.312,
+                "upper_bound_count": 53,
+                "upper_pp": 20.703
+              },
+              "later_corrected_errors": {
+                "count": 39,
+                "percent_of_all_trajectories_pp": 15.234,
+                "percent_of_confirmed_early_errors_pp": 75.0
+              },
+              "status_counts": {
+                "early_error": 52,
+                "none_within_window": 203,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 20.312,
+                "none_within_window": 79.297,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 97,
+            "none_within_window": 413,
+            "uncertain": 2
+          },
+          "status_proportions_pp": {
+            "early_error": 18.945,
+            "none_within_window": 80.664,
+            "uncertain": 0.391
+          },
+          "truncated_observed": {
+            "count": 0,
+            "percent_of_all_trajectories_pp": 0.0
+          }
+        }
+      },
+      "paired": {
+        "category_counts": {
+          "B-only": 46,
+          "W-only": 67,
+          "both": 30,
+          "neither": 367,
+          "unknown": 2
+        },
+        "category_full_denominator_bounds": {
+          "B-only": {
+            "CI95_conservative_bounds_pp": [
+              6.641,
+              11.328
+            ],
+            "confirmed_count": 46,
+            "lower_pp": 8.984,
+            "upper_bound_count": 46,
+            "upper_pp": 8.984
+          },
+          "W-only": {
+            "CI95_conservative_bounds_pp": [
+              10.156,
+              16.602
+            ],
+            "confirmed_count": 67,
+            "lower_pp": 13.086,
+            "upper_bound_count": 69,
+            "upper_pp": 13.477
+          },
+          "both": {
+            "CI95_conservative_bounds_pp": [
+              3.711,
+              8.203
+            ],
+            "confirmed_count": 30,
+            "lower_pp": 5.859,
+            "upper_bound_count": 30,
+            "upper_pp": 5.859
+          },
+          "neither": {
+            "CI95_conservative_bounds_pp": [
+              67.383,
+              76.367
+            ],
+            "confirmed_count": 367,
+            "lower_pp": 71.68,
+            "upper_bound_count": 369,
+            "upper_pp": 72.07
+          }
+        },
+        "category_proportions_pp": {
+          "B-only": 8.984,
+          "W-only": 13.086,
+          "both": 5.859,
+          "neither": 71.68,
+          "unknown": 0.391
+        },
+        "paired_rd": {
+          "CI95_conservative_bounds_pp": [
+            0.195,
+            8.398
+          ],
+          "best_pp": 4.492,
+          "definition": "W3 early-error indicator minus BF16 early-error indicator",
+          "worst_pp": 4.102
+        },
+        "per_seed": {
+          "135725581": {
+            "category_counts": {
+              "B-only": 22,
+              "W-only": 29,
+              "both": 16,
+              "neither": 188,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 22,
+                "lower_pp": 8.594,
+                "upper_bound_count": 22,
+                "upper_pp": 8.594
+              },
+              "W-only": {
+                "confirmed_count": 29,
+                "lower_pp": 11.328,
+                "upper_bound_count": 30,
+                "upper_pp": 11.719
+              },
+              "both": {
+                "confirmed_count": 16,
+                "lower_pp": 6.25,
+                "upper_bound_count": 16,
+                "upper_pp": 6.25
+              },
+              "neither": {
+                "confirmed_count": 188,
+                "lower_pp": 73.438,
+                "upper_bound_count": 189,
+                "upper_pp": 73.828
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 8.594,
+              "W-only": 11.328,
+              "both": 6.25,
+              "neither": 73.438,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 3.125,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 2.734
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          },
+          "174438191": {
+            "category_counts": {
+              "B-only": 24,
+              "W-only": 38,
+              "both": 14,
+              "neither": 179,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 24,
+                "lower_pp": 9.375,
+                "upper_bound_count": 24,
+                "upper_pp": 9.375
+              },
+              "W-only": {
+                "confirmed_count": 38,
+                "lower_pp": 14.844,
+                "upper_bound_count": 39,
+                "upper_pp": 15.234
+              },
+              "both": {
+                "confirmed_count": 14,
+                "lower_pp": 5.469,
+                "upper_bound_count": 14,
+                "upper_pp": 5.469
+              },
+              "neither": {
+                "confirmed_count": 179,
+                "lower_pp": 69.922,
+                "upper_bound_count": 180,
+                "upper_pp": 70.312
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 9.375,
+              "W-only": 14.844,
+              "both": 5.469,
+              "neither": 69.922,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 5.859,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 5.469
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          }
+        },
+        "unknown": {
+          "count": 2,
+          "percent_pp": 0.391
+        }
+      }
+    },
+    "4096": {
+      "models": {
+        "bf16": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              19.141,
+              27.739
+            ],
+            "confirmed_count": 120,
+            "lower_pp": 23.438,
+            "upper_bound_count": 120,
+            "upper_pp": 23.438
+          },
+          "later_corrected_errors": {
+            "count": 91,
+            "percent_of_all_trajectories_pp": 17.773,
+            "percent_of_confirmed_early_errors_pp": 75.833
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 58,
+                "lower_pp": 22.656,
+                "upper_bound_count": 58,
+                "upper_pp": 22.656
+              },
+              "later_corrected_errors": {
+                "count": 41,
+                "percent_of_all_trajectories_pp": 16.016,
+                "percent_of_confirmed_early_errors_pp": 70.69
+              },
+              "status_counts": {
+                "early_error": 58,
+                "none_within_window": 198,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 22.656,
+                "none_within_window": 77.344,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 62,
+                "lower_pp": 24.219,
+                "upper_bound_count": 62,
+                "upper_pp": 24.219
+              },
+              "later_corrected_errors": {
+                "count": 50,
+                "percent_of_all_trajectories_pp": 19.531,
+                "percent_of_confirmed_early_errors_pp": 80.645
+              },
+              "status_counts": {
+                "early_error": 62,
+                "none_within_window": 194,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 24.219,
+                "none_within_window": 75.781,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 120,
+            "none_within_window": 392,
+            "uncertain": 0
+          },
+          "status_proportions_pp": {
+            "early_error": 23.438,
+            "none_within_window": 76.562,
+            "uncertain": 0.0
+          },
+          "truncated_observed": {
+            "count": 0,
+            "percent_of_all_trajectories_pp": 0.0
+          }
+        },
+        "w3a16_gptq_cot": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              24.414,
+              33.794
+            ],
+            "confirmed_count": 148,
+            "lower_pp": 28.906,
+            "upper_bound_count": 150,
+            "upper_pp": 29.297
+          },
+          "later_corrected_errors": {
+            "count": 100,
+            "percent_of_all_trajectories_pp": 19.531,
+            "percent_of_confirmed_early_errors_pp": 67.568
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 76,
+                "lower_pp": 29.688,
+                "upper_bound_count": 77,
+                "upper_pp": 30.078
+              },
+              "later_corrected_errors": {
+                "count": 49,
+                "percent_of_all_trajectories_pp": 19.141,
+                "percent_of_confirmed_early_errors_pp": 64.474
+              },
+              "status_counts": {
+                "early_error": 76,
+                "none_within_window": 179,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 29.688,
+                "none_within_window": 69.922,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 72,
+                "lower_pp": 28.125,
+                "upper_bound_count": 73,
+                "upper_pp": 28.516
+              },
+              "later_corrected_errors": {
+                "count": 51,
+                "percent_of_all_trajectories_pp": 19.922,
+                "percent_of_confirmed_early_errors_pp": 70.833
+              },
+              "status_counts": {
+                "early_error": 72,
+                "none_within_window": 183,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 28.125,
+                "none_within_window": 71.484,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 148,
+            "none_within_window": 362,
+            "uncertain": 2
+          },
+          "status_proportions_pp": {
+            "early_error": 28.906,
+            "none_within_window": 70.703,
+            "uncertain": 0.391
+          },
+          "truncated_observed": {
+            "count": 0,
+            "percent_of_all_trajectories_pp": 0.0
+          }
+        }
+      },
+      "paired": {
+        "category_counts": {
+          "B-only": 49,
+          "W-only": 77,
+          "both": 71,
+          "neither": 313,
+          "unknown": 2
+        },
+        "category_full_denominator_bounds": {
+          "B-only": {
+            "CI95_conservative_bounds_pp": [
+              7.227,
+              12.109
+            ],
+            "confirmed_count": 49,
+            "lower_pp": 9.57,
+            "upper_bound_count": 49,
+            "upper_pp": 9.57
+          },
+          "W-only": {
+            "CI95_conservative_bounds_pp": [
+              11.719,
+              18.945
+            ],
+            "confirmed_count": 77,
+            "lower_pp": 15.039,
+            "upper_bound_count": 79,
+            "upper_pp": 15.43
+          },
+          "both": {
+            "CI95_conservative_bounds_pp": [
+              10.352,
+              17.578
+            ],
+            "confirmed_count": 71,
+            "lower_pp": 13.867,
+            "upper_bound_count": 71,
+            "upper_pp": 13.867
+          },
+          "neither": {
+            "CI95_conservative_bounds_pp": [
+              56.055,
+              66.602
+            ],
+            "confirmed_count": 313,
+            "lower_pp": 61.133,
+            "upper_bound_count": 315,
+            "upper_pp": 61.523
+          }
+        },
+        "category_proportions_pp": {
+          "B-only": 9.57,
+          "W-only": 15.039,
+          "both": 13.867,
+          "neither": 61.133,
+          "unknown": 0.391
+        },
+        "paired_rd": {
+          "CI95_conservative_bounds_pp": [
+            1.172,
+            10.156
+          ],
+          "best_pp": 5.859,
+          "definition": "W3 early-error indicator minus BF16 early-error indicator",
+          "worst_pp": 5.469
+        },
+        "per_seed": {
+          "135725581": {
+            "category_counts": {
+              "B-only": 22,
+              "W-only": 40,
+              "both": 36,
+              "neither": 157,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 22,
+                "lower_pp": 8.594,
+                "upper_bound_count": 22,
+                "upper_pp": 8.594
+              },
+              "W-only": {
+                "confirmed_count": 40,
+                "lower_pp": 15.625,
+                "upper_bound_count": 41,
+                "upper_pp": 16.016
+              },
+              "both": {
+                "confirmed_count": 36,
+                "lower_pp": 14.062,
+                "upper_bound_count": 36,
+                "upper_pp": 14.062
+              },
+              "neither": {
+                "confirmed_count": 157,
+                "lower_pp": 61.328,
+                "upper_bound_count": 158,
+                "upper_pp": 61.719
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 8.594,
+              "W-only": 15.625,
+              "both": 14.062,
+              "neither": 61.328,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 7.422,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 7.031
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          },
+          "174438191": {
+            "category_counts": {
+              "B-only": 27,
+              "W-only": 37,
+              "both": 35,
+              "neither": 156,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 27,
+                "lower_pp": 10.547,
+                "upper_bound_count": 27,
+                "upper_pp": 10.547
+              },
+              "W-only": {
+                "confirmed_count": 37,
+                "lower_pp": 14.453,
+                "upper_bound_count": 38,
+                "upper_pp": 14.844
+              },
+              "both": {
+                "confirmed_count": 35,
+                "lower_pp": 13.672,
+                "upper_bound_count": 35,
+                "upper_pp": 13.672
+              },
+              "neither": {
+                "confirmed_count": 156,
+                "lower_pp": 60.938,
+                "upper_bound_count": 157,
+                "upper_pp": 61.328
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 10.547,
+              "W-only": 14.453,
+              "both": 13.672,
+              "neither": 60.938,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 4.297,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 3.906
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          }
+        },
+        "unknown": {
+          "count": 2,
+          "percent_pp": 0.391
+        }
+      }
+    },
+    "8192": {
+      "models": {
+        "bf16": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              22.07,
+              31.25
+            ],
+            "confirmed_count": 136,
+            "lower_pp": 26.562,
+            "upper_bound_count": 136,
+            "upper_pp": 26.562
+          },
+          "later_corrected_errors": {
+            "count": 100,
+            "percent_of_all_trajectories_pp": 19.531,
+            "percent_of_confirmed_early_errors_pp": 73.529
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 66,
+                "lower_pp": 25.781,
+                "upper_bound_count": 66,
+                "upper_pp": 25.781
+              },
+              "later_corrected_errors": {
+                "count": 46,
+                "percent_of_all_trajectories_pp": 17.969,
+                "percent_of_confirmed_early_errors_pp": 69.697
+              },
+              "status_counts": {
+                "early_error": 66,
+                "none_within_window": 190,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 25.781,
+                "none_within_window": 74.219,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 70,
+                "lower_pp": 27.344,
+                "upper_bound_count": 70,
+                "upper_pp": 27.344
+              },
+              "later_corrected_errors": {
+                "count": 54,
+                "percent_of_all_trajectories_pp": 21.094,
+                "percent_of_confirmed_early_errors_pp": 77.143
+              },
+              "status_counts": {
+                "early_error": 70,
+                "none_within_window": 186,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 27.344,
+                "none_within_window": 72.656,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 136,
+            "none_within_window": 376,
+            "uncertain": 0
+          },
+          "status_proportions_pp": {
+            "early_error": 26.562,
+            "none_within_window": 73.438,
+            "uncertain": 0.0
+          },
+          "truncated_observed": {
+            "count": 0,
+            "percent_of_all_trajectories_pp": 0.0
+          }
+        },
+        "w3a16_gptq_cot": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              28.516,
+              38.477
+            ],
+            "confirmed_count": 170,
+            "lower_pp": 33.203,
+            "upper_bound_count": 172,
+            "upper_pp": 33.594
+          },
+          "later_corrected_errors": {
+            "count": 116,
+            "percent_of_all_trajectories_pp": 22.656,
+            "percent_of_confirmed_early_errors_pp": 68.235
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 88,
+                "lower_pp": 34.375,
+                "upper_bound_count": 89,
+                "upper_pp": 34.766
+              },
+              "later_corrected_errors": {
+                "count": 57,
+                "percent_of_all_trajectories_pp": 22.266,
+                "percent_of_confirmed_early_errors_pp": 64.773
+              },
+              "status_counts": {
+                "early_error": 88,
+                "none_within_window": 167,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 34.375,
+                "none_within_window": 65.234,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 82,
+                "lower_pp": 32.031,
+                "upper_bound_count": 83,
+                "upper_pp": 32.422
+              },
+              "later_corrected_errors": {
+                "count": 59,
+                "percent_of_all_trajectories_pp": 23.047,
+                "percent_of_confirmed_early_errors_pp": 71.951
+              },
+              "status_counts": {
+                "early_error": 82,
+                "none_within_window": 173,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 32.031,
+                "none_within_window": 67.578,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 0,
+                "percent_of_all_trajectories_pp": 0.0
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 170,
+            "none_within_window": 340,
+            "uncertain": 2
+          },
+          "status_proportions_pp": {
+            "early_error": 33.203,
+            "none_within_window": 66.406,
+            "uncertain": 0.391
+          },
+          "truncated_observed": {
+            "count": 0,
+            "percent_of_all_trajectories_pp": 0.0
+          }
+        }
+      },
+      "paired": {
+        "category_counts": {
+          "B-only": 48,
+          "W-only": 82,
+          "both": 88,
+          "neither": 292,
+          "unknown": 2
+        },
+        "category_full_denominator_bounds": {
+          "B-only": {
+            "CI95_conservative_bounds_pp": [
+              6.836,
+              11.914
+            ],
+            "confirmed_count": 48,
+            "lower_pp": 9.375,
+            "upper_bound_count": 48,
+            "upper_pp": 9.375
+          },
+          "W-only": {
+            "CI95_conservative_bounds_pp": [
+              12.695,
+              19.922
+            ],
+            "confirmed_count": 82,
+            "lower_pp": 16.016,
+            "upper_bound_count": 84,
+            "upper_pp": 16.406
+          },
+          "both": {
+            "CI95_conservative_bounds_pp": [
+              13.281,
+              21.094
+            ],
+            "confirmed_count": 88,
+            "lower_pp": 17.188,
+            "upper_bound_count": 88,
+            "upper_pp": 17.188
+          },
+          "neither": {
+            "CI95_conservative_bounds_pp": [
+              51.758,
+              62.695
+            ],
+            "confirmed_count": 292,
+            "lower_pp": 57.031,
+            "upper_bound_count": 294,
+            "upper_pp": 57.422
+          }
+        },
+        "category_proportions_pp": {
+          "B-only": 9.375,
+          "W-only": 16.016,
+          "both": 17.188,
+          "neither": 57.031,
+          "unknown": 0.391
+        },
+        "paired_rd": {
+          "CI95_conservative_bounds_pp": [
+            2.344,
+            11.523
+          ],
+          "best_pp": 7.031,
+          "definition": "W3 early-error indicator minus BF16 early-error indicator",
+          "worst_pp": 6.641
+        },
+        "per_seed": {
+          "135725581": {
+            "category_counts": {
+              "B-only": 22,
+              "W-only": 44,
+              "both": 44,
+              "neither": 145,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 22,
+                "lower_pp": 8.594,
+                "upper_bound_count": 22,
+                "upper_pp": 8.594
+              },
+              "W-only": {
+                "confirmed_count": 44,
+                "lower_pp": 17.188,
+                "upper_bound_count": 45,
+                "upper_pp": 17.578
+              },
+              "both": {
+                "confirmed_count": 44,
+                "lower_pp": 17.188,
+                "upper_bound_count": 44,
+                "upper_pp": 17.188
+              },
+              "neither": {
+                "confirmed_count": 145,
+                "lower_pp": 56.641,
+                "upper_bound_count": 146,
+                "upper_pp": 57.031
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 8.594,
+              "W-only": 17.188,
+              "both": 17.188,
+              "neither": 56.641,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 8.984,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 8.594
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          },
+          "174438191": {
+            "category_counts": {
+              "B-only": 26,
+              "W-only": 38,
+              "both": 44,
+              "neither": 147,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 26,
+                "lower_pp": 10.156,
+                "upper_bound_count": 26,
+                "upper_pp": 10.156
+              },
+              "W-only": {
+                "confirmed_count": 38,
+                "lower_pp": 14.844,
+                "upper_bound_count": 39,
+                "upper_pp": 15.234
+              },
+              "both": {
+                "confirmed_count": 44,
+                "lower_pp": 17.188,
+                "upper_bound_count": 44,
+                "upper_pp": 17.188
+              },
+              "neither": {
+                "confirmed_count": 147,
+                "lower_pp": 57.422,
+                "upper_bound_count": 148,
+                "upper_pp": 57.812
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 10.156,
+              "W-only": 14.844,
+              "both": 17.188,
+              "neither": 57.422,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 5.078,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 4.688
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          }
+        },
+        "unknown": {
+          "count": 2,
+          "percent_pp": 0.391
+        }
+      }
+    },
+    "full": {
+      "models": {
+        "bf16": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              22.656,
+              31.836
+            ],
+            "confirmed_count": 139,
+            "lower_pp": 27.148,
+            "upper_bound_count": 139,
+            "upper_pp": 27.148
+          },
+          "later_corrected_errors": {
+            "count": 101,
+            "percent_of_all_trajectories_pp": 19.727,
+            "percent_of_confirmed_early_errors_pp": 72.662
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 67,
+                "lower_pp": 26.172,
+                "upper_bound_count": 67,
+                "upper_pp": 26.172
+              },
+              "later_corrected_errors": {
+                "count": 46,
+                "percent_of_all_trajectories_pp": 17.969,
+                "percent_of_confirmed_early_errors_pp": 68.657
+              },
+              "status_counts": {
+                "early_error": 67,
+                "none_within_window": 189,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 26.172,
+                "none_within_window": 73.828,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 10,
+                "percent_of_all_trajectories_pp": 3.906
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 72,
+                "lower_pp": 28.125,
+                "upper_bound_count": 72,
+                "upper_pp": 28.125
+              },
+              "later_corrected_errors": {
+                "count": 55,
+                "percent_of_all_trajectories_pp": 21.484,
+                "percent_of_confirmed_early_errors_pp": 76.389
+              },
+              "status_counts": {
+                "early_error": 72,
+                "none_within_window": 184,
+                "uncertain": 0
+              },
+              "status_proportions_pp": {
+                "early_error": 28.125,
+                "none_within_window": 71.875,
+                "uncertain": 0.0
+              },
+              "truncated_observed": {
+                "count": 12,
+                "percent_of_all_trajectories_pp": 4.688
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 139,
+            "none_within_window": 373,
+            "uncertain": 0
+          },
+          "status_proportions_pp": {
+            "early_error": 27.148,
+            "none_within_window": 72.852,
+            "uncertain": 0.0
+          },
+          "truncated_observed": {
+            "count": 22,
+            "percent_of_all_trajectories_pp": 4.297
+          }
+        },
+        "w3a16_gptq_cot": {
+          "early_error": {
+            "CI95_conservative_bounds_pp": [
+              29.297,
+              39.648
+            ],
+            "confirmed_count": 175,
+            "lower_pp": 34.18,
+            "upper_bound_count": 177,
+            "upper_pp": 34.57
+          },
+          "later_corrected_errors": {
+            "count": 118,
+            "percent_of_all_trajectories_pp": 23.047,
+            "percent_of_confirmed_early_errors_pp": 67.429
+          },
+          "per_seed": {
+            "135725581": {
+              "early_error": {
+                "confirmed_count": 90,
+                "lower_pp": 35.156,
+                "upper_bound_count": 91,
+                "upper_pp": 35.547
+              },
+              "later_corrected_errors": {
+                "count": 58,
+                "percent_of_all_trajectories_pp": 22.656,
+                "percent_of_confirmed_early_errors_pp": 64.444
+              },
+              "status_counts": {
+                "early_error": 90,
+                "none_within_window": 165,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 35.156,
+                "none_within_window": 64.453,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 19,
+                "percent_of_all_trajectories_pp": 7.422
+              }
+            },
+            "174438191": {
+              "early_error": {
+                "confirmed_count": 85,
+                "lower_pp": 33.203,
+                "upper_bound_count": 86,
+                "upper_pp": 33.594
+              },
+              "later_corrected_errors": {
+                "count": 60,
+                "percent_of_all_trajectories_pp": 23.438,
+                "percent_of_confirmed_early_errors_pp": 70.588
+              },
+              "status_counts": {
+                "early_error": 85,
+                "none_within_window": 170,
+                "uncertain": 1
+              },
+              "status_proportions_pp": {
+                "early_error": 33.203,
+                "none_within_window": 66.406,
+                "uncertain": 0.391
+              },
+              "truncated_observed": {
+                "count": 16,
+                "percent_of_all_trajectories_pp": 6.25
+              }
+            }
+          },
+          "status_counts": {
+            "early_error": 175,
+            "none_within_window": 335,
+            "uncertain": 2
+          },
+          "status_proportions_pp": {
+            "early_error": 34.18,
+            "none_within_window": 65.43,
+            "uncertain": 0.391
+          },
+          "truncated_observed": {
+            "count": 35,
+            "percent_of_all_trajectories_pp": 6.836
+          }
+        }
+      },
+      "paired": {
+        "category_counts": {
+          "B-only": 45,
+          "W-only": 81,
+          "both": 94,
+          "neither": 290,
+          "unknown": 2
+        },
+        "category_full_denominator_bounds": {
+          "B-only": {
+            "CI95_conservative_bounds_pp": [
+              6.445,
+              11.328
+            ],
+            "confirmed_count": 45,
+            "lower_pp": 8.789,
+            "upper_bound_count": 45,
+            "upper_pp": 8.789
+          },
+          "W-only": {
+            "CI95_conservative_bounds_pp": [
+              12.5,
+              19.727
+            ],
+            "confirmed_count": 81,
+            "lower_pp": 15.82,
+            "upper_bound_count": 83,
+            "upper_pp": 16.211
+          },
+          "both": {
+            "CI95_conservative_bounds_pp": [
+              14.258,
+              22.461
+            ],
+            "confirmed_count": 94,
+            "lower_pp": 18.359,
+            "upper_bound_count": 94,
+            "upper_pp": 18.359
+          },
+          "neither": {
+            "CI95_conservative_bounds_pp": [
+              51.367,
+              62.305
+            ],
+            "confirmed_count": 290,
+            "lower_pp": 56.641,
+            "upper_bound_count": 292,
+            "upper_pp": 57.031
+          }
+        },
+        "category_proportions_pp": {
+          "B-only": 8.789,
+          "W-only": 15.82,
+          "both": 18.359,
+          "neither": 56.641,
+          "unknown": 0.391
+        },
+        "paired_rd": {
+          "CI95_conservative_bounds_pp": [
+            2.734,
+            11.914
+          ],
+          "best_pp": 7.422,
+          "definition": "W3 early-error indicator minus BF16 early-error indicator",
+          "worst_pp": 7.031
+        },
+        "per_seed": {
+          "135725581": {
+            "category_counts": {
+              "B-only": 20,
+              "W-only": 43,
+              "both": 47,
+              "neither": 145,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 20,
+                "lower_pp": 7.812,
+                "upper_bound_count": 20,
+                "upper_pp": 7.812
+              },
+              "W-only": {
+                "confirmed_count": 43,
+                "lower_pp": 16.797,
+                "upper_bound_count": 44,
+                "upper_pp": 17.188
+              },
+              "both": {
+                "confirmed_count": 47,
+                "lower_pp": 18.359,
+                "upper_bound_count": 47,
+                "upper_pp": 18.359
+              },
+              "neither": {
+                "confirmed_count": 145,
+                "lower_pp": 56.641,
+                "upper_bound_count": 146,
+                "upper_pp": 57.031
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 7.812,
+              "W-only": 16.797,
+              "both": 18.359,
+              "neither": 56.641,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 9.375,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 8.984
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          },
+          "174438191": {
+            "category_counts": {
+              "B-only": 25,
+              "W-only": 38,
+              "both": 47,
+              "neither": 145,
+              "unknown": 1
+            },
+            "category_full_denominator_bounds": {
+              "B-only": {
+                "confirmed_count": 25,
+                "lower_pp": 9.766,
+                "upper_bound_count": 25,
+                "upper_pp": 9.766
+              },
+              "W-only": {
+                "confirmed_count": 38,
+                "lower_pp": 14.844,
+                "upper_bound_count": 39,
+                "upper_pp": 15.234
+              },
+              "both": {
+                "confirmed_count": 47,
+                "lower_pp": 18.359,
+                "upper_bound_count": 47,
+                "upper_pp": 18.359
+              },
+              "neither": {
+                "confirmed_count": 145,
+                "lower_pp": 56.641,
+                "upper_bound_count": 146,
+                "upper_pp": 57.031
+              }
+            },
+            "category_proportions_pp": {
+              "B-only": 9.766,
+              "W-only": 14.844,
+              "both": 18.359,
+              "neither": 56.641,
+              "unknown": 0.391
+            },
+            "paired_rd": {
+              "best_pp": 5.469,
+              "definition": "W3 early-error indicator minus BF16 early-error indicator",
+              "worst_pp": 5.078
+            },
+            "unknown": {
+              "count": 1,
+              "percent_pp": 0.391
+            }
+          }
+        },
+        "unknown": {
+          "count": 2,
+          "percent_pp": 0.391
+        }
+      }
+    }
+  }
+}

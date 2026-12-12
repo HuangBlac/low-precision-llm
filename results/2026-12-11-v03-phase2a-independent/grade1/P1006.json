@@ -1,0 +1,1 @@
+["P1006", "E", "The barycentric coordinates of the orthocenter are (cos A : cos B : cos C) only if the triangle is acute.", "This adopted restriction is false; the orthocenter's barycentric coordinates have that form for obtuse triangles as well."]

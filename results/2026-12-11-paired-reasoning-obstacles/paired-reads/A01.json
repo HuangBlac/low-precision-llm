@@ -1,0 +1,46 @@
+{
+  "pid": "test/counting_and_probability/282.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0503",
+    "T0616"
+  ],
+  "delta_pre": "",
+  "case": "A01",
+  "obstacle": "如何把棋盘阴影格正确映射为（列余数，行余数）的集合，并据此计算非均匀分布下的概率；关键不是各格是否等可能，而是阴影是否恰为两余数同奇偶。",
+  "bf16": {
+    "account": "X先反复核对坐标与标签，最终确定3列4行及六个阴影格：(1,1),(1,3),(2,2),(2,4),(3,1),(3,3)。它先误用6/12，随后识别出列余数各以1/3出现、行余数概率为1/3,1/3,1/6,1/6，并用逐格乘积求和得到1/2；又按列汇总及36个等可能结果计数复核，均得18/36=1/2。",
+    "evidence": [
+      {
+        "quote": "So the shaded squares are:\n\n- Column 1, Row 1\n\n- Column 1, Row 3\n\n- Column 2, Row 2\n\n- Column 2, Row 4\n\n- Column 3, Row 1\n\n- Column 3, Row 3",
+        "start": 2421,
+        "end": 2479,
+        "segment": 12
+      },
+      {
+        "quote": "2/18 + 1/18 + 2/18 + 1/18 + 2/18 + 1/18 = (2 + 1 + 2 + 1 + 2 + 1)/18 = (9)/18 = 1/2.",
+        "start": 5119,
+        "end": 5185,
+        "segment": 25
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y把左侧四个行标签误作四列、底部三个列标签误作三行，继而将阴影误判为“列1,2,3且行1或2”。虽然它正确算出行余数概率1/3,1/3,1/6,1/6，却因列永远为1,2,3而把目标事件缩成行1或2，反复以6×4/36=2/3复核； excerpt中未纠正这一映射错误。",
+    "evidence": [
+      {
+        "quote": "So columns 1, 2, 3 are shaded in rows 1 and 2.",
+        "start": 2212,
+        "end": 2231,
+        "segment": 11
+      },
+      {
+        "quote": "So for each first number, the number of second numbers that are row 1 or 2 is 4 (numbers 1, 2, 6, 7). Therefore, for each first number, there are 4 second numbers that result in shaded squares. Therefore, total number of shaded squares is 6*4=24. Therefore, 24/36=2/3.",
+        "start": 8613,
+        "end": 8696,
+        "segment": 48
+      }
+    ]
+  }
+}

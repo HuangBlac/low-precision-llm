@@ -1,0 +1,1 @@
+["P1395", "C", "Taking square root, abc = 2^3*3^2*13 = 8*9*13 = 936.", "Since a,b,c are positive, taking the positive square root of the established value of (abc)^2 correctly gives 936."]

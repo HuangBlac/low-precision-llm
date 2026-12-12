@@ -1,0 +1,1 @@
+["P0070", "C", "4a + 3b + [(4 - a - b)^3]/[(a - b)b].", "Substituting c = 4 - a - b into the objective is a valid new step."]

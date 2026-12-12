@@ -1,0 +1,1 @@
+["P0579", "C", "n > -19/7. Since n is an integer, n ≥ -2.", "Dividing -7n < 19 by -7 reverses the inequality, and the integer consequence n ≥ -2 is correct."]

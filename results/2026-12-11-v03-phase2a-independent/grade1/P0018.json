@@ -1,0 +1,1 @@
+["P0018", "C", "The exponent of 3 in 6^3 is 3, and in 3^6 is 6. Therefore, the gcd is 3^3 = 27.", "The minimum exponent of the common prime 3 determines the gcd, giving 27."]

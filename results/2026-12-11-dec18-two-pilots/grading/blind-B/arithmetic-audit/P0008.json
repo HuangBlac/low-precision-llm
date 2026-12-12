@@ -1,0 +1,1 @@
+["P0008", "C", "S = \\frac{1(10^6 - 1)}{10 - 1} = \\frac{10^6 - 1}{9}", "The geometric-series formula with a=1, r=10, and n=6 gives (10^6-1)/9, which correctly equals 111111."]

@@ -1,0 +1,81 @@
+{
+  "model": "Qwen2.5-0.5B Base",
+  "snapshot": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "host": "Apple M6 (12-core GPU), 24 GiB, macOS 27.0, battery, low power mode",
+  "input_tokens": 128,
+  "output_tokens": 64,
+  "seed": 174438191,
+  "vllm_bf16_http": {
+    "vllm": "0.34.0",
+    "vllm_metal": "0.34.0",
+    "mlx": "0.32.4",
+    "by_concurrency": {
+      "1": {
+        "requests": 32,
+        "rounds": 2,
+        "requests_per_round": 16,
+        "failed": 0,
+        "ttft_p50_ms": 36.91068745683879,
+        "ttft_p95_ms": 57.3263123864308,
+        "e2el_p50_ms": 608.3565625012852,
+        "e2el_p95_ms": 718.6772815417498,
+        "tpot_p50_ms": 9.06408895158194,
+        "output_tokens_per_second": 102.25055633863786,
+        "run_output_tokens_per_second": [
+          105.66602182293452,
+          99.04897507543853
+        ],
+        "requests_per_second": 1.5976649427912166
+      },
+      "4": {
+        "requests": 32,
+        "rounds": 2,
+        "requests_per_round": 16,
+        "failed": 0,
+        "ttft_p50_ms": 118.0535415187478,
+        "ttft_p95_ms": 218.8141331775114,
+        "e2el_p50_ms": 829.5827085385099,
+        "e2el_p95_ms": 1287.2827686136588,
+        "tpot_p50_ms": 11.436243714313836,
+        "output_tokens_per_second": 283.60281535517714,
+        "run_output_tokens_per_second": [
+          258.49747334441645,
+          314.1091809040983
+        ],
+        "requests_per_second": 4.431293989924643
+      }
+    }
+  },
+  "transformers_offline_mps": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "by_variant_and_batch_size": {
+      "BF16": {
+        "1": {
+          "median_batch_ms": 2130.0954374601133,
+          "output_tokens_per_second": 28.183955410881214
+        },
+        "4": {
+          "median_batch_ms": 2525.436083553359,
+          "output_tokens_per_second": 101.8739226440258
+        }
+      },
+      "W8": {
+        "1": {
+          "median_batch_ms": 2674.9939169967547,
+          "output_tokens_per_second": 24.52907274275719
+        },
+        "4": {
+          "median_batch_ms": 2866.0078960238025,
+          "output_tokens_per_second": 88.6998940760072
+        }
+      }
+    }
+  },
+  "vllm_throughput_concurrency_4_over_1": 2.7736065749699095,
+  "transformers_w8_throughput_change_pct_vs_bf16": {
+    "1": -12.967955046909251,
+    "4": -12.931698540805293
+  },
+  "comparison_scope": "vLLM HTTP vs Transformers offline on same device and token lengths; separate token samples, different serving/scheduling paths"
+}

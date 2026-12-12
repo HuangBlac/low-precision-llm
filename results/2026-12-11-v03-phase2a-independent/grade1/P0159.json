@@ -1,0 +1,1 @@
+["P0159", "C", "So f(x)*0 = f(x), which implies f(x) = 0 for all x.", "Under the adopted case f(0)=0, the functional equation with y=0 correctly implies f(x)=0 for all x."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 31, "quote": "So, 9*4=36 miles.", "reason": "Using 28 days and complete three-day periods gives ⌊28/3⌋ = 9 walks, each of 4 miles, for 36 miles; this is the earliest explicit supported computation matching the reference.", "char_end": 17189, "t_ans": 5264}

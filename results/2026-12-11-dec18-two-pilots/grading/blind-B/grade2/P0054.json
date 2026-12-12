@@ -1,0 +1,1 @@
+["P0054", "C", "Therefore, the probability is 1 - [2*C(26, 3)/C(52, 3)].", "Correctly forms the complement probability before the later arithmetic errors."]

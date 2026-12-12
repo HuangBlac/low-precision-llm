@@ -1,0 +1,1 @@
+["P0568", "C", "So the inner sum is 1/j^2 * (1/(1 - 1/j)) = 1/(j^2 - j).", "The geometric series is correctly evaluated; the later incorrect outer limit does not affect this first valid step."]

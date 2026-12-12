@@ -1,0 +1,1 @@
+["P0215", "C", "First, expand 2x(5-x). That would be 2x*5 - 2x*x = 10x - 2x^2.", "The distributive expansion correctly gives 10x - 2x^2."]

@@ -1,0 +1,1 @@
+["P1483", "C", "So find the smallest x such that x(x+3)^2 is divisible by 40, and x+3 divides 40.", "Integrality of the other integer and the gcd condition correctly restrict x."]

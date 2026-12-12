@@ -1,0 +1,1 @@
+["P1023", "C", "Then, since $A$ reflects through plane $P$, it must satisfy the equation $A\\mathbf{v} = -\\mathbf{v}$.", "A reflection negates its normal vector, so the normal direction satisfies the eigenvalue -1 equation."]

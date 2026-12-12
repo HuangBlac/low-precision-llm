@@ -1,0 +1,1 @@
+["P0073", "C", "we get cos 2x = 1 - 2*(sin^2 x) = 1 - 2*(2 +/- sqrt(3))/4 = 1 - (2 +/- sqrt(3))/2 = (2 - 2 +/- sqrt(3))/2 = (2 - 2 +/- sqrt(3))/2.", "The substitution into cos 2x = 1 - 2 sin²x is valid, though left unsimplified."]

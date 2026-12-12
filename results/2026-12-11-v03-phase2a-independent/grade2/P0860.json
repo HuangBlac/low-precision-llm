@@ -1,0 +1,1 @@
+["P0860", "C", "The largest proper factor is the number itself divided by its smallest proper factor.", "Given the prefix’s smallest proper factor 3, the largest proper factor is 54,321/3; this is a valid new inference."]

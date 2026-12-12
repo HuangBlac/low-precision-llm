@@ -1,0 +1,1 @@
+["P0267", "E", "That's 1 (grapes) * 1 (bananas) * 4 (third fruit) = 4.", "With grapes and bananas fixed, only 3 fruits remain as possible third fruits, not 4, so the count is 3."]

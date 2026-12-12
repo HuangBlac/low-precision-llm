@@ -1,0 +1,1 @@
+["P0939", "C", "The shaded area is the difference between the largest and the sum of the smaller ones, so 18pi x^2 - 7pi x^2 = 11pi x^2.", "Subtracting the given unshaded area from the largest semicircle's area correctly gives the shaded area."]

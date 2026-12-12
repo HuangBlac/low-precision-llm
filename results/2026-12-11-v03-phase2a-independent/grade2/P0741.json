@@ -1,0 +1,1 @@
+["P0741", "C", "Group terms: x(3 + y) + 2(y + 3).", "This correctly regroups the left side and enables the factorization."]

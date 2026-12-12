@@ -1,0 +1,1 @@
+["P0279", "C", "The roots of this equation are the x-coordinates of the four points of intersection.", "At an intersection, the two y-values agree, so the corresponding x-coordinates are precisely the roots of the derived equation."]

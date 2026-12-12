@@ -1,0 +1,1 @@
+["P0893", "E", "The highest power of 2 is 2^4, the highest power of 3 is 3^2, and the highest power of 5 is 5^1.", "The highest power of 2 is actually 2^6, from (4!)², so the adopted LCM calculation is incorrect."]

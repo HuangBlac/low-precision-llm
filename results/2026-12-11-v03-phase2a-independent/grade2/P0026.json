@@ -1,0 +1,1 @@
+["P0026", "C", "Then, since ABCD is a parallelogram, D would be at (0, b), and C would be at (2a, b).", "This tentative rectangular specialization is immediately abandoned; the first adopted valid step is: \"Then, D is (c, d), and C is B + AD vector, which is (2a + c, d).\" This correctly parametrizes a parallelogram."]

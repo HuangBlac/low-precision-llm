@@ -1,0 +1,1 @@
+["P0484", "E", "Therefore, the probability is 225/5005, which simplifies to 45/1001.", "Incorrectly treats the four-green case alone as the full favorable count, omitting the five-green case."]

@@ -1,0 +1,1 @@
+["P1305", "C", "So when we add them up, all the intermediate terms cancel, leaving the sum as pi/4 - lim_{n→∞} arctan(sqrt(n+1)).", "The displayed terms establish the telescoping cancellation and resulting partial-sum limit."]

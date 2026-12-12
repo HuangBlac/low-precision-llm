@@ -1,0 +1,1 @@
+["P0073", "C", "we get cos 2x = 1 - 2*(sin^2 x) = 1 - 2*(2 +/- sqrt(3))/4", "This validly applies the double-angle identity to the values in the prefix."]

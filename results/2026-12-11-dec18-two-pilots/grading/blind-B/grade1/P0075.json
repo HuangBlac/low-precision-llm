@@ -1,0 +1,1 @@
+["P0075", "C", "Then $h(10)=1$ gives $f(1)=10$, and $h(1)=2$ gives $f(2)=1$.", "Since \\(h=f^{-1}\\), \\(h(1)=2\\) correctly implies \\(f(2)=1\\), which determines the requested value."]

@@ -1,0 +1,1 @@
+["P0013", "C", "Then $h(10)=1$ gives $f(1)=10$", "Since h=f^{-1}, h(10)=1 is equivalent to f(1)=10, a valid new inference."]

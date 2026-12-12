@@ -1,0 +1,52 @@
+{
+  "pid": "test/geometry/615.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0603",
+    "T0336"
+  ],
+  "delta_pre": "6072",
+  "case": "B02",
+  "obstacle": "如何由两条高线确定 ∠AHB：是直接使用并验证 ∠AHB=180°−∠ACB，还是先分解 △AHB 的底角；Y 还因直角三角形的退化情形而对该一般关系产生疑问。",
+  "bf16": {
+    "account": "X 多次重提 ∠AHB=180°−∠ACB 并怀疑其适用性，随后用等边三角形检验，但未完成一般证明。接着转向 △AHB：由 △ABE 得 ∠ABH=90°−54°=36°，由 △ADC 得 ∠DAC=16°、∠BAD=38°，故 ∠BAH=38°，最终算得 ∠AHB=180°−38°−36°=106°。",
+    "evidence": [
+      {
+        "quote": "Wait, is that a valid formula? Let me recall.",
+        "start": 440,
+        "end": 451,
+        "segment": 3
+      },
+      {
+        "quote": "So in this case, angle AHB would be 180 - 74 = 106 degrees?",
+        "start": 1117,
+        "end": 1141,
+        "segment": 7
+      },
+      {
+        "quote": "Therefore, angle AHB = 180 - 38 - 36 = 106 degrees.",
+        "start": 2311,
+        "end": 2335,
+        "segment": 14
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 同样反复重提该公式，并用等边三角形和直角在 C 的三角形检验；随后错误地举直角在 B、H=B 的例子宣称公式矛盾，因退化时 ∠AHB 未定义而陷入循环。之后转向坐标法，得到约 105° 的近似值，又回到公式疑虑，最终在 △ABD、△ABE 中明确得到 ∠HAB=38°、∠HBA=36°，从而完成 106° 的角度追算。",
+    "evidence": [
+      {
+        "quote": "Therefore, my previous assumption is wrong.",
+        "start": 2906,
+        "end": 2913,
+        "segment": 20
+      },
+      {
+        "quote": "Therefore, θ ≈ arccos(-0.269) ≈ 100.1 degrees.",
+        "start": 5318,
+        "end": 5343,
+        "segment": 29
+      }
+    ]
+  }
+}

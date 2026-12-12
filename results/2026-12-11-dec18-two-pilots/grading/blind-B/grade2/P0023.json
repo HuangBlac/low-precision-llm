@@ -1,0 +1,1 @@
+["P0023", "C", "C(26, 3) = 26*25*24/(3*2*1) = 2600", "Correctly computes the number of same-color triples for one color."]

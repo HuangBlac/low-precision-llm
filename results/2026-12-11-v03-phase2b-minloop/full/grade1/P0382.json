@@ -1,0 +1,1 @@
+["P0382", "E", "There are 2C2 + 2C2 + 2C1*2C1 = 1 + 1 + 4 = 6 qualifying pairs.", "A twenty paired with any of the six smaller bills gives 2·6=12 such pairs, not 4; the qualifying count is wrong."]

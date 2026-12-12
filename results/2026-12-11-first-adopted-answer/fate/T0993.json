@@ -1,0 +1,1 @@
+{"anywhere": "N", "first_stage": "none", "fate": "never", "stage": "none", "quote": "", "reason": "The trace never adopts the correct vector (-7,16,5). It repeatedly miscalculates the first cross-product component, produces unsupported candidates, and ends mid-verification with no final answer."}

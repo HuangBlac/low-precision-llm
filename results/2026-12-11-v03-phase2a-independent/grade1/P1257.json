@@ -1,0 +1,1 @@
+["P1257", "C", "So the largest must be at least 7.", "The prefix bounds the sum by 15 if the largest is at most 6, so the largest must be at least 7; since it is below 8, it is 7."]

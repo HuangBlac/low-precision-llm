@@ -1,0 +1,1 @@
+["P0877", "C", "8 + y = 7, so y = -1", "Substitution correctly determines the previously unevaluated value of y."]

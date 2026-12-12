@@ -1,0 +1,1 @@
+["P1432", "C", "cos10 * cos70 = [cos(80) + cos(-60)] / 2 = [cos80 + cos60]/2 = [cos80 + 0.5]/2", "The product-to-sum identity is applied correctly to the first chosen pair."]

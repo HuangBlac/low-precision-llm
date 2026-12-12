@@ -1,0 +1,3597 @@
+{
+  "questions": 128,
+  "seeds": [
+    174438191,
+    135725581
+  ],
+  "arms": [
+    "signed",
+    "random_174438191"
+  ],
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 256,
+    "skip_special_tokens": false
+  },
+  "grading": "complete",
+  "metrics": {
+    "signed_minus_eager-w3": {
+      "all_trials": {
+        "n": 128,
+        "mean": -0.0078125,
+        "ci95": [
+          -0.05859375,
+          0.04296875
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "evaluable_only": {
+        "n": 127,
+        "mean": -0.003937007874015748,
+        "ci95": [
+          -0.05905511811023622,
+          0.051181102362204724
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "interpretation": "negative means fewer first-step errors in the patched arm"
+    },
+    "signed_minus_native-bf16": {
+      "all_trials": {
+        "n": 128,
+        "mean": 0.05078125,
+        "ci95": [
+          -0.00390625,
+          0.10546875
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "evaluable_only": {
+        "n": 126,
+        "mean": 0.05555555555555555,
+        "ci95": [
+          -0.003968253968253968,
+          0.11507936507936507
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "interpretation": "negative means fewer first-step errors in the patched arm"
+    },
+    "random_174438191_minus_eager-w3": {
+      "all_trials": {
+        "n": 128,
+        "mean": -0.01171875,
+        "ci95": [
+          -0.0625,
+          0.0390625
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "evaluable_only": {
+        "n": 127,
+        "mean": -0.007874015748031496,
+        "ci95": [
+          -0.06299212598425197,
+          0.047244094488188976
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "interpretation": "negative means fewer first-step errors in the patched arm"
+    },
+    "random_174438191_minus_native-bf16": {
+      "all_trials": {
+        "n": 128,
+        "mean": 0.046875,
+        "ci95": [
+          -0.01171875,
+          0.10546875
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "evaluable_only": {
+        "n": 126,
+        "mean": 0.05952380952380952,
+        "ci95": [
+          0.0,
+          0.11904761904761904
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "interpretation": "negative means fewer first-step errors in the patched arm"
+    },
+    "signed_minus_random": {
+      "all_trials": {
+        "n": 128,
+        "mean": 0.00390625,
+        "ci95": [
+          -0.04296875,
+          0.05078125
+        ],
+        "bootstrap_samples": 20000,
+        "bootstrap_seed": 174438191
+      },
+      "interpretation": "negative favors signed Top-25 over random-25"
+    }
+  },
+  "instruction": "Blind-grade the new free.jsonl outputs with the Phase 2A first-verifiable-step rubric, then pass --grades JSONL with problem_id, seed, arm, status (C/E/N/U).",
+  "counts": {
+    "signed": {
+      "C": 208,
+      "E": 40,
+      "N": 8
+    },
+    "random_174438191": {
+      "C": 205,
+      "E": 39,
+      "N": 12
+    }
+  },
+  "per_question": [
+    {
+      "problem_id": "math-test-01757dbafb94d2e36f23",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-037038b765325bd13f9d",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-062bb7bf4f776c9b1d64",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-07f4c0fe90cbc154bf6b",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-0af999c1746bb62e2a6c",
+      "signed": {
+        "statuses": [
+          "N",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "N",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "N",
+          "N"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-0b3f8d8c842f1b35d076",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-0e1ab059bc793c3c5c0a",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-1217351c388205e020d6",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-13e5f07ee737ec2a1c18",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-15638b1fb1a364c8cb4a",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-1b7c33c74e163757fb6b",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-1c10e1b9979117c56e72",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-1dc298ea82e2ebe5a4a1",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-1e1bf99c95c3e2ee62dc",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-212b5320aca0e5da5512",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-2bf58842d4f47df9c442",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-2dd1b451ce66febb8881",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-312815f621ff5127b1b0",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-34e4d954f8ce6c7e4665",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-3546c04abfa35506576d",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-37e7081ea971af1089c7",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-3a2fc6b37b747a5566df",
+      "signed": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-3b2ada1bf207db0b5a12",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-3d59d5efb5dda5833240",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-43e90b4473c97db80638",
+      "signed": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "N",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-443dac737c0b6e5e258e",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-443fdc7ea0a83a3c2d4f",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-48532cc07336dfee2d9b",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-4889250d15746acdbb8a",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-4a62835d859dbee847b3",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-4b3e17178ff0de3066e6",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-4ba326ed8c135dfb403e",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-4bd4848b98aff17dcaeb",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-4e54080d57a50e02267c",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-4fbb32e8b316691b1496",
+      "signed": {
+        "statuses": [
+          "N",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-5137ebc472ad26524c63",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-550ba23dddff39861f3a",
+      "signed": {
+        "statuses": [
+          "N",
+          "N"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-56269b333d7b4665a79f",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-57f5f11c95a38ac800fb",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-580446148ff232802bec",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-58c8722becd55f26a88f",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "N",
+          "N"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-5b583be0a187fa9c7bdf",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-5f8487185154550c1b44",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-5f942d052b0cc185badb",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-5ff6c72edecda8341092",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-65e6b59a805b7fe12890",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-69fd4e2991f299e2e2f3",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-6c8f77b1e5defd1f82fa",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-6e24a968ec1bf5738813",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-6e8a239d3180cad869cf",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-6f96261f33e872102a1e",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-723064278da9fe79f2e2",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-730b78ac9eaf290757c4",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-771deb9dbe855f6f1df6",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7852d677f97e6f16e7ca",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7a25db365dbf564a0a50",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7a583d5f8a0d49e2cc58",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7abddcfae007e8d77dea",
+      "signed": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7b0f8a759b609269c00d",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7d59784ca53c9037ba76",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7ed300c1f92625bf25e7",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-7fd6140ea855450cea77",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-8244dad095083e83df7b",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-8aea1013b759d6fcf341",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-8cfae4aa43d62b23a0c1",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-8fa7eac931c7b086c45d",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-90a27a87d56015fffbfe",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-9167b9697cb63ab074b6",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "N"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-944ec9381ce27ba02d8f",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-945fc50f05b1f7eddd5b",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-96531e13952ae43d0290",
+      "signed": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-9c167f0ba1f013cb3994",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-9c86a20b6c75669f1e03",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-9c8da167ba34e58f0ebf",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-a5889793e8ca526095bd",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-a71d33d6483d9d5bd422",
+      "signed": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-a99856dad4464406044e",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "N",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-a9fd48895bac493fc414",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-aa573b60b17afe2bfa30",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-acc27f439d368671d7e5",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-b06625bfd0f97d891d87",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-b104eb91987cc598c951",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-b1e899c498b183818714",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-b220355ef871778bb405",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-b791d89ffcaeff8f9df9",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-b7b3eaccc18eeef41083",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-baf85436da9a461293cb",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-bcc009dc7206a49c4190",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-bcef0cab0cac52fee83d",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-bd7a759d086d1430f805",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-c086ce09b38679904a67",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-c23d429a8daa14205370",
+      "signed": {
+        "statuses": [
+          "E",
+          "N"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-c56fc8874a05c8c1acf1",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-cbccc3aee11045bbb9ba",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-cc91ce9debe663c019b2",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-ccd0bdcb66a4982f61ea",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-ccf912a8305b5dda643a",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-d1741100c3f8432f7b39",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-d6852c35d435a0be4de9",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-d87ef4d8acae8d9f4153",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-da07299ec035162d3335",
+      "signed": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-dc5855f68eaff7073724",
+      "signed": {
+        "statuses": [
+          "C",
+          "N"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-dc9415020718c4b54fb5",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-dce5447e9c7b4be9b6cb",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-df04aea1400aa9baca06",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-e389f3d6288b61fd1da8",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-e5b6e7219311bd054e92",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-e6285f8462051e82c766",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "N"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-e9a58c1530affa225dd8",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-ea4c069b55d20a6aab6a",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-ea7cf8116a429426b344",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-ec93e9a2801253a6fefa",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-ed89f781af4280e0f796",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-ee7d8a5e0ddf1ebcb2ef",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-eec9271332ffa5e81396",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f00da8ab2e916064b87b",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f10bcdc8abfd2b367008",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f12afef49164445b601b",
+      "signed": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f4be2b1c59fdbd7ce9f2",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f5a769258a6564c238a6",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f79a9fac9bd928ae4317",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f7f8858ec46d3bed1fe6",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f81f453d6329f94e3674",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-f825e2a91d94d61b5891",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-fab65907a8608e0e3dfc",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-fb11d2393db4cba9ef9d",
+      "signed": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "E"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-fb80e72900f64e28bdaf",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "E",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      }
+    },
+    {
+      "problem_id": "math-test-fdc150436bf1688562cc",
+      "signed": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "random_174438191": {
+        "statuses": [
+          "C",
+          "E"
+        ]
+      },
+      "eager-w3": {
+        "statuses": [
+          "C",
+          "C"
+        ]
+      },
+      "native-bf16": {
+        "statuses": [
+          "N",
+          "C"
+        ]
+      }
+    }
+  ]
+}

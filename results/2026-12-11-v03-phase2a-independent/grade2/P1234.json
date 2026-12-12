@@ -1,0 +1,1 @@
+["P1234", "C", "3k + 2 ≡ 4 mod 5 => 3k ≡ 2 mod 5 => k ≡ 4 mod 5 (since 3*4=12≡2 mod5).", "The substitution and modular inverse calculation are valid, giving k ≡ 4 (mod 5)."]

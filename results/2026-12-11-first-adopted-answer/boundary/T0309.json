@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace has already derived that the root product is 32 and, by Vieta’s formula, equals -a/8. Unit 20 completes the substitution -a/8 = 32 and solves a = -8·32 = -256; the following question mark does not undo this justified conclusion.", "seg": 2, "quote": "αβγ = -a/8 = 32 ⇒ -a/8 = 32 ⇒ a = -8 * 32 = -256?", "char_end": 1118, "t_ans": 439}

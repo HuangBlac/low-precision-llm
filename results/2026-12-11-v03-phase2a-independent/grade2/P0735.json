@@ -1,0 +1,1 @@
+["P0735", "E", "So the largest is at least 7.", "This inference is invalid: the prefix already forces the largest of the three integers to be 7, since they are distinct integers below 8."]

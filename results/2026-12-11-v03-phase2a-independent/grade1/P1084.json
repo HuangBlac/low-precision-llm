@@ -1,0 +1,1 @@
+["P1084", "E", "Then 1+8+27=36, which is composite. Next is 1+8+64=73, which is prime.", "The candidate ordering is invalid: 1+8+8=17 is a smaller two-digit prime and is skipped."]

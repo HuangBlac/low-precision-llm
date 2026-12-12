@@ -1,0 +1,1 @@
+["P0619", "C", "Since it is divisible by 2 and 5, it is divisible by 10.", "Divisibility by the coprime integers 2 and 5 implies divisibility by their product, 10."]

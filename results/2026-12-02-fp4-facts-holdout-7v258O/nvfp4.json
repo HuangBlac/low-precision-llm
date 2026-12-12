@@ -1,0 +1,10 @@
+{
+  "mode": "nvfp4",
+  "seed": 174438191,
+  "initial_sha256": "59cf8ff2165f836ed16252bce1e418703ec40c2a7190d5649dda5e469b85e024",
+  "parameters": 28713472,
+  "validation_nll": 3.8436684012413025,
+  "elapsed_seconds": 20.53375370899448,
+  "consumed_target_tokens": 84672,
+  "steps": 189
+}

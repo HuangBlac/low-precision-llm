@@ -1,0 +1,1 @@
+["P0273", "C", "3*(-1)=-3.", "The prefix supplies f(g(1))=3 and g(f(1))=-1, whose product is -3."]

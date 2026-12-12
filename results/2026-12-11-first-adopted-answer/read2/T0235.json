@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 3, "quote": "Therefore, the result is 204_5.", "reason": "The trace converts 413_5 to 108, divides by 2 to obtain 54, and converts 54 to base 5 as 2·25+0·5+4=204_5. This is the earliest explicitly adopted complete answer.", "char_end": 1938, "t_ans": 728}

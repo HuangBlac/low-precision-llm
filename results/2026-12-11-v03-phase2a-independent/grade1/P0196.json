@@ -1,0 +1,1 @@
+["P0196", "C", "Taking square roots, we get that |x| < sqrt(200).", "This correctly derives the range imposed by x^2 < 200."]

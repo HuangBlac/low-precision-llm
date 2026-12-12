@@ -1,0 +1,1 @@
+["P0546", "C", "Since base must be positive, the answer is 9.", "The prefix gives (b−9)(b+2)=0, so positivity selects b=9."]

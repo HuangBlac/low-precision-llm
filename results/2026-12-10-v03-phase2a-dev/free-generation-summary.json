@@ -1,0 +1,55 @@
+{
+  "scope": "12 development questions selected on both prior native W3 seeds, 24 continuations per backend. This sample cannot estimate backend behavior equivalence.",
+  "first_step_counts": {
+    "eager-W3": {
+      "174438191": {
+        "E": 7,
+        "C": 5
+      },
+      "135725581": {
+        "C": 4,
+        "E": 8
+      }
+    },
+    "native-W3-phase15": {
+      "174438191": {
+        "E": 12
+      },
+      "135725581": {
+        "E": 12
+      }
+    }
+  },
+  "sensitivity_first_numeric_computation_for_A26_and_immediate_retractions_unknown": {
+    "eager-W3": {
+      "174438191": {
+        "E": 8,
+        "C": 4
+      },
+      "135725581": {
+        "C": 4,
+        "E": 7,
+        "U": 1
+      }
+    },
+    "native-W3-phase15": {
+      "174438191": {
+        "E": 12
+      },
+      "135725581": {
+        "E": 11,
+        "U": 1
+      }
+    }
+  },
+  "free_generation_settings": {
+    "max_new_tokens": 256,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": [
+      174438191,
+      135725581
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+["P1380", "C", "23 is 4*5 + 3.", "This correctly decomposes the remaining 23 into base-5 place values, yielding 4·25 + 4·5 + 3 and hence 443₅."]

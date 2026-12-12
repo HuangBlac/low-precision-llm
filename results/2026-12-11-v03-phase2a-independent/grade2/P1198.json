@@ -1,0 +1,1 @@
+["P1198", "E", "and h(f(x)) is degree 3*6=18", "This adopted degree is incorrect: h(f(x)) has degree 6·deg(h), not 3·6."]

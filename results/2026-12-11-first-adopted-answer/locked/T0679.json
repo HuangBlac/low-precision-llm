@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "Therefore, the minimal interest rate is 10%.", "reason": "The three end-of-year deposits have future value 20000[(1+r)^2+(1+r)+1]. At r=0.10 this equals 66200, and the future value increases with r, so 10% is the minimal rate; the requested percentage without a percent sign is 10.", "char_end": 2901, "t_ans": 987}

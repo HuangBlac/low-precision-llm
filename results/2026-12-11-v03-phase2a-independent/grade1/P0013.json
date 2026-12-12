@@ -1,0 +1,1 @@
+["P0013", "C", "The number of ways to choose two captains is $\\binom{15}{2}$.  Then, the number of ways to choose the other nine starters is $\\binom{13}{9}$.", "The sequential choices correctly count lineups with designated captains."]

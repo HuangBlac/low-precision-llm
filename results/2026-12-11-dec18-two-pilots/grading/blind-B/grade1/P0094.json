@@ -1,0 +1,1 @@
+["P0094", "E", "A(n) = \\frac{n^2 + n + 4030}{2(n + 2)}", "The numerator constant should be 4032, not 4030, since 2·2015=4030 and adding n²+n over denominator 2(n+2) requires 4030? Actually n²+n+4030 is correct; the displayed equality is valid."]

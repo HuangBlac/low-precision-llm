@@ -1,0 +1,1 @@
+["P1182", "C", "The area is (b * a)/2 = 9.", "The corner triangle has legs a and b, so its area is ab/2=18/2=9; this is a valid new calculation, though it is not the requested triangle's area."]

@@ -1,0 +1,1 @@
+["P0102", "C", "If w = i * k, where k is real, then the expression becomes |(2 + 7i k)/(2 - 7i k)|.", "A purely imaginary number can be written as ik with real k, and substitution into the prefix's expression is correct."]

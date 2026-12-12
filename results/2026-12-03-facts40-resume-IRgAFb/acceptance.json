@@ -1,0 +1,50 @@
+{
+  "machine": {
+    "boot": "e6fc6def-4a50-44c4-8451-20ad1bdcf97c",
+    "gpu": "NVIDIA L4",
+    "torch": "2.14.1+cu130"
+  },
+  "actual": {
+    "bf16": {
+      "step": 17,
+      "loss": 9.239217758178711,
+      "model": "0e0e4629595b205f2d979e35f30833bdd0a6981bc680c6c84c2721af050dfa8e",
+      "adam_m": "f1d468454ab61b4c9ea54356a2ccf498e993519424c52c2165f505508ef56c69",
+      "adam_v": "07b8e8821e1c134f96cdf20187314918bb35ac1abebf0fb7c826a5ea603545d5",
+      "adam_step": "2f8833cc4dd4a6af89cd5a4151a572047da3bee8acb9b1396bdfb9ecc2df315c",
+      "cuda_rng": "c862f8ba74bfa5a01f22b0b3fc26869cf77e03ac208213651baf9afca314fd71",
+      "rounding_rng": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 160737517771349966369256772658909930250,
+          "inc": 196413806446728189658849890674368292333
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      }
+    },
+    "nvfp4": {
+      "step": 17,
+      "loss": 9.24850845336914,
+      "model": "71997d93e2e8c8ca07d0e78c74b24cdc7bc548dca84230ada218c8a29955f00c",
+      "adam_m": "ed5a49f0f8bccdddf5d3d5ab9cac90d32f949e4036c8beb68573ebbc4708185d",
+      "adam_v": "c2d77894b13c6d2366210f6f05d81936af62f661b10d22f3f5dc9842dfd1c9da",
+      "adam_step": "2f8833cc4dd4a6af89cd5a4151a572047da3bee8acb9b1396bdfb9ecc2df315c",
+      "cuda_rng": "26afbb5adbe4b27f74bc516f05e3f6b167fabc50bd75977209f0ea2467530fb8",
+      "rounding_rng": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 283840943788043477558070847339691710730,
+          "inc": 196413806446728189658849890674368292333
+        },
+        "has_uint32": 0,
+        "uinteger": 2696761131
+      }
+    }
+  },
+  "mismatches": {
+    "bf16": [],
+    "nvfp4": []
+  },
+  "passed": true
+}

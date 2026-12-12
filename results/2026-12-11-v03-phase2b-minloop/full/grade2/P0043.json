@@ -1,0 +1,1 @@
+["P0043", "C", "This simplifies to (2 - 2 - sqrt(3))/2 = -sqrt(3)/2 or (2 - 2 + sqrt(3))/2 = sqrt(3)/2.", "Correctly evaluating the two sign choices gives cos 2x = ±sqrt(3)/2."]

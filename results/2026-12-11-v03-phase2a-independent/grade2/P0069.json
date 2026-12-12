@@ -1,0 +1,1 @@
+["P0069", "E", "a is a perfect square.", "The adopted condition is incorrect: for negative a, the product of divisors is negative when -a is a perfect square, not when a itself is a perfect square."]

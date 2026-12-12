@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-03-synthetic-40m-2p2-oTY6xW/drive_job.py", line 24, in <module>
+    if r.returncode:raise RuntimeError('L4 allocation failed: '+r.stderr[-200:])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: L4 allocation failed: .......&variant=GPU&accelerator=L4: Service Unavailable
+Command '[PosixPath('/Users/huangblac/.local/bin/colab'), 'new', '-s', 'synthetic-bio-2p2-l4', '--gpu', 'L4']' returned non-zero exit status 1.
+

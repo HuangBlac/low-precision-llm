@@ -1,0 +1,1 @@
+["P1078", "C", "b = k*(a/|a| + c/|c|)", "The angle-bisector direction is correctly expressed as a scalar multiple of the sum of the unit vectors along a and c."]

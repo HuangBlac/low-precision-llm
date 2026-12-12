@@ -1,0 +1,8 @@
+{
+  "reference_elements": 12288,
+  "ties_checked": 4096,
+  "stochastic_rows": 4096,
+  "stochastic_max_mean_error": 0.013671875,
+  "validation_rows_seen_verbatim": 512,
+  "validation_rows": 512
+}

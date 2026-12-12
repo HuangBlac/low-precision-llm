@@ -1,0 +1,1 @@
+["P0919", "C", "So P = ab(a - b) + bc(b - c) + ca(c - a).", "The grouping correctly rewrites the polynomial as three difference-of-products terms."]

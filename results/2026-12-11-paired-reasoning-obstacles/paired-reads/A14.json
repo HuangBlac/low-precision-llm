@@ -1,0 +1,46 @@
+{
+  "pid": "test/prealgebra/1128.json",
+  "seed": 174438191,
+  "group": "A",
+  "ids": [
+    "T0223",
+    "T0602"
+  ],
+  "delta_pre": "",
+  "case": "A14",
+  "obstacle": "如何把“can be bald”解释为可选发型状态，并据此建立乘法计数模型；关键关系是发型选择数为3+1=4，而非因“head is bald”而删除发型。",
+  "bf16": {
+    "account": "Y明确区分“可以不选头发”与“必须排除头发”，先得出3+1=4，再反复核对眼睛固定为1选择、整套部件不可混搭，最终计算2*1*2*2*2*4=64。其进展虽伴随多次复查，但核心解释和乘法模型保持稳定并给出结果。",
+    "evidence": [
+      {
+        "quote": "So, the total number of choices for hair is 3 (the hairstyles) plus 1 (no hair).",
+        "start": 337,
+        "end": 359,
+        "segment": 2
+      },
+      {
+        "quote": "Then, 16 * 4 (hair) = 64.",
+        "start": 1993,
+        "end": 2008,
+        "segment": 12
+      }
+    ]
+  },
+  "w3": {
+    "account": "X从第1块起把“head is bald”理解为实际没有头发，反复断言“the hair is not part of the components”，并在这条错误解释上循环，未建立3+1=4，也未完成各部件选择数的乘法。中间虽重读题目并提到3 hairstyles，但仍回到排除头发；摘录结束时仍未得到答案。",
+    "evidence": [
+      {
+        "quote": "But since the head is bald, does that mean that hair is not part of the mix?",
+        "start": 219,
+        "end": 237,
+        "segment": 1
+      },
+      {
+        "quote": "However, since the head is bald, the hair is not part of the mix.",
+        "start": 14833,
+        "end": 14849,
+        "segment": 98
+      }
+    ]
+  }
+}

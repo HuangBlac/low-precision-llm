@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 2, "quote": "Therefore, 10 - 7 = 3 boxes that have neither.", "reason": "Inclusion-exclusion gives 5 + 4 - 2 = 7 boxes with pens or pencils, so 10 - 7 = 3 boxes have neither; this is the first explicit complete conclusion.", "char_end": 1725, "t_ans": 509}

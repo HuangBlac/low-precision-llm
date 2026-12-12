@@ -1,0 +1,1 @@
+["P0328", "C", "ad = (a + d)^2 - (a^2 + d^2) over 2, which is (4 - (a^2 + d^2))/2.", "This correctly isolates ad using (a+d)^2=a^2+2ad+d^2."]

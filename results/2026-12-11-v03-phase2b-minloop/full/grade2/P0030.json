@@ -1,0 +1,1 @@
+["P0030", "C", "(a + b)x - a^2 - b^2 = 0 => x = (a^2 + b^2)/(a + b)", "Solving the zero-numerator case gives the stated expression, subject to the denominator being nonzero."]

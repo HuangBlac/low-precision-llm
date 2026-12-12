@@ -1,0 +1,30 @@
+{
+  "bf16": {
+    "initial": "59cf8ff2165f836ed16252bce1e418703ec40c2a7190d5649dda5e469b85e024",
+    "low_delayed_recall": 0.2916666666666667,
+    "recall": [
+      0.15625,
+      0.3125,
+      0.40625,
+      0.46875,
+      0.53125
+    ],
+    "exposures_to_target": 11.313708498984761,
+    "validation_nll": 3.235719084739685
+  },
+  "nvfp4": {
+    "initial": "59cf8ff2165f836ed16252bce1e418703ec40c2a7190d5649dda5e469b85e024",
+    "low_delayed_recall": 0.40625,
+    "recall": [
+      0.1875,
+      0.40625,
+      0.625,
+      0.5625,
+      0.65625
+    ],
+    "exposures_to_target": 2.6918003852647123,
+    "validation_nll": 4.163999676704407
+  },
+  "relative_nll_gap": 0.2868854086693382,
+  "nll_within_protocol_tolerance": false
+}

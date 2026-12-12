@@ -1,0 +1,10 @@
+{
+  "initial": {
+    "bf16": 121,
+    "w3a16_gptq_cot": 137
+  },
+  "challenge": {
+    "bf16": 112,
+    "w3a16_gptq_cot": 139
+  }
+}

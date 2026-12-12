@@ -1,0 +1,293 @@
+[colab] Creating session 'facts40-proof-a'...
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/connectionpool.py:470 in _make_request                      │
+│                                                                              │
+│    467 │   │   try:                                                          │
+│    468 │   │   │   # Trigger any extra validation we need to do.             │
+│    469 │   │   │   try:                                                      │
+│ ❱  470 │   │   │   │   self._validate_conn(conn)                             │
+│    471 │   │   │   except (SocketTimeout, BaseSSLError) as e:                │
+│    472 │   │   │   │   self._raise_timeout(err=e, url=url,                   │
+│        timeout_value=conn.timeout)                                           │
+│    473 │   │   │   │   raise                                                 │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/connectionpool.py:1125 in _validate_conn                    │
+│                                                                              │
+│   1122 │   │                                                                 │
+│   1123 │   │   # Force connect early to allow us to validate the connection. │
+│   1124 │   │   if conn.is_closed:                                            │
+│ ❱ 1125 │   │   │   conn.connect()                                            │
+│   1126 │   │                                                                 │
+│   1127 │   │   # TODO revise this, see                                       │
+│        https://github.com/urllib3/urllib3/issues/2791                        │
+│   1128 │   │   if not conn.is_verified and not conn.proxy_is_verified:       │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/connection.py:878 in connect                                │
+│                                                                              │
+│    875 │   │   │   │   wrapped_socket = self._connect_tls_proxy(self.host,   │
+│        sock)                                                                 │
+│    876 │   │   │   │   is_verified = self.proxy_is_verified is True          │
+│    877 │   │   │   else:                                                     │
+│ ❱  878 │   │   │   │   wrapped_socket, is_verified =                         │
+│        _ssl_wrap_socket_and_match_hostname(                                  │
+│    879 │   │   │   │   │   sock=sock,                                        │
+│    880 │   │   │   │   │   cert_reqs=self.cert_reqs,                         │
+│    881 │   │   │   │   │   ssl_version=self.ssl_version,                     │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/connection.py:1080 in _ssl_wrap_socket_and_match_hostname   │
+│                                                                              │
+│   1077 │   │   if is_ipaddress(normalized):                                  │
+│   1078 │   │   │   server_hostname = normalized                              │
+│   1079 │                                                                     │
+│ ❱ 1080 │   ssl_sock = ssl_wrap_socket(                                       │
+│   1081 │   │   sock=sock,                                                    │
+│   1082 │   │   keyfile=key_file,                                             │
+│   1083 │   │   certfile=cert_file,                                           │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/util/ssl_.py:437 in ssl_wrap_socket                         │
+│                                                                              │
+│   434 │                                                                      │
+│   435 │   context.set_alpn_protocols(ALPN_PROTOCOLS)                         │
+│   436 │                                                                      │
+│ ❱ 437 │   ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls,        │
+│       server_hostname)                                                       │
+│   438 │   return ssl_sock                                                    │
+│   439                                                                        │
+│   440                                                                        │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/util/ssl_.py:481 in _ssl_wrap_socket_impl                   │
+│                                                                              │
+│   478 │   │   SSLTransport._validate_ssl_context_for_tls_in_tls(ssl_context) │
+│   479 │   │   return SSLTransport(sock, ssl_context, server_hostname)        │
+│   480 │                                                                      │
+│ ❱ 481 │   return ssl_context.wrap_socket(sock,                               │
+│       server_hostname=server_hostname)                                       │
+│   482                                                                        │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/l │
+│ ib/python3.13/ssl.py:471 in wrap_socket                                      │
+│                                                                              │
+│    468 │   │   │   │   │   server_hostname=None, session=None):              │
+│    469 │   │   # SSLSocket class handles server_hostname encoding before it  │
+│        calls                                                                 │
+│    470 │   │   # ctx._wrap_socket()                                          │
+│ ❱  471 │   │   return self.sslsocket_class._create(                          │
+│    472 │   │   │   sock=sock,                                                │
+│    473 │   │   │   server_side=server_side,                                  │
+│    474 │   │   │   do_handshake_on_connect=do_handshake_on_connect,          │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/l │
+│ ib/python3.13/ssl.py:1099 in _create                                         │
+│                                                                              │
+│   1096 │   │   │   │   │   if timeout == 0.0:                                │
+│   1097 │   │   │   │   │   │   # non-blocking                                │
+│   1098 │   │   │   │   │   │   raise ValueError("do_handshake_on_connect     │
+│        should not be specified for non-blocking sockets")                    │
+│ ❱ 1099 │   │   │   │   │   self.do_handshake()                               │
+│   1100 │   │   except:                                                       │
+│   1101 │   │   │   try:                                                      │
+│   1102 │   │   │   │   self.close()                                          │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/l │
+│ ib/python3.13/ssl.py:1395 in do_handshake                                    │
+│                                                                              │
+│   1392 │   │   try:                                                          │
+│   1393 │   │   │   if timeout == 0.0 and block:                              │
+│   1394 │   │   │   │   self.settimeout(None)                                 │
+│ ❱ 1395 │   │   │   self._sslobj.do_handshake()                               │
+│   1396 │   │   finally:                                                      │
+│   1397 │   │   │   self.settimeout(timeout)                                  │
+│   1398                                                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of 
+protocol (_ssl.c:1035)
+
+During handling of the above exception, another exception occurred:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/connectionpool.py:793 in urlopen                            │
+│                                                                              │
+│    790 │   │   │   response_conn = conn if not release_conn else None        │
+│    791 │   │   │                                                             │
+│    792 │   │   │   # Make the request on the HTTPConnection object           │
+│ ❱  793 │   │   │   response = self._make_request(                            │
+│    794 │   │   │   │   conn,                                                 │
+│    795 │   │   │   │   method,                                               │
+│    796 │   │   │   │   url,                                                  │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/connectionpool.py:494 in _make_request                      │
+│                                                                              │
+│    491 │   │   │   │   new_e, (OSError, NewConnectionError, TimeoutError,    │
+│        SSLError)                                                             │
+│    492 │   │   │   ) and (conn and conn.proxy and not                        │
+│        conn.has_connected_to_proxy):                                         │
+│    493 │   │   │   │   new_e = _wrap_proxy_error(new_e, conn.proxy.scheme)   │
+│ ❱  494 │   │   │   raise new_e                                               │
+│    495 │   │                                                                 │
+│    496 │   │   # conn.request() calls http.client.*.request, not the method  │
+│        in                                                                    │
+│    497 │   │   # urllib3.request. It also calls makefile (recv) on the       │
+│        socket.                                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of 
+protocol (_ssl.c:1035)
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/requests/adapters.py:696 in send                                    │
+│                                                                              │
+│   693 │   │   │   resolved_timeout = TimeoutSauce(connect=timeout,           │
+│       read=timeout)                                                          │
+│   694 │   │                                                                  │
+│   695 │   │   try:                                                           │
+│ ❱ 696 │   │   │   resp = conn.urlopen(                                       │
+│   697 │   │   │   │   method=request.method,                                 │
+│   698 │   │   │   │   url=url,                                               │
+│   699 │   │   │   │   body=request.body,  # type: ignore[arg-type]  #        │
+│       urllib3 stubs don't accept Iterable[bytes | str]                       │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/connectionpool.py:847 in urlopen                            │
+│                                                                              │
+│    844 │   │   │   elif isinstance(new_e, (OSError, HTTPException)):         │
+│    845 │   │   │   │   new_e = ProtocolError("Connection aborted.", new_e)   │
+│    846 │   │   │                                                             │
+│ ❱  847 │   │   │   retries = retries.increment(                              │
+│    848 │   │   │   │   method, url, error=new_e, _pool=self,                 │
+│        _stacktrace=sys.exc_info()[2]                                         │
+│    849 │   │   │   )                                                         │
+│    850 │   │   │   retries.sleep()                                           │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/urllib3/util/retry.py:555 in increment                              │
+│                                                                              │
+│   552 │   │                                                                  │
+│   553 │   │   if new_retry.is_exhausted():                                   │
+│   554 │   │   │   reason = error or ResponseError(cause)                     │
+│ ❱ 555 │   │   │   raise MaxRetryError(_pool, url, reason) from reason  #     │
+│       type: ignore[arg-type]                                                 │
+│   556 │   │                                                                  │
+│   557 │   │   log.debug("Incremented Retry for (url='%s'): %r", url,         │
+│       new_retry)                                                             │
+│   558                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+MaxRetryError: HTTPSConnectionPool(host='colab.research.google.com', port=443): 
+Max retries exceeded with url: 
+/tun/m/assign?nbh=9e3bed08_15d1_4250_8bb7_170eb2b4ef05........&variant=GPU&accel
+erator=L4&authuser=0 (Caused by SSLError(SSLEOFError(8, '[SSL: 
+UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol 
+(_ssl.c:1035)')))
+
+During handling of the above exception, another exception occurred:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/commands/session.py:167 in new                            │
+│                                                                              │
+│   164 │                                                                      │
+│   165 │   typer.echo(f"[colab] Creating session '{name}'...")                │
+│   166 │   try:                                                               │
+│ ❱ 167 │   │   res = state.client.assign(                                     │
+│   168 │   │   │   uuid.uuid4(), variant=variant, accelerator=accelerator,    │
+│       shape=shape                                                            │
+│   169 │   │   )                                                              │
+│   170 │   except TooManyAssignmentsError:                                    │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:281 in assign                                   │
+│                                                                              │
+│   278 │   │   accelerator: Optional[Accelerator] = None,                     │
+│   279 │   │   shape: Optional[Shape] = None,                                 │
+│   280 │   ) -> Union[PostAssignmentResponse, Assignment]:                    │
+│ ❱ 281 │   │   assignment = self._get_assignment(notebook_hash, variant,      │
+│       accelerator, shape)                                                    │
+│   282 │   │   if isinstance(assignment, Assignment):                         │
+│   283 │   │   │   return assignment                                          │
+│   284                                                                        │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:346 in _get_assignment                          │
+│                                                                              │
+│   343 │   │   shape: Optional[Shape] = None,                                 │
+│   344 │   ) -> Union[GetAssignmentResponse, Assignment]:                     │
+│   345 │   │   url = self._build_assign_url(notebook_hash, variant,           │
+│       accelerator, shape)                                                    │
+│ ❱ 346 │   │   return self._issue_request(url,                                │
+│       schema=Union[GetAssignmentResponse, Assignment])                       │
+│   347 │                                                                      │
+│   348 │   def _post_assignment(                                              │
+│   349 │   │   self,                                                          │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:229 in _issue_request                           │
+│                                                                              │
+│   226 │   │   self.logger.debug(f"Request: {method} {endpoint}")             │
+│   227 │   │   self.logger.debug(f"Params: {params}")                         │
+│   228 │   │                                                                  │
+│ ❱ 229 │   │   response = self.session.request(                               │
+│   230 │   │   │   method, endpoint, headers=request_headers, params=params,  │
+│       **kwargs                                                               │
+│   231 │   │   )                                                              │
+│   232                                                                        │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/google/auth/transport/requests.py:749 in request                    │
+│                                                                              │
+│   746 │   │                                                                  │
+│   747 │   │   with TimeoutGuard(remaining_time) as guard:                    │
+│   748 │   │   │   _helpers.request_log(_LOGGER, method, url, data, headers)  │
+│ ❱ 749 │   │   │   response = super(AuthorizedSession, self).request(         │
+│   750 │   │   │   │   method,                                                │
+│   751 │   │   │   │   url,                                                   │
+│   752 │   │   │   │   data=data,                                             │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/requests/sessions.py:651 in request                                 │
+│                                                                              │
+│   648 │   │   │   "allow_redirects": allow_redirects,                        │
+│   649 │   │   }                                                              │
+│   650 │   │   send_kwargs.update(settings)                                   │
+│ ❱ 651 │   │   resp = self.send(prep, **send_kwargs)                          │
+│   652 │   │                                                                  │
+│   653 │   │   return resp                                                    │
+│   654                                                                        │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/requests/sessions.py:784 in send                                    │
+│                                                                              │
+│   781 │   │   start = preferred_clock()                                      │
+│   782 │   │                                                                  │
+│   783 │   │   # Send the request                                             │
+│ ❱ 784 │   │   r = adapter.send(request, **kwargs)                            │
+│   785 │   │                                                                  │
+│   786 │   │   # Total elapsed time of the request (approximately)            │
+│   787 │   │   elapsed = preferred_clock() - start                            │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/requests/adapters.py:727 in send                                    │
+│                                                                              │
+│   724 │   │   │                                                              │
+│   725 │   │   │   if isinstance(e.reason, _SSLError):                        │
+│   726 │   │   │   │   # This branch is for urllib3 v1.22 and later.          │
+│ ❱ 727 │   │   │   │   raise SSLError(e, request=request)                     │
+│   728 │   │   │                                                              │
+│   729 │   │   │   raise ConnectionError(e, request=request)                  │
+│   730                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+SSLError: HTTPSConnectionPool(host='colab.research.google.com', port=443): Max 
+retries exceeded with url: 
+/tun/m/assign?nbh=9e3bed08_15d1_4250_8bb7_170eb2b4ef05........&variant=GPU&accel
+erator=L4&authuser=0 (Caused by SSLError(SSLEOFError(8, '[SSL: 
+UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol 
+(_ssl.c:1035)')))
+Command '[PosixPath('/Users/huangblac/.local/bin/colab'), 'new', '-s', 'facts40-proof-a', '--gpu', 'L4']' returned non-zero exit status 1.

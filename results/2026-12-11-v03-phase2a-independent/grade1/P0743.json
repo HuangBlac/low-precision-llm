@@ -1,0 +1,1 @@
+["P0743", "C", "sum_{i=1}^4 x_i^2 - 3 sum_{i=1}^4 x_i", "The sum of the y-coordinates is correctly expressed using y_i = x_i^2 - 3x_i."]

@@ -1,0 +1,8 @@
+tokenized.jsonl: OK
+NVIDIA A100-SXM4-40GB, 40960 MiB, 595.84
+uv environment ready in 13.15 s
+uv environment ready in 8.05 s
+GPU 0: NVIDIA A100-SXM4-40GB (UUID: GPU-36b3bffa-18eb-19f3-dafc-15d64da016e3)
+uv environment ready in 4.81 s
+uv environment ready in 3.40 s
+GPU 0: NVIDIA A100-SXM4-40GB (UUID: GPU-36b3bffa-18eb-19f3-dafc-15d64da016e3)

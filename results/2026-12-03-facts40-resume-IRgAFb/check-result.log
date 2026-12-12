@@ -1,0 +1,62 @@
+{
+  "recovery_passed": true,
+  "different_vm_boot_ids": true,
+  "persisted_step": 16,
+  "replayed_step": 17,
+  "archive_bytes": 1019863040,
+  "discovered_by_drive_folder": true,
+  "validated_full_archive_md5": true,
+  "per_branch_checkpoint_sha256_checked": true,
+  "determinism": "enabled",
+  "full_experiment_started": false,
+  "observer_regression": [
+    {
+      "server_absent": false,
+      "failed_polls": 8,
+      "stop_calls": 1,
+      "stop_calls_while_observer_disconnected": 0,
+      "normal_release_after_confirmed_exit": true,
+      "confirmed_exit_poll": 10,
+      "polls": 10
+    },
+    {
+      "server_absent": true,
+      "failed_polls": 8,
+      "stop_calls": 0,
+      "stop_calls_while_observer_disconnected": 0,
+      "normal_release_after_confirmed_exit": false,
+      "confirmed_exit_poll": null,
+      "polls": 8
+    }
+  ],
+  "seed": 174438191,
+  "original_incident": {
+    "last_nvfp4_reported": 3328,
+    "old_backup_interval": 4096,
+    "old_vm_recoverable": false
+  },
+  "bf16": {
+    "reference_loss": 9.239217758178711,
+    "restored_loss": 9.239217758178711,
+    "equal_groups": [
+      "model",
+      "adam_m",
+      "adam_v",
+      "adam_step",
+      "cuda_rng",
+      "rounding_rng"
+    ]
+  },
+  "nvfp4": {
+    "reference_loss": 9.24850845336914,
+    "restored_loss": 9.24850845336914,
+    "equal_groups": [
+      "model",
+      "adam_m",
+      "adam_v",
+      "adam_step",
+      "cuda_rng",
+      "rounding_rng"
+    ]
+  }
+}

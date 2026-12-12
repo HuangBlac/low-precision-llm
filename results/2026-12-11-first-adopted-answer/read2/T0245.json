@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 27, "quote": "Therefore, since [ABCD] = [ABC] + [ACD] = 42, then [ACD] = 42 - 14 = 28.", "reason": "The trace derives BC = AD/2, hence [ABC] = ah/4 = 14 using ah = 56, and explicitly concludes [ACD] = 42 - 14 = 28.", "char_end": 15826, "t_ans": 5230}

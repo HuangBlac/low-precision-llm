@@ -1,0 +1,1 @@
+["P1085", "C", "Therefore, the units digit of 7^53 is the same as that of 7^1, which is 7.", "Since 53 leaves remainder 1 modulo 4, the units digit is 7."]

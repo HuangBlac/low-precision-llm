@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 3, "quote": "Therefore, the answer is 4?", "reason": "The sum is 100² = 10,000, and the calculation 10,000 − 7·1428 = 4 supports the complete answer that the modulo 7 remainder is 4.", "char_end": 2104, "t_ans": 800}

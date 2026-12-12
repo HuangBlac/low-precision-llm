@@ -1,0 +1,17 @@
+{
+  "bf16": {
+    "exact_replayed_losses": 189,
+    "exact_fact_rows": 480,
+    "facts_sha256": "08575a692a86e86e6cdae5e99b26a2cba9b9f0a96be3cde845cfba4dd2467b2f",
+    "validation_replays_exactly": true
+  },
+  "nvfp4": {
+    "exact_replayed_losses": 189,
+    "exact_fact_rows": 480,
+    "facts_sha256": "e5882393f84687bbc7815bf82c24db26fe5b7b541890050b0b2f9e6a775daf9b",
+    "validation_replays_exactly": true
+  },
+  "unchanged_training_stream_across_attempts": true,
+  "background_validation_verbatim_overlap": 0,
+  "seed": 174438191
+}

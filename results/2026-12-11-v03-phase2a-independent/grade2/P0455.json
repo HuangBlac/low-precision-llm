@@ -1,0 +1,1 @@
+["P0455", "C", "2a^2 + 3b^2 + 6c^2 >= 1.", "This correctly follows from the prefix's Cauchy–Schwarz inequality and a+b+c=1."]

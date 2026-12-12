@@ -1,0 +1,1 @@
+["P0090", "C", "The number of paths is the number of ways to arrange these steps, which is C(7,2) = 21.", "The paths correspond to arrangements of five right and two up steps, giving the correct binomial count."]

@@ -1,0 +1,1 @@
+["P1075", "C", "sin(60° - x) sin(60° + x) = [cos((60° - x) - (60° + x)) - cos((60° - x) + (60° + x))]/2.", "The product-to-sum identity is correctly applied to the shifted factors."]

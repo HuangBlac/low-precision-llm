@@ -1,0 +1,1 @@
+["P0041", "C", "Then G is at ((0 + 2 + p)/3, (0 + 0 + q)/3) = ((2 + p)/3, q/3).", "This correctly applies the centroid coordinate formula to A=(0,0), B=(2,0), and C=(p,q)."]

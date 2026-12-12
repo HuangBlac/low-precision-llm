@@ -1,0 +1,1 @@
+["P0918", "C", "The inverse of 6 modulo 13 is 11 because 6*11 = 66 ≡ 66 - 5*13 = 66 - 65 = 1 mod 13.", "The computation correctly verifies that 11 is the multiplicative inverse of 6 modulo 13."]

@@ -1,0 +1,1 @@
+["P0637", "E", "So, the pairs that have both factors of 2 and 7 are (2, 98), (4, 98), (14, 28), (14, 98), (28, 98), (12, 98).", "The listed pairs are valid, but the claimed list omits the valid pair (21, 28), whose product is 588=3·196."]

@@ -1,0 +1,35 @@
+{
+  "protocol": "dec18-A-native-v1",
+  "input_sha256": {
+    "A.jsonl": "eef459a97df1dd44af7c98eed18c1a9ac78ff8cc5ca4ec93a032d79980c5ab95",
+    "B.jsonl": "257a7680671c882fe9b839de03914875b246284d23d04b2f6a17232e64fa2655",
+    "11-自然错步与上游残差试验冻结协议.md": "4038803cb67b64245f634c03405a2d779e1665a15413475f5a19b34976fbd3e7"
+  },
+  "script_sha256": "adc918956ba8d84269b441eea15b6076e67001ee1313bb7273b806c09fa1488e",
+  "base": "/root/lp-workspace/assets/Qwen3-4B",
+  "w3": "/root/lp-workspace/checkpoints/w3a16_gptq_cot",
+  "batch": 8,
+  "max_model_len": 32768,
+  "max_tokens": 16384,
+  "sample": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20
+  },
+  "seeds": [
+    174438191,
+    135725581
+  ],
+  "conditions": [
+    "original",
+    "correct",
+    "paraphrase"
+  ],
+  "models": [
+    "w3a16_gptq_cot"
+  ],
+  "requests": 36,
+  "records": 72,
+  "expected": 72,
+  "elapsed_seconds": 924.9909388540001
+}

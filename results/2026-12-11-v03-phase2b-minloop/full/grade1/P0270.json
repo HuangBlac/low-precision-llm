@@ -1,0 +1,1 @@
+["P0270", "C", "So A = 2^{18} * 3^9 * 5^{18}.", "Raising the prime factorization of 300 to the ninth power correctly gives the exponents."]

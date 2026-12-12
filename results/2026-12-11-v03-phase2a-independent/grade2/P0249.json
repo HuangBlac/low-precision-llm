@@ -1,0 +1,1 @@
+["P0249", "C", "Taking square root gives abc = 2^3*3^2*13 = 8*9*13 = 936.", "Since a,b,c are positive, taking the positive square root of the prefix's product gives abc = 936."]

@@ -1,0 +1,8 @@
+uv environment ready in 3.50 s
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 6451.04it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 10231.20it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 292/902 [00:00<00:00, 2913.74it/s]Loading weights:  66%|██████▌   | 597/902 [00:00<00:00, 2993.15it/s]Loading weights: 100%|██████████| 902/902 [00:00<00:00, 3045.70it/s]
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 20694.58it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:35,  7.00it/s]Decompressing model:  28%|██▊       | 70/252 [00:00<00:00, 345.58it/s]Decompressing model:  56%|█████▌    | 140/252 [00:00<00:00, 490.84it/s]Decompressing model:  83%|████████▎ | 210/252 [00:00<00:00, 567.39it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 498.29it/s]
+generated 12 rows, seed 174438191
+generated 12 rows, seed 135725581

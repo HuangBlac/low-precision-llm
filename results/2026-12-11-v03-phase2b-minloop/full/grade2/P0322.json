@@ -1,0 +1,1 @@
+["P0322", "C", "The reflection matrix has eigenvalues ±1, so the eigenvectors corresponding to eigenvalue 1 are in P, and the eigenvectors corresponding to eigenvalue -1 are normal to P.", "A reflection fixes its plane and negates its normal direction, so the stated eigenspace characterization is valid."]

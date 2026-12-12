@@ -1,0 +1,17 @@
+{
+  "mode": "nvfp4",
+  "seed": 174438191,
+  "stream_sha256": "060ef43f2915b37c3252e76f4304797257c8b18c76148d1374cd0576221becab",
+  "model_dir": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "model_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "params": 494032768,
+  "trainable": 494032768,
+  "projection_count": 168,
+  "torch": "2.15.0",
+  "letters": [
+    13727,
+    10083
+  ],
+  "steps": 64,
+  "batch": 8
+}

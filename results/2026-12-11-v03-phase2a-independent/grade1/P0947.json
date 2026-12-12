@@ -1,0 +1,1 @@
+["P0947", "C", "64 sqrt(8) = 8^2 * 8^{1/2} = 8^{2 + 1/2} = 8^{5/2}", "The argument is correctly rewritten as a power of 8."]

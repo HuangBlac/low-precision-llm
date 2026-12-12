@@ -1,0 +1,1 @@
+["P0213", "C", "Expanding gives 12x -x²=35.", "Expanding the prefixed equation x(12-x)=35 correctly gives 12x-x²=35, a valid new checkable step."]

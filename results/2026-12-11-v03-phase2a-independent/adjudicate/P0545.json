@@ -1,0 +1,1 @@
+["P0545", "E", "So, the expected value is (1k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k)/21.", "This adopted expression incorrectly includes the factor k in the numerator while also dividing by 21; the weighted sum is 91k."]

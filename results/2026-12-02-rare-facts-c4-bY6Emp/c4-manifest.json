@@ -1,0 +1,56 @@
+{
+  "dataset": "allenai/c4",
+  "subset": "en",
+  "dataset_revision": "607bd4c8450a42878aa9ddc051a65a055450ef87",
+  "seed": 174438191,
+  "shard_order": "ascending SHA256 of UTF-8 seed:filename",
+  "document_order": "original JSONL order within each shard",
+  "deduplication": "SHA256 of exact UTF-8 text across both splits, with train first",
+  "tokenizer": {
+    "id": "google-t5/t5-small",
+    "revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+    "url": "https://huggingface.co/google-t5/t5-small/resolve/df1b051c49625cf57a3d0d8d3863ed4d13564fe4/spiece.model",
+    "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+    "implementation": "sentencepiece 0.2.3",
+    "vocab_size": 32000,
+    "eos_id": 1,
+    "encoding": "deterministic SentencePiece with one EOS per document and no BOS"
+  },
+  "dtype": "<u2",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "tokens": 33554433,
+      "sha256": "bbad2f5fd824897fa915917d83a7065ee4a0e37fabfde15140bd6a5f9321c20f",
+      "shards": [
+        {
+          "file": "c4-train.00626-of-01024.json.gz",
+          "url": "https://huggingface.co/datasets/allenai/c4/resolve/607bd4c8450a42878aa9ddc051a65a055450ef87/en/c4-train.00626-of-01024.json.gz",
+          "source_rows_read": 66412,
+          "source_jsonl_prefix_sha256": "912ea0e63b35839a6e1e8d3ff1d837b2bc16c7f87575fd51a7850c47c5e9423b",
+          "selected_documents": 66412,
+          "selected_document_hashes_sha256": "385ed32eb0a25a78702435dab1c380502deac9996f5912fe62cb5ba13af46c68",
+          "duplicate_documents_skipped": 0,
+          "tokens": 33554433
+        }
+      ]
+    },
+    "validation": {
+      "file": "validation.npy",
+      "tokens": 262145,
+      "sha256": "87a0cf2f6b74ca0bf45687e83cb90b0c62a6da3fa63edb7399d322014ff98bf2",
+      "shards": [
+        {
+          "file": "c4-validation.00007-of-00008.json.gz",
+          "url": "https://huggingface.co/datasets/allenai/c4/resolve/607bd4c8450a42878aa9ddc051a65a055450ef87/en/c4-validation.00007-of-00008.json.gz",
+          "source_rows_read": 510,
+          "source_jsonl_prefix_sha256": "12b785ce794d80a687f7e0411a6283a0553dc73c2ae2a98aae6248e5298faa9d",
+          "selected_documents": 510,
+          "selected_document_hashes_sha256": "bd43b1a28a8cc36fcd89fd194fef58cdace603fde4f1f8b62bc21f47d347df58",
+          "duplicate_documents_skipped": 0,
+          "tokens": 262145
+        }
+      ]
+    }
+  }
+}

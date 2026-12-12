@@ -1,0 +1,1 @@
+["P0973", "C", "= (1 + 1 + 1 + 2) * 2^20 = 5 * 2^20.", "The numerator is correctly combined into five factors of 2^20."]

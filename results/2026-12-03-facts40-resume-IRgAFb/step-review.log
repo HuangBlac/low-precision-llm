@@ -1,0 +1,12 @@
+# Step 5 实验初读
+
+指标文件 `results/2026-12-03-facts40-resume-IRgAFb/summary.json`
+
+- 范围：`recovery_passed=true`，`full_experiment_started=false`；`persisted_step=16`、`replayed_step=17`、`seed=174438191`，仅完成短验收。
+- 损失为点估计、无区间：`bf16.reference_loss`、`bf16.restored_loss`均为9.239217758178711；`nvfp4.reference_loss`、`nvfp4.restored_loss`均为9.24850845336914。组内差均0，NVFP4高0.00929069519。
+- 验收状态：两组 `equal_groups` 均含model、adam_m、adam_v、adam_step、cuda_rng、rounding_rng；`validated_full_archive_md5=true`、`per_branch_checkpoint_sha256_checked=true`、`archive_bytes=1019863040`、`different_vm_boot_ids=true`、`determinism=enabled`。
+- `observer_regression`：`polls=10/8`、`failed_polls=8/8`、`stop_calls_while_observer_disconnected=0/0`；首条`confirmed_exit_poll=10`且正常释放，次条`server_absent=true`、`confirmed_exit_poll=null`、`normal_release_after_confirmed_exit=false`。
+- `original_incident`：`last_nvfp4_reported=3328`、`old_backup_interval=4096`，末报点距下次旧备份差768步；`old_vm_recoverable=false`。
+- 待主代理核实：同卡型/软件、原配置/数据流、私有Drive写入及无长期凭证、GPU释放均无独立字段；`rounding_rng`是否对应NumPy状态未知。无百分比或百分点指标；输入无`verdict`字段。
+
+初读归档 `outputs/step-reviews/results/2026-12-03-facts40-resume-IRgAFb/summary.json/e9e21df527fa321854c2e583ba1e79773de87068330268b3c62e78af18821096.md`

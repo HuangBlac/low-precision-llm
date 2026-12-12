@@ -1,0 +1,14 @@
+# Step 5 实验初读
+
+指标文件 `results/2026-12-03-synthetic-40m-HCNXih/summary.json`
+
+除 `low_ci` 外均为点估计。
+
+- 末三点 NLL：`bf16.nll` 0.46176/0.45019/0.44430，`nvfp4.nll` 0.46308/0.45136/0.44535；`relative_gaps` 0.285%/0.259%/0.237%，均<2%，`loss_ok=true`。
+- 校准：`bf16.cal.{all,low}.flip_share` 16.64%/31.64%，`gain_share` 15.56%/29.88%；`nvfp4.cal` 对应14.61%/26.43%、13.03%/24.74%，均超翻转10%、错转对5%阈值，`cal_ok=false`。
+- 低频：`low_diff` +5.79个百分点（BF16−NVFP4，1–8四档等权）；`low_ci` 4.33–7.25个百分点，置信水平未知。`bf16.recall` 10.33%→99.92%，跨度89.58个百分点，`span_ok=true`。
+- 读出：`readout_bf16/readout_nvfp4` 的 `by_level["50"]`：损失匹配1.1978 vs1.1970、词元匹配1.2378 vs1.2565；20–80% `geomean` 1.1753 vs1.1915、1.2112 vs1.2449，NVFP4曝光倍数更高（更差）。
+- 性能：`selection` 选8微批、不缓存；`benchmark.median` 0.5600 vs1.0849秒、`peak_GiB` 1.970 vs1.964；训练 `median_train_step_seconds` 0.5791 vs1.1140秒（NVFP4慢92.4%）。缓存与同微批无缓存 `first_grad_sha256` 相同，但2微批慢0.04%、8微批快0.23%，显存均增约0.055GiB。
+- `verdict="acceptance_conditions_failed"`。待核实：分档校准仅有 `cal.low` 汇总、`low_ci` 置信水平、`by_level["50"]` 共同覆盖口径；性能无协议通过阈值。
+
+初读归档 `outputs/step-reviews/results/2026-12-03-synthetic-40m-HCNXih/summary.json/8b560c16451f382e2fa801ce75ba942976d7e5d9763b7884dd4b6a1337b85c4e.md`

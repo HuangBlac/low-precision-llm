@@ -1,0 +1,1 @@
+["P0569", "C", "Compute tan20 ≈ 0.3640, tan50 ≈ 1.1918. So tan20 + 2 tan50 ≈ 0.3640 + 2*1.1918 ≈ 0.3640 + 2.3836 ≈ 2.7476.", "The numerical evaluations and arithmetic are valid and advance the solution."]

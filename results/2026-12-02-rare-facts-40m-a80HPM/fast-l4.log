@@ -1,0 +1,11 @@
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+{"elements": 12288, "nearest_max_absolute_error": 0.0, "stochastic_sample_rows": 4096, "sr_max_mean_error": 0.002685546875}
+{"mode": "bf16", "relative_errors_forward_dx_dw": [5.360645332075364e-07, 7.364083671745902e-07, 1.1134093256259803e-06]}
+{"mode": "nvfp4", "relative_errors_forward_dx_dw": [3.883066881371633e-07, 2.7205510377825703e-07, 3.174859557475429e-07]}
+bf16 [1.4728369489999977, 0.6595665819999965, 0.675986464999994, 0.6681630610000013, 0.6701668569999981, 0.6685343759999967, 0.6729388340000071, 0.669797640000013]
+nvfp4 [6.949063598999999, 1.1386358789999917, 1.123213561, 1.135807084999982, 1.123052924999996, 1.1348081239999885, 1.124073578000008, 1.1360646229999816]
+{"steps": {"bf16": [1.4728369489999977, 0.6595665819999965, 0.675986464999994, 0.6681630610000013, 0.6701668569999981, 0.6685343759999967, 0.6729388340000071, 0.669797640000013], "nvfp4": [6.949063598999999, 1.1386358789999917, 1.123213561, 1.135807084999982, 1.123052924999996, 1.1348081239999885, 1.124073578000008, 1.1360646229999816]}, "parameters": 42476032, "gpu": "NVIDIA L4"}

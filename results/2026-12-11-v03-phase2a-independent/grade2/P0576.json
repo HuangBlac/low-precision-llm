@@ -1,0 +1,1 @@
+["P0576", "C", "So the expression is at least 3a+3b + something positive.", "This valid lower bound follows from the positive bracketed terms, before the later erroneous minimization claim."]

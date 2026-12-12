@@ -1,0 +1,29 @@
+{
+  "purpose": "V3 Phase 2A development replay and fixed-candidate backend check",
+  "freeze_candidate_sha256": "5e653fb2036e117b9f8ba7b8808991d2c4aaf8ddce2ab1ddc6d113a2ff88dc35",
+  "tokenized_candidate_sha256": "20cc2a34b6f229d9b6ed18a935541e80f752a8b5f5f6e11be36c1b02cfbc2d4b",
+  "model_hashes": [
+    "5b38e06e2d6278ff012c8d41fc8d55258667f47dc0d0ba150d587780ff4c5086  checkpoints/w3a16_gptq_cot/model.safetensors",
+    "63651521519e66b4ba136b23059f5da5dc6beaa46d391cc4cc940fcc9fc87c3f  checkpoints/w3a16_gptq_cot/overthinking_export.json",
+    "328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223  assets/Qwen3-4B/model-00001-of-00003.safetensors",
+    "6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5  assets/Qwen3-4B/model-00002-of-00003.safetensors",
+    "e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1  assets/Qwen3-4B/model-00003-of-00003.safetensors"
+  ],
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "driver": "595.84",
+  "vllm": "0.34.0",
+  "humming_kernels": "0.1.19",
+  "transformers": "5.21.0",
+  "compressed_tensors": "0.20.1",
+  "native_prompt_logprobs": 2,
+  "position_counts": {
+    "original_shared_prefix": 12,
+    "same_question_normal": 12
+  },
+  "source_run": "2026-12-10-phase15-shared-step",
+  "initial_lease_quote_yuan": 2.6719,
+  "auto_renew": false,
+  "held_out_final_questions_used": 0,
+  "outputs": "sha256 in remote.sha256",
+  "checkpoint_copy_after_run": "planned in existing local release store; see final lease-closeout.json for completion"
+}

@@ -1,0 +1,1 @@
+["P0072", "E", "which is 4*5^2 + 2*5 + 3.", "This asserts 23 = 2·5 + 3, but 2·5 + 3 = 13, so the adopted decomposition is incorrect."]

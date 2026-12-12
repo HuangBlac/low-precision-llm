@@ -1,0 +1,1 @@
+["P0217", "C", "(2x + 10)(x + 3) = 2x * x + 2x * 3 + 10 * x + 10 * 3 = 2x² + 6x + 10x + 30 = 2x² + 16x + 30.", "The expansion correctly gives 2x^2+16x+30."]

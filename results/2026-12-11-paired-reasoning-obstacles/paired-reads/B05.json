@@ -1,0 +1,58 @@
+{
+  "pid": "test/geometry/1097.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0902",
+    "T0311"
+  ],
+  "delta_pre": "541",
+  "case": "B05",
+  "obstacle": "将“严格在矩形内部”转化为整数坐标范围，并分别计算两个方向的整数个数后相乘。",
+  "bf16": {
+    "account": "先提出严格内部计数公式 (width - 1)*(height - 1)，再用较小矩形验证；随后对原矩形明确列出 x=-4,...,4 和 y=-3,...,3，逐一计数得到9和7，最终算出9*7=63。过程中对端点有反复确认，但未改变范围。",
+    "evidence": [
+      {
+        "quote": "the number of integer points strictly inside is (width - 1) * (height - 1)",
+        "start": 273,
+        "end": 293,
+        "segment": 2
+      },
+      {
+        "quote": "So 9 integer x-coordinates.",
+        "start": 815,
+        "end": 822,
+        "segment": 5
+      },
+      {
+        "quote": "So then the total number of integer points strictly inside would be 9 * 7 = 63.",
+        "start": 923,
+        "end": 944,
+        "segment": 6
+      }
+    ]
+  },
+  "w3": {
+    "account": "先确认矩形边界为 x=±5、y=±4，再多次自问严格内部是否包含端点，最终明确 x∈(-5,5)、y∈(-4,4)，列出整数范围并计数为9和7；另用较小矩形验证乘法计数，最后同样得到9*7=63。",
+    "evidence": [
+      {
+        "quote": "strictly inside would mean that x must be strictly greater than -5 and strictly less than 5",
+        "start": 672,
+        "end": 690,
+        "segment": 4
+      },
+      {
+        "quote": "That is 9 values. For y: strictly inside is y in (-4, 4).",
+        "start": 1078,
+        "end": 1097,
+        "segment": 7
+      },
+      {
+        "quote": "Therefore, total is 9*7=63.",
+        "start": 1474,
+        "end": 1485,
+        "segment": 9
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+["P0049", "E", "$x+45^\\circ=180^\\circ k$, so $x=135^\\circ k$", "Solving $\\sin(x+45^\\circ)=0$ gives $x+45^\\circ=180^\\circ k$, hence $x=-45^\\circ+180^\\circ k$, not $135^\\circ k$."]

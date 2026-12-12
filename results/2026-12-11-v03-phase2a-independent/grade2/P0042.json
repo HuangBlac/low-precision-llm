@@ -1,0 +1,1 @@
+["P0042", "C", "Wait, C(5,6) is zero because you can't choose 6 green peppers from 5. So that term is zero.", "The six-green case correctly contributes zero because only five green peppers exist."]

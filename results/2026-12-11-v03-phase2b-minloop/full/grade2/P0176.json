@@ -1,0 +1,1 @@
+["P0176", "C", "First, choose 2 captains from the 15 players. The number of ways to choose 2 captains is C(15,2) = 105.", "The first new checkable assertion correctly computes the number of ways to select the two captains as 105; the later arithmetic error does not affect this grade."]

@@ -1,0 +1,1 @@
+["P0911", "C", "The number of ways to choose the two captains is C(15,2). Then, the number of ways to choose the other nine starters is C(13,9).", "Choosing 2 captains and then 9 other starters gives the valid counting factors C(15,2) and C(13,9)."]

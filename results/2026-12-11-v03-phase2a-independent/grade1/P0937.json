@@ -1,0 +1,1 @@
+["P0937", "C", "Therefore, B^{-1} = 2*A^{-1} = 2*[[4,6],[-2,10]] = [[8,12],[-4,20]].", "Correctly uses (kA)^{-1}=(1/k)A^{-1} and computes the matrix."]

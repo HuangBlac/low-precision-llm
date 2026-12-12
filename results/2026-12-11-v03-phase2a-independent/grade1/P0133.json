@@ -1,0 +1,1 @@
+["P0133", "C", "The answer is 2 sin x (cos 2x + 1/2).", "Multiplying the prefactored shifted-sine product by 4 sin x correctly gives this expression."]

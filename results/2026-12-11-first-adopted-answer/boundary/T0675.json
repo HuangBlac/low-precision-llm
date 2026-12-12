@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The trace repeatedly proposes 12 from approximate numerical calculations, but never supplies a valid exact derivation. The final boxed answer merely restates this unsupported guess, so the exact target is not attained."}

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 7, "quote": "Therefore, total integer coordinates strictly inside would be 9*7=63?", "reason": "The trace counts 9 allowable integer x-values and 7 allowable integer y-values, then explicitly gives their product 63 as the total strictly interior lattice points.", "char_end": 3860, "t_ans": 1149}

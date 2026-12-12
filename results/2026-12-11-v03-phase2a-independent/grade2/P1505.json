@@ -1,0 +1,1 @@
+["P1505", "C", "2^100 = 2^(3*33 + 1) = 2^1 ≡ 2 mod 7.", "Since 2³ ≡ 1 mod 7, the exponent reduction and resulting residue are correct."]

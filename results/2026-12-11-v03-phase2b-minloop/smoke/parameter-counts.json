@@ -1,0 +1,44 @@
+{
+  "signed": {
+    "weights": 512491520,
+    "all_projection_weights": 3633315840,
+    "all_model_parameters": 4022468096,
+    "fraction_of_projections": 0.14105339105339104,
+    "fraction_of_model": 0.12740723052834874
+  },
+  "reconstruction": {
+    "weights": 410255360,
+    "all_projection_weights": 3633315840,
+    "all_model_parameters": 4022468096,
+    "fraction_of_projections": 0.11291486291486291,
+    "fraction_of_model": 0.10199095436156817
+  },
+  "ce": {
+    "weights": 491520000,
+    "all_projection_weights": 3633315840,
+    "all_model_parameters": 4022468096,
+    "fraction_of_projections": 0.13528138528138528,
+    "fraction_of_model": 0.12219363541721426
+  },
+  "random_174438191": {
+    "weights": 255590400,
+    "all_projection_weights": 3633315840,
+    "all_model_parameters": 4022468096,
+    "fraction_of_projections": 0.07034632034632035,
+    "fraction_of_model": 0.06354069041695141
+  },
+  "random_135725581": {
+    "weights": 499384320,
+    "all_projection_weights": 3633315840,
+    "all_model_parameters": 4022468096,
+    "fraction_of_projections": 0.13744588744588745,
+    "fraction_of_model": 0.12414873358388968
+  },
+  "random_192268709": {
+    "weights": 306708480,
+    "all_projection_weights": 3633315840,
+    "all_model_parameters": 4022468096,
+    "fraction_of_projections": 0.08441558441558442,
+    "fraction_of_model": 0.0762488285003417
+  }
+}

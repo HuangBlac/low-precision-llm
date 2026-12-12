@@ -1,0 +1,17 @@
+{
+  "id": "1LO3BG-G4SKzkFBjAsAjshB_qE7rjDJdE",
+  "step": 16,
+  "size": 1019863040,
+  "sha256": "4733610ed10ccb557eae0c383d9f402eb941cf8f2f18a9a7ce4be0212ae9c9f1",
+  "md5": "a2027e5de9f5475c50c9f86f4de599a5",
+  "state": {
+    "step": 16,
+    "files": {
+      "bf16": "f9dd3d9bf2c5fe51c143860812c480e342b73ec6759a1c54c6e45b4d6a5f7e67",
+      "nvfp4": "e0811bb77552d090d98b59a6fffb873f61a6ff880a54390f30adbb32aa607c80"
+    },
+    "config": "640e0d9d8ab9a58c962064dcd7d81b7d089873152d0ba5b478263f42711d142e",
+    "model": "496e821b345acaf8c21ae69310dad93d296f44f0c5dd18370c4bff29295deb3c",
+    "inputs": "ff801aeca5c7d9e34e8e5d7627748dbc679cd745f0a995839e706d6db007ffaa"
+  }
+}

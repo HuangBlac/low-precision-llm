@@ -1,0 +1,1 @@
+["P1277", "E", "x=-1 is not in x<-5, so only x=1 is valid.", "Neither candidate satisfies x<-5; incorrectly accepting x=1 is the first new error."]

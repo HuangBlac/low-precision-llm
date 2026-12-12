@@ -1,0 +1,1 @@
+["P0991", "C", "So the product of proper factors would be the product of all divisors divided by n.", "Excluding n from the divisor product correctly requires dividing the full product n^{x/2} by n."]

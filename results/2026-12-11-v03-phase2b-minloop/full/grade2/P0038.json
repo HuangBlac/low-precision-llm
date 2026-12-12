@@ -1,0 +1,1 @@
+["P0038", "E", "So the total sum is sum_{j=2}^\\infty sum_{k=2}^\\infty 1/j^k", "This incorrectly replaces the original upper limit 2008 on j with infinity."]

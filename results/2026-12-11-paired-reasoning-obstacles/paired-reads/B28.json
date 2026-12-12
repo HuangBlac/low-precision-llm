@@ -1,0 +1,52 @@
+{
+  "pid": "test/algebra/435.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0244",
+    "T0104"
+  ],
+  "delta_pre": "5215",
+  "case": "B28",
+  "obstacle": "由 4<√20<5 确定 ⌈√20⌉：关键是辨别“大于 4”与“大于等于 4 的最小整数”，两条路径都在此错误地反复推理。",
+  "bf16": {
+    "account": "先用 4.4²=19.36 和 4.5²=20.25 得到 4.4<√20<4.5，随即在 ceiling(4.1) 上反复犹豫，错误地认为 4<4.1 就意味着候选最小整数是 5。第14—15段把这一错误推理明确当作结论，应用于 √20≈4.472，得到 ceiling 为 5，再平方得 25；循环较短，但同样没有纠正整数候选的比较。",
+    "evidence": [
+      {
+        "quote": "Because 4 is less than 4.1, so the ceiling is 5.",
+        "start": 3198,
+        "end": 3215,
+        "segment": 14
+      },
+      {
+        "quote": "Therefore, ceiling(sqrt(20)) is 5. Then, we have to square that. So 5 squared is 25.",
+        "start": 3335,
+        "end": 3363,
+        "segment": 15
+      }
+    ]
+  },
+  "w3": {
+    "account": "先用 4.4²=19.36、4.5²=20.25 及 4.47²=19.9809 把 √20 锁定在 4.4 与 4.5 之间，随后陷入“4.1 的 ceiling 是否为 5”的长期循环，多次重述定义并自我否定。第38段以 n=4 不满足 n≥4.1 为由暂时接受 ceiling(4.1)=5，第39段将同一错误推理用于 √20，得出 5²=25；最终数值正确，但关键整数比较并未真正解决。",
+    "evidence": [
+      {
+        "quote": "Since 4.4² = 19.36 and 4.5² = 20.25. Therefore, √20 is between 4.4 and 4.5.",
+        "start": 569,
+        "end": 613,
+        "segment": 2
+      },
+      {
+        "quote": "So, n = 5 is the smallest integer greater than or equal to 4.1.",
+        "start": 8357,
+        "end": 8376,
+        "segment": 38
+      },
+      {
+        "quote": "Therefore, the answer is 5 squared, which is 25.",
+        "start": 8573,
+        "end": 8587,
+        "segment": 39
+      }
+    ]
+  }
+}

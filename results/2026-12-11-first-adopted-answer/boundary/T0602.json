@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The trace never computes the requested number of personalities. It repeatedly and incorrectly concludes that baldness excludes hairstyles, omits shoes from the count, and stops with an unfinished statement; no supported correct answer is adopted."}

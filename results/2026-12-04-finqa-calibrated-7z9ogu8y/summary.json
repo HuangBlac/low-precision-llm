@@ -1,0 +1,213 @@
+{
+  "task": "two_explicit",
+  "seed": 174438191,
+  "test_reports": 58,
+  "test_pairs": 111,
+  "calibration_transfers": true,
+  "matched": {
+    "bf_step": 56,
+    "fp_step": 41,
+    "bf_dev": {
+      "n": 52,
+      "usual": 0.8076923076923077,
+      "variant": 0.7884615384615384,
+      "usual_only": 8,
+      "both": 34,
+      "nll": 0.5130548042764601
+    },
+    "fp_dev": {
+      "n": 52,
+      "usual": 0.7884615384615384,
+      "variant": 0.7884615384615384,
+      "usual_only": 7,
+      "both": 34,
+      "nll": 0.5052418732442535
+    },
+    "bf_test": {
+      "usual": {
+        "correct": 84,
+        "nll": 0.5233861987672008
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.5924639713610649
+      }
+    },
+    "fp_test": {
+      "usual": {
+        "correct": 82,
+        "nll": 0.5565477388466263
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.5226899436800867
+      }
+    },
+    "dev_abs_loss_gap": 0.007812931032206594,
+    "heldout_loss_diff_fp_minus_bf": {
+      "value": -0.018306243800776296,
+      "ci95": [
+        -0.061393556071322596,
+        0.020560700854716507
+      ]
+    },
+    "loss_equivalent": true,
+    "normal_diff_bf_minus_fp": {
+      "value": 0.018018018018018018,
+      "ci95": [
+        -0.0673076923076923,
+        0.102803738317757
+      ]
+    },
+    "variant_diff_bf_minus_fp": {
+      "value": 0.0,
+      "ci95": [
+        -0.09375,
+        0.09183673469387756
+      ]
+    },
+    "overall_diff_bf_minus_fp": {
+      "value": 0.009009009009009009,
+      "ci95": [
+        -0.022123893805309734,
+        0.0391304347826087
+      ]
+    },
+    "interaction_bf_minus_fp": {
+      "value": -0.018018018018018018,
+      "ci95": [
+        -0.18627866400797607,
+        0.1504424778761062
+      ]
+    },
+    "shared_normal_correct": 69,
+    "shared_reports": 43,
+    "both_variant_correct": 64,
+    "both_variant_wrong": 0,
+    "bf_only": 3,
+    "fp_only": 2,
+    "conditional_diff_bf_minus_fp": {
+      "value": 0.014492753623188406,
+      "ci95": [
+        -0.05063291139240506,
+        0.0833626760563376
+      ]
+    }
+  },
+  "equal_step": {
+    "bf_step": 56,
+    "fp_step": 56,
+    "bf_dev": {
+      "n": 52,
+      "usual": 0.8076923076923077,
+      "variant": 0.7884615384615384,
+      "usual_only": 8,
+      "both": 34,
+      "nll": 0.5130548042764601
+    },
+    "fp_dev": {
+      "n": 52,
+      "usual": 0.75,
+      "variant": 0.7884615384615384,
+      "usual_only": 7,
+      "both": 32,
+      "nll": 0.45116597471328884
+    },
+    "bf_test": {
+      "usual": {
+        "correct": 84,
+        "nll": 0.5233861987672008
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.5924639713610649
+      }
+    },
+    "fp_test": {
+      "usual": {
+        "correct": 82,
+        "nll": 0.45076293276773916
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.4759222068026796
+      }
+    },
+    "dev_abs_loss_gap": 0.061888829563171266,
+    "heldout_loss_diff_fp_minus_bf": {
+      "value": -0.09458251527892342,
+      "ci95": [
+        -0.2097597481179021,
+        0.01239562752790025
+      ]
+    },
+    "loss_equivalent": false,
+    "normal_diff_bf_minus_fp": {
+      "value": 0.018018018018018018,
+      "ci95": [
+        -0.07142857142857142,
+        0.11206896551724138
+      ]
+    },
+    "variant_diff_bf_minus_fp": {
+      "value": 0.0,
+      "ci95": [
+        -0.11025809273840768,
+        0.11429315476190464
+      ]
+    },
+    "overall_diff_bf_minus_fp": {
+      "value": 0.009009009009009009,
+      "ci95": [
+        -0.031818181818181815,
+        0.05263692768506625
+      ]
+    },
+    "interaction_bf_minus_fp": {
+      "value": -0.018018018018018018,
+      "ci95": [
+        -0.20911363636363633,
+        0.17023095108201464
+      ]
+    },
+    "shared_normal_correct": 68,
+    "shared_reports": 42,
+    "both_variant_correct": 60,
+    "both_variant_wrong": 1,
+    "bf_only": 5,
+    "fp_only": 2,
+    "conditional_diff_bf_minus_fp": {
+      "value": 0.04411764705882353,
+      "ci95": [
+        -0.03076923076923077,
+        0.12307692307692308
+      ]
+    }
+  },
+  "verdict": "no_resolved_material_disadvantage",
+  "uncertainty": "single seed; paired resampling of financial reports; accuracy differences as fractions",
+  "layout_check_descriptive": {
+    "same_order": {
+      "tables": 55,
+      "bf": {
+        "usual": 55,
+        "variant": 55
+      },
+      "fp": {
+        "usual": 55,
+        "variant": 55
+      }
+    },
+    "opposite_order": {
+      "tables": 56,
+      "bf": {
+        "usual": 29,
+        "variant": 27
+      },
+      "fp": {
+        "usual": 27,
+        "variant": 27
+      }
+    }
+  }
+}

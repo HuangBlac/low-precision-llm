@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 3, "quote": "so total is 2100 + 7 = 2107.", "reason": "The trace establishes endpoints 105 and 196 and 14 terms, then computes the requested sum as 7 × 301 = 2107. This is the earliest supported adoption of the complete final quantity.", "char_end": 2130, "t_ans": 812}

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 32, "quote": "Therefore, the answer is 8! / 4 = 40320 / 4 = 10080.", "reason": "The trace first clearly adopts the complete result here: 8! labeled seatings divided by the four rotations of the square, with the action free because the people are distinguishable, giving 10080.", "char_end": 17627, "t_ans": 4053}

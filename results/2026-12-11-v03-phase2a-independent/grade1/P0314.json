@@ -1,0 +1,1 @@
+["P0314", "C", "The product is sqrt(a/b * 5b/a) = sqrt(5).", "This correctly simplifies the product needed for the AM-GM bound."]

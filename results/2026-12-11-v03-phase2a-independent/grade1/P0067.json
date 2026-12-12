@@ -1,0 +1,1 @@
+["P0067", "N", "", "The continuation only writes an unevaluated matrix-product expression and then abandons it; no new checkable result is established."]

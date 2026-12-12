@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "No supported, adopted correct solution appears. The n=19 statements rely on an incorrect 4×n formula, and the n=12 conclusion relies on counting nonexistent rotated squares. The trace ends without a valid derivation of n=19."}

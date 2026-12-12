@@ -1,0 +1,1 @@
+["P0153", "C", "The tens digit of 5040*81 is the same as the tens digit of 40*81 = 3240, which is 4.", "The reduction modulo 100 is valid, and the resulting tens digit is correctly computed."]

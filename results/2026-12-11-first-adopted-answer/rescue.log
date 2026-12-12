@@ -1,0 +1,5 @@
+failed rescue T0323 HTTPError
+rescue 1
+failed rescue T0956 HTTPError
+failed rescue T0374 HTTPError
+rescue 1

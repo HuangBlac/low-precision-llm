@@ -1,0 +1,1 @@
+["P0098", "C", "tan(50) is tan(90 - 40) = cot(40)", "The cofunction identity correctly gives tan50=cot40."]

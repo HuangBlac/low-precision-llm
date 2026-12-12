@@ -1,0 +1,58 @@
+{
+  "pid": "test/geometry/183.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0300",
+    "T0108"
+  ],
+  "delta_pre": "6533",
+  "case": "B10",
+  "obstacle": "圆周角定理中“不含顶点的弧”的辨认，以及如何由已知角确定所求角的截弧",
+  "bf16": {
+    "account": "X先误把B、F的截弧当作含顶点的相邻小弧，得到x+y=220°、u+v=210°，代入总弧和出现z+w=-70°。随后反复区分大小弧，修正为x+y=140°、u+v=150°，从而z+w=70°。最后确认D角截取不含D的大弧CE=360°-(z+w)=290°，得α=145°。",
+    "evidence": [
+      {
+        "quote": "So z + w = 360° - 220° - 210° = 360° - 430° = -70°?",
+        "start": 775,
+        "end": 814,
+        "segment": 4
+      },
+      {
+        "quote": "Therefore, x + y = 140°.",
+        "start": 2413,
+        "end": 2424,
+        "segment": 15
+      },
+      {
+        "quote": "Therefore, angle at D is half of major arc CE, which is (1/2)(290°) = 145°.",
+        "start": 3128,
+        "end": 3158,
+        "segment": 19
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y先从Asymptote的dir坐标算出六段圆心角70°、70°、40°、30°、80°、70°，但长期在“内角是否为圆周角、应对半哪段弧”上犹豫，并用正方形反例检验错误表述。直到用B=110°验证大弧CA=220°后才确认应取不含顶点的大弧；随后由CD+DE=70°得大弧CE=290°，α=145°。",
+    "evidence": [
+      {
+        "quote": "Therefore, that must be wrong.",
+        "start": 4492,
+        "end": 4498,
+        "segment": 31
+      },
+      {
+        "quote": "If the arc opposite to B is the major arc from C to A (220°), then 1/2 * 220° = 110°, which matches the given angle of 110° at B.",
+        "start": 8968,
+        "end": 9019,
+        "segment": 64
+      },
+      {
+        "quote": "Therefore, α = 1/2 * 290° = 145°, which would be the answer.",
+        "start": 9665,
+        "end": 9691,
+        "segment": 68
+      }
+    ]
+  }
+}

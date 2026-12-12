@@ -1,0 +1,1 @@
+["P0144", "E", "1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 27, 36, 48, 54, 72.", "The adopted divisor list is incorrect: 72 has only 12 divisors, and entries such as 16 and 27 are not divisors of 72."]

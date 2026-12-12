@@ -1,0 +1,1 @@
+["P0846", "E", "So, the population at 504 minutes is 0, and then after 2 minutes, it grows by 5*2 = 10.", "The reset preserves the initial bacteria rather than making the population zero, and 506 − 504 = 2 minutes is also mishandled."]

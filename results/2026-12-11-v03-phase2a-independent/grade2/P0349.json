@@ -1,0 +1,1 @@
+["P0349", "C", "Since n is an integer, n ≥ -2.", "The bound n>-19/7 correctly implies n≥-2 for integer n."]

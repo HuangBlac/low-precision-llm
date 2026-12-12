@@ -1,0 +1,58 @@
+{
+  "pid": "test/prealgebra/378.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0795",
+    "T0784"
+  ],
+  "delta_pre": "2524",
+  "case": "B06",
+  "obstacle": "两个填充三角形是否相交，以及如何据此求阴影并集面积；共同目标是由坐标计算 4+6 并处理重叠。",
+  "bf16": {
+    "account": "先分别算出两直角三角形面积 4 和 6，随后反复检查是否重叠。X 依据顶点位置判断两三角形仅共享 (0,4)，没有正面积重叠，因此并集面积为 4+6=10；虽多次重述和怀疑，但未改变这一判断。",
+    "evidence": [
+      {
+        "quote": "But if we add the two shaded areas, 4 + 6 = 10. But that seems too big. Wait, but maybe there's an overlap?",
+        "start": 1049,
+        "end": 1082,
+        "segment": 6
+      },
+      {
+        "quote": "So the only common point is (0,4). So they don't overlap? Wait, but maybe they share some area?",
+        "start": 1537,
+        "end": 1562,
+        "segment": 8
+      },
+      {
+        "quote": "So those two triangles. But maybe there's an overlap? Wait, but if you imagine the two triangles, they only share the point (0,4). So no overlapping area. Therefore, total area is 4 + 6 = 10.",
+        "start": 2103,
+        "end": 2154,
+        "segment": 12
+      }
+    ]
+  },
+  "w3": {
+    "account": "同样先得到面积 4 和 6，但把第二个三角形描述成对角线下方区域，进而错误地认为第一三角形包含于其中，并计算重叠面积 16/3，又改称重叠就是第一三角形，得到并集 6。之后用点 (2,4/3) 和边界位置重新检查，最终推翻重叠判断，回到 4+6=10。",
+    "evidence": [
+      {
+        "quote": "So the first triangle is part of that second triangle? Or not?",
+        "start": 1611,
+        "end": 1624,
+        "segment": 9
+      },
+      {
+        "quote": "Therefore, the total shaded area would be the area of the second triangle plus the area of the first triangle minus the overlapping area (which is the area of the first triangle).",
+        "start": 4029,
+        "end": 4063,
+        "segment": 25
+      },
+      {
+        "quote": "Therefore, there is no overlapping area. Therefore, the total shaded area is 4 + 6 =  sensible.",
+        "start": 4655,
+        "end": 4678,
+        "segment": 29
+      }
+    ]
+  }
+}

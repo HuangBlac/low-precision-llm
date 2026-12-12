@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "Calculating that, C(8, 2) is 28.", "reason": "The assortments correspond to nonnegative integer solutions of c + o + p = 6. Stars and bars gives C(8, 2), and segment 4 explicitly computes this complete answer as 28 before any later restatement.", "char_end": 1977, "t_ans": 518}

@@ -1,0 +1,40 @@
+{
+  "pid": "test/number_theory/1185.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0941",
+    "T0215"
+  ],
+  "delta_pre": "2222",
+  "case": "B27",
+  "obstacle": "确定指数塔的层数并将单位 digit 化为 4^k mod 10 的奇偶性判断",
+  "bf16": {
+    "account": "Y 开头即正确解析为 24 个 24 的塔，先考虑 Euler 定理和 CRT，但因 24 与 10 不互素而转向直接的个位周期。它将塔记为 T=24^T'，确认 4^k mod 10 按奇偶循环，并由 T'=24^T'' 为偶数，得到 T≡6 mod 10。",
+    "evidence": [
+      {
+        "quote": "Therefore, 4$ is a tower of 24 copies of 24.",
+        "start": 155,
+        "end": 172,
+        "segment": 0
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 长期在定义上反复，先误写为 n 层，后确认下标 n! 表示 24 层，并写成 24^(24^(24^24))。随后识别 4^k mod 10 以 2 为周期，只需指数奇偶性；因指数是 24 的正整数次幂而为偶数，最终得到 6。",
+    "evidence": [
+      {
+        "quote": "So, for n=4, it's 4!^(4!^(4!^(4!))). So, that would be 24^(24^(24^24))?",
+        "start": 2285,
+        "end": 2324,
+        "segment": 13
+      },
+      {
+        "quote": "Since 24 is even, any power of 24 is even. Therefore, k is even. Therefore, 4^k mod 10 is 6.",
+        "start": 3379,
+        "end": 3414,
+        "segment": 18
+      }
+    ]
+  }
+}

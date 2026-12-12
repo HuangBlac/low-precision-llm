@@ -1,0 +1,1 @@
+["P0077", "C", "So the positive solution is sqrt(82)-7. Therefore, a=82 and b=7, so a+b=89.", "This correctly extracts a and b from the positive solution and computes their sum."]

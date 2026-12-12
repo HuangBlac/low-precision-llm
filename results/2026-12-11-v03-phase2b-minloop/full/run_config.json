@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "protocol": "v3-phase2b-minloop-k25-20261211",
+  "phase2a_dir": "/root/lp-workspace/runs/2a",
+  "phase2a_sha256": {
+    "tokenized.jsonl": "59cdd3eba40cadc3a68c030bcc027b87fccd3088ca776a537650b7a654e090c0",
+    "blind-scored.jsonl": "c39d133d69081573d5f8eb59be2eccc7355b2ebc1f134abadc8c6577607cf4e3",
+    "eager-bf16.json": "cdca1a2ad1a1b28c439a3d3c6baf3582da6a5023ad5200d61e6eaae230f60233",
+    "eager-w3.json": "64b0f1b061d1376a5b82eb945337a1270cb6a49d29369ed14d635edaa6ff28ec"
+  },
+  "k": 25,
+  "bootstrap_samples": 20000,
+  "bootstrap_seed": 174438191,
+  "random_seeds": [
+    174438191,
+    135725581,
+    192268709
+  ],
+  "sample": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20
+  },
+  "free_seeds": [
+    174438191,
+    135725581
+  ],
+  "max_tokens": 256,
+  "smoke_questions": null,
+  "split": {
+    "seed": 174438191,
+    "strata": {
+      "error_0_flip_0": {
+        "total": 197,
+        "attribution": 99,
+        "validation": 98
+      },
+      "error_0_flip_1": {
+        "total": 19,
+        "attribution": 9,
+        "validation": 10
+      },
+      "error_1_flip_0": {
+        "total": 36,
+        "attribution": 18,
+        "validation": 18
+      },
+      "error_1_flip_1": {
+        "total": 4,
+        "attribution": 2,
+        "validation": 2
+      }
+    },
+    "counts": {
+      "error_0_flip_0": 197,
+      "error_0_flip_1": 19,
+      "error_1_flip_0": 36,
+      "error_1_flip_1": 4
+    }
+  }
+}

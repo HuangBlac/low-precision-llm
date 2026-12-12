@@ -1,0 +1,1 @@
+["P0073", "C", "x = 5.7 / 99", "From the prefix’s 99x=5.7, dividing by 99 gives this valid first step. The later conversion to 57/99 is incorrect, but does not change the first valid inference."]

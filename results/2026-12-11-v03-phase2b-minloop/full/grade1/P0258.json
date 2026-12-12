@@ -1,0 +1,1 @@
+["P0258", "C", "P(1) = (1^4 - 20*1^2 - 24)^2 - 1920*1^2 = (1 - 20 - 24)^2 - 1920 = (-43)^2 - 1920 = 1849 - 1920 = -71.", "Substitution and arithmetic correctly evaluate the given polynomial at 1."]

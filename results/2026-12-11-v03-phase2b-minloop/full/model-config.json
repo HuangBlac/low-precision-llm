@@ -1,0 +1,7 @@
+{
+  "base": "/root/lp-workspace/assets/Qwen3-4B",
+  "w3": "/root/lp-workspace/checkpoints/w3a16_gptq_cot",
+  "script_sha256": "7113bd78138d8967d9d4da373e7ca45ae2f35ee8bf6da631eae936ee7a2697d1",
+  "backend": "dequantized HF eager",
+  "dtype": "bfloat16"
+}

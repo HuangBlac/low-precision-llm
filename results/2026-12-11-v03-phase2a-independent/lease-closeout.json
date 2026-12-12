@@ -1,0 +1,23 @@
+{
+  "cpu_lease": {
+    "Status": 8,
+    "DiskReleaseTime": 0,
+    "DueMode": 1,
+    "Total_cost": 0.14290000000000003,
+    "ReturnMoney": 0.7833,
+    "IsSaveDiskState": false
+  },
+  "gpu_lease": {
+    "Status": 0,
+    "DiskReleaseTime": 1796921169,
+    "DueMode": -1,
+    "Total_cost": 0.8315,
+    "ReturnMoney": 4.5123,
+    "IsSaveDiskState": true,
+    "KeeppedDiskCost": 0
+  },
+  "remaining_task_kept_disks": 0,
+  "raw_results_hash_verified": true,
+  "automatic_renewal": false,
+  "total_compute_yuan": 0.9744
+}

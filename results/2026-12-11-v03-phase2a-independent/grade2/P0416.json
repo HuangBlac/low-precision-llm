@@ -1,0 +1,1 @@
+["P0416", "E", "So the number of solutions is 4 full periods (each with 2 solutions) plus the solutions in the last partial period.", "This incorrectly treats 990 degrees as four full periods; it is less than three full periods."]

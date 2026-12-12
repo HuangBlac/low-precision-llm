@@ -1,0 +1,1 @@
+["P0542", "C", "Plugging this into the equation gives (1 - cos 2x)/2 = (2 +/- sqrt(3))/4.", "This is a valid substitution using the half-angle identity and the previously obtained value of sin²x."]

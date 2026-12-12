@@ -1,0 +1,27 @@
+{
+  "source_pool_sha256": "3965867a3f76487c0d78065a641504e74f28224fd9ae0c1fb04bb0c0ff313e79",
+  "phase15_first_645_source_candidates_excluded": 645,
+  "existing_phase15_ids_excluded": 525,
+  "eligible_before_shuffle": 3775,
+  "phase2a_selection_seed": 135725581,
+  "prospective_rows": 400,
+  "prior_pool_audit": {
+    "version": "SevenAIGmbH/MATH-lighteval@a0a04f94eeec05101d92e7c621af0561e3e6e476",
+    "parquet_sha256": "7dca8d6e41af88ecf82f2b5f36eb5530e083aaaa86ee325f62bd5c31535178c6",
+    "pool_size": 5000,
+    "excluded": [
+      [
+        "excluded_text_match",
+        500
+      ],
+      [
+        "excluded_12gram",
+        80
+      ]
+    ],
+    "available": 4420,
+    "math500_excluded_ids": 500,
+    "cot_observed_questions": 91,
+    "seed": 174438191
+  }
+}

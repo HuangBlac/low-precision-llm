@@ -1,0 +1,1 @@
+["P0056", "E", "the orthocenter has coordinates proportional to (cos A, cos B, cos C).", "This is incorrect: orthocenter barycentric coordinates are proportional to tan A, tan B, tan C, not cos A, cos B, cos C."]

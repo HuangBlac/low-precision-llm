@@ -1,0 +1,1 @@
+["P0558", "C", "5*8^2=5*64=320, which is divisible by 40. So the other integer is 320/40=8.", "The arithmetic correctly gives an integer candidate of 8 for x=5."]

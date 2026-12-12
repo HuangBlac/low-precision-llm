@@ -1,0 +1,10 @@
+bf16 17
+nvfp4 17
+Traceback (most recent call last):
+  File "/content/ckpt-proof/accept.py", line 48, in <module>
+    post_pair(p,16,'/dev/shm/facts40-ticket')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ckpt-proof/vault.py", line 36, in post_pair
+    if failures>6:raise RuntimeError('Checkpoint upload unavailable')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Checkpoint upload unavailable

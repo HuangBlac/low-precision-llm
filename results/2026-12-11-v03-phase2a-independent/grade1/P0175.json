@@ -1,0 +1,1 @@
+["P0175", "E", "Then, 121 is 11², so the only possible factor pairs are (11, 11), but since x+2 is at least 3 and y+3 is at least 4, the only possible factor pair is (11, 11).", "This incorrectly excludes (121,1), which satisfies the stated lower bounds, although it is later rejected because y=-2."]

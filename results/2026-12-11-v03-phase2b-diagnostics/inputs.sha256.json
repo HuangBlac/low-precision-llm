@@ -1,0 +1,10 @@
+{
+  "results/2026-12-11-v03-phase2a-independent/tokenized.jsonl": "59cdd3eba40cadc3a68c030bcc027b87fccd3088ca776a537650b7a654e090c0",
+  "results/2026-12-11-v03-phase2a-independent/bf16.sha256": "cf184c46cb944158a4339c8b4b3a2334620d0f9b719d3f09737364816c1f8611",
+  "results/2026-12-11-v03-phase2a-independent/w3.sha256": "a9dd52e02e7e8625da813865b891c3cda2895a6d78c0c1173a28b2a0904d4308",
+  "results/2026-12-11-v03-phase2b-minloop/full/split.json": "544db4562c4aaa23d0ae49360bac1a70a4e760cbd226f8f48123fb2fdf515343",
+  "results/2026-12-11-v03-phase2b-minloop/full/selection.json": "eb9aa914e37830589b558c244414abce4ec84936b7672cb68d817dd5870a578c",
+  "results/2026-12-11-v03-phase2b-minloop/full/static.jsonl": "41f0453f91f7d807847167002af95d3e1b35ad27ae16627b94ebc20bc2484530",
+  "results/2026-12-11-v03-phase2b-minloop/full/grades.jsonl": "e0d89e11e620efc171cc1299e66a58d6884ea9b077d08f947da4044227000d78",
+  "scripts/eval/phase2b_prefix_kl.py": "996bc06aa2f0089469515bbe4ba9798817d1d29602f76c5f48af3dd37bf432ef"
+}

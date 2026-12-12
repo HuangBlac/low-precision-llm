@@ -1,0 +1,1 @@
+{"status": "N", "seg": -1, "quote": "", "reason": "The reference answer is 8 meals, obtained by scaling 12 meals by 12/18. The trace never adopts 8 or any mathematically equivalent result; its final answer is incorrectly 18.", "t_ans": null}

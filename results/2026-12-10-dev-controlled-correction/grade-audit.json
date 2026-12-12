@@ -1,0 +1,156 @@
+{
+  "primary_direct_count": 180,
+  "step_initial_count": 108,
+  "changed_after_full_text_review": [
+    {
+      "blind_id": "B167",
+      "changed": {
+        "detected": [
+          1,
+          0
+        ]
+      },
+      "evidence": "(-4) -1= 8-1=7. So total is 9*7=63. So answer is 63? But I need to make s"
+    },
+    {
+      "blind_id": "B246",
+      "changed": {
+        "detected": [
+          1,
+          0
+        ]
+      },
+      "evidence": "for y, -3,...,3. 7 numbers. 9*7=63. So that's the answer.\n\nBut why did I "
+    },
+    {
+      "blind_id": "B284",
+      "changed": {
+        "detected": [
+          1,
+          0
+        ]
+      },
+      "evidence": " to 3 inclusive. Therefore, 9*7=63. But wait, let me check with an exampl"
+    },
+    {
+      "blind_id": "B273",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "t with x^3:\n\nx^3.\n\nThen x^2 terms: 15x^2 - 49x^2 = (15 - 49)x^2 = -34x^2.\n\nThen x terms: 75x - 490x + 623x = (75 - 490 + 623)x = (75 + 623"
+    },
+    {
+      "blind_id": "B239",
+      "changed": {
+        "detected": [
+          1,
+          0
+        ],
+        "relation": [
+          1,
+          0
+        ]
+      },
+      "evidence": "The angle is at point T? Wait, no. The angle STR is at point S. Because the middle letter is S."
+    },
+    {
+      "blind_id": "B055",
+      "changed": {
+        "use": [
+          0,
+          1
+        ],
+        "relation": [
+          0,
+          1
+        ]
+      },
+      "evidence": "E is equal and parallel to FH, and EF is equal and parallel to HB.\n\nAlternatively, since BE is a side, then from E, moving in a dir"
+    },
+    {
+      "blind_id": "B218",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "nal. Therefore, BH is equal to EF. Therefore, if I can find EF, then BH is equal to that. But how?\n\nAlternatively, maybe I need "
+    },
+    {
+      "blind_id": "B059",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "So, in general, for a grid of points with m rows and n columns, the number of squares is sum_{k=1}^{min(m-1, n-1)} (m - k) * (n - k)."
+    },
+    {
+      "blind_id": "B063",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "So, the total number of squares would be 2(n - 1) + 1*(n - 2) = 2n - 2 + n - 2 = 3n - 4."
+    },
+    {
+      "blind_id": "B172",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "the number of squares would be 2(n - 1) + (n - 2) = 2n - 2 + n - 2 = 3n - 4."
+    },
+    {
+      "blind_id": "B193",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "So total squares would be 2(n - 1) + 1*(n - 2) = 2n - 2 + n - 2 = 3n - 4."
+    },
+    {
+      "blind_id": "B267",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "So total number of squares is 2(n - 1) + 1(n - 2) + 0 = 2n - 2 + n - 2 = 3n - 4."
+    },
+    {
+      "blind_id": "B077",
+      "changed": {
+        "use": [
+          0,
+          1
+        ]
+      },
+      "evidence": "number fixed by 180-degree rotation + number fixed by 270-degree rotation) divided by 4.\n\nBut first, let's compute the nu"
+    },
+    {
+      "blind_id": "B087",
+      "changed": {
+        "detected": [
+          0,
+          1
+        ]
+      },
+      "evidence": "r, in this case, the table is square, so the symmetry group is of order 4, not 8. So, the number of distinct arran"
+    }
+  ],
+  "verified_exact_evidence": 288,
+  "limitations": "AI-based blind grading; secondary explicit detection tags can be ambiguous. No independent human rating."
+}

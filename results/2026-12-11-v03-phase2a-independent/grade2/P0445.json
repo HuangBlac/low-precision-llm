@@ -1,0 +1,1 @@
+["P0445", "C", "The minimum occurs when u = -1/4, so x = -1/16.", "For x = u² + u/2 on u ∈ [-1,1], the vertex is at u = -1/4, giving x = -1/16; this is a valid new inference."]

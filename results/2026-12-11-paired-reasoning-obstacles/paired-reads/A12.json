@@ -1,0 +1,46 @@
+{
+  "pid": "test/algebra/1787.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0292",
+    "T0624"
+  ],
+  "delta_pre": "",
+  "case": "A12",
+  "obstacle": "由“12份餐的食物够18人吃”建立餐数与人数（或标准份量）的比例关系，并据此求恰好供12人吃的餐数。",
+  "bf16": {
+    "account": "X先认定12餐对应18份标准量，得到每餐18/12=1.5份，再用12÷1.5=8；随后又以12:18=2:3及12×(12/18)=8复核。虽多次重述并检查题意，但比例换算始终一致，最终给出8。",
+    "evidence": [
+      {
+        "quote": "If 12 meals equal 18 portions, then each meal is 18 divided by 12, which is 1.5 portions per meal.",
+        "start": 158,
+        "end": 191,
+        "segment": 1
+      },
+      {
+        "quote": "So, if 2 meals are for 3 people, then for 12 people, it's (2/3)*12 = 8 meals.",
+        "start": 640,
+        "end": 672,
+        "segment": 4
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y把“12人各点一餐、食物够18人”反复改述为“订了18餐”，混淆了餐的份数与可供人数。它始终在12餐与18餐之间摇摆，甚至用18÷12=1.5餐/人，却未建立“每餐=1.5标准份”的关系，也未将原食物总量缩至12/18；最终错误地定为18。",
+    "evidence": [
+      {
+        "quote": "Or maybe the food was enough for 18 people, but they had 12 people?",
+        "start": 300,
+        "end": 319,
+        "segment": 2
+      },
+      {
+        "quote": "Therefore, I think the answer is 18 meals. Therefore, the answer is \\boxed{18}.",
+        "start": 5373,
+        "end": 5396,
+        "segment": 38
+      }
+    ]
+  }
+}

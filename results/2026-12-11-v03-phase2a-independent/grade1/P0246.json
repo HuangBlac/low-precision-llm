@@ -1,0 +1,1 @@
+["P0246", "C", "So, the total number of ways is 20 choices for President, 19 for Vice President, 18 for Treasurer. So that's 20*19*18.", "This correctly counts unrestricted assignments to three distinct offices."]

@@ -1,0 +1,1 @@
+["P0818", "C", "Therefore, sum of roots r + s + t = 20, sum of product rs + st + tr = 18, and product rst = 7.", "By Vieta’s formulas for x^3-20x^2+18x-7, the root sum is 20, the pairwise-product sum is 18, and the product is 7; these are valid new inferences."]

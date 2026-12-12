@@ -1,0 +1,1 @@
+["P1372", "C", "The number of ways to choose three positions is C(5,3). For each such choice, the probability is (2/6)^3*(4/6)^2. Therefore, the total probability is C(5,3)*(2/6)^3*(4/6)^2.", "This correctly combines the position choices with the independent roll probabilities."]

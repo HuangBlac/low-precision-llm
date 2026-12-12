@@ -1,0 +1,1 @@
+["P1343", "C", "then r = 2*projection - v. So 2*(-2/5,-1/5) - (-2,3) = (-4/5 + 2, -2/5 - 3) = (6/5, -17/5).", "The reflection computation and vector arithmetic are correct."]

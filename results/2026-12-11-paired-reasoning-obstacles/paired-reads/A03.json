@@ -1,0 +1,58 @@
+{
+  "pid": "test/precalculus/1056.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0252",
+    "T0481"
+  ],
+  "delta_pre": "",
+  "case": "A03",
+  "obstacle": "将距离平方和化为球面方程后，如何解释“S所围区域的体积”并给出最终数值；两条路径在代数化简上并无实质分歧。",
+  "bf16": {
+    "account": "X先通分并展开，逐项验证交叉项抵消，得到6x²+6y²+6z²=216，再用(6,0,0)等具体点检验，确认x²+y²+z²=36。随后反复纠结题目是要求区域描述还是体积，但最终采用球体体积公式，得到288π。",
+    "evidence": [
+      {
+        "quote": "6x² + 6y² + 6z² = 216",
+        "start": 1790,
+        "end": 1807,
+        "segment": 6
+      },
+      {
+        "quote": "Sum: 18 + 6 + 12 = 36. Correct.",
+        "start": 2928,
+        "end": 2946,
+        "segment": 10
+      },
+      {
+        "quote": "\\boxed{288\\pi}",
+        "start": 5238,
+        "end": 5246,
+        "segment": 27
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y同样通分展开，验证所有交叉项抵消并得到x²+y²+z²=36。此后较X更深入地讨论等号定义的是球面而非体积，并额外检验三平面仅交于原点；但最终把“区域”理解为半径，输出6，未计算球体体积。",
+    "evidence": [
+      {
+        "quote": "[6x² + 6y² + 6z²]/6 = x² + y² + z².",
+        "start": 1952,
+        "end": 1977,
+        "segment": 7
+      },
+      {
+        "quote": "Therefore, they don't enclose a volume.",
+        "start": 3823,
+        "end": 3832,
+        "segment": 20
+      },
+      {
+        "quote": "\\boxed{6}",
+        "start": 5580,
+        "end": 5584,
+        "segment": 32
+      }
+    ]
+  }
+}

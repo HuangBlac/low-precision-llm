@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The visible trace never derives the correct set (3,4]. It relies on an incorrectly expanded/factored equation and adopts unsupported conclusions such as (1,4], while the final unit is incomplete and does not establish the requested values."}

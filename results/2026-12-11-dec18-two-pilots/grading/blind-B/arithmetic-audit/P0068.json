@@ -1,0 +1,1 @@
+["P0068", "C", "the unknown integer is (24*240)/48 = 120.", "The computation is correct: 24·240 = 5760, and 5760/48 = 120."]

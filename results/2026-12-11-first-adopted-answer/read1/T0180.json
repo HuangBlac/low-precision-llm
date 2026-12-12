@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 2, "quote": "when t = 2, the point on the curve is (15, -29).", "reason": "Substitution gives x = 2^3 + 7 = 15 and y = -3(2^2) - 6(2) - 5 = -29, supporting the complete point (15, -29) first adopted in segment 2.", "char_end": 1268, "t_ans": 414}

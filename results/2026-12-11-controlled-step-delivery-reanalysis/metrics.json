@@ -1,0 +1,46 @@
+{
+  "source": "results/2026-12-10-dev-controlled-correction/scored_trials.jsonl",
+  "design": "Exploratory reanalysis of existing 24 purposively selected questions, 2 seeds. Paired final-correct within 1024 new tokens, clean minus wrong prefix, percentage points. Resample questions with both seeds; percentile interval, 20000 draws, seed 174438191. No new generations.",
+  "models": {
+    "bf16": {
+      "question_count": 24,
+      "seeds": {
+        "174438191": {
+          "clean_only": 5,
+          "wrong_only": 0,
+          "unchanged": 19
+        },
+        "135725581": {
+          "clean_only": 3,
+          "wrong_only": 0,
+          "unchanged": 21
+        }
+      },
+      "difference_pp": 16.666666666666668,
+      "ci95_pp": [
+        4.166666666666667,
+        31.25
+      ]
+    },
+    "w3a16_gptq_cot": {
+      "question_count": 24,
+      "seeds": {
+        "174438191": {
+          "clean_only": 5,
+          "wrong_only": 0,
+          "unchanged": 19
+        },
+        "135725581": {
+          "clean_only": 0,
+          "wrong_only": 3,
+          "unchanged": 21
+        }
+      },
+      "difference_pp": 4.166666666666667,
+      "ci95_pp": [
+        -6.25,
+        14.583333333333334
+      ]
+    }
+  }
+}

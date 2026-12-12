@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 3, "quote": "Therefore, the answer is 144?", "reason": "The squared distances give side lengths 3, 4, and 5, so the triangle is right with area 6. The determinant has absolute value twice the area, hence its square is 4·6² = 144.", "char_end": 1980, "t_ans": 604}

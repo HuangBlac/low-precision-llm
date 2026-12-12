@@ -1,0 +1,1 @@
+["P0400", "C", "So 2a^2 + 3b^2 + 6c^2 >= 1.", "Using the prefix's factor sum of 1 and a+b+c=1, the Cauchy–Schwarz inequality correctly yields the lower bound 1."]

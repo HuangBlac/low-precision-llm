@@ -1,0 +1,1 @@
+["P0347", "C", "So the inner sum is 1/j^2 * (1/(1 - 1/j)) = 1/(j^2 - j).", "The geometric-series evaluation is correct: for each fixed j, the sum equals 1/(j^2-j). The later infinite outer limit is incorrect, but the first valid new inference earns C."]

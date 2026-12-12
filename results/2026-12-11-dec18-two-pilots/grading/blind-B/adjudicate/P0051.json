@@ -1,0 +1,1 @@
+["P0051", "E", "Therefore, the hundreds digit is the same as the hundreds digit of 1^2011, which is 1.", "The terms involving 10 and 100 cannot be discarded modulo 1000, so the hundreds digit is not determined by \\(1^{2011}\\)."]

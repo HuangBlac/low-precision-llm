@@ -1,0 +1,1 @@
+["P0437", "C", "Since csc(theta) is 1/sin(theta), so that term is (1/sin(theta)) divided by sin(theta), which is 1/sin^2(theta).", "This correctly computes the first quotient: csc θ / sin θ = (1/sin θ)/sin θ = 1/sin²θ."]

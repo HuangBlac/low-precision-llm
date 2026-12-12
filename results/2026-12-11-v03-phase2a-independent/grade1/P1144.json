@@ -1,0 +1,1 @@
+["P1144", "C", "For y to be a negative integer, we need (x+2)^4 - 100 < 0.", "Since (x+2)^4 is an integer, y<0 is equivalent to (x+2)^4<100."]

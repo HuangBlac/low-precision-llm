@@ -1,0 +1,1 @@
+["P0054", "C", "1 - [2*(2600)/22100] = 1 - [5200/22100]", "The binomial values are correct: C(26,3)=2600 and C(52,3)=22100, and 2·2600=5200. The later simplification to 2/9 is incorrect."]

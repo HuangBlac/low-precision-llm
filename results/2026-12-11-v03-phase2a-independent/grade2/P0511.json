@@ -1,0 +1,1 @@
+["P0511", "C", "The number of paths is the same as the number of ways to arrange these steps.", "Each path corresponds uniquely to an ordering of five right steps and two up steps, so counting arrangements counts the paths."]

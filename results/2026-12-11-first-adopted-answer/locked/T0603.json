@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 14, "quote": "Therefore, angle AHB is 106 degrees.", "reason": "The trace computes ∠ACB = 74°, then derives ∠BAH = 38° and ∠ABH = 36°, giving ∠AHB = 180° − 38° − 36° = 106°. This is the first complete, supported final answer.", "char_end": 8447, "t_ans": 2347}

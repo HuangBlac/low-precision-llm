@@ -1,0 +1,4 @@
+{'pages': 37, 'reports': 33, 'excluded_reports': 230, 'source_digests': {'dev': 'a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51', 'test': '831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc'}, 'questions': 1184, 'protocol_sha': '150778af21c5446183dcde91e1832b78be46b9ae367fa0fcf6c0a8b9a4990427'}
+bf16 done
+fp-match done
+fp-equal done

@@ -1,0 +1,18 @@
+uv environment ready in 3.48 s
+Traceback (most recent call last):
+  File "/root/lp-workspace/runs/v3-phase2a-dev-20261210/run_tokenized_replay.py", line 64, in <module>
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.cache/gpu-env/environments/b5691cc283d742b8491979ac0ebca137ba39248ffb16023e09f7ce9eb9f8e353/generation-4cdc02f0770d43c5bd3fa65a05c5648d/venv/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.cache/gpu-env/environments/b5691cc283d742b8491979ac0ebca137ba39248ffb16023e09f7ce9eb9f8e353/generation-4cdc02f0770d43c5bd3fa65a05c5648d/venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4234, in from_pretrained
+    hf_quantizer, config, device_map = get_hf_quantizer(
+                                       ^^^^^^^^^^^^^^^^^
+  File "/root/.cache/gpu-env/environments/b5691cc283d742b8491979ac0ebca137ba39248ffb16023e09f7ce9eb9f8e353/generation-4cdc02f0770d43c5bd3fa65a05c5648d/venv/lib/python3.12/site-packages/transformers/quantizers/auto.py", line 354, in get_hf_quantizer
+    if pre_quantized and not AutoHfQuantizer.supports_quant_method(quantization_params_from_config):
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.cache/gpu-env/environments/b5691cc283d742b8491979ac0ebca137ba39248ffb16023e09f7ce9eb9f8e353/generation-4cdc02f0770d43c5bd3fa65a05c5648d/venv/lib/python3.12/site-packages/transformers/quantizers/auto.py", line 287, in supports_quant_method
+    quant_method = quantization_config_dict.get("quant_method", None)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CompressedTensorsConfig' object has no attribute 'get'

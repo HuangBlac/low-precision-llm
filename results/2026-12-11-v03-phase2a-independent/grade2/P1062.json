@@ -1,0 +1,1 @@
+["P1062", "E", "Combining the terms in the numerator, we get (4*2^20) divided by 2^17.", "The four numerator terms combine to 5*2^20, not 4*2^20."]

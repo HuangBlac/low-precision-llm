@@ -1,0 +1,1 @@
+["P0354", "C", "If w is purely imaginary, then w = i * k where k is real. So substituting, we get |(2 + 7i k)/(2 - 7i k)|.", "This valid substitution expresses the target in terms of a real parameter."]

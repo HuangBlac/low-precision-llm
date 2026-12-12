@@ -1,0 +1,1 @@
+["P0482", "C", "Since ab = 8, this simplifies to (a - b) + 16/(a - b).", "Substituting ab=8 into the established identity correctly gives (a-b)+16/(a-b)."]

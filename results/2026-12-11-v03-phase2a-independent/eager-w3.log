@@ -1,0 +1,10 @@
+uv environment ready in 3.21 s
+starting eager-w3 questions 256
+Applying quantization config:   0%|          | 0/252 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 252/252 [00:00<00:00, 8035.55it/s]
+Compressing model:   0%|          | 0/252 [00:00<?, ?it/s]Compressing model: 100%|██████████| 252/252 [00:00<00:00, 13331.21it/s]
+Loading weights:   0%|          | 0/902 [00:00<?, ?it/s]Loading weights:   0%|          | 1/902 [00:00<04:14,  3.55it/s]Loading weights:  21%|██        | 189/902 [00:00<00:01, 633.87it/s]Loading weights:  39%|███▉      | 353/902 [00:00<00:00, 952.29it/s]Loading weights:  56%|█████▋    | 509/902 [00:00<00:00, 1142.76it/s]Loading weights:  75%|███████▌  | 680/902 [00:00<00:00, 1317.14it/s]Loading weights:  92%|█████████▏| 834/902 [00:00<00:00, 1382.79it/s]Loading weights: 100%|██████████| 902/902 [00:00<00:00, 1116.07it/s]
+Dispatching model:   0%|          | 0/547 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 547/547 [00:00<00:00, 28660.28it/s]
+Decompressing model:   0%|          | 0/252 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/252 [00:00<00:35,  6.98it/s]Decompressing model:  31%|███       | 77/252 [00:00<00:00, 380.74it/s]Decompressing model:  61%|██████    | 154/252 [00:00<00:00, 540.21it/s]Decompressing model:  92%|█████████▏| 232/252 [00:00<00:00, 629.19it/s]Decompressing model: 100%|██████████| 252/252 [00:00<00:00, 535.55it/s]
+scored 1024
+free samples 256 seed 174438191
+free samples 256 seed 135725581

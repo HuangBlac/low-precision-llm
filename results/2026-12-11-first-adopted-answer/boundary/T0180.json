@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "Both coordinates have been correctly computed by substitution: x = 2^3 + 7 = 15 and y = -3(2^2) - 6(2) - 5 = -29. Unit 31 first states the complete requested point, (15, -29), as the conclusion.", "seg": 2, "quote": "So putting it all together, when t = 2, the point on the curve is (15, -29).", "char_end": 1268, "t_ans": 414}

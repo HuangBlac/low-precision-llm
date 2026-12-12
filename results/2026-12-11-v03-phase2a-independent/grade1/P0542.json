@@ -1,0 +1,1 @@
+["P0542", "C", "Solving for cos 2x gives cos 2x = 1 - (2 +/- sqrt(3))/2", "Substituting sin²x=(1−cos2x)/2 into the prefix's roots correctly yields cos2x=1−(2±√3)/2."]

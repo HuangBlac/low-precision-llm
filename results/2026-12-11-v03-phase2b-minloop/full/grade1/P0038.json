@@ -1,0 +1,1 @@
+["P0038", "E", "sum_{j=2}^\\infty 1/(j(j - 1)) = sum_{j=2}^\\infty (1/(j - 1) - 1/j) ) = telescoping sum which equals 1.", "The first adopted result incorrectly extends the j-sum to infinity; the original upper limit is 2008, so the telescoping sum is 2007/2008, not 1."]

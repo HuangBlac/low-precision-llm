@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "expected_records": 72,
+  "completed_records": 72,
+  "resumed_records": 0,
+  "newly_generated_records": 72,
+  "recovered_incomplete_tail_bytes": 0,
+  "remaining_records": 0,
+  "missing_output_ids": [],
+  "finish_counts": {
+    "length": 41,
+    "stop": 31
+  },
+  "by_model_seed_condition": [
+    {
+      "model": "w3a16_gptq_cot",
+      "seed": 174438191,
+      "condition": "clean",
+      "n": 24,
+      "generated_tokens_total": 20826,
+      "finish_counts": {
+        "length": 12,
+        "stop": 12
+      },
+      "think_closed_count": 15
+    },
+    {
+      "model": "w3a16_gptq_cot",
+      "seed": 174438191,
+      "condition": "located",
+      "n": 24,
+      "generated_tokens_total": 21121,
+      "finish_counts": {
+        "length": 14,
+        "stop": 10
+      },
+      "think_closed_count": 15
+    },
+    {
+      "model": "w3a16_gptq_cot",
+      "seed": 174438191,
+      "condition": "wrong",
+      "n": 24,
+      "generated_tokens_total": 20016,
+      "finish_counts": {
+        "length": 15,
+        "stop": 9
+      },
+      "think_closed_count": 13
+    }
+  ],
+  "metric_scope": "Mechanical completion accounting only; no semantic correction scoring.",
+  "think_end_token_id": 151668,
+  "run_fingerprint": "dfab8352cf39e66fc6b47d6f4956dabbe168f69abd744f51644598a79192aa45"
+}

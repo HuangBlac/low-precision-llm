@@ -1,0 +1,1 @@
+["P0015", "E", "Therefore, $\\frac{18!}{16!} = \\frac{18·17·16!}{16!} = 18·17 = 342$.", "The cancellation is valid, but the adopted arithmetic result is incorrect: 18·17=306, not 342."]

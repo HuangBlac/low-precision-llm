@@ -1,0 +1,1 @@
+["P0948", "C", "First, expand (a - b)(b - c) = a(b - c) - b(b - c) = ab - ac - b^2 + bc.", "The distributive expansion of (a-b)(b-c) is correct."]

@@ -1,0 +1,1 @@
+["P0878", "C", "LCM = 2^6 * 3^2 * 5 = 64 * 9 * 5 = 64 * 45 = 2880", "Correctly takes maximal prime exponents and evaluates the LCM."]

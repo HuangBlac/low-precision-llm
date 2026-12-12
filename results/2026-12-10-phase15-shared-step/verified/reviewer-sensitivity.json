@@ -1,0 +1,11 @@
+{
+  "scope": "Independent questions only. Most adversarial coding: even subsequently rejected assessments count as possible; N/U could be errors.",
+  "bounds_pp": [
+    -2.637,
+    19.922
+  ],
+  "cluster95_pp": [
+    -5.56640625,
+    23.046875
+  ]
+}

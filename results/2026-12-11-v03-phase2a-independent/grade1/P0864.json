@@ -1,0 +1,1 @@
+["P0864", "C", "Since ab = 8, this becomes (a - b) + 的一些表达式. Wait, 2ab/(a - b) would be 2*8/(a - b) = 16/(a - b).", "The substitution ab=8 validly gives 2ab/(a-b)=16/(a-b)."]

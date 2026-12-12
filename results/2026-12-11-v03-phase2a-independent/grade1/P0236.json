@@ -1,0 +1,1 @@
+["P0236", "E", "So the numerator must be divisible by the denominator.", "This is incorrect: cancelling only one denominator factor leaves a quotient of two linear functions, so the numerator need only contain either x−4 or x+11, not both."]

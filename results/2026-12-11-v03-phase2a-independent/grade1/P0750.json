@@ -1,0 +1,1 @@
+["P0750", "C", "36/(2*pi) = 18/pi. The area of each circle is pi*r^2 = pi*(18/pi)^2 = pi*(324/pi^2) = 324/pi.", "The radius and area calculations are valid consequences of the circumference."]

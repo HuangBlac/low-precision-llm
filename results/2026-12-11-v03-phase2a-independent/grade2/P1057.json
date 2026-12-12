@@ -1,0 +1,1 @@
+["P1057", "E", "So, the probability is (15 + 5)/6^3 = 20/216 = 5/54.", "This omits the additional successful outcome where all three re-rolled dice match the set-aside pair, so the adopted probability is incorrect."]

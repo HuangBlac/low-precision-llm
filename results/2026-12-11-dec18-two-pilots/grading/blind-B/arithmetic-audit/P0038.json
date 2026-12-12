@@ -1,0 +1,1 @@
+["P0038", "E", "The remaining factors in the numerator are x+8, x-3, x, and x+1.", "This is incorrect: it omits required multiplicities. After full cancellation, the numerator is $(x+8)(x+1)^2x^4$, not the listed factors."]

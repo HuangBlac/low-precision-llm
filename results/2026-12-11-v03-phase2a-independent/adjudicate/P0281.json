@@ -1,0 +1,1 @@
+["P0281", "C", "g(h(x)): degree 3 * degree of h(x). Let's denote deg(h(x)) = d. So this term has degree 3*d.", "The composition degree is correctly given as 3d."]

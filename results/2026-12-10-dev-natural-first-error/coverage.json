@@ -1,0 +1,12 @@
+{
+  "primary_labels": 1024,
+  "challenge_reviews": 1024,
+  "fresh_random_rereads": 64,
+  "final_labels": 1024,
+  "primary_manual_overrides": 10,
+  "all_texts_exactly_match_archived_thinking_spans": true,
+  "number_of_dev_questions": 256,
+  "n_observed_thinking_tokens": 4747683,
+  "judging_backend": "step-5 plan, stateless text-only; primary/challenge low reasoning; fresh reread and disagreement arbitration medium reasoning",
+  "manual_review_scope": "Selected discrepancies and worked mathematical examples, not an independent human rating of every trajectory."
+}

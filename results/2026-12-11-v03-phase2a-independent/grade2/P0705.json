@@ -1,0 +1,1 @@
+["P0705", "C", "Then $ u - v = (x - a) - (x - b) = b - a $, so $ u - v = b - a $.", "This is a valid new algebraic inference from the substitution, giving a relation between the shifted variables."]

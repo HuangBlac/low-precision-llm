@@ -1,0 +1,24 @@
+{
+  "pilot_n": 64,
+  "planned_n": 256,
+  "target_absolute_rd": 0.1,
+  "alpha": 0.05,
+  "simulations": 20000,
+  "seed": 135725581,
+  "correct_complete": {
+    "bf16_only": 6,
+    "w3_only": 0,
+    "pilot_discordance": 0.09375,
+    "assumed_discordance": 0.1,
+    "simulated_power": 1.0,
+    "monte_carlo_se": 0.0
+  },
+  "unclosed_truncation": {
+    "bf16_only": 0,
+    "w3_only": 5,
+    "pilot_discordance": 0.078125,
+    "assumed_discordance": 0.1,
+    "simulated_power": 1.0,
+    "monte_carlo_se": 0.0
+  }
+}

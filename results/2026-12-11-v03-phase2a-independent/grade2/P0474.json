@@ -1,0 +1,1 @@
+["P0474", "E", "the sum of distances from (0,5) to O and F is 5+3=8.", "The distance from (0,5) to F=(0,3) is 2, not 3, so the asserted sum 8 is incorrect."]

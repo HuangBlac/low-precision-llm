@@ -1,0 +1,14 @@
+{
+  "initial_total_generated": 2100,
+  "supplemental_generated": 28,
+  "formal_generation_count": 2100,
+  "dev_design": 13,
+  "independent_questions": 512,
+  "exclusion_before_output_review": 7,
+  "final_input_manifest_hash": "e1dbaa35b631297cc03f8fb8ffa01d966c7c44ea69af6e67a8b018cc596b4c00",
+  "model_token_input_checks": "All four input hashes per question identical, all declared checkpoint/transfer hashes verified.",
+  "review_method": "Blinded Step 5 semantic ratings, two full independent calls per continuation, additional adjudication of disagreements, E/N/U and selected correct controls; excerpt-only reassessment and direct primary checks. Same model family used for automated ratings, no independent human gold.",
+  "grading_model": "step-5",
+  "sample_source_pool": "SevenAIGmbH/MATH-lighteval test excluding original MATH-500; fixed 512 independent questions with verified setup prefixes; 13 dev used in protocol formation.",
+  "processing_unit": "one first new verifiable step, buffer of at most 256 new tokens; rest of continuation never penalizes valid first step"
+}

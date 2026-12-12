@@ -1,0 +1,1 @@
+["P1245", "E", "So the answer is 137 - 26*5 = 137 - 130 = 7.", "The first adopted computation gives 7, but the hourly reset means the population after 506 minutes is the initial population plus 26 minutes of growth, so 137 cannot be reduced this way."]

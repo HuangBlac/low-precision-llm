@@ -1,0 +1,1 @@
+["P0839", "E", "So the expected value is 21/21 = 1?", "Incorrectly treats the sum of the weights as the expected value; this is adopted before being retracted."]

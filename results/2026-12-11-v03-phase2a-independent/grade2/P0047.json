@@ -1,0 +1,1 @@
+["P0047", "E", "But 23 in base 5 is 1*5 + 3.", "This is incorrect: 23=4·5+3, so its base-5 representation is 43, not 13."]

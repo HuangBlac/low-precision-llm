@@ -1,0 +1,1 @@
+["P0906", "C", "So the probability that the second card is a club is 13/51.", "Given the first card is a heart, all 13 clubs remain among 51 cards, so the conditional probability is correctly computed as 13/51."]

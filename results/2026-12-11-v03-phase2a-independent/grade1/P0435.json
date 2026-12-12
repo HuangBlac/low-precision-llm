@@ -1,0 +1,1 @@
+["P0435", "C", "the solution is unique modulo the product of these moduli, which is 5*7*9=315", "The pairwise coprime moduli give uniqueness modulo their product, 315."]

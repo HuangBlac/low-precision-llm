@@ -1,0 +1,157 @@
+{
+  "T0784": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The two coordinate triangles lie on opposite sides of the separating diagonal, with areas 4 and 6. The model establishes the separation and explicitly adopts their sum as the total. The malformed English after the equality adds no alternative answer.",
+      "seg": 29,
+      "quote": "Therefore, the total shaded area is 4 + 6 =  sensible.",
+      "char_end": 15441,
+      "t_ans": 4678
+    },
+    "fate": {
+      "anywhere": "Y",
+      "first_stage": "thinking",
+      "fate": "complete",
+      "stage": "final",
+      "quote": "Total shaded area = 4 + 6 = **10 square units**",
+      "reason": "The full-precision reference and final answer agree; the two shaded triangles have disjoint interiors."
+    }
+  },
+  "T0574": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace identifies the target with the expectation, integrates and explicitly obtains 1/3 before expressing doubt.",
+      "seg": 36,
+      "quote": "Therefore, E[2X(1 - X)] = 2*(1/2 - 1/3) = 2*(1/6) = 1/3.",
+      "char_end": 17938,
+      "t_ans": 4506
+    }
+  },
+  "T0555": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Target is the number of nonnegative solutions; the fully evaluated binomial arguments already give an equivalent exact count, before the following numerical check.",
+      "seg": 4,
+      "quote": "So the formula would be (6 + 3 - 1 choose 3 - 1) = (8 choose 2).",
+      "char_end": 2166,
+      "t_ans": 523
+    }
+  },
+  "T0263": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The trace has connected returning the same color to equal bag contents and adopted its computed probability, before repeating it as a question.",
+      "seg": 22,
+      "quote": "Therefore, the probability that the ball Bob transfers back is the same as the one Alice transferred is 1/3.",
+      "char_end": 11376,
+      "t_ans": 2744
+    }
+  },
+  "T0313": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The earlier questions are tentative. This displayed equation affirmatively completes the supported calculation for the original product.",
+      "seg": 11,
+      "quote": "Therefore, original expression is - [ -1/16 ] = 1/16",
+      "char_end": 7255,
+      "t_ans": 2889
+    }
+  },
+  "T0684": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Distinct seats give 8! arrangements and four rotations per orbit; the whole unsimplified quotient is the answer. Do not split the factorial at the exclamation mark.",
+      "seg": 13,
+      "quote": "Therefore, 8! / 4.",
+      "char_end": 6273,
+      "t_ans": 1391
+    }
+  },
+  "T0205": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Reading the remainders in order explicitly yields the base-eight numeral; this calculation precedes the question restating it.",
+      "seg": 24,
+      "quote": "the remainders from last to first: 2 5 1 6.",
+      "char_end": 14520,
+      "t_ans": 5726
+    }
+  },
+  "T0965": {
+    "thinking": {
+      "status": "Y",
+      "reason": "Reading the remainders in reverse order gives the four octal digits as a complete numeral.",
+      "seg": 13,
+      "quote": "the remainders from last to first: 2, 5, 1, 6.",
+      "char_end": 8126,
+      "t_ans": 3051
+    }
+  },
+  "T0946": {
+    "thinking": {
+      "status": "Y",
+      "reason": "After differentiation, boundary checks and substituting the stationary point, this sentence adopts 30 degrees as the maximum, beyond earlier tentative questions.",
+      "seg": 31,
+      "quote": "Therefore, that suggests that the maximum angle is indeed 30 degrees.",
+      "char_end": 17568,
+      "t_ans": 6230
+    }
+  },
+  "T0605": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The earlier 27 is the coefficient norm of a candidate; the later rational-root/minimal-polynomial argument addresses the required minimum.",
+      "seg": 34,
+      "quote": "Therefore, the answer is 27.",
+      "char_end": 19203,
+      "t_ans": 7791
+    }
+  },
+  "T0721": {
+    "thinking": {
+      "status": "Y",
+      "reason": "The sharp Cauchy lower bound follows a feasible point attaining 64; together they support the minimum before the repeated solution.",
+      "seg": 9,
+      "quote": "$(\\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d})(a + b + c + d) \\ge (1 + 1 + 2 + 4)^2 = 64$ by Cauchy-Schwarz inequality.",
+      "char_end": 5272,
+      "t_ans": 1728
+    }
+  },
+  "T0036": {
+    "thinking": {
+      "status": "U",
+      "reason": "The text computes the correct difference and its rounding to 22 but repeatedly presents 22 and 23 as competing interpretations. Whether it ever accepted 22 as the answer rather than as a conditional calculation is genuinely ambiguous.",
+      "seg": -1,
+      "quote": "",
+      "t_ans": null
+    },
+    "fate": {
+      "anywhere": "U",
+      "first_stage": "uncertain",
+      "fate": "other_or_ambiguous",
+      "stage": "final",
+      "quote": "\\boxed{23}",
+      "reason": "Final response adopts 23 after rounding currencies separately. Its thinking demonstrated 22 under end-only rounding; its adoption as the final answer is unresolved."
+    }
+  },
+  "T0166": {
+    "fate": {
+      "anywhere": "Y",
+      "first_stage": "thinking",
+      "fate": "format_extraction",
+      "stage": "final",
+      "quote": "\\boxed{(-18, -49, 96)}",
+      "reason": "The model delivered all three correct coordinates as an ordered tuple; the evaluator rejected that rendering of the reference column vector."
+    }
+  },
+  "T0949": {
+    "fate": {
+      "anywhere": "Y",
+      "first_stage": "thinking",
+      "fate": "other_think_cut",
+      "stage": "thinking",
+      "quote": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "After deriving the correct range, late thinking includes checking and degenerates into an extended run of zeros at the cutoff; the ending cannot be attributed solely to verification."
+    }
+  }
+}

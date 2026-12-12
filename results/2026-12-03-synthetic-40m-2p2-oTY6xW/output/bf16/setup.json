@@ -1,0 +1,16 @@
+{
+  "mode": "bf16",
+  "initial": "f66e6d98b8ed8b1f51156b5d5e66577383f220729a4eed14d05301ba68417d06",
+  "parameters": 28713472,
+  "count": 8,
+  "cache": false,
+  "seed": 174438191,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA L4",
+  "input_hashes": {
+    "train.u16": "bbd7cc93091a2a48c8b1c6638493b7fc81fcfe956074661bb587d8cb64ad8b3c",
+    "val.u16": "3f23de82591d654abb55e6e8cfc7f12a80de22ef0884c8a998e02c8daefedd93",
+    "probes.json": "8752fb1717aad166fcd063ba19dfd4cc7adc8fc2911213cceaf71844f5899893",
+    "lexicon.json": "7e1a9fee40cce72e657a99b31204a2671cc99bbe37d56bef726630091f67a49b"
+  }
+}

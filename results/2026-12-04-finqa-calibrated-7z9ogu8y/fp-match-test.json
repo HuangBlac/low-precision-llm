@@ -1,0 +1,2222 @@
+[
+  {
+    "page": "IP/2018/page_83.pdf",
+    "report": "IP/2018",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-17",
+    "ok": true,
+    "nll": 0.5791909098625183
+  },
+  {
+    "page": "IP/2018/page_83.pdf",
+    "report": "IP/2018",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-17",
+    "ok": false,
+    "nll": 2.0202465057373047
+  },
+  {
+    "page": "AWK/2018/page_150.pdf",
+    "report": "AWK/2018",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-9",
+    "ok": true,
+    "nll": 0.5782209038734436
+  },
+  {
+    "page": "AWK/2018/page_150.pdf",
+    "report": "AWK/2018",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-9",
+    "ok": false,
+    "nll": 2.019716262817383
+  },
+  {
+    "page": "AES/2017/page_85.pdf",
+    "report": "AES/2017",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 1,
+    "answer": "-87",
+    "ok": false,
+    "nll": 0.8289375901222229
+  },
+  {
+    "page": "AES/2017/page_85.pdf",
+    "report": "AES/2017",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-123",
+    "ok": false,
+    "nll": 2.3529436588287354
+  },
+  {
+    "page": "AES/2016/page_98.pdf",
+    "report": "AES/2016",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-1",
+    "ok": false,
+    "nll": 2.1295535564422607
+  },
+  {
+    "page": "AES/2016/page_98.pdf",
+    "report": "AES/2016",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-1",
+    "ok": true,
+    "nll": 0.5788798332214355
+  },
+  {
+    "page": "PPG/2012/page_70.pdf",
+    "report": "PPG/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-31",
+    "ok": true,
+    "nll": 0.045016106218099594
+  },
+  {
+    "page": "PPG/2012/page_70.pdf",
+    "report": "PPG/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-3",
+    "ok": true,
+    "nll": 0.11427147686481476
+  },
+  {
+    "page": "CMCSA/2015/page_169.pdf",
+    "report": "CMCSA/2015",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "10",
+    "ok": true,
+    "nll": 0.11491864174604416
+  },
+  {
+    "page": "CMCSA/2015/page_169.pdf",
+    "report": "CMCSA/2015",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "10",
+    "ok": false,
+    "nll": 1.4088706970214844
+  },
+  {
+    "page": "IP/2016/page_52.pdf",
+    "report": "IP/2016",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-31",
+    "ok": true,
+    "nll": 0.04484435170888901
+  },
+  {
+    "page": "IP/2016/page_52.pdf",
+    "report": "IP/2016",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-18",
+    "ok": true,
+    "nll": 0.12838540971279144
+  },
+  {
+    "page": "HWM/2016/page_119.pdf",
+    "report": "HWM/2016",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-1",
+    "ok": false,
+    "nll": 0.9765573740005493
+  },
+  {
+    "page": "HWM/2016/page_119.pdf",
+    "report": "HWM/2016",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-1",
+    "ok": true,
+    "nll": 0.08098720014095306
+  },
+  {
+    "page": "AAPL/2008/page_77.pdf",
+    "report": "AAPL/2008",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-14",
+    "ok": true,
+    "nll": 0.06423185765743256
+  },
+  {
+    "page": "AAPL/2008/page_77.pdf",
+    "report": "AAPL/2008",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "41",
+    "ok": true,
+    "nll": 0.6353957653045654
+  },
+  {
+    "page": "ADBE/2013/page_89.pdf",
+    "report": "ADBE/2013",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "155",
+    "ok": false,
+    "nll": 1.1390241384506226
+  },
+  {
+    "page": "ADBE/2013/page_89.pdf",
+    "report": "ADBE/2013",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "155",
+    "ok": true,
+    "nll": 0.145036518573761
+  },
+  {
+    "page": "HWM/2015/page_95.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-1",
+    "ok": true,
+    "nll": 0.050300437957048416
+  },
+  {
+    "page": "HWM/2015/page_95.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "13",
+    "ok": true,
+    "nll": 0.14405593276023865
+  },
+  {
+    "page": "HWM/2016/page_52.pdf",
+    "report": "HWM/2016",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "63",
+    "ok": true,
+    "nll": 0.6366106867790222
+  },
+  {
+    "page": "HWM/2016/page_52.pdf",
+    "report": "HWM/2016",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "63",
+    "ok": false,
+    "nll": 2.240079164505005
+  },
+  {
+    "page": "MAR/2010/page_55.pdf",
+    "report": "MAR/2010",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "5",
+    "ok": true,
+    "nll": 0.03953515365719795
+  },
+  {
+    "page": "MAR/2010/page_55.pdf",
+    "report": "MAR/2010",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-1",
+    "ok": true,
+    "nll": 0.09005924314260483
+  },
+  {
+    "page": "UNP/2006/page_74.pdf",
+    "report": "UNP/2006",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "19",
+    "ok": true,
+    "nll": 0.1011984571814537
+  },
+  {
+    "page": "UNP/2006/page_74.pdf",
+    "report": "UNP/2006",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "7",
+    "ok": true,
+    "nll": 0.03958752378821373
+  },
+  {
+    "page": "BKR/2017/page_49.pdf",
+    "report": "BKR/2017",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-316",
+    "ok": true,
+    "nll": 0.1456574946641922
+  },
+  {
+    "page": "BKR/2017/page_49.pdf",
+    "report": "BKR/2017",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-316",
+    "ok": false,
+    "nll": 0.7618847489356995
+  },
+  {
+    "page": "AON/2009/page_102.pdf",
+    "report": "AON/2009",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "1",
+    "ok": true,
+    "nll": 0.04441238194704056
+  },
+  {
+    "page": "AON/2009/page_102.pdf",
+    "report": "AON/2009",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "0",
+    "ok": true,
+    "nll": 0.1440029740333557
+  },
+  {
+    "page": "AAPL/2008/page_50.pdf",
+    "report": "AAPL/2008",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "259",
+    "ok": true,
+    "nll": 0.04487626627087593
+  },
+  {
+    "page": "AAPL/2008/page_50.pdf",
+    "report": "AAPL/2008",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "253",
+    "ok": true,
+    "nll": 0.1139499768614769
+  },
+  {
+    "page": "IP/2018/page_50.pdf",
+    "report": "IP/2018",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "331",
+    "ok": true,
+    "nll": 0.1618300974369049
+  },
+  {
+    "page": "IP/2018/page_50.pdf",
+    "report": "IP/2018",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "39",
+    "ok": true,
+    "nll": 0.04521791264414787
+  },
+  {
+    "page": "CMCSA/2008/page_71.pdf",
+    "report": "CMCSA/2008",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "134",
+    "ok": false,
+    "nll": 2.6972999572753906
+  },
+  {
+    "page": "CMCSA/2008/page_71.pdf",
+    "report": "CMCSA/2008",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "198",
+    "ok": false,
+    "nll": 0.9770922660827637
+  },
+  {
+    "page": "HWM/2016/page_53.pdf",
+    "report": "HWM/2016",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-139",
+    "ok": false,
+    "nll": 0.6976348161697388
+  },
+  {
+    "page": "HWM/2016/page_53.pdf",
+    "report": "HWM/2016",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-139",
+    "ok": true,
+    "nll": 0.1296951323747635
+  },
+  {
+    "page": "AAPL/2012/page_64.pdf",
+    "report": "AAPL/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "404",
+    "ok": true,
+    "nll": 0.045071832835674286
+  },
+  {
+    "page": "AAPL/2012/page_64.pdf",
+    "report": "AAPL/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-28",
+    "ok": true,
+    "nll": 0.11438439786434174
+  },
+  {
+    "page": "HWM/2015/page_94.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "1288",
+    "ok": true,
+    "nll": 0.14416491985321045
+  },
+  {
+    "page": "HWM/2015/page_94.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "163",
+    "ok": true,
+    "nll": 0.05054175481200218
+  },
+  {
+    "page": "FIS/2017/page_14.pdf",
+    "report": "FIS/2017",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "821",
+    "ok": true,
+    "nll": 0.04520811140537262
+  },
+  {
+    "page": "FIS/2017/page_14.pdf",
+    "report": "FIS/2017",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "716",
+    "ok": true,
+    "nll": 0.11431241780519485
+  },
+  {
+    "page": "MRO/2008/page_146.pdf",
+    "report": "MRO/2008",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "74",
+    "ok": true,
+    "nll": 0.0813271775841713
+  },
+  {
+    "page": "MRO/2008/page_146.pdf",
+    "report": "MRO/2008",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "49",
+    "ok": true,
+    "nll": 0.5268085598945618
+  },
+  {
+    "page": "AAPL/2004/page_44.pdf",
+    "report": "AAPL/2004",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "209",
+    "ok": true,
+    "nll": 0.5262561440467834
+  },
+  {
+    "page": "AAPL/2004/page_44.pdf",
+    "report": "AAPL/2004",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "209",
+    "ok": false,
+    "nll": 2.2404778003692627
+  },
+  {
+    "page": "UNP/2012/page_55.pdf",
+    "report": "UNP/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "728",
+    "ok": true,
+    "nll": 0.051033277064561844
+  },
+  {
+    "page": "UNP/2012/page_55.pdf",
+    "report": "UNP/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "382",
+    "ok": true,
+    "nll": 0.11414046585559845
+  },
+  {
+    "page": "MRO/2009/page_36.pdf",
+    "report": "MRO/2009",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-268",
+    "ok": true,
+    "nll": 0.43235883116722107
+  },
+  {
+    "page": "MRO/2009/page_36.pdf",
+    "report": "MRO/2009",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-135",
+    "ok": true,
+    "nll": 0.05738181620836258
+  },
+  {
+    "page": "STT/2013/page_54.pdf",
+    "report": "STT/2013",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "32",
+    "ok": false,
+    "nll": 1.7036806344985962
+  },
+  {
+    "page": "STT/2013/page_54.pdf",
+    "report": "STT/2013",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "32",
+    "ok": true,
+    "nll": 0.31569144129753113
+  },
+  {
+    "page": "AON/2014/page_45.pdf",
+    "report": "AON/2014",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "202",
+    "ok": true,
+    "nll": 0.12812620401382446
+  },
+  {
+    "page": "AON/2014/page_45.pdf",
+    "report": "AON/2014",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "157",
+    "ok": true,
+    "nll": 0.04488971456885338
+  },
+  {
+    "page": "CMCSA/2015/page_50.pdf",
+    "report": "CMCSA/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "809",
+    "ok": true,
+    "nll": 0.6360909342765808
+  },
+  {
+    "page": "CMCSA/2015/page_50.pdf",
+    "report": "CMCSA/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "148",
+    "ok": true,
+    "nll": 0.09168737381696701
+  },
+  {
+    "page": "CMCSA/2015/page_150.pdf",
+    "report": "CMCSA/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "983",
+    "ok": false,
+    "nll": 1.8068054914474487
+  },
+  {
+    "page": "CMCSA/2015/page_150.pdf",
+    "report": "CMCSA/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "983",
+    "ok": true,
+    "nll": 0.4312092065811157
+  },
+  {
+    "page": "AES/2017/page_168.pdf",
+    "report": "AES/2017",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-10",
+    "ok": true,
+    "nll": 0.16241033375263214
+  },
+  {
+    "page": "AES/2017/page_168.pdf",
+    "report": "AES/2017",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-10",
+    "ok": false,
+    "nll": 1.0562440156936646
+  },
+  {
+    "page": "HWM/2015/page_92.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-868",
+    "ok": true,
+    "nll": 0.1625748872756958
+  },
+  {
+    "page": "HWM/2015/page_92.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-868",
+    "ok": false,
+    "nll": 1.056998610496521
+  },
+  {
+    "page": "UNP/2006/page_45.pdf",
+    "report": "UNP/2006",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-176",
+    "ok": true,
+    "nll": 0.09176795929670334
+  },
+  {
+    "page": "UNP/2006/page_45.pdf",
+    "report": "UNP/2006",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "218",
+    "ok": true,
+    "nll": 0.6361968517303467
+  },
+  {
+    "page": "MRO/2008/page_44.pdf",
+    "report": "MRO/2008",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-73",
+    "ok": true,
+    "nll": 0.08125694841146469
+  },
+  {
+    "page": "MRO/2008/page_44.pdf",
+    "report": "MRO/2008",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-15",
+    "ok": true,
+    "nll": 0.35143011808395386
+  },
+  {
+    "page": "HWM/2015/page_172.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "1",
+    "ok": true,
+    "nll": 0.14606179296970367
+  },
+  {
+    "page": "HWM/2015/page_172.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "1",
+    "ok": false,
+    "nll": 1.2269290685653687
+  },
+  {
+    "page": "HWM/2016/page_118.pdf",
+    "report": "HWM/2016",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "78",
+    "ok": false,
+    "nll": 2.4667773246765137
+  },
+  {
+    "page": "HWM/2016/page_118.pdf",
+    "report": "HWM/2016",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "670",
+    "ok": false,
+    "nll": 0.7606878280639648
+  },
+  {
+    "page": "HWM/2015/page_80.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "413",
+    "ok": true,
+    "nll": 0.04522326588630676
+  },
+  {
+    "page": "HWM/2015/page_80.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "386",
+    "ok": true,
+    "nll": 0.10155327618122101
+  },
+  {
+    "page": "CMCSA/2015/page_63.pdf",
+    "report": "CMCSA/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "575",
+    "ok": true,
+    "nll": 0.11368294805288315
+  },
+  {
+    "page": "CMCSA/2015/page_63.pdf",
+    "report": "CMCSA/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "398",
+    "ok": true,
+    "nll": 0.044880595058202744
+  },
+  {
+    "page": "AWK/2018/page_131.pdf",
+    "report": "AWK/2018",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "2",
+    "ok": false,
+    "nll": 2.6970982551574707
+  },
+  {
+    "page": "AWK/2018/page_131.pdf",
+    "report": "AWK/2018",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "2",
+    "ok": true,
+    "nll": 0.525665819644928
+  },
+  {
+    "page": "LMT/2012/page_46.pdf",
+    "report": "LMT/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "24",
+    "ok": true,
+    "nll": 0.050792306661605835
+  },
+  {
+    "page": "LMT/2012/page_46.pdf",
+    "report": "LMT/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-68",
+    "ok": true,
+    "nll": 0.11439014226198196
+  },
+  {
+    "page": "UNP/2012/page_29.pdf",
+    "report": "UNP/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "307",
+    "ok": true,
+    "nll": 0.050485312938690186
+  },
+  {
+    "page": "UNP/2012/page_29.pdf",
+    "report": "UNP/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "169",
+    "ok": true,
+    "nll": 0.10147615522146225
+  },
+  {
+    "page": "LMT/2010/page_36.pdf",
+    "report": "LMT/2010",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "69",
+    "ok": true,
+    "nll": 0.044948410242795944
+  },
+  {
+    "page": "LMT/2010/page_36.pdf",
+    "report": "LMT/2010",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "144",
+    "ok": true,
+    "nll": 0.16161592304706573
+  },
+  {
+    "page": "IPG/2016/page_86.pdf",
+    "report": "IPG/2016",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "1.8",
+    "ok": true,
+    "nll": 0.0503283254802227
+  },
+  {
+    "page": "IPG/2016/page_86.pdf",
+    "report": "IPG/2016",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-16.2",
+    "ok": true,
+    "nll": 0.08990159630775452
+  },
+  {
+    "page": "CMCSA/2015/page_62.pdf",
+    "report": "CMCSA/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "1104",
+    "ok": true,
+    "nll": 0.12799468636512756
+  },
+  {
+    "page": "CMCSA/2015/page_62.pdf",
+    "report": "CMCSA/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "388",
+    "ok": true,
+    "nll": 0.04006590321660042
+  },
+  {
+    "page": "AWK/2018/page_148.pdf",
+    "report": "AWK/2018",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "0.075",
+    "ok": true,
+    "nll": 0.050676386803388596
+  },
+  {
+    "page": "AWK/2018/page_148.pdf",
+    "report": "AWK/2018",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "0.035",
+    "ok": true,
+    "nll": 0.10127849876880646
+  },
+  {
+    "page": "VNO/2010/page_88.pdf",
+    "report": "VNO/2010",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "20",
+    "ok": false,
+    "nll": 1.225906252861023
+  },
+  {
+    "page": "VNO/2010/page_88.pdf",
+    "report": "VNO/2010",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "20",
+    "ok": true,
+    "nll": 0.128923237323761
+  },
+  {
+    "page": "MRO/2009/page_107.pdf",
+    "report": "MRO/2009",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 1,
+    "answer": "-17",
+    "ok": false,
+    "nll": 1.2258515357971191
+  },
+  {
+    "page": "MRO/2009/page_107.pdf",
+    "report": "MRO/2009",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-268",
+    "ok": false,
+    "nll": 2.81417179107666
+  },
+  {
+    "page": "ADBE/2012/page_113.pdf",
+    "report": "ADBE/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "2037",
+    "ok": true,
+    "nll": 0.10196297615766525
+  },
+  {
+    "page": "ADBE/2012/page_113.pdf",
+    "report": "ADBE/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "2948",
+    "ok": true,
+    "nll": 0.0450742244720459
+  },
+  {
+    "page": "AMT/2012/page_56.pdf",
+    "report": "AMT/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "980",
+    "ok": true,
+    "nll": 0.09052801877260208
+  },
+  {
+    "page": "AMT/2012/page_56.pdf",
+    "report": "AMT/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "3130",
+    "ok": true,
+    "nll": 0.05068454518914223
+  },
+  {
+    "page": "IP/2018/page_45.pdf",
+    "report": "IP/2018",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-2002",
+    "ok": true,
+    "nll": 0.11413684487342834
+  },
+  {
+    "page": "IP/2018/page_45.pdf",
+    "report": "IP/2018",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "0",
+    "ok": true,
+    "nll": 0.04493632912635803
+  },
+  {
+    "page": "ZBH/2008/page_70.pdf",
+    "report": "ZBH/2008",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "62.4",
+    "ok": true,
+    "nll": 0.526208221912384
+  },
+  {
+    "page": "ZBH/2008/page_70.pdf",
+    "report": "ZBH/2008",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "19.1",
+    "ok": true,
+    "nll": 0.1297619342803955
+  },
+  {
+    "page": "IPG/2018/page_104.pdf",
+    "report": "IPG/2018",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-52.8",
+    "ok": true,
+    "nll": 0.04479852691292763
+  },
+  {
+    "page": "IPG/2018/page_104.pdf",
+    "report": "IPG/2018",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-56.1",
+    "ok": true,
+    "nll": 0.07101619988679886
+  },
+  {
+    "page": "UNP/2012/page_23.pdf",
+    "report": "UNP/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "502",
+    "ok": false,
+    "nll": 2.352695941925049
+  },
+  {
+    "page": "UNP/2012/page_23.pdf",
+    "report": "UNP/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "502",
+    "ok": true,
+    "nll": 0.5788262486457825
+  },
+  {
+    "page": "DRE/2002/page_18.pdf",
+    "report": "DRE/2002",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-3944",
+    "ok": true,
+    "nll": 0.07107505202293396
+  },
+  {
+    "page": "DRE/2002/page_18.pdf",
+    "report": "DRE/2002",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-13539",
+    "ok": true,
+    "nll": 0.04526667669415474
+  },
+  {
+    "page": "LMT/2012/page_44.pdf",
+    "report": "LMT/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-1000",
+    "ok": true,
+    "nll": 0.079981230199337
+  },
+  {
+    "page": "LMT/2012/page_44.pdf",
+    "report": "LMT/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-400",
+    "ok": true,
+    "nll": 0.050753556191921234
+  },
+  {
+    "page": "UNP/2012/page_24.pdf",
+    "report": "UNP/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "3961",
+    "ok": true,
+    "nll": 0.1015823483467102
+  },
+  {
+    "page": "UNP/2012/page_24.pdf",
+    "report": "UNP/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "2592",
+    "ok": true,
+    "nll": 0.04484161362051964
+  },
+  {
+    "page": "UNP/2006/page_72.pdf",
+    "report": "UNP/2006",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 1,
+    "answer": "-20",
+    "ok": false,
+    "nll": 0.9015986919403076
+  },
+  {
+    "page": "UNP/2006/page_72.pdf",
+    "report": "UNP/2006",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-8",
+    "ok": false,
+    "nll": 2.4666547775268555
+  },
+  {
+    "page": "AAPL/2008/page_52.pdf",
+    "report": "AAPL/2008",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "7376",
+    "ok": true,
+    "nll": 0.0800352543592453
+  },
+  {
+    "page": "AAPL/2008/page_52.pdf",
+    "report": "AAPL/2008",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "3250",
+    "ok": true,
+    "nll": 0.04511957988142967
+  },
+  {
+    "page": "APD/2018/page_41.pdf",
+    "report": "APD/2018",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "2.1",
+    "ok": true,
+    "nll": 0.10123153030872345
+  },
+  {
+    "page": "APD/2018/page_41.pdf",
+    "report": "APD/2018",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-8.3",
+    "ok": true,
+    "nll": 0.044819045811891556
+  },
+  {
+    "page": "SLG/2010/page_50.pdf",
+    "report": "SLG/2010",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "38",
+    "ok": true,
+    "nll": 0.12794506549835205
+  },
+  {
+    "page": "SLG/2010/page_50.pdf",
+    "report": "SLG/2010",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "0",
+    "ok": true,
+    "nll": 0.05047193914651871
+  },
+  {
+    "page": "LMT/2012/page_45.pdf",
+    "report": "LMT/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "527",
+    "ok": true,
+    "nll": 0.07110613584518433
+  },
+  {
+    "page": "LMT/2012/page_45.pdf",
+    "report": "LMT/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "533",
+    "ok": true,
+    "nll": 0.05064771696925163
+  },
+  {
+    "page": "CMCSA/2015/page_42.pdf",
+    "report": "CMCSA/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "21",
+    "ok": false,
+    "nll": 1.8065621852874756
+  },
+  {
+    "page": "CMCSA/2015/page_42.pdf",
+    "report": "CMCSA/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "21",
+    "ok": true,
+    "nll": 0.3155958950519562
+  },
+  {
+    "page": "AAPL/2012/page_36.pdf",
+    "report": "AAPL/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "42978",
+    "ok": true,
+    "nll": 0.09028635919094086
+  },
+  {
+    "page": "AAPL/2012/page_36.pdf",
+    "report": "AAPL/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "18134",
+    "ok": true,
+    "nll": 0.04491661116480827
+  },
+  {
+    "page": "CMCSA/2008/page_59.pdf",
+    "report": "CMCSA/2008",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 1,
+    "answer": "-582",
+    "ok": false,
+    "nll": 0.8283796906471252
+  },
+  {
+    "page": "CMCSA/2008/page_59.pdf",
+    "report": "CMCSA/2008",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-725",
+    "ok": false,
+    "nll": 2.4658775329589844
+  },
+  {
+    "page": "AAPL/2007/page_84.pdf",
+    "report": "AAPL/2007",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "92",
+    "ok": false,
+    "nll": 2.466262102127075
+  },
+  {
+    "page": "AAPL/2007/page_84.pdf",
+    "report": "AAPL/2007",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "92",
+    "ok": true,
+    "nll": 0.6964966654777527
+  },
+  {
+    "page": "MRO/2009/page_149.pdf",
+    "report": "MRO/2009",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "4617",
+    "ok": false,
+    "nll": 2.1296350955963135
+  },
+  {
+    "page": "MRO/2009/page_149.pdf",
+    "report": "MRO/2009",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "-4315",
+    "ok": false,
+    "nll": 0.9775665998458862
+  },
+  {
+    "page": "APD/2017/page_37.pdf",
+    "report": "APD/2017",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-30.1",
+    "ok": true,
+    "nll": 0.5801025032997131
+  },
+  {
+    "page": "APD/2017/page_37.pdf",
+    "report": "APD/2017",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-16.4",
+    "ok": true,
+    "nll": 0.10302989929914474
+  },
+  {
+    "page": "LMT/2010/page_39.pdf",
+    "report": "LMT/2010",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-100",
+    "ok": true,
+    "nll": 0.3157547414302826
+  },
+  {
+    "page": "LMT/2010/page_39.pdf",
+    "report": "LMT/2010",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-100",
+    "ok": false,
+    "nll": 2.128969192504883
+  },
+  {
+    "page": "ZBH/2008/page_86.pdf",
+    "report": "ZBH/2008",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "38.5",
+    "ok": true,
+    "nll": 0.10242653638124466
+  },
+  {
+    "page": "ZBH/2008/page_86.pdf",
+    "report": "ZBH/2008",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "4.2",
+    "ok": true,
+    "nll": 0.38939550518989563
+  },
+  {
+    "page": "LMT/2010/page_37.pdf",
+    "report": "LMT/2010",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "729",
+    "ok": false,
+    "nll": 2.581672191619873
+  },
+  {
+    "page": "LMT/2010/page_37.pdf",
+    "report": "LMT/2010",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "1560",
+    "ok": false,
+    "nll": 1.1404008865356445
+  },
+  {
+    "page": "RSG/2014/page_95.pdf",
+    "report": "RSG/2014",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-6.4",
+    "ok": true,
+    "nll": 0.16296592354774475
+  },
+  {
+    "page": "RSG/2014/page_95.pdf",
+    "report": "RSG/2014",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-6.4",
+    "ok": false,
+    "nll": 0.7601940035820007
+  },
+  {
+    "page": "AAPL/2012/page_38.pdf",
+    "report": "AAPL/2012",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-141",
+    "ok": false,
+    "nll": 2.240579128265381
+  },
+  {
+    "page": "AAPL/2012/page_38.pdf",
+    "report": "AAPL/2012",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "5420",
+    "ok": false,
+    "nll": 0.7608363628387451
+  },
+  {
+    "page": "MRO/2008/page_142.pdf",
+    "report": "MRO/2008",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "13.90",
+    "ok": true,
+    "nll": 0.1139201894402504
+  },
+  {
+    "page": "MRO/2008/page_142.pdf",
+    "report": "MRO/2008",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "23.10",
+    "ok": true,
+    "nll": 0.04476569965481758
+  },
+  {
+    "page": "HWM/2015/page_89.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-739",
+    "ok": true,
+    "nll": 0.14377804100513458
+  },
+  {
+    "page": "HWM/2015/page_89.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-425",
+    "ok": true,
+    "nll": 0.044879000633955
+  },
+  {
+    "page": "MRO/2008/page_157.pdf",
+    "report": "MRO/2008",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "665",
+    "ok": true,
+    "nll": 0.045196376740932465
+  },
+  {
+    "page": "MRO/2008/page_157.pdf",
+    "report": "MRO/2008",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "403",
+    "ok": true,
+    "nll": 0.10173235833644867
+  },
+  {
+    "page": "LMT/2012/page_43.pdf",
+    "report": "LMT/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "2600",
+    "ok": true,
+    "nll": 0.06423789262771606
+  },
+  {
+    "page": "LMT/2012/page_43.pdf",
+    "report": "LMT/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "3000",
+    "ok": true,
+    "nll": 0.11391795426607132
+  },
+  {
+    "page": "STT/2013/page_71.pdf",
+    "report": "STT/2013",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "170",
+    "ok": true,
+    "nll": 0.09025575965642929
+  },
+  {
+    "page": "STT/2013/page_71.pdf",
+    "report": "STT/2013",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-214",
+    "ok": true,
+    "nll": 0.04511638730764389
+  },
+  {
+    "page": "HIG/2004/page_125.pdf",
+    "report": "HIG/2004",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-3560",
+    "ok": true,
+    "nll": 0.04485438019037247
+  },
+  {
+    "page": "HIG/2004/page_125.pdf",
+    "report": "HIG/2004",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "571",
+    "ok": true,
+    "nll": 0.10132891684770584
+  },
+  {
+    "page": "UPS/2012/page_51.pdf",
+    "report": "UPS/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "2903",
+    "ok": true,
+    "nll": 0.13007305562496185
+  },
+  {
+    "page": "UPS/2012/page_51.pdf",
+    "report": "UPS/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "2903",
+    "ok": false,
+    "nll": 0.6973221898078918
+  },
+  {
+    "page": "BLL/2007/page_75.pdf",
+    "report": "BLL/2007",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 1,
+    "answer": "18.0",
+    "ok": false,
+    "nll": 1.056471824645996
+  },
+  {
+    "page": "BLL/2007/page_75.pdf",
+    "report": "BLL/2007",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "33.0",
+    "ok": false,
+    "nll": 2.466271162033081
+  },
+  {
+    "page": "UPS/2013/page_56.pdf",
+    "report": "UPS/2013",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "143",
+    "ok": false,
+    "nll": 1.6032235622406006
+  },
+  {
+    "page": "UPS/2013/page_56.pdf",
+    "report": "UPS/2013",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "143",
+    "ok": true,
+    "nll": 0.47855663299560547
+  },
+  {
+    "page": "DRE/2013/page_38.pdf",
+    "report": "DRE/2013",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-10187",
+    "ok": true,
+    "nll": 0.04539700970053673
+  },
+  {
+    "page": "DRE/2013/page_38.pdf",
+    "report": "DRE/2013",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-23436",
+    "ok": true,
+    "nll": 0.10155800729990005
+  },
+  {
+    "page": "JKHY/2015/page_20.pdf",
+    "report": "JKHY/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "57.61",
+    "ok": false,
+    "nll": 1.602411150932312
+  },
+  {
+    "page": "JKHY/2015/page_20.pdf",
+    "report": "JKHY/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "57.61",
+    "ok": true,
+    "nll": 0.5255703330039978
+  },
+  {
+    "page": "BLL/2007/page_46.pdf",
+    "report": "BLL/2007",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "114.2",
+    "ok": true,
+    "nll": 0.4771048128604889
+  },
+  {
+    "page": "BLL/2007/page_46.pdf",
+    "report": "BLL/2007",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-157.4",
+    "ok": true,
+    "nll": 0.0810488760471344
+  },
+  {
+    "page": "EOG/2016/page_74.pdf",
+    "report": "EOG/2016",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-79797",
+    "ok": true,
+    "nll": 0.08999954164028168
+  },
+  {
+    "page": "EOG/2016/page_74.pdf",
+    "report": "EOG/2016",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "43109",
+    "ok": true,
+    "nll": 0.039622582495212555
+  },
+  {
+    "page": "MRO/2009/page_35.pdf",
+    "report": "MRO/2009",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-15.67",
+    "ok": true,
+    "nll": 0.039571937173604965
+  },
+  {
+    "page": "MRO/2009/page_35.pdf",
+    "report": "MRO/2009",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "22.96",
+    "ok": true,
+    "nll": 0.10150685161352158
+  },
+  {
+    "page": "HWM/2015/page_87.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-548",
+    "ok": true,
+    "nll": 0.12845619022846222
+  },
+  {
+    "page": "HWM/2015/page_87.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-294",
+    "ok": true,
+    "nll": 0.04558951035141945
+  },
+  {
+    "page": "PKG/2015/page_62.pdf",
+    "report": "PKG/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-0.8",
+    "ok": false,
+    "nll": 1.8066390752792358
+  },
+  {
+    "page": "PKG/2015/page_62.pdf",
+    "report": "PKG/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-0.8",
+    "ok": true,
+    "nll": 0.3505570888519287
+  },
+  {
+    "page": "AAPL/2003/page_30.pdf",
+    "report": "AAPL/2003",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "12",
+    "ok": true,
+    "nll": 0.0508439727127552
+  },
+  {
+    "page": "AAPL/2003/page_30.pdf",
+    "report": "AAPL/2003",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "7",
+    "ok": true,
+    "nll": 0.10163415223360062
+  },
+  {
+    "page": "AMT/2012/page_104.pdf",
+    "report": "AMT/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-4108",
+    "ok": true,
+    "nll": 0.14554712176322937
+  },
+  {
+    "page": "AMT/2012/page_104.pdf",
+    "report": "AMT/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-4108",
+    "ok": false,
+    "nll": 0.6960826516151428
+  },
+  {
+    "page": "JKHY/2016/page_25.pdf",
+    "report": "JKHY/2016",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "21.71",
+    "ok": false,
+    "nll": 1.4082664251327515
+  },
+  {
+    "page": "JKHY/2016/page_25.pdf",
+    "report": "JKHY/2016",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "105.58",
+    "ok": false,
+    "nll": 1.055997610092163
+  },
+  {
+    "page": "RSG/2009/page_78.pdf",
+    "report": "RSG/2009",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 1,
+    "answer": "2.1",
+    "ok": false,
+    "nll": 1.139784812927246
+  },
+  {
+    "page": "RSG/2009/page_78.pdf",
+    "report": "RSG/2009",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "25.7",
+    "ok": false,
+    "nll": 2.466529607772827
+  },
+  {
+    "page": "WRK/2018/page_106.pdf",
+    "report": "WRK/2018",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "52.2",
+    "ok": true,
+    "nll": 0.08994299173355103
+  },
+  {
+    "page": "WRK/2018/page_106.pdf",
+    "report": "WRK/2018",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "41.9",
+    "ok": true,
+    "nll": 0.044495850801467896
+  },
+  {
+    "page": "HWM/2015/page_73.pdf",
+    "report": "HWM/2015",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-2",
+    "ok": true,
+    "nll": 0.12789450585842133
+  },
+  {
+    "page": "HWM/2015/page_73.pdf",
+    "report": "HWM/2015",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "9",
+    "ok": true,
+    "nll": 0.04488116875290871
+  },
+  {
+    "page": "RSG/2014/page_73.pdf",
+    "report": "RSG/2014",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "16.0",
+    "ok": true,
+    "nll": 0.16276688873767853
+  },
+  {
+    "page": "RSG/2014/page_73.pdf",
+    "report": "RSG/2014",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "34.4",
+    "ok": true,
+    "nll": 0.5261561274528503
+  },
+  {
+    "page": "VRTX/2006/page_121.pdf",
+    "report": "VRTX/2006",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-148",
+    "ok": true,
+    "nll": 0.03978126123547554
+  },
+  {
+    "page": "VRTX/2006/page_121.pdf",
+    "report": "VRTX/2006",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-24",
+    "ok": true,
+    "nll": 0.1438482403755188
+  },
+  {
+    "page": "RSG/2009/page_137.pdf",
+    "report": "RSG/2009",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-12.4",
+    "ok": true,
+    "nll": 0.14486120641231537
+  },
+  {
+    "page": "RSG/2009/page_137.pdf",
+    "report": "RSG/2009",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-5.7",
+    "ok": true,
+    "nll": 0.4769029915332794
+  },
+  {
+    "page": "UNP/2012/page_31.pdf",
+    "report": "UNP/2012",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "27.9",
+    "ok": true,
+    "nll": 0.04475851729512215
+  },
+  {
+    "page": "UNP/2012/page_31.pdf",
+    "report": "UNP/2012",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "46.8",
+    "ok": true,
+    "nll": 0.09011970460414886
+  },
+  {
+    "page": "RE/2010/page_138.pdf",
+    "report": "RE/2010",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-10593",
+    "ok": true,
+    "nll": 0.04485677555203438
+  },
+  {
+    "page": "RE/2010/page_138.pdf",
+    "report": "RE/2010",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-5356",
+    "ok": true,
+    "nll": 0.11415513604879379
+  },
+  {
+    "page": "HWM/2016/page_50.pdf",
+    "report": "HWM/2016",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-337",
+    "ok": true,
+    "nll": 0.07290703803300858
+  },
+  {
+    "page": "HWM/2016/page_50.pdf",
+    "report": "HWM/2016",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-337",
+    "ok": false,
+    "nll": 0.9017963409423828
+  },
+  {
+    "page": "BDX/2009/page_81.pdf",
+    "report": "BDX/2009",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-3562",
+    "ok": true,
+    "nll": 0.12841571867465973
+  },
+  {
+    "page": "BDX/2009/page_81.pdf",
+    "report": "BDX/2009",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-1523",
+    "ok": true,
+    "nll": 0.051005639135837555
+  },
+  {
+    "page": "V/2016/page_132.pdf",
+    "report": "V/2016",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-0.25",
+    "ok": false,
+    "nll": 2.5808725357055664
+  },
+  {
+    "page": "V/2016/page_132.pdf",
+    "report": "V/2016",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "-0.45",
+    "ok": false,
+    "nll": 0.9013176560401917
+  },
+  {
+    "page": "MRO/2009/page_58.pdf",
+    "report": "MRO/2009",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-5.77",
+    "ok": true,
+    "nll": 0.05024511739611626
+  },
+  {
+    "page": "MRO/2009/page_58.pdf",
+    "report": "MRO/2009",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "0.40",
+    "ok": true,
+    "nll": 0.06295929104089737
+  },
+  {
+    "page": "SNA/2013/page_93.pdf",
+    "report": "SNA/2013",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "1.0",
+    "ok": true,
+    "nll": 0.10109135508537292
+  },
+  {
+    "page": "SNA/2013/page_93.pdf",
+    "report": "SNA/2013",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "0.2",
+    "ok": true,
+    "nll": 0.039771754294633865
+  },
+  {
+    "page": "DRE/2002/page_30.pdf",
+    "report": "DRE/2002",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "-13503",
+    "ok": true,
+    "nll": 0.11379912495613098
+  },
+  {
+    "page": "DRE/2002/page_30.pdf",
+    "report": "DRE/2002",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "392",
+    "ok": true,
+    "nll": 0.045175183564424515
+  },
+  {
+    "page": "MAS/2013/page_27.pdf",
+    "report": "MAS/2013",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "124.64",
+    "ok": true,
+    "nll": 0.050695762038230896
+  },
+  {
+    "page": "MAS/2013/page_27.pdf",
+    "report": "MAS/2013",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "41.20",
+    "ok": true,
+    "nll": 0.09022515267133713
+  },
+  {
+    "page": "EW/2016/page_36.pdf",
+    "report": "EW/2016",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 0,
+    "answer": "25.50",
+    "ok": true,
+    "nll": 0.04511957988142967
+  },
+  {
+    "page": "EW/2016/page_36.pdf",
+    "report": "EW/2016",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 1,
+    "answer": "12.41",
+    "ok": true,
+    "nll": 0.10116009414196014
+  },
+  {
+    "page": "EOG/2018/page_98.pdf",
+    "report": "EOG/2018",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 0,
+    "answer": "109608",
+    "ok": false,
+    "nll": 2.4674646854400635
+  },
+  {
+    "page": "EOG/2018/page_98.pdf",
+    "report": "EOG/2018",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 1,
+    "answer": "326682",
+    "ok": false,
+    "nll": 0.7612539529800415
+  },
+  {
+    "page": "MRO/2009/page_57.pdf",
+    "report": "MRO/2009",
+    "cond": "usual",
+    "gold": 0,
+    "pred": 1,
+    "answer": "1.68",
+    "ok": false,
+    "nll": 1.2255700826644897
+  },
+  {
+    "page": "MRO/2009/page_57.pdf",
+    "report": "MRO/2009",
+    "cond": "variant",
+    "gold": 1,
+    "pred": 0,
+    "answer": "-2.57",
+    "ok": false,
+    "nll": 2.8137388229370117
+  },
+  {
+    "page": "BKR/2017/page_47.pdf",
+    "report": "BKR/2017",
+    "cond": "usual",
+    "gold": 1,
+    "pred": 1,
+    "answer": "1.80",
+    "ok": true,
+    "nll": 0.476398766040802
+  },
+  {
+    "page": "BKR/2017/page_47.pdf",
+    "report": "BKR/2017",
+    "cond": "variant",
+    "gold": 0,
+    "pred": 0,
+    "answer": "-8.68",
+    "ok": true,
+    "nll": 0.06358694285154343
+  }
+]

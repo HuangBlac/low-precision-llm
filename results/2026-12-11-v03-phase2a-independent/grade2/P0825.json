@@ -1,0 +1,1 @@
+["P0825", "C", "= ab(a - b) + bc(b - c) + ca(c - a)", "Correctly regroups the polynomial into a valid factored-by-pairs expression."]

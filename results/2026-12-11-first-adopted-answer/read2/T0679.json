@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "Therefore, the minimal interest rate is 10%.", "reason": "The future-value calculation gives exactly $66,200 at 10%, and the trace reasons that lower rates yield less; this is the first supported adoption of the complete minimal-rate answer.", "char_end": 2901, "t_ans": 987}

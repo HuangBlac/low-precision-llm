@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 13, "quote": "Therefore, 8! / 4.", "reason": "The trace first adopts the complete result as 8!/4, equivalent to 10080, after counting 8! labeled seatings and dividing by the square’s four rotations. Distinct people ensure no nonidentity rotation fixes a seating.", "char_end": 6273, "t_ans": 1391}

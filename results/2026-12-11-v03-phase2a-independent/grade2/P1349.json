@@ -1,0 +1,1 @@
+["P1349", "C", "(sqrt(8))^x = (8^{1/2})^x = 8^{x/2}", "Correctly rewrites the base and applies the power-of-a-power rule."]

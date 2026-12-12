@@ -1,0 +1,1 @@
+["P0435", "C", "f(-1) = -1 + 2 = 1. Therefore, g(-1) = 1/f(-1) = 1/1 = 1.", "The composition is correctly evaluated as 1."]

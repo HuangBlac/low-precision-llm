@@ -1,0 +1,1 @@
+["P0252", "E", "since 1/(1/p^2 + 1/q^2) = pq/(p^2 + q^2).", "The reciprocal expression equals p^2q^2/(p^2+q^2), not pq/(p^2+q^2)."]

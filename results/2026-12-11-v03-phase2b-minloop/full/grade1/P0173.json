@@ -1,0 +1,1 @@
+["P0173", "C", "So the range of g(x) is [-11+1, 3+1] = [-10,4].", "Adding 1 to every output shifts the range [-11,3] upward by 1, giving [-10,4]."]

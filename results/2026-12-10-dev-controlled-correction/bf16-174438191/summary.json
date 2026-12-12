@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "expected_records": 72,
+  "completed_records": 72,
+  "resumed_records": 0,
+  "newly_generated_records": 72,
+  "recovered_incomplete_tail_bytes": 0,
+  "remaining_records": 0,
+  "missing_output_ids": [],
+  "finish_counts": {
+    "length": 47,
+    "stop": 25
+  },
+  "by_model_seed_condition": [
+    {
+      "model": "bf16",
+      "seed": 174438191,
+      "condition": "clean",
+      "n": 24,
+      "generated_tokens_total": 20196,
+      "finish_counts": {
+        "length": 13,
+        "stop": 11
+      },
+      "think_closed_count": 16
+    },
+    {
+      "model": "bf16",
+      "seed": 174438191,
+      "condition": "located",
+      "n": 24,
+      "generated_tokens_total": 21811,
+      "finish_counts": {
+        "length": 16,
+        "stop": 8
+      },
+      "think_closed_count": 15
+    },
+    {
+      "model": "bf16",
+      "seed": 174438191,
+      "condition": "wrong",
+      "n": 24,
+      "generated_tokens_total": 22607,
+      "finish_counts": {
+        "length": 18,
+        "stop": 6
+      },
+      "think_closed_count": 12
+    }
+  ],
+  "metric_scope": "Mechanical completion accounting only; no semantic correction scoring.",
+  "think_end_token_id": 151668,
+  "run_fingerprint": "6ce21cfb60aa81ec39e1da4b4b54e066d72e0853b4503294d9775fe5c862e419"
+}

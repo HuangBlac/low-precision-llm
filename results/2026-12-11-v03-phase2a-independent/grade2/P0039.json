@@ -1,0 +1,1 @@
+["P0039", "E", "The inequality is satisfied when x is between -14 and -3.", "The critical points are correct, but the claimed solution interval is wrong: the product is positive outside [-14,-3], not between them."]

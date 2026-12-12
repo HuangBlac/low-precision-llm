@@ -1,0 +1,1 @@
+["P0414", "C", "4 * 3 is equal to 2*4 + 3*3 = 8 + 9 = 17.", "Correctly substitutes into the defined operation and evaluates it."]

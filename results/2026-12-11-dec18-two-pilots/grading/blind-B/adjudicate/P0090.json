@@ -1,0 +1,1 @@
+["P0090", "C", "A(n) = \\frac{n^2 + n + 4030}{2(n + 2)}", "Combining the numerator over the denominator \\(2(n+2)\\) correctly gives \\(n^2+n+4030\\), since \\(2\\cdot2015=4030\\)."]

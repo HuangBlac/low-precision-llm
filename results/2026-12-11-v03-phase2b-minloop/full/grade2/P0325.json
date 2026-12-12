@@ -1,0 +1,1 @@
+["P0325", "C", "= ab(a - b) + bc(b - c) + ca(c - a)", "Each pair of terms is correctly factored."]

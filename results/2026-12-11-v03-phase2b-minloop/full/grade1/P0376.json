@@ -1,0 +1,1 @@
+["P0376", "C", "we get cos 2x = 1 - (2 +/- sqrt(3))/2 = (2 - (2 +/- sqrt(3)))/2 = (2 - 2 +/- sqrt(3))/2 = (sqrt(3) or -sqrt(3))/2.", "Applying the double-angle identity correctly yields cos(2x) = ±√3/2."]

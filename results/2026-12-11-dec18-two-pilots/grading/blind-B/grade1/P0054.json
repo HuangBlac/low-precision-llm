@@ -1,0 +1,1 @@
+["P0054", "C", "The total number of 3-card combinations is C(52, 3). Therefore, the probability is 1 - [2*C(26, 3)/C(52, 3)].", "This correctly applies the complement rule using the counts established in the prefix."]

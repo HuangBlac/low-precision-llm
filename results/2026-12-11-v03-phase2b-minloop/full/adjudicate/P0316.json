@@ -1,0 +1,1 @@
+["P0316", "E", "The inner ellipse must have its center at (0,2), since it is symmetric about the center of the first ellipse.", "The center is the midpoint of the foci, namely (0,1.5); symmetry about the first ellipse's center does not follow."]

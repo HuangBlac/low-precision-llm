@@ -1,0 +1,1 @@
+["P0613", "C", "2*sqrt((a/b)(5b/a)) = 2*sqrt(5).", "The product simplifies to 5, so the AM-GM lower bound is correctly evaluated as 2√5."]

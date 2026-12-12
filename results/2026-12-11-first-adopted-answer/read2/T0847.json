@@ -1,0 +1,1 @@
+{"status": "N", "seg": -1, "quote": "", "reason": "The trace never derives or adopts a supported value for a_1. It explores an overly restrictive integer-ratio assumption, finds contradictions, and ends before resolving the general rational-ratio case; 504 is never obtained.", "t_ans": null}

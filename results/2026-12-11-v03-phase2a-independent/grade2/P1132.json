@@ -1,0 +1,1 @@
+["P1132", "C", "The largest such number less than 1000 is 420*2 + 1 = 841.", "Since k=420n+1, the largest value below 1000 is 841."]

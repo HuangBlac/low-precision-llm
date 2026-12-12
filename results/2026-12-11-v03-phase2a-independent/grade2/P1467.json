@@ -1,0 +1,1 @@
+["P1467", "C", "So by the Chinese Remainder Theorem, the solution is unique modulo 3*5*7*9 = 945.", "The four moduli are pairwise coprime, so CRT gives uniqueness modulo their product, 945."]

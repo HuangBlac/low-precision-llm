@@ -1,0 +1,1 @@
+["P0036", "C", "But we also have $h(1)=2$, so $f(2)=1$. Therefore, $f(f(10))=f(2)=1$.", "Using the inverse relation correctly gives f(2)=1 and completes the requested value."]

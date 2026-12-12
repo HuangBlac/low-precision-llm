@@ -1,0 +1,1 @@
+["P0538", "C", "we get cos 2x = 1 - (2 +/- sqrt(3))/2 = (2 - (2 +/- sqrt(3)))/2 = (2 - 2 +/- sqrt(3))/2 = (sqrt(3) or -sqrt(3))/2.", "Substituting sin^2 x=(2±sqrt(3))/4 into cos 2x=1-2sin^2 x correctly gives cos 2x=±sqrt(3)/2."]

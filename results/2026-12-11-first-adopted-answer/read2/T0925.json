@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 10, "quote": "Therefore, the ordered triple is (6, 31, -1).", "reason": "The root-reduction calculation yields equations 3q−5p=63, 11p+4q=190, and 4p+q+r=54. Solving gives p=6, q=31, and r=−1, and segment 10 explicitly states the complete ordered triple. Later doubts do not erase this supported adoption.", "char_end": 6318, "t_ans": 2979}

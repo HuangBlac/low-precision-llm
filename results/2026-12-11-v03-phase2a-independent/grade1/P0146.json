@@ -1,0 +1,1 @@
+["P0146", "E", "So, the number of distinct arrangements is 5! divided by 2, which is 120 / 2 = 60.", "The prefix says rotations are already accounted for, so dividing 5! by 2 is incorrect; the correct count is 5!/(5·2)=12."]

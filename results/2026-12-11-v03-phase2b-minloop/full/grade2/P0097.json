@@ -1,0 +1,1 @@
+["P0097", "C", "the product of proper divisors is n^{x/2} / n = n^{x/2 - 1}.", "Excluding n itself from the product of all divisors correctly subtracts 1 from the exponent."]

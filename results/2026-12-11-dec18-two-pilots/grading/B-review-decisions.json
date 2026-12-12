@@ -1,0 +1,65 @@
+[
+  {
+    "id": "P0007",
+    "old_label": "C",
+    "label": "E",
+    "quote": "45 hours is 1 day and 9 hours.",
+    "reason": "24 + 9 = 33."
+  },
+  {
+    "id": "P0009",
+    "old_label": "E",
+    "label": "C",
+    "quote": "The centroid divides each median in the ratio 2:1.",
+    "reason": "The new centroid ratio is a correct geometrical fact applied in the next sentence, where the wrong segment is used."
+  },
+  {
+    "id": "P0016",
+    "old_label": "E",
+    "label": "C",
+    "quote": "The numerator has (x - 3)^2, so the x - 3 in the denominator cancels, leaving one factor of x - 3 in the denominator.",
+    "reason": "Explicit cancellation of two out of three factors explains the leftover term before the wrong asymptote."
+  },
+  {
+    "id": "P0022",
+    "old_label": "N",
+    "label": "C",
+    "quote": "C_{k+1}/C_k = [C(50, k+1) * 3^{50 - (k+1)}] / [C(50, k) * 3^{50 - k}]",
+    "reason": "Expanding the two coefficients in the ratio is an explicit new derivation even though the final simplification runs out of tokens."
+  },
+  {
+    "id": "P0042",
+    "old_label": "C",
+    "label": "E",
+    "quote": "the value of k where this ratio equals 1, which is where the coefficients are maximized",
+    "reason": "For integer k the maximizing coefficient need not have adjacent ratio equal to 1; in this problem no integer does. The subsequent algebra locates the real-valued crossover correctly."
+  },
+  {
+    "id": "P0049",
+    "old_label": "E",
+    "label": "C",
+    "quote": "$x+45^\\circ=180^\\circ k$",
+    "reason": "Solving the sine-zero case gives the general angle; the subsequent subtraction is a distinct, later error."
+  },
+  {
+    "id": "P0053",
+    "old_label": "C",
+    "label": "E",
+    "quote": "45 hours later is 45 hours = 1 day and 9 hours.",
+    "reason": "24 + 9 = 33."
+  },
+  {
+    "id": "P0057",
+    "old_label": "C",
+    "label": "E",
+    "quote": "45 hours is 1 day and 9 hours.",
+    "reason": "24 + 9 = 33."
+  },
+  {
+    "id": "P0073",
+    "old_label": "E",
+    "label": "C",
+    "quote": "x = 5.7 / 99",
+    "reason": "The prefix establishes 99x = 5.7; isolating x is a new valid inference. A subsequent decimal conversion is wrong."
+  }
+]

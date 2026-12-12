@@ -1,0 +1,1 @@
+["P0400", "E", "So we can write A^{-1} = (1/2)^{-1} B^{-1} = 2 B^{-1}.", "This is incorrect: since A=2B, A^{-1}=(1/2)B^{-1}, not 2B^{-1}."]

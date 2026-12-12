@@ -1,0 +1,1 @@
+["P0620", "C", "So compute C(5,4)*C(10,2) + C(5,5)*C(10,1).", "This correctly counts the two possible favorable cases: four or five green peppers."]

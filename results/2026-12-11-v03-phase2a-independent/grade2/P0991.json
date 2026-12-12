@@ -1,0 +1,1 @@
+["P0991", "C", "product of proper factors is (n^{x/2}) / n = n^{(x/2) - 1} = n^{(x - 2)/", "Dividing the product of all divisors by n correctly gives the proper-factor product as n^{x/2-1}."]

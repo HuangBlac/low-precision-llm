@@ -1,0 +1,1 @@
+["P0267", "E", "How many salads have both grapes and bananas? That's 1 (grapes) * 1 (bananas) * 4 (third fruit) = 4.", "Only three third-fruit choices remain after fixing grapes and bananas, not four."]

@@ -1,0 +1,1 @@
+["P0076", "C", "S = \\frac{a(r^n - 1)}{r - 1}", "The geometric-series formula is valid for first term $a=1$, ratio $r=10$, and $n=6$ terms, and directly yields the sum."]

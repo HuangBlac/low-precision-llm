@@ -1,0 +1,58 @@
+{
+  "pid": "test/algebra/2789.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0201",
+    "T0665"
+  ],
+  "delta_pre": "",
+  "case": "A13",
+  "obstacle": "代入后计算 45+2-5+5 时，47-5 的算术结果及后续加 5；X 在此停滞，Y 则完成并反复核验。",
+  "bf16": {
+    "account": "Y 同样代入得到 45+2-5+5，但明确算得 47-5=42、42+5=47；之后通过因式分解 a(9-b)+2b+5、调整项的顺序及其他数值检验反复确认，最终给出 47。",
+    "evidence": [
+      {
+        "quote": "Then minus 5 (from -ab) would be 47 - 5, which is 42. Then add the last term, which is +5, so 42 + 5 is 47.",
+        "start": 317,
+        "end": 363,
+        "segment": 1
+      },
+      {
+        "quote": "So, a(9 - b) is 5*(9 - 1) = 5*8 = 40. Then 2b is 2*1 = 2. Then +5. So total is 40 + 2 + 5 = 47.",
+        "start": 769,
+        "end": 829,
+        "segment": 3
+      },
+      {
+        "quote": "The value of $5\\star1$ is \\boxed{47}.",
+        "start": 3225,
+        "end": 3240,
+        "segment": 15
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 正确代入并列出 45+2-5+5，先算 45+2=47，但随后在 47-5 处反复质疑，持续重复“47-5 is 42?”及否定，未在摘录中完成减法或得到最终答案。",
+    "evidence": [
+      {
+        "quote": "So, adding all those together: 45 + 2 - 5 + 5.",
+        "start": 243,
+        "end": 262,
+        "segment": 1
+      },
+      {
+        "quote": "Starting with 45 + 2 is 47. Then subtract 5: 47 - 5 is egan, 42?",
+        "start": 268,
+        "end": 299,
+        "segment": 2
+      },
+      {
+        "quote": "47 - 5 is 42? No! 47 - 5 is 42? Wait, 47 - 5 is 42? Wait, 47 - ",
+        "start": 16328,
+        "end": 16370,
+        "segment": 38
+      }
+    ]
+  }
+}

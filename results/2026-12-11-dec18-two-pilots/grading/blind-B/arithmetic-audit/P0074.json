@@ -1,0 +1,1 @@
+["P0074", "C", "The first such number is 16 (which is 8×2)", "Since 8 is below the allowed range and 16=8×2 is within it, 16 is correctly identified as the first eligible multiple of 8."]

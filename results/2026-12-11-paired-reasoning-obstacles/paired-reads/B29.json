@@ -1,0 +1,40 @@
+{
+  "pid": "test/intermediate_algebra/607.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0720",
+    "T0716"
+  ],
+  "delta_pre": "2157",
+  "case": "B29",
+  "obstacle": "如何精确确定共轭和 $S_6=x^6+y^6$ 为整数，并据此由 $0<y^6<1$ 推出 $x^6$ 的整数部分；两条路径在计算 $S_6$ 上基本相同，主要差异在最后的严格界与数值验证。",
+  "bf16": {
+    "account": "Y 同样利用 $xy=2$ 与同一递推式，先核查 $S_2,S_3$ 的整数性，再连续算到 $S_6=13536$。最后直接以 $y^6$ 为小于 1 的正数，将 $x^6=13536-y^6$ 定位在 13535 与 13536 之间，得出 13535；没有像 X 那样进行近似计算和反复回查。",
+    "evidence": [
+      {
+        "quote": "Then S_6 = 2√7 * S_5 - 2 * S_4 = 2√7 * 1048√7 - 2 * 568. Let's compute that: 2*1048*7 - 1136. 2*1048 is 2096, times 7 is 14672. Then subtract 1136: 14672 - 1136 = 13536. So S_6 is",
+        "start": 1293,
+        "end": 1413,
+        "segment": 6
+      },
+      {
+        "quote": "Therefore, since $y^6$ is a small positive number, then $(\\sqrt{7} + \\sqrt{5})^6 = 13536 - y^6$. Therefore, the greatest integer less than that is 13536 - 1, which is 13535.",
+        "start": 1439,
+        "end": 1507,
+        "segment": 7
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 先设 $xy=2$，建立 $S_n=2\\sqrt7S_{n-1}-2S_{n-2}$，逐步算得 $S_6=13536$。随后不满足于仅说 $y^6$ 小，而是反复用 $y\\approx0.409682$ 估算 $y^6\\approx0.00472$，并多次回查递推计算，最终由 $x^6\\approx13535.99528$ 得到 13535；其收尾依赖近似估计，而非严格的 $0<y^6<1$ 证明。",
+    "evidence": [
+      {
+        "quote": "Then $S_6 = 2\\sqrt{7} \\cdot S_5 - 2 S_4 = 2\\sqrt{7} * 1048\\sqrt{7} - 2 * 568 = 2096 * 7 - 1136 = Let's compute that:",
+        "start": 1516,
+        "end": 1587,
+        "segment": 6
+      }
+    ]
+  }
+}

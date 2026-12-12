@@ -1,0 +1,6 @@
+{
+  "test_tokens_prefix_sha256": "796b0c498a63439b35aa371c316fd0e000c306103981cd7934bf5cfaca6ef95f",
+  "model_matches_frozen_run": true,
+  "config_matches_frozen_run": true,
+  "max_training_step": 17
+}

@@ -1,0 +1,1 @@
+["P0253", "E", "In right triangle XYW, the legs are 96 and 104, so the area is (96*104)/2 = 4992.", "Since YW=40 and XY=96, the hypotenuse XW=104; the area is \\(96\\cdot40/2=1920\\), not 4992."]

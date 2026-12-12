@@ -1,0 +1,46 @@
+{
+  "pid": "test/number_theory/417.json",
+  "seed": 135725581,
+  "group": "B",
+  "ids": [
+    "T0130",
+    "T0726"
+  ],
+  "delta_pre": "4173",
+  "case": "B03",
+  "obstacle": "在满足末两位为00且1的个数为9的倍数后，如何严格确定最小位数及同位数下的最小排列。",
+  "bf16": {
+    "account": "Y直接建立末两位00和1的个数为9倍数的条件，随后在位数与排列上多次自我纠正。它最终依据前缀最少9位、增加零只会增加位数，确定前缀为九个1，得到11111111100；但没有像X那样明确排除10位数。",
+    "evidence": [
+      {
+        "quote": "Wait, no. Wait, to make the number as small as possible, we need the smaller digits to be on the left.",
+        "start": 697,
+        "end": 722,
+        "segment": 4
+      },
+      {
+        "quote": "Therefore, the minimal number is achieved when the [some digits] part is as short as possible, i.e., 9 digits of 1s.",
+        "start": 1541,
+        "end": 1571,
+        "segment": 10
+      }
+    ]
+  },
+  "w3": {
+    "account": "X先尝试枚举900m，随后转向位数论证。它反复混淆位数和1的个数，最终在索引28明确：10位数末两位为00只剩8个位置，最多8个1，不可能有9个1；因此至少11位，并取11111111100。",
+    "evidence": [
+      {
+        "quote": "Hmm, this is getting tedious. Maybe there's a better way.",
+        "start": 2532,
+        "end": 2545,
+        "segment": 10
+      },
+      {
+        "quote": "So, the first 8 digits must have sum of digits 9. Wait, but 8 digits, each 0 or 1. The maximum sum is 8. But we need sum of digits to be 9. Which is impossible.",
+        "start": 5658,
+        "end": 5708,
+        "segment": 28
+      }
+    ]
+  }
+}

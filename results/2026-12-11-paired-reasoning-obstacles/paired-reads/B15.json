@@ -1,0 +1,52 @@
+{
+  "pid": "test/precalculus/986.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0857",
+    "T0291"
+  ],
+  "delta_pre": "872",
+  "case": "B15",
+  "obstacle": "将三点坐标行列式与三角形面积联系起来，并正确处理有符号面积、绝对值及平方因子4。",
+  "bf16": {
+    "account": "Y更直接地把目标转成三角形面积，但开头先误说“行列式的平方是面积的平方”，随即自我纠正为行列式是面积的两倍、行列式平方是面积平方的4倍。接着识别边长为3、4、5，算面积6，并用(2·6)²得到144。",
+    "evidence": [
+      {
+        "quote": "First, the determinant squared is the square of the area of the triangle formed by these three points, right?",
+        "start": 74,
+        "end": 95,
+        "segment": 1
+      },
+      {
+        "quote": "Wait, actually, the determinant itself is 2 times the area, so the determinant squared would be 4 times the area squared.",
+        "start": 141,
+        "end": 167,
+        "segment": 1
+      }
+    ]
+  },
+  "w3": {
+    "account": "X先展开行列式，随后反复核对 shoelace 公式与“行列式是面积两倍”的关系，并一度怀疑该说法。确认 |D|/2 为面积后，从三边平方3²、4²、5²识别直角三角形，算得面积6、|D|=12，最终得到D²=144。",
+    "evidence": [
+      {
+        "quote": "Wait, no, that's not quite right. Let me check.",
+        "start": 622,
+        "end": 635,
+        "segment": 3
+      },
+      {
+        "quote": "So yes, that determinant is twice the area of the triangle. Therefore, the area is |D| / 2.",
+        "start": 750,
+        "end": 774,
+        "segment": 4
+      },
+      {
+        "quote": "Therefore, D² is 144.",
+        "start": 1249,
+        "end": 1258,
+        "segment": 6
+      }
+    ]
+  }
+}

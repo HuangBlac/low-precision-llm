@@ -1,0 +1,1 @@
+["P0078", "C", "For numbers with two digits: We can arrange the digits in different orders. Since there are 3 digits, the number of two-digit numbers is 3P2 = 3*2 = 6.", "Correctly counts the two-digit arrangements."]

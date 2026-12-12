@@ -1,0 +1,1 @@
+["P0242", "C", "36/(2*pi) = 18/pi", "This correctly computes the radius from the circumference given in the prefix."]

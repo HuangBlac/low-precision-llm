@@ -1,0 +1,1 @@
+["P0856", "C", "Since arctan(1) is pi/4.", "This correctly evaluates the remaining constant in the telescoping partial sum."]

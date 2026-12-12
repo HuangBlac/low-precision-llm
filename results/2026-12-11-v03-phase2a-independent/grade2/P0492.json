@@ -1,0 +1,1 @@
+["P0492", "C", "The expansion of (x + y)^3 is x^3 + 3x^2y + 3xy^2 + y^3.", "This correctly identifies the binomial expansion needed to rewrite the expression."]

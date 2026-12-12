@@ -1,0 +1,17 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB, 595.84
+5b38e06e2d6278ff012c8d41fc8d55258667f47dc0d0ba150d587780ff4c5086  checkpoints/w3a16_gptq_cot/model.safetensors
+63651521519e66b4ba136b23059f5da5dc6beaa46d391cc4cc940fcc9fc87c3f  checkpoints/w3a16_gptq_cot/overthinking_export.json
+328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223  assets/Qwen3-4B/model-00001-of-00003.safetensors
+6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5  assets/Qwen3-4B/model-00002-of-00003.safetensors
+e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1  assets/Qwen3-4B/model-00003-of-00003.safetensors
+{
+  "recipe_id": "w3a16_gptq_cot-from-archived-cot",
+  "group": "w3a16_gptq_cot",
+  "bits": 3,
+  "group_size": 128,
+  "calib_samples": 128,
+  "calib_seq_len": 2048,
+  "llmcompressor": "0.15.0",
+  "compressed_tensors": "0.20.1",
+  "torch": "2.14.0"
+}

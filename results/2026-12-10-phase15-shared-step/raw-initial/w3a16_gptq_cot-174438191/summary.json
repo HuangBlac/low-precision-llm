@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "model": "w3a16_gptq_cot",
+  "seed": 174438191,
+  "manifest_sha256": "694f0f35ef27f4c4294b201aa4705a114cef0d25039794b86c224be832199bb0",
+  "num_problems": 525,
+  "num_predictions": 525,
+  "prompt_tokens": {
+    "min": 62,
+    "mean": 138.68,
+    "max": 639
+  },
+  "generated_tokens": {
+    "total": 133656,
+    "mean": 254.58285714285714,
+    "min": 35,
+    "max": 256
+  },
+  "finish_reason_counts": {
+    "length": 516,
+    "stop": 9
+  },
+  "resumed_predictions": 0,
+  "recovered_partial_bytes": 0,
+  "predictions_sha256": "0565c81c2df005f0ed902e5ee291a0a778affa1614768b040b6428013f26a94d",
+  "run_fingerprint": "1a2b08797742914abd8b4639f799974bd3f5870207a9171a33389eb50c7ace7a"
+}

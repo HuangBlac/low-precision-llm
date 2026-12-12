@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 14, "quote": "Therefore, the number of different possible rational roots is 4.", "reason": "The Rational Root Theorem gives only ±1 and ±1/2, and by segment 14 integer-coefficient examples have verified that each can occur. This is the earliest explicit, supported adoption of the complete answer.", "char_end": 8195, "t_ans": 3121}

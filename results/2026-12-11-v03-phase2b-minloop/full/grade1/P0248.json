@@ -1,0 +1,1 @@
+["P0248", "C", "\\frac{\\csc \\theta}{\\sin \\theta} = \\frac{1/\\sin \\theta}{\\sin \\theta} = \\frac{1}{\\sin^2 \\theta}", "Using csc θ = 1/sin θ, dividing by sin θ correctly gives 1/sin²θ."]

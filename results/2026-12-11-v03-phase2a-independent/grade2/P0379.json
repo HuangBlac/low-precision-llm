@@ -1,0 +1,1 @@
+["P0379", "C", "The normal vector to plane P should be an eigenvector of the matrix corresponding to the eigenvalue -1.", "A reflection negates its normal direction, so the normal is a nonzero vector in the eigenspace with eigenvalue -1; this is a valid new inference."]

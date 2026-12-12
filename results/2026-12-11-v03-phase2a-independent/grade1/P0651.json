@@ -1,0 +1,1 @@
+["P0651", "C", "Since n is an integer, n ≥ -2.", "This correctly converts n > -19/7 to an integer lower bound."]

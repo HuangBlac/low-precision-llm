@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "Therefore, dividing by $ x - 1 $, the quotient is $ x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1 $.", "reason": "The remainder is 2, so the quotient is (x^9−1)/(x−1). Factoring the difference of powers immediately supports the complete polynomial quotient stated here.", "char_end": 2021, "t_ans": 674}

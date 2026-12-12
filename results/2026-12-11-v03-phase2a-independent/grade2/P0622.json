@@ -1,0 +1,1 @@
+["P0622", "E", "So, B^{-1} is the inverse of (1/2)A, which is (1/2)A^{-1}.", "This adopted assertion is incorrect: since B=A/2, B^{-1}=2A^{-1}, not (1/2)A^{-1}."]

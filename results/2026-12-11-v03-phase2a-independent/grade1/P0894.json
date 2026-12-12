@@ -1,0 +1,1 @@
+["P0894", "C", "So, the maximum degree among the three terms must be 36.", "Since the sum has degree 36, no term can have degree greater than 36; this is a valid new inference."]

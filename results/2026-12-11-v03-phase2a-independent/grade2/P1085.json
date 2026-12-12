@@ -1,0 +1,1 @@
+["P1085", "C", "Therefore, the units digit of 7^53 is the same as that of 7^1, which is 7.", "The prefix establishes the four-term units-digit cycle and that 53 leaves remainder 1 modulo 4; this correctly concludes the units digit is 7."]

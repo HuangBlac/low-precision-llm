@@ -1,0 +1,1 @@
+["P1146", "C", "the volume of the tetrahedron with vectors a, b, c as edges is |a · (b × c)| / 6.", "This correctly states that the tetrahedron's volume is one-sixth of the scalar triple product's magnitude, providing a valid new step toward using the given volume."]

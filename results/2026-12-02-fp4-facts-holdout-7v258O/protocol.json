@@ -1,0 +1,30 @@
+{
+  "seed": 174438191,
+  "bins": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "low_bins": [
+    1,
+    2,
+    4
+  ],
+  "persons_per_bin": 32,
+  "delay_updates": 24,
+  "steps": 189,
+  "batch": 64,
+  "sequence_input": 7,
+  "device": "mps",
+  "torch": "2.15.0",
+  "os": "macOS-27.0-arm64-arm-64bit",
+  "init": "CPU manual seed, normal std .02",
+  "stream_sha256": "67268ae4900c6f8eb44c46c705bb1ccd66bde6eb0beb04aedac6bd4e5f5b8a3b",
+  "probe_sha256": "e418d686564f3a7ad5c4f5f788e04feb31aeb1cbefab9dc47e3e22044c233936",
+  "validation_sha256": "38a583c4c111521e81509eeb6ff5205bfbce26c9b15bf9e46314891d0e9394fa",
+  "mean_loss_close_relative": 0.01,
+  "exposure_target_recall": 0.5,
+  "comparison": "full vocabulary top-1; increasing adjacent bins bracketing target, log2 exposure interpolation; ambiguous or absent crossing omitted"
+}

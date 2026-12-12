@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "Therefore, Jim walks 200 feet less than Martha.", "reason": "The diagonal is correctly computed as 500 feet and Martha’s route as 700 feet, giving the supported difference 700−500=200 feet.", "char_end": 2769, "t_ans": 906}

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 6, "quote": "Therefore, the answer is 28.", "reason": "The sought number is the count of nonnegative integer solutions to x+y+z=6. Stars and bars gives C(8,2)=28 in segment 5, and segment 6 explicitly adopts this as the answer.", "char_end": 3790, "t_ans": 951}

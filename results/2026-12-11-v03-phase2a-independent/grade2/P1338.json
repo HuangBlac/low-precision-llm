@@ -1,0 +1,1 @@
+["P1338", "E", "x=-1 is not in the domain, so only x=1 is valid.", "Both candidates fail the branch condition x<-5; x=1 is not valid."]

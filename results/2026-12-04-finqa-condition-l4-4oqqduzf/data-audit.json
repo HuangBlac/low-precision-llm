@@ -1,0 +1,16 @@
+{
+  "seed": 174438191,
+  "source": "https://raw.githubusercontent.com/czyssrs/FinQA/main/dataset/train.json",
+  "source_sha256": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6",
+  "cases_sha256": "b5110fdd9d55cb0935bf4a8af9e9492c852f555506c4e5c9c65b01fdb47c01a2",
+  "pages": {
+    "train": 229,
+    "test": 111,
+    "dev": 52
+  },
+  "report_count": {
+    "train": 138,
+    "dev": 34,
+    "test": 58
+  }
+}

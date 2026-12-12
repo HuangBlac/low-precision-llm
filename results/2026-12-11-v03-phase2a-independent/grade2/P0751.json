@@ -1,0 +1,1 @@
+["P0751", "E", "1/48 of a mile is 1/48 mile.", "This incorrectly treats the time 1/48 hours as a distance of 1/48 mile; the subsequent multiplication by 8 corrects it."]

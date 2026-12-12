@@ -1,0 +1,1 @@
+["P1511", "C", "x=-6 gives y=(-6+2)^4-100 = (-4)^4 -100 = 256 - 100 = 156, which is positive.", "Correctly evaluates the next candidate and finds a positive y-coordinate."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 3, "quote": "the result is [-18, -49, 96].", "reason": "The expansion gives 6(b×c) − 2(a×b) − 3(a×c); substituting and adding components yields (−18, −49, 96), explicitly adopted as the complete result in segment 3.", "char_end": 1919, "t_ans": 786}

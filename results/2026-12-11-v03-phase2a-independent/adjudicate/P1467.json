@@ -1,0 +1,1 @@
+["P1467", "E", "So by the Chinese Remainder Theorem, the solution is unique modulo 3*5*7*9 = 945.", "The moduli 3 and 9 are not coprime, so CRT does not give uniqueness modulo 945; the mod-3 condition is redundant."]

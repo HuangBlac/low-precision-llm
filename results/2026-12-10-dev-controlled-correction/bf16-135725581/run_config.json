@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "script_sha256": "a419fd06a1223719af7ae51a53e4ccf430ca1ae536c86761584d98b6e62d9ab7",
+  "source_files": {
+    "manifest": {
+      "path": "/root/lp-workspace/runs/controlled_dev_20261210_a/manifest.jsonl",
+      "sha256": "1a1123196787f6781170f1483b84119f6e08a782ae46a843d5e598f2ead9f7ef"
+    },
+    "prompts": {
+      "path": "/root/lp-workspace/runs/controlled_dev_20261210_a/prompts.jsonl",
+      "sha256": "634aebb1358e011cad5b5694045bad34bd1dc45fcffb063871d6a94833a3b785"
+    },
+    "predictions": {
+      "path": "/root/lp-workspace/runs/controlled_dev_20261210_a/open.jsonl",
+      "sha256": "29ea2d1852bc2b6875a7ec0d3cd39f7992eacce4a2f5256ba7c652b55adfc422"
+    }
+  },
+  "selected_problem_ids": [
+    "test/precalculus/580.json",
+    "test/intermediate_algebra/1168.json",
+    "test/counting_and_probability/803.json",
+    "test/counting_and_probability/238.json",
+    "test/intermediate_algebra/446.json",
+    "test/prealgebra/1655.json",
+    "test/number_theory/45.json",
+    "test/precalculus/779.json",
+    "test/intermediate_algebra/1837.json",
+    "test/algebra/2789.json",
+    "test/prealgebra/2037.json",
+    "test/intermediate_algebra/1232.json",
+    "test/algebra/2193.json",
+    "test/prealgebra/1458.json",
+    "test/prealgebra/977.json",
+    "test/intermediate_algebra/337.json",
+    "test/geometry/1097.json",
+    "test/geometry/802.json",
+    "test/algebra/841.json",
+    "test/counting_and_probability/1114.json",
+    "test/prealgebra/914.json",
+    "test/counting_and_probability/181.json",
+    "test/geometry/826.json",
+    "test/prealgebra/954.json"
+  ],
+  "conditions": [
+    "clean",
+    "wrong",
+    "located"
+  ],
+  "models": [
+    {
+      "model": "bf16",
+      "base": "/root/lp-workspace/assets/Qwen3-4B",
+      "checkpoint": "/root/lp-workspace/assets/Qwen3-4B",
+      "dtype": "bfloat16",
+      "quantization": null,
+      "model_key": "940313485b7ddd3e5a4c0470dd529d5b7f1f7411f248900445dca9d51425b731"
+    }
+  ],
+  "seeds": [
+    135725581
+  ],
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 1024
+  },
+  "max_model_len": 18432,
+  "run_fingerprint": "6e05cba3d8f19820bfe30712b9b79533767188d68ab566ad1e86b3ad8643f942"
+}

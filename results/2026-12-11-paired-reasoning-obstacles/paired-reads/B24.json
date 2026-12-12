@@ -1,0 +1,58 @@
+{
+  "pid": "test/algebra/2427.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0269",
+    "T0880"
+  ],
+  "delta_pre": "2150",
+  "case": "B24",
+  "obstacle": "由三笔年末存款建立年金方程 20000[(1+r)^3-1]/r=66200，并求出满足条件的最小 r；关键是把方程化为可解的代数式。",
+  "bf16": {
+    "account": "Y 同样先得到年金方程，但选择展开立方并因式分解：x^3+3x^2-0.31x=x(x^2+3x-0.31)=0。排除 x=0 后，用二次公式及判别式 10.24=3.2^2，得到 x=0.1 或 -3.1，并取正根 0.1。",
+    "evidence": [
+      {
+        "quote": "x(x^2 + 3x - 0.31) = 0",
+        "start": 832,
+        "end": 849,
+        "segment": 3
+      },
+      {
+        "quote": "So sqrt(10.24) is 3.2",
+        "start": 1262,
+        "end": 1275,
+        "segment": 4
+      },
+      {
+        "quote": "Since interest rate can't be negative, we take x = 0.1, which is 10%.",
+        "start": 1349,
+        "end": 1371,
+        "segment": 5
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 多次确认普通年金公式，随后将方程化为 (1+r)^3-3.31r-1=0，认为难以代数求解而转向试值；依次检验 5% 至 10%，最终在 10% 处两边均为 1.331，得到结果。",
+    "evidence": [
+      {
+        "quote": "(1 + r)^3 - 3.31 * r - 1 = 0",
+        "start": 2684,
+        "end": 2703,
+        "segment": 12
+      },
+      {
+        "quote": "Left side: 1.1^3 = 1.331",
+        "start": 3447,
+        "end": 3462,
+        "segment": 15
+      },
+      {
+        "quote": "Ah! So at 10%, left side equals right side. Therefore, 10% is the solution.",
+        "start": 3498,
+        "end": 3521,
+        "segment": 16
+      }
+    ]
+  }
+}

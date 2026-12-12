@@ -1,0 +1,1 @@
+["P1199", "C", "if we pair it with 4 = 2^2, then the product is 2^4 * 7^2, which is a multiple of 196", "Since 28=2^2·7 and 4=2^2, their product is 2^4·7^2, which indeed contains the required factors 2^2·7^2."]

@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The trace never derives the correct target of 8 meals. It repeatedly misinterprets the 12 originally ordered meals as 18 meals and concludes 18 (or sometimes 12), without using the portion-size ratio needed to obtain 12 × 12/18 = 8."}

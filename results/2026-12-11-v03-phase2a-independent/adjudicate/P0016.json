@@ -1,0 +1,1 @@
+["P0016", "E", "which is when the number of divisors of a is odd.", "For negative a, its positive and negative divisors pair as d and -d, so the total number of divisors is even; the correct criterion is that -a has an odd number of positive divisors."]

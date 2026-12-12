@@ -1,0 +1,1 @@
+["P0526", "C", "There are 6 odd numbers in each row. Since there are 11 rows, the total number of chairs with odd numbers is 11 rows × 6 odd numbers per row = 66 chairs.", "The count of six odd labels per row and multiplication by 11 rows correctly give 66."]

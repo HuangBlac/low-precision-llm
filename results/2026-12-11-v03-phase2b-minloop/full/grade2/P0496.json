@@ -1,0 +1,1 @@
+["P0496", "E", "The shaded area is 9*pi*x^2. The ratio is 9/18 = 1/2.", "The shaded area should be 18*pi*x^2 - 7*pi*x^2 = 11*pi*x^2, not 9*pi*x^2."]

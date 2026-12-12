@@ -1,0 +1,1 @@
+["P0012", "E", "The area is 4*sqrt(32) = 16*sqrt(2).", "This incorrectly uses the diagonal length √32 as the height; the horizontal separation 4 is the height, giving area 8."]

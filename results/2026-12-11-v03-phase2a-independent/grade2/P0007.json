@@ -1,0 +1,1 @@
+["P0007", "E", "So 9^{-1} mod 100 is 11 mod 100, since 9*11=99≡-1 mod 100.", "Since 9·11 ≡ -1, 11 is not the inverse of 9 modulo 100."]

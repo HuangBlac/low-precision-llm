@@ -1,0 +1,1 @@
+["P0233", "C", "4 sin x * (cos 2x - (-1/2))/2 = 2 sin x (cos 2x + 1/2).", "Multiplying the established shifted-sine product by 4 sin x and simplifying is correct."]

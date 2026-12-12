@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "Unit 21 derives the number of nonnegative integer solutions to c+o+p=6 as C(8,6), and unit 22 completes the conclusion by evaluating it as 28. This is the first complete, supported answer to the requested quantity.", "seg": 3, "quote": "Which is equal to 28.", "char_end": 1869, "t_ans": 470}

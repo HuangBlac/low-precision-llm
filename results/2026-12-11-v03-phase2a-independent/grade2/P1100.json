@@ -1,0 +1,1 @@
+["P1100", "C", "x^4 y + x y^4 = x y (x^3 + y^3). And x^3 + y^3 = (x + y)(x^2 - x y + y^2).", "Correctly factors the expression and applies the sum-of-cubes identity."]

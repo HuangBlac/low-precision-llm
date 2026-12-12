@@ -1,0 +1,1 @@
+["P1430", "C", "the system has a unique solution modulo the product of these moduli, which is 3*5*7*9=945", "The product 945 is correctly computed, and the CRT uniqueness statement modulo that product is valid."]

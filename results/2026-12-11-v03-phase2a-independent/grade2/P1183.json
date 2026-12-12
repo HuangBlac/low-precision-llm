@@ -1,0 +1,1 @@
+["P1183", "C", "r = (c + (a+b)/2)/2 = (2c + a + b)/4.", "This correctly computes the midpoint of CF using the given midpoint formula for f."]

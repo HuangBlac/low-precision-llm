@@ -1,0 +1,1 @@
+["P0083", "E", "Actually, the hundreds digit is the coefficient of 10^2 in the expansion of 2011^2011.", "The hundreds digit is not generally the coefficient of 10^2, because lower-place terms can carry into the hundreds place; one must compute modulo 1000."]

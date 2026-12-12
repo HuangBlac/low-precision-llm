@@ -1,0 +1,1 @@
+["P0264", "C", "if a = 0, then P = 0 + b^2c + 0 - 0 - bc^2 - 0 = b^2c - bc^2 = bc(b - c).", "Substituting a=0 and factoring correctly gives P=bc(b-c)."]

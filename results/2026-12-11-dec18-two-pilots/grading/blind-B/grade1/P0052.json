@@ -1,0 +1,1 @@
+["P0052", "E", "we set (50-k)/(3(k+1))=1, which gives k=47.", "Solving the stated equation gives 50-k=3k+3, hence k=47/4, not 47."]

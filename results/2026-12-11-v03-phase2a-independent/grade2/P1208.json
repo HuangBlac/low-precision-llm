@@ -1,0 +1,1 @@
+["P1208", "C", "The prime factorization of A is 2^(18) * 3^9 * 5^(18).", "From the prefix, A = 300^9 = (2^2·3·5^2)^9 = 2^18·3^9·5^18, so this is a valid new checkable inference."]

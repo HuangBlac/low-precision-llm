@@ -1,0 +1,15 @@
+{
+  "total_prefixes": 318,
+  "unique_problems": 112,
+  "by_tier_group_cut": {
+    "primary_exogenous|exogenous_hard_or_long|4096": 94,
+    "primary_exogenous|exogenous_hard_or_long|8192": 37,
+    "primary_exogenous|exogenous_hard_or_long|12288": 17,
+    "secondary_self_source|exogenous_hard_or_long|4096": 92,
+    "secondary_self_source|exogenous_hard_or_long|8192": 41,
+    "secondary_self_source|exogenous_hard_or_long|12288": 24,
+    "secondary_self_source|exogenous_standard|4096": 8,
+    "secondary_self_source|exogenous_standard|8192": 3,
+    "secondary_self_source|exogenous_standard|12288": 2
+  }
+}

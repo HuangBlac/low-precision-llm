@@ -1,0 +1,1 @@
+["P0181", "C", "Therefore, the product of proper divisors is n^{x/2} / n = n^{(x/2 - 1)}.", "Dividing the product of all divisors by n correctly excludes n itself."]

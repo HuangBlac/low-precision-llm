@@ -1,0 +1,1 @@
+["P0467", "C", "each of those six triangles has area (sqrt(3)/4)*4^2 = 4*sqrt(3). So the total area of the hexagon is 6*(4*sqrt(3)) = 24*sqrt(3).", "The equilateral-triangle area formula and multiplication by six correctly give the hexagon's area."]

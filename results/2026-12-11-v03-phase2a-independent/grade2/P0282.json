@@ -1,0 +1,1 @@
+["P0282", "E", "Denominator becomes (a + b)(a² - ab + b²) = a³ + b³.", "For a sum, the product equals a³+b³, not a³-b³; the adopted denominator identity is incorrect."]

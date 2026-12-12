@@ -1,0 +1,1 @@
+["P1253", "E", "So (a^2)^2 >= 27, which gives a^4 >= 27, so a^2 >= 27^(1/2) = 3*sqrt(3).", "Since bc=a², abc=a³, so (abc)²≥27 gives a⁶≥27, not a⁴≥27; the adopted bound is incorrect."]

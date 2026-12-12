@@ -1,0 +1,1 @@
+["P0422", "C", "the center would be at the midpoint of AB, which is (1,0) if we consider coordinates with A at (0,0), B at (2,0), C at (2,2), D at (0,2).", "These coordinates consistently realize the square of side length 2 and its semicircle."]

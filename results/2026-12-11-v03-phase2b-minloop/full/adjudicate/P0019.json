@@ -1,0 +1,1 @@
+["P0019", "C", "the total number of ways is C(15,2)*C(13,9)", "Choosing two captains and then nine other starters gives the valid count C(15,2)C(13,9)."]

@@ -1,0 +1,1 @@
+["P0445", "C", "The number of such paths is the binomial coefficient $\\dbinom{7}{2}$, since we need to choose 2 positions out of 7 for the up steps (or equivalently 5 positions for the right steps).", "Correctly counts arrangements of five right and two up steps."]

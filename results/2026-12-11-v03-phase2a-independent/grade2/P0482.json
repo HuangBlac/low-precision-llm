@@ -1,0 +1,1 @@
+["P0482", "C", "Since ab = 8, this simplifies to (a - b) + 16/(a - b).", "Using ab=8 in the valid preceding identity gives this correct simplification."]

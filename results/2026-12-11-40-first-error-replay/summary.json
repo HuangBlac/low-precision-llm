@@ -1,0 +1,203 @@
+{
+  "all40": {
+    "n": 40,
+    "questions": 32,
+    "alignment": {
+      "异": 35,
+      "同": 5
+    },
+    "localization": {
+      "句": 16,
+      "词": 22,
+      "争": 2
+    },
+    "classes": {
+      "w3": {
+        "原已第一": 17,
+        "翻为第一": 12,
+        "首选换为第三项": 3,
+        "低熵保首选尾增": 4,
+        "并列第一": 3,
+        "首选不变其他": 1
+      },
+      "signed": {
+        "原已第一": 17,
+        "翻为第一": 16,
+        "首选换为第三项": 1,
+        "并列第一": 5,
+        "低熵保首选尾增": 1
+      },
+      "random_174438191": {
+        "原已第一": 17,
+        "翻为第一": 15,
+        "首选换为第三项": 2,
+        "首选不变其他": 4,
+        "低熵保首选尾增": 1,
+        "并列第一": 1
+      }
+    },
+    "zero_signed_sample": 0,
+    "bf16_low_entropy": 30,
+    "bf16_low_entropy_observed_nonfirst": 16,
+    "rank_flip_problem_count": {
+      "w3": 11,
+      "signed": 13,
+      "random_174438191": 12
+    },
+    "low_entropy_stable_top_tail_increase_ignoring_observed": {
+      "w3": 12,
+      "signed": 5,
+      "random_174438191": 10
+    }
+  },
+  "remaining39": {
+    "n": 39,
+    "questions": 32,
+    "alignment": {
+      "异": 34,
+      "同": 5
+    },
+    "localization": {
+      "句": 16,
+      "词": 21,
+      "争": 2
+    },
+    "classes": {
+      "w3": {
+        "原已第一": 17,
+        "翻为第一": 12,
+        "首选换为第三项": 2,
+        "低熵保首选尾增": 4,
+        "并列第一": 3,
+        "首选不变其他": 1
+      },
+      "signed": {
+        "原已第一": 17,
+        "翻为第一": 15,
+        "首选换为第三项": 1,
+        "并列第一": 5,
+        "低熵保首选尾增": 1
+      },
+      "random_174438191": {
+        "原已第一": 17,
+        "翻为第一": 14,
+        "首选换为第三项": 2,
+        "首选不变其他": 4,
+        "低熵保首选尾增": 1,
+        "并列第一": 1
+      }
+    },
+    "zero_signed_sample": 0,
+    "bf16_low_entropy": 29,
+    "bf16_low_entropy_observed_nonfirst": 15,
+    "rank_flip_problem_count": {
+      "w3": 11,
+      "signed": 13,
+      "random_174438191": 12
+    },
+    "low_entropy_stable_top_tail_increase_ignoring_observed": {
+      "w3": 12,
+      "signed": 5,
+      "random_174438191": 10
+    }
+  },
+  "localized_all": {
+    "n": 22,
+    "questions": 17,
+    "alignment": {
+      "异": 17,
+      "同": 5
+    },
+    "localization": {
+      "词": 22
+    },
+    "classes": {
+      "w3": {
+        "翻为第一": 7,
+        "原已第一": 4,
+        "首选换为第三项": 3,
+        "低熵保首选尾增": 4,
+        "并列第一": 3,
+        "首选不变其他": 1
+      },
+      "signed": {
+        "翻为第一": 11,
+        "原已第一": 4,
+        "首选换为第三项": 1,
+        "并列第一": 5,
+        "低熵保首选尾增": 1
+      },
+      "random_174438191": {
+        "翻为第一": 10,
+        "原已第一": 4,
+        "首选换为第三项": 2,
+        "首选不变其他": 4,
+        "低熵保首选尾增": 1,
+        "并列第一": 1
+      }
+    },
+    "zero_signed_sample": 0,
+    "bf16_low_entropy": 16,
+    "bf16_low_entropy_observed_nonfirst": 12,
+    "rank_flip_problem_count": {
+      "w3": 6,
+      "signed": 8,
+      "random_174438191": 7
+    },
+    "low_entropy_stable_top_tail_increase_ignoring_observed": {
+      "w3": 8,
+      "signed": 3,
+      "random_174438191": 6
+    }
+  },
+  "localized_remaining": {
+    "n": 21,
+    "questions": 17,
+    "alignment": {
+      "异": 16,
+      "同": 5
+    },
+    "localization": {
+      "词": 21
+    },
+    "classes": {
+      "w3": {
+        "翻为第一": 7,
+        "原已第一": 4,
+        "首选换为第三项": 2,
+        "低熵保首选尾增": 4,
+        "并列第一": 3,
+        "首选不变其他": 1
+      },
+      "signed": {
+        "翻为第一": 10,
+        "原已第一": 4,
+        "首选换为第三项": 1,
+        "并列第一": 5,
+        "低熵保首选尾增": 1
+      },
+      "random_174438191": {
+        "翻为第一": 9,
+        "原已第一": 4,
+        "首选换为第三项": 2,
+        "首选不变其他": 4,
+        "低熵保首选尾增": 1,
+        "并列第一": 1
+      }
+    },
+    "zero_signed_sample": 0,
+    "bf16_low_entropy": 15,
+    "bf16_low_entropy_observed_nonfirst": 11,
+    "rank_flip_problem_count": {
+      "w3": 6,
+      "signed": 8,
+      "random_174438191": 7
+    },
+    "low_entropy_stable_top_tail_increase_ignoring_observed": {
+      "w3": 8,
+      "signed": 3,
+      "random_174438191": 6
+    }
+  },
+  "P0236_raw_probability_max_abs_diff_vs_old": 0.0
+}

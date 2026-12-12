@@ -1,0 +1,1 @@
+["P0127", "C", "The normal vector is an eigenvector corresponding to the eigenvalue -1.", "A reflection negates its normal vector, so the normal direction lies in the eigenvalue -1 eigenspace."]

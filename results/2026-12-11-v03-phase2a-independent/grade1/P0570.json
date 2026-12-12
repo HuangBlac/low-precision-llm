@@ -1,0 +1,1 @@
+["P0570", "E", "Hence, the maximum is achieved when all x_i are equal, but that's not possible since the sum is fixed.", "Equality in Cauchy-Schwarz gives x_i proportional to 1-a_i, not all x_i equal."]

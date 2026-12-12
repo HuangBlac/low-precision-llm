@@ -1,0 +1,1 @@
+["P0559", "C", "a^2 * (a^2)^2 >= 27 => a^6 >= 27 => a^2 >= 3.", "Using bc = a² correctly converts the bound on abc into a⁶ ≥ 27 and hence a² ≥ 3."]

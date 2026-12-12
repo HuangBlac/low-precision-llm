@@ -1,0 +1,1 @@
+["P0695", "C", "So the numerator is 3 * 2^20 + 2 * 2^20 = 5 * 2^20.", "Using 2^21=2·2^20, the four numerator terms correctly combine to 5·2^20."]

@@ -1,0 +1,1 @@
+["P0237", "E", "Then 725x = 1500 - 18175 = -16675.", "The multiplication 727*25 is incorrectly evaluated as 18175; the correct product is 18175, but 1500-18175=-16675 is correct. The adopted substitution 725x+727*25=1500 is valid, so this is the earliest checkable step. The later x=-23 is incorrect."]

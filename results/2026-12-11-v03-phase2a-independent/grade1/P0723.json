@@ -1,0 +1,1 @@
+["P0723", "C", "sin(x + 45°) = sin x cos 45° + cos x sin 45° = (sin x + cos x) * (sqrt(2)/2). Therefore, sin x + cos x = sqrt(2) sin(x + 45°).", "The angle-addition identity validly establishes the needed sum identity."]

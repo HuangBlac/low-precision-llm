@@ -1,0 +1,52 @@
+{
+  "pid": "test/intermediate_algebra/345.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0557",
+    "T0847"
+  ],
+  "delta_pre": "",
+  "case": "A07",
+  "obstacle": "如何由 a₂²=a₁a₃ 的整数性参数化初始项，并由此得到 a₁₃ 的表达式；关键区别是是否允许公比 b/a 为真分数。",
+  "bf16": {
+    "account": "X 用最大公约数参数化：设 x=dm、y=dn，由 x|y² 推出 m|d，从而 x=m²k、y=mkn、a₃=kn²。逐项计算并推广得 a₁₃=k(6n−5m)²，随后枚举 t=6n−5m∈{1,2,3,4,6,12}，排除前五种，得到 (m,n,k)=(6,7,14)，验证 a₁₃=2016 并算出 a₁=504。",
+    "evidence": [
+      {
+        "quote": "Therefore, d = m * k for some integer k. Therefore, x = d * m = m^2 * k, and y = d * n = m * k * n.",
+        "start": 1672,
+        "end": 1710,
+        "segment": 8
+      },
+      {
+        "quote": "For k=1: m=6, n=5*1 + 2 = 7. So m=6, n=7. Check m < n: 6 < 7. Yes.",
+        "start": 9040,
+        "end": 9082,
+        "segment": 33
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 先试探公比为 2、3，均因 a₁₃=49x 或 169x 不能给出整数 x 而失败；随后错误地由 n|a₁m 且 gcd(m,n)=1 推出 n|a₁，又忽略 a₃ 的整数性要求 n²|a₁m²，遂断言公比必须为整数。沿此限制得到 a₁₃=(6k−5)²x，枚举平方因子均无整数 k，因而反复检查推导并最终承认 y=kx 过于严格。摘录结束时尚未恢复真分数公比参数化，也未得到答案。",
+    "evidence": [
+      {
+        "quote": "Since m and n are co-prime, n divides 1. Therefore, n = 1. Therefore, r is integer.",
+        "start": 5586,
+        "end": 5612,
+        "segment": 26
+      },
+      {
+        "quote": "Wait, none of these cases give integer k. So this is a problem.",
+        "start": 13928,
+        "end": 13943,
+        "segment": 58
+      },
+      {
+        "quote": "Wait, we assumed that y = kx, which is an integer, but maybe y is not necessarily a multiple of x, but x divides y².",
+        "start": 14670,
+        "end": 14701,
+        "segment": 62
+      }
+    ]
+  }
+}

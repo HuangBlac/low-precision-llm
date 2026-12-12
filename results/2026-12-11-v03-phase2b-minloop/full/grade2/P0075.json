@@ -1,0 +1,1 @@
+["P0075", "E", "So the solution set is the intersection of the regions inside or on the circles centered at (0, -1) and (0, 1) with radii sqrt(2).", "The product is nonpositive when the factors have opposite signs, so the solution is the symmetric difference, not the intersection."]

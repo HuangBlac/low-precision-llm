@@ -1,0 +1,1 @@
+{'val_biographies': 2000, 'val_verbatim_matches': 0, 'val_unique': 2000, 'train_unique': 524795, 'all_30_training_templates_in_validation': True, 'validation_counts_by_bin': [1, 9, 19, 21, 73, 127, 248, 484, 1018], 'expected_validation_counts': [3.91, 7.83, 15.66, 31.31, 62.62, 125.24, 250.49, 500.98, 1001.96], 'main_probe_count': 10800}

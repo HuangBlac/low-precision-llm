@@ -1,0 +1,1 @@
+["P0496", "E", "The positive difference between the planned and actual x-coordinates is 3 - (-10) = 13.", "This incorrectly subtracts Barbara's coordinates directly instead of subtracting the two midpoint coordinates; the correct difference is 2."]

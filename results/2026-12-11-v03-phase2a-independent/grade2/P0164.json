@@ -1,0 +1,1 @@
+["P0164", "C", "Then 1/(1/p^2 + 1/q^2) = 1/[(p^2 + q^2)/p^2 q^2] = p^2 q^2 / (p^2 + q^2).", "Combining the reciprocal fractions gives this valid expression."]

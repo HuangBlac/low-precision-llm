@@ -1,0 +1,1 @@
+["P0023", "C", "the probability is 1 - [2*C(26, 3)/C(52, 3)]", "The complement probability is correctly expressed as one minus the same-color triples divided by all triples."]

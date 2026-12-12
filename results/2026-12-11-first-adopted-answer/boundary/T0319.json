@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace derives remainder 2, hence (x−1)Q(x)=x^9−1, and unit 25 explicitly adopts Q(x)=(x^9−1)/(x−1). This is already a complete, correct expression for the requested quotient; the expanded polynomial appears later.", "seg": 4, "quote": "The quotient is $ \\frac{x^9 - 1}{x - 1} $.", "char_end": 1685, "t_ans": 512}

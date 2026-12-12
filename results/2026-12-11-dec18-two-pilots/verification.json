@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "frozen_sha256": {
+    "A.jsonl": "eef459a97df1dd44af7c98eed18c1a9ac78ff8cc5ca4ec93a032d79980c5ab95",
+    "B.jsonl": "257a7680671c882fe9b839de03914875b246284d23d04b2f6a17232e64fa2655",
+    "11-自然错步与上游残差试验冻结协议.md": "4038803cb67b64245f634c03405a2d779e1665a15413475f5a19b34976fbd3e7"
+  },
+  "A": {
+    "file_sha256": "679ac431bc400e95e3a31331273b952a4f1599e27a5fe18b5cefb523d50f06de",
+    "records": 72,
+    "by_condition": {
+      "correct": 24,
+      "original": 24,
+      "paraphrase": 24
+    },
+    "by_seed": {
+      "135725581": 36,
+      "174438191": 36
+    },
+    "finish_reasons": {
+      "length": 1,
+      "stop": 71
+    },
+    "generated_tokens": {
+      "total": 424750,
+      "min": 555,
+      "max": 16384
+    }
+  },
+  "B": {
+    "file_sha256": "67237b061e2a7c81baf8f178cd4944c13ead13819941f5c90fbe729aa010c328",
+    "records": 144,
+    "by_condition": {
+      "bf16_residual": 48,
+      "w3": 48,
+      "w3_writeback": 48
+    },
+    "by_seed": {
+      "135725581": 72,
+      "174438191": 72
+    },
+    "finish_reasons": {
+      "length": 130,
+      "stop": 14
+    },
+    "generated_tokens": {
+      "total": 35991,
+      "min": 54,
+      "max": 256
+    },
+    "self_writeback_logits_equal": true,
+    "self_writeback_decode_matches_w3": true
+  }
+}

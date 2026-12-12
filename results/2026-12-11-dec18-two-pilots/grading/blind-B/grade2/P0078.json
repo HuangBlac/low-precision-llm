@@ -1,0 +1,1 @@
+["P0078", "C", "When we take modulo 1000, terms with 10^3 or higher are 0.", "This valid truncation reduces the binomial expansion to its first three terms."]

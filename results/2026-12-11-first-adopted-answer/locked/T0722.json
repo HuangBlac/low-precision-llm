@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 34, "quote": "Therefore, the maximum value is 1.", "reason": "Cauchy–Schwarz gives |f(x,y)| ≤ √t√(2−t) ≤ 1 for t=x²+y², and f(1,0)=1, so the complete maximum is first established here.", "char_end": 18375, "t_ans": 7276}

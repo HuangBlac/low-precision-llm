@@ -1,0 +1,1 @@
+["P0428", "C", "But the square root of (a/b * 5b/a) is sqrt(5), so the minimum is 2*sqrt(5).", "The product simplifies to 5, so the AM-GM lower bound is 2√5."]

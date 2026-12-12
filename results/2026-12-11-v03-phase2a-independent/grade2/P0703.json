@@ -1,0 +1,1 @@
+["P0703", "C", "sum_{i < j} x_i x_j = [ (sum x_i)^2 - sum x_i^2 ] / 2.", "The pairwise-product sum is correctly expressed using the square of the total sum."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 13, "quote": "Therefore, the maximum area is A = L*W = 100*(200/π) = 20000/π ≈ 6366.", "reason": "The trace derives the constraint 2L + πW = 400, maximizes A = LW via a quadratic vertex, and explicitly computes the maximum as 20000/π, matching the reference.", "char_end": 7312, "t_ans": 2172}

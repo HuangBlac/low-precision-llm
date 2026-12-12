@@ -1,0 +1,1 @@
+["P1060", "C", "$$\n\\text{Number of terms} = \\text{Last term} - \\text{First term} + 1\n$$", "The inclusive-count formula correctly gives the number of consecutive integers from the first term through the last term."]

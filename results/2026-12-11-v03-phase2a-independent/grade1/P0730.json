@@ -1,0 +1,1 @@
+["P0730", "C", "The number of such paths is the number of ways to arrange these steps, which is $\\binom{7}{2} = 21$.", "Five right steps and two up steps can be arranged in binomial(7,2)=21 ways."]

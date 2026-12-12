@@ -1,0 +1,1 @@
+["P0116", "C", "(a^2 + b^2)/(a - b) = [(a - b)^2 + 2ab]/(a - b) = (a - b) + 2ab/(a - b).", "This correctly expands and divides the numerator by a-b."]

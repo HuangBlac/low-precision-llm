@@ -1,0 +1,1 @@
+["P0198", "C", "101a + 10b ≡ 2a + b mod 3.", "Reducing 101 and 10 modulo 3 correctly yields the divisibility condition."]

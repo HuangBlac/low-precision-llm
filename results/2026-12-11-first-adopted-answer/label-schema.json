@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "First adopted supported correct answer, joined trajectory record",
+  "type": "object",
+  "required": [
+    "blind_id",
+    "has_adopted_correct",
+    "think_status",
+    "first_stage",
+    "t_ans",
+    "answer_quote",
+    "answer_reason",
+    "segment",
+    "L",
+    "ledger",
+    "post_ans_fate",
+    "fate_quote",
+    "fate_reason",
+    "t_err",
+    "t_fix"
+  ],
+  "properties": {
+    "blind_id": {
+      "type": "string"
+    },
+    "has_adopted_correct": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Any visible stage; null = unresolved."
+    },
+    "think_status": {
+      "enum": [
+        "Y",
+        "N",
+        "U"
+      ]
+    },
+    "first_stage": {
+      "enum": [
+        "thinking",
+        "final",
+        "none",
+        "uncertain"
+      ]
+    },
+    "t_ans": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "description": "One-based inclusive end of first supported adopted conclusion in thinking, excluding thinking tags; null if not established."
+    },
+    "answer_quote": {
+      "type": "string"
+    },
+    "answer_reason": {
+      "type": "string"
+    },
+    "segment": {
+      "type": "integer"
+    },
+    "L": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "ledger": {
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "post_ans_fate": {
+      "enum": [
+        "wrong_replacement",
+        "verification_cut",
+        "other_think_cut",
+        "final_truncation",
+        "format_extraction",
+        "other_or_ambiguous",
+        "never",
+        "complete",
+        null
+      ]
+    },
+    "fate_quote": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fate_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "t_err": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "t_fix": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    }
+  }
+}

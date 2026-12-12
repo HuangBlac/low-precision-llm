@@ -1,0 +1,1 @@
+["P0107", "E", "For example, take a=1, b=2, c=3. Then P=1^2*2 + 2^2*3 + 3^2*1 - 1^2*2 - 2^2*3 - 3^2*1 = 2 + 12 + 9 - 2 - 12 - 9 = 0.", "The substituted negative terms are incorrect, and the claimed distinct-variable example does not establish P=0."]

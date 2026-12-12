@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 10, "quote": "So total shaded area is 4 + 6 = 10.", "reason": "The first complete supported conclusion is in segment 10: the filled triangles have areas 4 and 6 and are disjoint, so the total shaded area is 10.", "char_end": 5727, "t_ans": 1822}

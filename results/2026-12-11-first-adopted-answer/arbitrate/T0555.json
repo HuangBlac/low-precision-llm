@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "8 choose 2 is 28. So, is the answer 28?", "reason": "The assortments are nonnegative integer solutions to c + o + p = 6. Stars and bars gives C(8,2), which is explicitly computed as 28 and adopted as the answer here before any later restatements.", "char_end": 2227, "t_ans": 547}

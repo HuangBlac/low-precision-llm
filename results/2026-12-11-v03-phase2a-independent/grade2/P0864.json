@@ -1,0 +1,1 @@
+["P0864", "C", "substituting that in gives [(a - b)^2 + 2ab]/(a - b) = (a - b) + 2ab/(a - b).", "Correctly substitutes a²+b²=(a−b)²+2ab and simplifies the quotient."]

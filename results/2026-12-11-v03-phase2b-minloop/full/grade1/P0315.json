@@ -1,0 +1,1 @@
+["P0315", "C", "x=-1 is not valid because it's not less than -5.", "This correctly eliminates one candidate using the branch condition; the later claim about x = 1 does not change the first valid step."]

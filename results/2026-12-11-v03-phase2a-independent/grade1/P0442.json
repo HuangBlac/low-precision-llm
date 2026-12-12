@@ -1,0 +1,1 @@
+["P0442", "C", "That means when I divide P(x) by (x + 2), the remainder is -13.", "By the polynomial remainder theorem, P(x)=Q₁(x)(x+2)-13 implies P(-2)=-13, so the remainder is -13."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 3, "quote": "Which is equal to 28.", "reason": "The trace reduces the selection to nonnegative integer solutions of c+o+p=6 and computes C(8,6)=28, explicitly adopting 28 as the answer.", "char_end": 1869, "t_ans": 470}

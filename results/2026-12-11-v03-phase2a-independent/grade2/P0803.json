@@ -1,0 +1,1 @@
+["P0803", "C", "Then we get (a^3)^2 >= 27, so a^6 >= 27, so a^2 >= 27^(1/3).", "Since abc = a³, the preceding bound correctly yields a⁶ ≥ 27 and hence a² ≥ 3."]

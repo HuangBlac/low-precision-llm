@@ -1,0 +1,1 @@
+["P0354", "C", "If w is purely imaginary, then w = i * k where k is real.", "Writing a purely imaginary number as ik with real k is a valid new inference."]

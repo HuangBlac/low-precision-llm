@@ -1,0 +1,1 @@
+["P0078", "C", "the binomial expansion of (10+1)^2011 is the sum from k=0 to 2011 of C(2011, k) * 10^k * 1^(2011 - k).", "After the immediately retracted false start, this explicit binomial expansion is the first correct checkable step."]

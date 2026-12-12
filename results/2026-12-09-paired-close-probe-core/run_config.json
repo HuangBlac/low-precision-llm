@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "spec": {
+    "schema": 1,
+    "input_dir": "/root/lp-workspace/repo/results/2026-12-08-reasoning-quant-overthinking/a100-20261209/full",
+    "source_models": [
+      "bf16",
+      "w3a16_gptq_cot"
+    ],
+    "target_models": [
+      "bf16",
+      "w3a16_gptq_cot"
+    ],
+    "progress": [
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "pair_groups": [
+      "unclosed_or_lengthened",
+      "normal_long"
+    ],
+    "lengthened_ratio": 1.25,
+    "normal_long_thinking_tokens": 4096,
+    "smoke": false,
+    "smoke_problems": null,
+    "seed": 174438191,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 16384,
+    "force_close_max_tokens": 512,
+    "max_model_len": 18432,
+    "max_num_seqs": 32,
+    "enforce_eager": false,
+    "model": "/root/lp-workspace/assets/Qwen3-4B",
+    "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "checkpoints": {
+      "bf16": "/root/lp-workspace/assets/Qwen3-4B",
+      "w3a16_gptq_cot": "/root/lp-workspace/checkpoints/w3a16_gptq_cot"
+    },
+    "calibration_model": "bf16",
+    "calibration_rule": "Ready-to-Close if BF16 force_close is correct_complete; Need-More-Thinking if BF16 force_close is not correct_complete and BF16 natural is correct_complete; otherwise Unresolved.",
+    "calibration_replicate_count": 1,
+    "neutral_boundary_rule": "Repeat the single newline token until it has exactly the same token count as the encoded \\n</think>\\n suffix; decoded text contains only newlines.",
+    "post_close_reasoning_rule": "Before the first boxed answer, detect reasoning words, arithmetic operators, or non-boxed LaTeX commands after </think>."
+  },
+  "source_run_id": "fa38d688b5e2c5863954208cf2f5f839780b1d098ed15c80d37c3572f19cc4a0",
+  "input_files": {
+    "prompts": {
+      "path": "/root/lp-workspace/repo/results/2026-12-08-reasoning-quant-overthinking/a100-20261209/full/prompts.jsonl",
+      "sha256": "cb2b3cbcb308d857f09bddc6089d4e5676bea7ab0c36e085679348d4e5334b31"
+    },
+    "bf16": {
+      "path": "/root/lp-workspace/repo/results/2026-12-08-reasoning-quant-overthinking/a100-20261209/full/predictions_bf16.jsonl",
+      "sha256": "4a753d5628ac424eac9c4084ef6859b785f612be406b7b27ae06af5771c230f7"
+    },
+    "w3a16_gptq_cot": {
+      "path": "/root/lp-workspace/repo/results/2026-12-08-reasoning-quant-overthinking/a100-20261209/full/predictions_w3a16_gptq_cot.jsonl",
+      "sha256": "ffd164a20e55857585f273aaff1931c5478fb61b5570b39ccf0ae92fa872f79b"
+    },
+    "run_config": {
+      "path": "/root/lp-workspace/repo/results/2026-12-08-reasoning-quant-overthinking/a100-20261209/full/run_config.json",
+      "sha256": "fea6a9b9d94ef157b57c112e6f31ab10ae85daa7fa2e97267ffeb6cab8505459"
+    }
+  },
+  "manifest_sha256": "72527cc586db21ba2660e91bab585e182d800dcf4bc5b415c7d5e8ffd0d99270",
+  "run_id": "2e063fdd87d88179d06be97497a59babeb2c16d7b4837994c879197ee6c53919"
+}

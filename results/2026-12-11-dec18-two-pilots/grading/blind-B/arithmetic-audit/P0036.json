@@ -1,0 +1,1 @@
+["P0036", "C", "$h(1)=2$, so $f(2)=1$", "Since $h=f^{-1}$, $h(1)=2$ is equivalent to $f(2)=1$, which gives the needed new value."]

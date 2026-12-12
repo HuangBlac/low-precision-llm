@@ -1,0 +1,1 @@
+["P1043", "C", "Therefore, the product of proper divisors is n^{x/2} / n = n^{x/2 - 1}.", "Dividing the product of all positive divisors by n correctly gives the product of proper divisors."]

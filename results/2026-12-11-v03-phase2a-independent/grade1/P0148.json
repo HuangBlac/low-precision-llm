@@ -1,0 +1,1 @@
+["P0148", "C", "So discriminant must be zero: (32m)^2 - 4*1*32b = 0.", "Tangency makes the discriminant of x^2+32mx+32b zero."]

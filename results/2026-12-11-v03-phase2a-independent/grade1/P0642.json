@@ -1,0 +1,1 @@
+["P0642", "C", "sqrt(169 - 48) = sqrt(121) = 11", "The continuation correctly evaluates the squared distance as 169 − 48 = 121 and takes its square root, giving 11."]

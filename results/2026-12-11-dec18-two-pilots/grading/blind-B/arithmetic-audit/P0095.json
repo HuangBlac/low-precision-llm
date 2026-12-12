@@ -1,0 +1,1 @@
+["P0095", "C", "= 18·17 = 342", "Cancelling 16! correctly gives 18·17; the subsequent multiplication is wrong because 18·17 = 306, not 342."]

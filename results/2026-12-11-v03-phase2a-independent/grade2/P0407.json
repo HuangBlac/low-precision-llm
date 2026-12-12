@@ -1,0 +1,1 @@
+["P0407", "C", "Now, f(-1) = -1 + 2 = 1, so g(-1) = 1/1 = 1.", "Correctly evaluates f(-1) and hence g(-1)."]

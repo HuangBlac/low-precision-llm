@@ -1,0 +1,1 @@
+["P1507", "C", "For four variables, a² + b² + c² + d² = (a + b + c + d)² - 2(ab + ac + ad + bc + bd + cd). So in this case, that would be K² - 2K.", "The sum-of-squares identity and substitution of Vieta’s relations are valid."]

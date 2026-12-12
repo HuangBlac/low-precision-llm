@@ -1,0 +1,1 @@
+["P0799", "C", "So, if n has x positive divisors, then the number of proper factors is x - 1.", "Excluding n itself from the x positive divisors leaves x−1 proper positive factors; this is a valid new inference."]

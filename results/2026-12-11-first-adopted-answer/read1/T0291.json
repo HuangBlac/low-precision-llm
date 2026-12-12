@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 6, "quote": "Therefore, D² is 144.", "reason": "The distances give a 3-4-5 right triangle of area 6; since the determinant has absolute value twice the area, its square is 144.", "char_end": 3685, "t_ans": 1258}

@@ -1,0 +1,1 @@
+["P1454", "C", "(1/2) * (3/103) / (1 - 3/103) = (1/2) * (3/103) / (97/103) = (1/2) * (3/97) = 3/194.", "The geometric-series sum is correctly evaluated as 3/194, despite the later confusion."]

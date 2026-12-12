@@ -1,0 +1,1 @@
+["P1286", "C", "then r = 2*projection - v.", "Since the projection is the midpoint of v and its reflection, solving p=(v+r)/2 gives r=2p-v, a valid new inference."]

@@ -1,0 +1,1 @@
+["P0437", "C", "The expression becomes (cos 2x + 1/2)/2.", "Using cos(120°)=-1/2, the shifted sine product correctly becomes (cos 2x+1/2)/2."]

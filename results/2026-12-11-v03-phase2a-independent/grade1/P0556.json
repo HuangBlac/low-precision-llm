@@ -1,0 +1,1 @@
+["P0556", "C", "The probability is C(3,2) * (1/7)^2 * (6/7)^1.", "After rejecting the initial three-Tuesday calculation, this correctly applies the binomial formula for exactly two Tuesday birthdays."]

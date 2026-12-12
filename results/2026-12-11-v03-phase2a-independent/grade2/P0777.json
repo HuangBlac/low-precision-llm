@@ -1,0 +1,1 @@
+["P0777", "C", "So f(x)*0 = f(x) implies f(x) = 0 for all x.", "Given f(0)=0, substituting y=0 yields f(x)=0 for every x, a valid deduction."]

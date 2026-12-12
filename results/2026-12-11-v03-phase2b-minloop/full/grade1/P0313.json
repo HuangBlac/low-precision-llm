@@ -1,0 +1,1 @@
+["P0313", "C", "√2 sin(A + 45°) = √2 [sin A cos 45° + cos A sin 45°] = √2 [sin A * (√2/2) + cos A * (√2/2)] = √2*(√2/2)(sin A + cos A) = 1*(sin A + cos A).", "The angle-addition formula correctly verifies the nontrivial identity sin A + cos A = √2 sin(A + 45°)."]

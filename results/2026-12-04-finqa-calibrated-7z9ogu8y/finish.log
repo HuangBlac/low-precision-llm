@@ -1,0 +1,226 @@
+{
+  "task": "two_explicit",
+  "seed": 174438191,
+  "test_reports": 58,
+  "test_pairs": 111,
+  "calibration_transfers": true,
+  "matched": {
+    "bf_step": 56,
+    "fp_step": 41,
+    "bf_dev": {
+      "n": 52,
+      "usual": 0.8076923076923077,
+      "variant": 0.7884615384615384,
+      "usual_only": 8,
+      "both": 34,
+      "nll": 0.5130548042764601
+    },
+    "fp_dev": {
+      "n": 52,
+      "usual": 0.7884615384615384,
+      "variant": 0.7884615384615384,
+      "usual_only": 7,
+      "both": 34,
+      "nll": 0.5052418732442535
+    },
+    "bf_test": {
+      "usual": {
+        "correct": 84,
+        "nll": 0.5233861987672008
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.5924639713610649
+      }
+    },
+    "fp_test": {
+      "usual": {
+        "correct": 82,
+        "nll": 0.5565477388466263
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.5226899436800867
+      }
+    },
+    "dev_abs_loss_gap": 0.007812931032206594,
+    "heldout_loss_diff_fp_minus_bf": {
+      "value": -0.018306243800776296,
+      "ci95": [
+        -0.061393556071322596,
+        0.020560700854716507
+      ]
+    },
+    "loss_equivalent": true,
+    "normal_diff_bf_minus_fp": {
+      "value": 0.018018018018018018,
+      "ci95": [
+        -0.0673076923076923,
+        0.102803738317757
+      ]
+    },
+    "variant_diff_bf_minus_fp": {
+      "value": 0.0,
+      "ci95": [
+        -0.09375,
+        0.09183673469387756
+      ]
+    },
+    "overall_diff_bf_minus_fp": {
+      "value": 0.009009009009009009,
+      "ci95": [
+        -0.022123893805309734,
+        0.0391304347826087
+      ]
+    },
+    "interaction_bf_minus_fp": {
+      "value": -0.018018018018018018,
+      "ci95": [
+        -0.18627866400797607,
+        0.1504424778761062
+      ]
+    },
+    "shared_normal_correct": 69,
+    "shared_reports": 43,
+    "both_variant_correct": 64,
+    "both_variant_wrong": 0,
+    "bf_only": 3,
+    "fp_only": 2,
+    "conditional_diff_bf_minus_fp": {
+      "value": 0.014492753623188406,
+      "ci95": [
+        -0.05063291139240506,
+        0.0833626760563376
+      ]
+    }
+  },
+  "equal_step": {
+    "bf_step": 56,
+    "fp_step": 56,
+    "bf_dev": {
+      "n": 52,
+      "usual": 0.8076923076923077,
+      "variant": 0.7884615384615384,
+      "usual_only": 8,
+      "both": 34,
+      "nll": 0.5130548042764601
+    },
+    "fp_dev": {
+      "n": 52,
+      "usual": 0.75,
+      "variant": 0.7884615384615384,
+      "usual_only": 7,
+      "both": 32,
+      "nll": 0.45116597471328884
+    },
+    "bf_test": {
+      "usual": {
+        "correct": 84,
+        "nll": 0.5233861987672008
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.5924639713610649
+      }
+    },
+    "fp_test": {
+      "usual": {
+        "correct": 82,
+        "nll": 0.45076293276773916
+      },
+      "variant": {
+        "correct": 82,
+        "nll": 0.4759222068026796
+      }
+    },
+    "dev_abs_loss_gap": 0.061888829563171266,
+    "heldout_loss_diff_fp_minus_bf": {
+      "value": -0.09458251527892342,
+      "ci95": [
+        -0.2097597481179021,
+        0.01239562752790025
+      ]
+    },
+    "loss_equivalent": false,
+    "normal_diff_bf_minus_fp": {
+      "value": 0.018018018018018018,
+      "ci95": [
+        -0.07142857142857142,
+        0.11206896551724138
+      ]
+    },
+    "variant_diff_bf_minus_fp": {
+      "value": 0.0,
+      "ci95": [
+        -0.11025809273840768,
+        0.11429315476190464
+      ]
+    },
+    "overall_diff_bf_minus_fp": {
+      "value": 0.009009009009009009,
+      "ci95": [
+        -0.031818181818181815,
+        0.05263692768506625
+      ]
+    },
+    "interaction_bf_minus_fp": {
+      "value": -0.018018018018018018,
+      "ci95": [
+        -0.20911363636363633,
+        0.17023095108201464
+      ]
+    },
+    "shared_normal_correct": 68,
+    "shared_reports": 42,
+    "both_variant_correct": 60,
+    "both_variant_wrong": 1,
+    "bf_only": 5,
+    "fp_only": 2,
+    "conditional_diff_bf_minus_fp": {
+      "value": 0.04411764705882353,
+      "ci95": [
+        -0.03076923076923077,
+        0.12307692307692308
+      ]
+    }
+  },
+  "verdict": "no_resolved_material_disadvantage",
+  "uncertainty": "single seed; paired resampling of financial reports; accuracy differences as fractions",
+  "layout_check_descriptive": {
+    "same_order": {
+      "tables": 55,
+      "bf": {
+        "usual": 55,
+        "variant": 55
+      },
+      "fp": {
+        "usual": 55,
+        "variant": 55
+      }
+    },
+    "opposite_order": {
+      "tables": 56,
+      "bf": {
+        "usual": 29,
+        "variant": 27
+      },
+      "fp": {
+        "usual": 27,
+        "variant": 27
+      }
+    }
+  }
+}
+# Step 5 实验初读
+
+指标文件 `results/2026-12-04-finqa-calibrated-7z9ogu8y/summary.json`
+
+简写：E=`metrics.equal_step`，M=`metrics.matched`；准确率差为 BF16−FP4，NLL 差为 FP4−BF16。
+- 同步/选点：`bf_step`/`fp_step` E=56/56，M=56/41；`calibration_transfers`=true。
+- 测试：`bf_test.usual.correct`/`variant.correct` E、M 均 84/82，`fp_test` 均 82/82；按 M `test_pairs`=111 换算为 75.68%/73.87%，通过迁移阈值；E 的 `test_pairs` 未知。
+- 主读数：`shared_normal_correct` E/M=68/69；`conditional_diff_bf_minus_fp.value` E=+4.41、M=+1.45 个百分点，95%CI 分别 [-3.08,+12.31]、[-5.06,+8.34]；翻转 `bf_only`/`fp_only` E=5/2，M=3/2。
+- 全测试：`overall_diff_bf_minus_fp.value` 均 +0.90 个百分点，CI E[-3.18,+5.26]、M[-2.21,+3.91]；`variant_diff_bf_minus_fp.value`=0，`interaction_bf_minus_fp.value`=-1.80 个百分点。
+- 损失：E `loss_equivalent`=false，`dev_abs_loss_gap`=0.0619，`heldout_loss_diff_fp_minus_bf`=-0.0946 nat/题（CI[-0.2098,+0.0124]）；M 为 true、0.0078、-0.0183（CI[-0.0614,+0.0206]）。
+- 验收/待核：M 损失对齐通过、E 未通过；`bf_dev`/`fp_dev` 末点达标，但连续两次过线历史未知。`verdict` 原样：`no_resolved_material_disadvantage`。主读数 CI 均跨 0 且含 +5 个百分点，不能排除实质差；需核实 E 分母、历史、哈希/选点；仅单种子（`uncertainty`）。
+
+初读归档 `outputs/step-reviews/results/2026-12-04-finqa-calibrated-7z9ogu8y/summary.json/c392cef0481f5d65bff7c6bba186cce4ef64114d6f1695d889568d47d656ee9a.md`

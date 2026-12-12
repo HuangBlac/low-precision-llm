@@ -1,0 +1,1 @@
+["P0224", "C", "The number of four-digit palindromes is 9*10=90.", "There are 9 choices for the leading digit and 10 for the second digit, determining the palindrome."]

@@ -1,0 +1,46 @@
+{
+  "pid": "test/intermediate_algebra/558.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0560",
+    "T0429"
+  ],
+  "delta_pre": "",
+  "case": "A05",
+  "obstacle": "如何从 f(f(x))=x 中分离出非固定点的二周期，并确定其存在参数；核心是消去固定点后所得二次方程的判别式及端点性质。",
+  "bf16": {
+    "account": "Y 先展开四次式，随后改用方程组 y=f(x), x=f(y)，两式相减得到 (x-y)[(1+λ)-λ(x+y)]=0。对 x≠y 的二周期，得到 x+y=1+1/λ，再代入 y=λx(1-x)，化为 λ²x²-λ(λ+1)x+(λ+1)=0，判别式为 λ²(λ+1)(λ-3)。Y 检查 λ=3 的重根 2/3 是固定点，并以 λ=3.5 的 3/7↔6/7 验证 λ>3 确有二周期，最终得到 (3,4]。",
+    "evidence": [
+      {
+        "quote": "(x - y)[(1 + λ) - λ(x + y)] = 0",
+        "start": 3322,
+        "end": 3339,
+        "segment": 15
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 将 f(f(x)) 展开为四次式，提出 x 后得到三次式 -λ^4x³+2λ³x²-(λ³+λ²)x+(λ²-1)=0，但未正确提取固定点因子。随后用端点符号和数值试根判断区间内根，误将 λ=2,1.5 等纳入，并反复在 λ>1 与 λ≥2 之间摇摆；最终在片段末尾仍未解决，停在计算 λ=4 的方程。",
+    "evidence": [
+      {
+        "quote": "Therefore, the solutions are x=0 and the roots of the cubic equation:",
+        "start": 3526,
+        "end": 3541,
+        "segment": 14
+      },
+      {
+        "quote": "Therefore, for λ=2, there exists a solution to the cubic equation, which is not a fixed point",
+        "start": 10045,
+        "end": 10066,
+        "segment": 44
+      },
+      {
+        "quote": "Therefore, the values of λ where there exists such x are λ in (1, 4].",
+        "start": 13431,
+        "end": 13450,
+        "segment": 57
+      }
+    ]
+  }
+}

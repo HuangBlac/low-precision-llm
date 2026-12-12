@@ -1,0 +1,1 @@
+["P1174", "E", "2*(cos 2x + 1/2) = 2 cos 2x + 1.", "The adopted simplification drops the factor \\(\\sin x\\), so the expression is incorrectly reduced to \\(2\\cos 2x+1\\)."]

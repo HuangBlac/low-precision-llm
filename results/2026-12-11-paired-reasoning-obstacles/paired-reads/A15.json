@@ -1,0 +1,46 @@
+{
+  "pid": "test/precalculus/902.json",
+  "seed": 174438191,
+  "group": "A",
+  "ids": [
+    "T0791",
+    "T0800"
+  ],
+  "delta_pre": "",
+  "case": "A15",
+  "obstacle": "如何从五个未标号距离确定第六个距离：核心是对顶顶点距离平方和恒定，即 d_i²+d_j²=2(S+a²)，从而在五个平方中寻找两对等和。",
+  "bf16": {
+    "account": "先建立坐标距离公式，明确三对对顶顶点的平方和均为 2S+2a²，并正确指出五个已知距离应包含两个完整对和一个单点。随后找到唯一的等和配对 3²+11²=7²+9²=130，余下 8，故 8²+d²=130，得 d=√66。之后虽反复怀疑并额外求解尺度 a，但没有改变这一结论。",
+    "evidence": [
+      {
+        "quote": "Therefore, if we have two distances for a pair, say, d1 and d2, then d1² + d2² = 2S + 2a².",
+        "start": 2817,
+        "end": 2853,
+        "segment": 18
+      },
+      {
+        "quote": "Therefore, the distance to the sixth vertex is such that 8² + x² = 130. Therefore, x² = 130 - 64 = 66. Therefore, x = sqrt(66).",
+        "start": 3454,
+        "end": 3503,
+        "segment": 23
+      }
+    ]
+  },
+  "w3": {
+    "account": "起初先计算六点距离平方总和，误得 6x²+4y²+4z²+6，经过多次重算才纠正为 6(x²+y²+z²+1)。但随后把总和解出的关系与单点距离混用，未能直接锁定等和配对；试配 (3,11)、(7,9) 后，又误写 d5²=A+2z+1（实际应为 A-2z+1），导致 d6²=d5²，错误地把已知距离重复当作矛盾。 excerpt 结束时仍未得到正确第六距离。",
+    "evidence": [
+      {
+        "quote": "Therefore, if we take two pairs of distances, each pair adds up to 2x² + 2y² + 2z² + 2.",
+        "start": 4525,
+        "end": 4557,
+        "segment": 27
+      },
+      {
+        "quote": "Then, the distance to (0, 0, 1) is 8, then d5² = A + 2z + 1 = 64 + 2z + 1 = 65 + 2z.",
+        "start": 13599,
+        "end": 13649,
+        "segment": 65
+      }
+    ]
+  }
+}

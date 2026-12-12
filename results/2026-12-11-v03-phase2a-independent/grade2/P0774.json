@@ -1,0 +1,1 @@
+["P0774", "C", "First, expand 2x(5 - x). That would be 10x - 2x^2.", "The first new checkable step correctly expands the middle term: 2x(5-x)=10x-2x^2."]

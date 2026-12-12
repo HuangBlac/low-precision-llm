@@ -1,0 +1,1 @@
+["P1135", "C", "Then cancel the (r-1) terms, giving (r^2 + r + 1)/(r^2(r+1)^2).", "The cancellation is valid for both roots, since neither equals 1."]

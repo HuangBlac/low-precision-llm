@@ -1,0 +1,1 @@
+["P0400", "E", "So we can write A^{-1} = (1/2)^{-1} B^{-1} = 2 B^{-1}. Therefore, B^{-1} = (1/2) A^{-1} = (1/2) * [[4,6],[-2,10]] = [[2,3],[-1,5]].", "Since A=2B, A^{-1}=(1/2)B^{-1}, so B^{-1}=2A^{-1}; the adopted result is incorrect."]

@@ -1,0 +1,1 @@
+["P0460", "E", "P' = b^2a + a^2c + c^2b - b^2a - a^2c - c^2b = 0. So yes, symmetric in a and b.", "The substituted expression is not identically zero; for example, at (1,2,3) it equals -3. Thus the claimed symmetry is false."]

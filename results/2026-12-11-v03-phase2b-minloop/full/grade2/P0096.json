@@ -1,0 +1,1 @@
+["P0096", "C", "Then, simplifying, we get (r^2 + r + 1)/(r^2(r+1)^2).", "Correct cancellation yields the simplified expression; the later evaluation at r=-5 is wrong."]

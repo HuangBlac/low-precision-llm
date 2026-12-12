@@ -1,0 +1,1 @@
+["P0384", "C", "The total number of marbles is 239 + 174 + 83 = 496.", "Correctly computes the total, despite the later incorrect removal count."]

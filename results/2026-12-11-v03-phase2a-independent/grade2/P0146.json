@@ -1,0 +1,1 @@
+["P0146", "E", "the number of distinct arrangements is 5! divided by 2, which is 120 / 2 = 60.", "This first adopted result incorrectly omits division by 5 for rotations."]

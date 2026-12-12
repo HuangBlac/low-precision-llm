@@ -1,0 +1,1 @@
+["P0306", "C", "tan(20°) + 2 tan(50°) ≈ 0.3640 + 2*1.1918 ≈ 0.3640 + 奠 2.3836 ≈ 2.7476.", "The numerical substitution and addition correctly give approximately 2.7476, despite the stray character."]

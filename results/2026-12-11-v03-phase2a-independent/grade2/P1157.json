@@ -1,0 +1,1 @@
+["P1157", "C", "The triangle area is (a*b)/2 = 9.", "Using the prefix's ab = 18, the corner right triangle has area ab/2 = 9, a valid new calculation (though it is not the requested triangle's area)."]

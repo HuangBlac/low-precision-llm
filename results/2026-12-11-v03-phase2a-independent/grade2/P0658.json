@@ -1,0 +1,1 @@
+["P0658", "C", "The inverse of 6 modulo 13 is 11, since 6*11=66, and 66 divided by 13 is 5 with a remainder of 1.", "Indeed 6·11=66≡1 (mod 13), so 11 is the inverse of 6."]

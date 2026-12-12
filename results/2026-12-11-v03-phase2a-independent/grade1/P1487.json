@@ -1,0 +1,1 @@
+["P1487", "E", "(1/2) * (3/103) / (1 - 3/103) = (1/2) * (3/103) / (97/103) = (1/2) * (3/97) = 3/194.", "The first division is correct, but (3/103)/(97/103) equals 3/97, not 3/100; the subsequent result is therefore wrong."]

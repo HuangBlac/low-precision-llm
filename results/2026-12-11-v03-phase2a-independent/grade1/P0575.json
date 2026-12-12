@@ -1,0 +1,1 @@
+["P0575", "C", "Let x = a - b, so that a = b + x. Then since a > b, x > 0. Also, a + b + c = 4, so (b + x) + b + c = 4 → 2b + x + c = 4 → c = 4 - 2b - x.", "The substitution and resulting expression for c are valid."]

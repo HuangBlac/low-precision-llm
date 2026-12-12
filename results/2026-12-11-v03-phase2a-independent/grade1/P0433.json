@@ -1,0 +1,1 @@
+["P0433", "C", "Let me denote the entire expression as y. Then, y = sqrt(x * y).", "Self-similarity of the nested radical gives y = √(xy), a valid new equation."]

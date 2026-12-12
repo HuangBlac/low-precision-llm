@@ -1,0 +1,64 @@
+{
+  "pid": "test/precalculus/902.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0627",
+    "T0096"
+  ],
+  "delta_pre": "",
+  "case": "A02",
+  "obstacle": "如何从五个距离确定第六个距离：关键是三组对顶点的距离平方和相等，即 d_A²+d_B²=d_C²+d_D²=d_E²+d_F²=2(x²+y²+z²+a²)，并据此找出等和配对。",
+  "bf16": {
+    "account": "Y 较早直接计算对顶点距离平方和，得到共同值 2S+2a²，明确五个已知距离应包含两个完整对顶点对和一个单距离。枚举平方和后发现唯一重复值 3²+11²=7²+9²=130，余下8，因此第六距离平方为130-8²=66。之后虽对非整数答案和尺度 a 反复怀疑，并引入 a 求解坐标，但最终用总和390-324再次确认，输出 sqrt(66)。",
+    "evidence": [
+      {
+        "quote": "So that means that the sum of the squares of the distances from P to any two opposite vertices (like A and B, C and D, E and F) is the same.",
+        "start": 922,
+        "end": 958,
+        "segment": 4
+      },
+      {
+        "quote": "The only two pairs that have the same sum are 9 + 121 = 130 and 49 + 81 = 130.",
+        "start": 2260,
+        "end": 2295,
+        "segment": 13
+      },
+      {
+        "quote": "Therefore, the sixth distance squared is 390 - (sum of the squares of the five distances).",
+        "start": 8789,
+        "end": 8810,
+        "segment": 47
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 先花大量篇幅计算六个距离平方的总和，得到 6(x²+y²+z²)+6，却因 x,y,z 未知而无法由此单独求第六距离；随后又误以为对顶点距离必须相等，并反复尝试、否定顶点分配。直到索引65才具体作差，但任意指定配对导致 x=10、y²+z²=-72 的矛盾；索引67仅承认该分配错误，至摘录末尾仍未转向“对顶点平方和相等”的配对关系，未得到答案。",
+    "evidence": [
+      {
+        "quote": "Therefore, total Sum = 6x^2 + 6y^2 + 6z^2 + 6.",
+        "start": 5333,
+        "end": 5358,
+        "segment": 21
+      },
+      {
+        "quote": "But we need to know the value of 6x² + 6y² + 6z² + 6. However, unless we can find that value, which we can't unless we have more information.",
+        "start": 5640,
+        "end": 5684,
+        "segment": 23
+      },
+      {
+        "quote": "So, 4x = 40 => x = 10.",
+        "start": 12645,
+        "end": 12660,
+        "segment": 65
+      },
+      {
+        "quote": "Therefore, I need to find another way to assign the given distances to the vertices.",
+        "start": 12955,
+        "end": 12971,
+        "segment": 67
+      }
+    ]
+  }
+}

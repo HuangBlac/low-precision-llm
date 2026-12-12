@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace has derived 11213141 ≡ 5 (mod 18), hence -11213141 ≡ -5 ≡ 18−5 = 13 (mod 18). This complete equation gives the requested residue in 0 ≤ n < 18; later units only restate or verify it.", "seg": 12, "quote": "Which is the same as 18 - 5 = 13 mod 18.", "char_end": 6463, "t_ans": 2652}

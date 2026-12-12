@@ -1,0 +1,1 @@
+["P0661", "E", "So, the probability is 10/25 = 2/5.", "The prefix identifies five outcomes with a=1 and five with b=1, overlapping at (1,1), so there are 9 favorable outcomes, not 10."]

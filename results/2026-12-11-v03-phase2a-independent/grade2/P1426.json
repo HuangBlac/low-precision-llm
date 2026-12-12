@@ -1,0 +1,1 @@
+["P1426", "E", "Adding the terms in the numerator, which is 4*2^20.", "The numerator contains three 2^20 terms plus 2*2^20, so it equals 5*2^20, not 4*2^20."]

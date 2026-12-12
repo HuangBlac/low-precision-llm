@@ -1,0 +1,52 @@
+{
+  "pid": "test/precalculus/1201.json",
+  "seed": 174438191,
+  "group": "A",
+  "ids": [
+    "T0256",
+    "T0706"
+  ],
+  "delta_pre": "",
+  "case": "A19",
+  "obstacle": "识别四次多项式为平移后的纯四次方程，并据此确定根构成正方形及其面积。",
+  "bf16": {
+    "account": "Y 直接比较 (z+i)^4 的展开式与原方程，确认 (z+i)^4=1+i。令 w=z+i 后，利用四次根等角间隔和模长 |w|=2^{1/8}，确认平移不改变正方形面积；随后用对角线、弦长及坐标差反复核验面积 2r^2=2^{5/4}，最终得 11。",
+    "evidence": [
+      {
+        "quote": "$ (z + i)^4 = 1 + i $",
+        "start": 741,
+        "end": 753,
+        "segment": 3
+      },
+      {
+        "quote": "If $ w^4 = 1 + i $, then modulus of $ w $ is $ |w|^4 = |1 + i| = \\sqrt{2} $, so $ |w| = (\\sqrt{2})^{1/4} = 2^{1/8} $.",
+        "start": 1246,
+        "end": 1308,
+        "segment": 6
+      },
+      {
+        "quote": "Therefore, the area is indeed $ 2 r^2 = 2 \\times (2^{1/8})^2 = 2^{5/4} $.",
+        "start": 6455,
+        "end": 6490,
+        "segment": 34
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 先尝试二次因式分解，反复设定 b,d 并检验系数，但均卡在 ac+b+d=-6；随后尝试配方、代入和猜测对称性，始终未识别 (z+i)^4。片段末尾转向 z=x+yi 展开实虚部，尚未得到根或面积。",
+    "evidence": [
+      {
+        "quote": "Let me assume that a = 2i, c = 2i. Then, a + c = 4i, which matches equation 1.",
+        "start": 11255,
+        "end": 11286,
+        "segment": 46
+      },
+      {
+        "quote": "Wait, no, let me re",
+        "start": 16377,
+        "end": 16383,
+        "segment": 67
+      }
+    ]
+  }
+}

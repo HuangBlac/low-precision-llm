@@ -1,0 +1,1 @@
+["P0989", "C", "The probability that exactly two of her three friends were born on Tuesday is then C(3,2)*(1/7)^2*(6/7)^1 = 3*(1/49)*(6/7) = 18/343.", "The binomial probability correctly counts three choices and gives 18/343."]

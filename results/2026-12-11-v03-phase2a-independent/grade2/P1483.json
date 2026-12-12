@@ -1,0 +1,1 @@
+["P1483", "C", "Since gcd(40, x) is x+3, which divides 40, so x+3 is a divisor of 40.", "The other integer is divisible by the gcd x+3, so x+3 must divide 40; this is a valid new constraint."]

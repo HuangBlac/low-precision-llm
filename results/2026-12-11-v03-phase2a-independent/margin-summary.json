@@ -1,0 +1,91 @@
+{
+  "protocol": "v3-phase2a-independent-20261211",
+  "questions": 256,
+  "target_w3_minus_bf16": {
+    "n": 256,
+    "mean": -0.16547565235279404,
+    "ci95": [
+      -0.20364876059212625,
+      -0.12796858166219238
+    ],
+    "negative": 184
+  },
+  "normal_w3_minus_bf16": {
+    "n": 256,
+    "mean": -0.18400078947584214,
+    "ci95": [
+      -0.23480116214689564,
+      -0.13375925629942956
+    ],
+    "negative": 191
+  },
+  "target_minus_normal_quantization_shift": {
+    "n": 256,
+    "mean": 0.018525137123048114,
+    "ci95": [
+      -0.042482012711874115,
+      0.07988974303426002
+    ],
+    "negative": 126
+  },
+  "selective_margin_replicated": false,
+  "caliper_matched": {
+    "target": {
+      "n": 170,
+      "mean": -0.16418234383471325,
+      "ci95": [
+        -0.20869827268705438,
+        -0.1209118451732771
+      ],
+      "negative": 122
+    },
+    "target_minus_normal": {
+      "n": 170,
+      "mean": -0.018294117517783735,
+      "ci95": [
+        -0.08896332315028667,
+        0.052531876546134115
+      ],
+      "negative": 93
+    }
+  },
+  "sum_logprob_sensitivity": {
+    "target": {
+      "n": 256,
+      "mean": -2.314311841966338,
+      "ci95": [
+        -2.8586311014922683,
+        -1.776332721827969
+      ],
+      "negative": 189
+    },
+    "target_minus_normal": {
+      "n": 256,
+      "mean": 0.05049202126515062,
+      "ci95": [
+        -0.658045875307769,
+        0.760730569906009
+      ],
+      "negative": 127
+    }
+  },
+  "backend_fixed_candidates": {
+    "pivot": {
+      "w3_backend_same_rank": 250,
+      "total": 256,
+      "w3_backend_abs_margin_mean": 0.027315390865828154,
+      "w3_backend_abs_margin_max": 0.22983823077295118,
+      "w3_rank_flips_to_error": 23,
+      "w3_rank_flips_to_correct": 5
+    },
+    "normal": {
+      "w3_backend_same_rank": 255,
+      "total": 256,
+      "w3_backend_abs_margin_mean": 0.02608338537003229,
+      "w3_backend_abs_margin_max": 0.27403688040358176,
+      "w3_rank_flips_to_error": 12,
+      "w3_rank_flips_to_correct": 6
+    }
+  },
+  "controlled_single_token_positions": 48
+}

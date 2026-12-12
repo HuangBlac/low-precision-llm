@@ -1,0 +1,1 @@
+["P1297", "C", "Therefore, the number of favorable outcomes is 5 + 5 - 1 = 9.", "Inclusion-exclusion correctly counts the nine ordered outcomes with at least one number equal to 1."]

@@ -1,0 +1,1 @@
+["P1131", "C", "For each a from 1 to 9, we can find the number of b's such that b ≡ -2a mod 3.", "The divisibility condition is correctly expressed as a congruence for b."]

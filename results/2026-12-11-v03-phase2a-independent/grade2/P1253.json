@@ -1,0 +1,1 @@
+["P1253", "E", "So (a^2)^2 >= 27, which gives a^4 >= 27, so a^2 >= 27^(1/2) = 3*sqrt(3).", "Since bc=a^2, abc=a^3, so the prefix's bound gives a^6≥27, not a^4≥27; the adopted substitution is incorrect."]

@@ -1,0 +1,1 @@
+["P1531", "E", "So the numerator must be a multiple of (x - 4)(x + 11), but that would make the numerator a quadratic, so the numerator must be a multiple of (x - 4)(x + 11).", "Cancellation requires only one denominator factor, not both; this first adopted claim is incorrect."]

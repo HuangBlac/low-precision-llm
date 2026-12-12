@@ -1,0 +1,1 @@
+["P0494", "C", "But f(g(x)) is degree 18, g(h(x)) is degree 3*deg(h), and h(f(x)) is deg(h)*6.", "The composition-degree formulas are valid new inferences."]

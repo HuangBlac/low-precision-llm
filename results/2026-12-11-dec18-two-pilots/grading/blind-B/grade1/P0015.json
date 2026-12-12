@@ -1,0 +1,1 @@
+["P0015", "C", "Therefore, $\\frac{18!}{16!} = \\frac{18·17·16!}{16!} = 18·17 = 342$.", "Canceling the common factor 16! to obtain 18·17 is valid; the later arithmetic error does not invalidate this first step."]

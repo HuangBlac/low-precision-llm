@@ -1,0 +1,1 @@
+["P1326", "C", "So f(x)*0 = f(x) => f(x) = 0 for all x.", "This validly completes the f(0)=0 branch and establishes f(2017)=0."]

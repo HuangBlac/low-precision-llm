@@ -1,0 +1,1 @@
+["P0626", "C", "64 sqrt(8)=2^6 * 2^{3/2}=2^{6 + 3/2}=2^{15/2}.", "The argument is correctly rewritten as a power of 2."]

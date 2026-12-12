@@ -1,0 +1,1 @@
+["P1372", "C", "For each such choice, the probability is (2/6)^3*(4/6)^2.", "This correctly computes the probability for a fixed choice of three successful positions."]

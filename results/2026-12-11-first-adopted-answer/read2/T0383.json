@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 11, "quote": "Therefore, maximum area is A = 100 * (200 / π) = 20000 / π.", "reason": "The trace derives the constraint 2L + πW = 400, maximizes A = LW by setting its derivative to zero, and obtains W = 200/π and L = 100. Segment 11 explicitly adopts the resulting maximum area, 20000/π, as the answer.", "char_end": 6534, "t_ans": 1792}

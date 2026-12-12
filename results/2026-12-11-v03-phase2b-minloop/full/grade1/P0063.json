@@ -1,0 +1,1 @@
+["P0063", "C", "2/5 * 3/5 + 3/5 * 2/5 = 2/5 * 3/5 * 2 = 12/25.", "The two mutually exclusive orders each have probability 6/25, giving 12/25; the later retraction does not invalidate this correct computation."]

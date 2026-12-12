@@ -1,0 +1,1 @@
+["P0092", "E", "If N = 0, then the equation is satisfied for any x.", "N = 0 requires (a+b)x = a²+b², so it holds only for a specific x, not any x."]

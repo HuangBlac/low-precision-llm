@@ -1,0 +1,1 @@
+["P0220", "C", "Then, since g(x) = 1/f(x), we have g(-1) = 1/f(-1) = 1/(-1 + 2) = 1/1 = 1.", "This correctly evaluates the remaining composition."]

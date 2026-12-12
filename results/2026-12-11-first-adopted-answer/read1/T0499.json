@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 20, "quote": "answer is n = 13.", "reason": "The trace computes 11213141 ≡ 131 ≡ 5 (mod 18), hence -11213141 ≡ -5 ≡ 13 (mod 18), and explicitly adopts n = 13 as the answer.", "char_end": 11984, "t_ans": 5177}

@@ -1,0 +1,1 @@
+["P0852", "C", "First row first column: x*x + y*(-y) = x² - y².", "This correctly computes a new entry of the squared matrix."]

@@ -1,0 +1,16 @@
+{
+  "bf16": {
+    "initial": "f66e6d98b8ed8b1f51156b5d5e66577383f220729a4eed14d05301ba68417d06",
+    "completed_steps": 1929,
+    "effective_tokens": 63184576,
+    "calibration_measurements": 6912,
+    "main_facts_per_final_readout": 10800
+  },
+  "nvfp4": {
+    "initial": "f66e6d98b8ed8b1f51156b5d5e66577383f220729a4eed14d05301ba68417d06",
+    "completed_steps": 1929,
+    "effective_tokens": 63184576,
+    "calibration_measurements": 6912,
+    "main_facts_per_final_readout": 10800
+  }
+}

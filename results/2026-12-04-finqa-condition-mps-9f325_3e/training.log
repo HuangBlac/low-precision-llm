@@ -1,0 +1,34 @@
+loading bf16
+bf16 0 dev nll 1.5646 dev acc 0.308
+initial evaluation seconds 7.7
+bf16 1 {'step': 1, 'train_nll': 1.5376436710357666, 'grad_norm': 142.33140563964844, 'lr': 2.5e-06, 'sec': 4.194392875069752, 'positions': 1408, 'mps_gib': 9.050552368164062, 'input_tokens': 1305}
+bf16 16 {'step': 16, 'train_nll': 1.6860882341861725, 'grad_norm': 115.91392517089844, 'lr': 2e-05, 'sec': 3.1589905000291765, 'positions': 1408, 'mps_gib': 11.019332885742188, 'input_tokens': 1231}
+bf16 32 {'step': 32, 'train_nll': 1.5370025038719177, 'grad_norm': 53.17566680908203, 'lr': 2e-05, 'sec': 3.0439197920495644, 'positions': 1408, 'mps_gib': 11.019302368164062, 'input_tokens': 1227}
+bf16 32 dev nll 1.436 dev acc 0.269
+bf16 48 {'step': 48, 'train_nll': 1.235505759716034, 'grad_norm': 49.176414489746094, 'lr': 2e-05, 'sec': 2.851399124949239, 'positions': 1376, 'mps_gib': 11.261505126953125, 'input_tokens': 1248}
+bf16 64 {'step': 64, 'train_nll': 1.352097988128662, 'grad_norm': 35.45656967163086, 'lr': 2e-05, 'sec': 2.9925968339666724, 'positions': 1344, 'mps_gib': 10.503677368164062, 'input_tokens': 1216}
+bf16 64 dev nll 1.4692 dev acc 0.221
+bf16 80 {'step': 80, 'train_nll': 1.5290547609329224, 'grad_norm': 48.85818862915039, 'lr': 2e-05, 'sec': 3.013322832994163, 'positions': 1376, 'mps_gib': 10.511489868164062, 'input_tokens': 1233}
+bf16 96 {'step': 96, 'train_nll': 1.3463208377361298, 'grad_norm': 34.25457000732422, 'lr': 2e-05, 'sec': 2.8883218340342864, 'positions': 1376, 'mps_gib': 11.019302368164062, 'input_tokens': 1255}
+bf16 96 dev nll 1.3987 dev acc 0.231
+bf16 112 {'step': 112, 'train_nll': 1.555008590221405, 'grad_norm': 65.63713836669922, 'lr': 2e-05, 'sec': 2.672998624970205, 'positions': 1248, 'mps_gib': 10.745849609375, 'input_tokens': 1150}
+bf16 128 {'step': 128, 'train_nll': 1.4079494774341583, 'grad_norm': 32.199195861816406, 'lr': 2e-05, 'sec': 2.9711086249444634, 'positions': 1408, 'mps_gib': 11.261505126953125, 'input_tokens': 1251}
+bf16 128 dev nll 1.4294 dev acc 0.269
+completed bf16 436.3
+loading nvfp4
+nvfp4 0 dev nll 1.5646 dev acc 0.308
+initial evaluation seconds 8.2
+nvfp4 1 {'step': 1, 'train_nll': 1.46542426943779, 'grad_norm': 136.5080108642578, 'lr': 2.5e-06, 'sec': 4.0399337919661775, 'positions': 1408, 'mps_gib': 9.050552368164062, 'input_tokens': 1305}
+nvfp4 16 {'step': 16, 'train_nll': 1.6086650788784027, 'grad_norm': 167.81362915039062, 'lr': 2e-05, 'sec': 3.963824541075155, 'positions': 1408, 'mps_gib': 11.050582885742188, 'input_tokens': 1231}
+nvfp4 32 {'step': 32, 'train_nll': 1.541542500257492, 'grad_norm': 65.76535034179688, 'lr': 2e-05, 'sec': 4.037900457973592, 'positions': 1408, 'mps_gib': 11.050552368164062, 'input_tokens': 1227}
+nvfp4 32 dev nll 1.4104 dev acc 0.269
+nvfp4 48 {'step': 48, 'train_nll': 1.5968533530831337, 'grad_norm': 68.23333740234375, 'lr': 2e-05, 'sec': 3.929322165902704, 'positions': 1376, 'mps_gib': 10.777130126953125, 'input_tokens': 1248}
+nvfp4 64 {'step': 64, 'train_nll': 1.333436280488968, 'grad_norm': 29.38063621520996, 'lr': 2e-05, 'sec': 4.2514442919055, 'positions': 1344, 'mps_gib': 11.050552368164062, 'input_tokens': 1216}
+nvfp4 64 dev nll 1.5157 dev acc 0.221
+nvfp4 80 {'step': 80, 'train_nll': 1.5042604804039001, 'grad_norm': 55.510616302490234, 'lr': 2e-05, 'sec': 4.228789749904536, 'positions': 1376, 'mps_gib': 11.058364868164062, 'input_tokens': 1233}
+nvfp4 96 {'step': 96, 'train_nll': 1.4046569615602493, 'grad_norm': 44.299530029296875, 'lr': 2e-05, 'sec': 4.4114270840073, 'positions': 1376, 'mps_gib': 11.050552368164062, 'input_tokens': 1255}
+nvfp4 96 dev nll 1.4583 dev acc 0.269
+nvfp4 112 {'step': 112, 'train_nll': 1.568777859210968, 'grad_norm': 69.77503204345703, 'lr': 2e-05, 'sec': 3.76977050001733, 'positions': 1248, 'mps_gib': 10.777099609375, 'input_tokens': 1150}
+nvfp4 128 {'step': 128, 'train_nll': 1.3202009499073029, 'grad_norm': 28.94379234313965, 'lr': 2e-05, 'sec': 4.017425165977329, 'positions': 1408, 'mps_gib': 10.777130126953125, 'input_tokens': 1251}
+nvfp4 128 dev nll 1.4232 dev acc 0.269
+completed nvfp4 575.4

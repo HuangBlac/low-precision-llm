@@ -1,0 +1,50 @@
+[colab] Stopping session 'facts40m-l4'...
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/commands/session.py:371 in stop                           │
+│                                                                              │
+│   368 │   except Exception:                                                  │
+│   369 │   │   pass                                                           │
+│   370 │                                                                      │
+│ ❱ 371 │   state.client.unassign(s.endpoint)                                  │
+│   372 │   state.store.remove(name)                                           │
+│   373 │   state.history.log_event(name, "session_terminated", {"reason":     │
+│       "user_requested"})                                                     │
+│   374 │   typer.echo("[colab] Session terminated.")                          │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:268 in unassign                                 │
+│                                                                              │
+│   265 │                                                                      │
+│   266 │   def unassign(self, endpoint: str):                                 │
+│   267 │   │   url = urljoin(self.colab_domain,                               │
+│       f"{TUN_ENDPOINT}/unassign/{endpoint}")                                 │
+│ ❱ 268 │   │   resp = self._issue_request(url, schema=GetUnassignRequest)     │
+│   269 │   │   headers = {COLAB_XSRF_TOKEN_HEADER["key"]: resp.token}         │
+│   270 │   │   return self._issue_request(                                    │
+│   271 │   │   │   url, method="POST", headers=headers, schema=BaseModel      │
+│                                                                              │
+│ /Users/huangblac/.local/share/uv/tools/google-colab-cli/lib/python3.13/site- │
+│ packages/colab_cli/client.py:238 in _issue_request                           │
+│                                                                              │
+│   235 │   │   self.logger.debug(f"Response Headers: {response.headers}")     │
+│   236 │   │   self.logger.debug(f"Response Body: {response.text}")           │
+│   237 │   │   if not response.ok:                                            │
+│ ❱ 238 │   │   │   raise ColabRequestError(                                   │
+│   239 │   │   │   │   f"Failed to issue request {method} {endpoint}:         │
+│       {response.reason}",                                                    │
+│   240 │   │   │   │   request=response.request,                              │
+│   241 │   │   │   │   response=response,                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ColabRequestError: Failed to issue request GET 
+https://colab.research.google.com/tun/m/unassign/gpu-l4-s-ass1b0-3iirv2u8flkgr: 
+Not Found
+Traceback (most recent call last):
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-02-rare-facts-40m-a80HPM/launch.py", line 23, in <module>
+    shell([sys.executable,'-Bu','supervise.py',name],'controller.log')
+  File "/Users/huangblac/Desktop/low-precision-llm/results/2026-12-02-rare-facts-40m-a80HPM/launch.py", line 6, in shell
+    with (p/log).open('a') as f:sp.run(args,cwd=p,stdout=f,stderr=sp.STDOUT,check=True)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangblac/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/huangblac/Desktop/low-precision-llm/results/2026-12-02-rare-facts-40m-a80HPM/../../.venv/bin/python', '-Bu', 'supervise.py', 'facts40m-l4']' returned non-zero exit status 1.

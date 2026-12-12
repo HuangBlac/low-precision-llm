@@ -1,0 +1,1 @@
+["P0839", "C", "So the probability of rolling a k is k/21.", "The proportional weights sum to 21, so normalizing gives probability k/21."]

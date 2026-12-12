@@ -1,0 +1,1 @@
+["P0266", "C", "Since x + y = 1, maybe I can substitute y = 1 - x.", "The substitution y = 1 - x is a valid new step based on the constraint."]

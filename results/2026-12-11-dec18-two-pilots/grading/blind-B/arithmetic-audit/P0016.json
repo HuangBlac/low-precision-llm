@@ -1,0 +1,1 @@
+["P0016", "C", "The numerator has (x - 3)^2, so the x - 3 in the denominator cancels, leaving one factor of x - 3 in the denominator.", "Since the denominator has (x - 3)^3 and the numerator has (x - 3)^2, cancellation correctly leaves one factor of x - 3 in the denominator."]

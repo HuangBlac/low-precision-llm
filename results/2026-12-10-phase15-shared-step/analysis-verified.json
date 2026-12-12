@@ -1,0 +1,8 @@
+{
+  "n_questions": 525,
+  "independent": 512,
+  "n_outputs": 2100,
+  "all_input_hashes_identical": true,
+  "raw_and_replacement_files_verified": true,
+  "analysis_manifest_sha256": "e1dbaa35b631297cc03f8fb8ffa01d966c7c44ea69af6e67a8b018cc596b4c00"
+}

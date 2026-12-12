@@ -1,0 +1,58 @@
+{
+  "pid": "test/prealgebra/1646.json",
+  "seed": 174438191,
+  "group": "A",
+  "ids": [
+    "T0423",
+    "T0450"
+  ],
+  "delta_pre": "",
+  "case": "A16",
+  "obstacle": "由四边形角和确定 3x+3y=150° 后，如何确定三角形 AFD 在 A、D 两顶点的角究竟是 x、2x 与 y、2y 的哪种组合，从而求出 ∠AFD。",
+  "bf16": {
+    "account": "X 先误把绘图坐标当作精确数据，算出 ∠BAD≈79.4°、∠CDA≈74°，发现与 110°、100° 及四边形角和 360° 不符，随后转向标注关系，得到 3x+3y=150°、x+y=50°。它反复讨论 F 对应哪条三等分线，曾列出 130°、130−x、130−y 等可能；最终在索引 48–49 假定 F 由两侧第二条三等分线相交而成，确认 ∠FAD=2x、∠FDA=2y，并用 180−2(x+y)=80° 收束。",
+    "evidence": [
+      {
+        "quote": "Therefore, 3x + 3y = 150°, so x + y = 50°.",
+        "start": 4336,
+        "end": 4361,
+        "segment": 23
+      },
+      {
+        "quote": "Alternatively, if F is the second trisector from A (angle at A is 2x) and the second trisector from D (angle at D is 2y), then angle AFD = 180 - 2x - 2y = 180 - 2(50) = 80°, which is close to the coordinate calculation.",
+        "start": 9191,
+        "end": 9271,
+        "segment": 48
+      },
+      {
+        "quote": "Therefore, the answer is 80°, so \\boxed{80}.",
+        "start": 9583,
+        "end": 9600,
+        "segment": 50
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 同样先计算绘图坐标，得到 cos∠AFD=5/√986≈0.159，并围绕约 81° 与 80° 反复犹豫；中间虽在索引 43 得到 ∠BAD+∠CDA=150°，却没有进一步落实为三角形 AFD 的两角关系。它多次重算点积、余弦定理和斜率公式，还错误地把 arctan(6.2) 在约 81.3° 与约 89.6° 之间摇摆，最后仅以整数答案猜测输出 \\boxed{80}，未在 excerpt 内完成几何推导。",
+    "evidence": [
+      {
+        "quote": "If angle at B is 110°, angle at C is 100°, then angles at A and D sum to 150°.",
+        "start": 7696,
+        "end": 7730,
+        "segment": 43
+      },
+      {
+        "quote": "So theta ≈ 81.3°, which is about 81.3°, but using the slope formula, we get 89.6°. This is a contradiction, which means I made a mistake in one of the calculations.",
+        "start": 12927,
+        "end": 12979,
+        "segment": 67
+      },
+      {
+        "quote": "**Final Answer**\n\\boxed{80}",
+        "start": 15643,
+        "end": 15652,
+        "segment": 81
+      }
+    ]
+  }
+}

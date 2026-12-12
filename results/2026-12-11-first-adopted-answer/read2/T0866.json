@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 6, "quote": "So, the interval is $0 < x < 36$, x ≠ 9.", "reason": "The denominator is negative exactly on (0,36), and the numerator vanishes only at x=9 within that interval, so excluding 9 gives the complete solution (0,9) ∪ (9,36).", "char_end": 3557, "t_ans": 1125}

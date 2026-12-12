@@ -1,0 +1,1 @@
+["P0265", "C", "The minimum occurs at K = -b/(2a) = 2/(2*1) = 1.", "Minimizing the quadratic K^2 - 2K correctly gives K = 1; this is a valid new inference, even though the later numerical minimum is incorrect."]

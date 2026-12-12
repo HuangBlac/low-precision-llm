@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 46, "quote": "Therefore, [ACD] = 42 - 14 = 28", "reason": "The trace derives a²√3 = 14 from the area equation and substitutes it into [ACD] = 42 − a²√3, explicitly obtaining the requested area 28.", "char_end": 26540, "t_ans": 8901}

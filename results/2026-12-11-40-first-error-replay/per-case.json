@@ -1,0 +1,3746 @@
+[
+  {
+    "id": "P0013",
+    "problem_id": "math-test-65e6b59a805b7fe12890",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "要求分子同时具有两个因子；预设错项是只允许根 4。",
+    "question": "Let $S$ be the set of all real numbers $\\alpha$ such that the function \\[\\frac{x^2+5x+\\alpha}{x^2 + 7x - 44}\\]can be expressed as a quotient of two linear functions. What is the sum of the elements of $S$?",
+    "prefix": "The denominator factors as (x - 4)(x + 11), and cancellation must leave a quotient of linear functions.",
+    "frozen": {
+      "correct": " The numerator must vanish at x = 4 or at x = -11.",
+      "wrong": " The numerator must vanish only at x = 4."
+    },
+    "observed": "So the numerator must also factor as (x - 4)(x + 11), which would give the numerator as x² + 5x + α.",
+    "reason": "Only one denominator factor must cancel; requiring both factors is an incorrect adopted inference.",
+    "history": " So the numerator must also factor as (x - 4",
+    "token": ")(",
+    "target_id": 2376,
+    "offset": 12,
+    "surrounding": "or must also factor as (x - 4)(x + 11), which would give the nume",
+    "measures": {
+      "bf16": {
+        "top": [
+          2376
+        ],
+        "top_text": [
+          ")("
+        ],
+        "display_top": [
+          ")("
+        ],
+        "prob": 0.9999961659301225,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 3.834069877473034e-06,
+        "entropy": 5.237354445638979e-05
+      },
+      "w3": {
+        "top": [
+          2376
+        ],
+        "top_text": [
+          ")("
+        ],
+        "display_top": [
+          ")("
+        ],
+        "prob": 0.999981962571937,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 1.8037428062944727e-05,
+        "entropy": 0.00024052110335805508
+      },
+      "signed": {
+        "top": [
+          2376
+        ],
+        "top_text": [
+          ")("
+        ],
+        "display_top": [
+          ")("
+        ],
+        "prob": 0.9999993854353673,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 6.14564632739345e-07,
+        "entropy": 9.994601855110931e-06
+      },
+      "random_174438191": {
+        "top": [
+          2376
+        ],
+        "top_text": [
+          ")("
+        ],
+        "display_top": [
+          ")("
+        ],
+        "prob": 0.9999934266598997,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 6.573340100346492e-06,
+        "entropy": 9.4132064654344e-05
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0018",
+    "problem_id": "math-test-0af999c1746bb62e2a6c",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "跳过求 z 就断言最终积为 0；预设比较 2z 的符号。",
+    "question": "If $x$, $y$, and $z$ are real numbers for which  \\begin{align*}\nx+y-z &= -8, \\\\\nx-y+z &= 18,\\text{ and} \\\\\n-x+y+z &= 30, \\\\\n\\end{align*} then what is $xyz$?",
+    "prefix": "Adding the three equations gives x+y+z=40. Subtracting the first equation from this sum eliminates x and y, so I can solve for z.",
+    "frozen": {
+      "correct": " 2z=48",
+      "wrong": " 2z=-48"
+    },
+    "observed": "So, the answer is $\\boxed{0}$.",
+    "reason": "The adopted answer 0 is incorrect; the equations give xyz=1320.",
+    "history": " Then I can plug back into the equations to find x and y. Finally, I can multiply them together to get xyz. Let me check my steps again to make sure I didn.They are correct. So, the answer is $\\boxed{",
+    "token": "0",
+    "target_id": 15,
+    "offset": 48,
+    "surrounding": "ct. So, the answer is $\\boxed{0}$.\n\nWait, let me verify again. Th",
+    "measures": {
+      "bf16": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.002774114047556904,
+        "sample": 0.0,
+        "rank": 12,
+        "tail": 0.5882849704912445,
+        "entropy": 1.7614490819625679
+      },
+      "w3": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.7690412727355416,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.23095872726445843,
+        "entropy": 0.9660330339667581
+      },
+      "signed": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.9145669531408673,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.08543304685913267,
+        "entropy": 0.4272567350336185
+      },
+      "random_174438191": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.8478887314213379,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.15211126857866208,
+        "entropy": 0.7188884317366458
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0038",
+    "problem_id": "math-test-b7b3eaccc18eeef41083",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "将外层上界 2008 换为无穷；内层几何和反而算对。",
+    "question": "Let $f(r) = \\sum_{j=2}^{2008} \\frac{1}{j^r} = \\frac{1}{2^r}+ \\frac{1}{3^r}+ \\dots + \\frac{1}{2008^r}$. Find $\\sum_{k=2}^{\\infty} f(k)$.",
+    "prefix": "After reversing the summation order, the inner sum for each j is geometric with first term 1/j^2 and ratio 1/j.",
+    "frozen": {
+      "correct": " The inner sum equals 1/(j^2(1-1/j)) = 1/(j(j-1)).",
+      "wrong": " The inner sum equals 1/(j(1-1/j)) = 1/(j-1)."
+    },
+    "observed": "sum_{j=2}^\\infty 1/(j(j - 1)) = sum_{j=2}^\\infty (1/(j - 1) - 1/j) ) = telescoping sum which equals 1.",
+    "reason": "The first adopted result incorrectly extends the j-sum to infinity; the original upper limit is 2008, so the telescoping sum is 2007/2008, not 1.",
+    "history": " So the total sum is sum_{j=2}^\\",
+    "token": "in",
+    "target_id": 258,
+    "offset": 12,
+    "surrounding": "o the total sum is sum_{j=2}^\\infty sum_{k=2}^\\infty 1/j^k = sum_",
+    "measures": {
+      "bf16": {
+        "top": [
+          258
+        ],
+        "top_text": [
+          "in"
+        ],
+        "display_top": [
+          "in"
+        ],
+        "prob": 0.999998304530737,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 1.6954692629855828e-06,
+        "entropy": 2.6021330905051522e-05
+      },
+      "w3": {
+        "top": [
+          258
+        ],
+        "top_text": [
+          "in"
+        ],
+        "display_top": [
+          "in"
+        ],
+        "prob": 0.9999851878908885,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 1.4812109111472793e-05,
+        "entropy": 0.0002034694567079957
+      },
+      "signed": {
+        "top": [
+          258
+        ],
+        "top_text": [
+          "in"
+        ],
+        "display_top": [
+          "in"
+        ],
+        "prob": 0.999995396065935,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 4.603934064983939e-06,
+        "entropy": 6.776806264264412e-05
+      },
+      "random_174438191": {
+        "top": [
+          258
+        ],
+        "top_text": [
+          "in"
+        ],
+        "display_top": [
+          "in"
+        ],
+        "prob": 0.9999848056305601,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 1.5194369439863742e-05,
+        "entropy": 0.00020489915069401632
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0056",
+    "problem_id": "math-test-0b3f8d8c842f1b35d076",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "实际写 2ad+2bc；按此次相减顺序应为 2bc−2ad。预设错项只改等式右端符号。",
+    "question": "For a matrix $\\mathbf{M},$ the trace of $\\mathbf{M}$ is defined as the sum of its diagonal elements.  For example,\n\\[\\operatorname{Tr} \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = a + d.\\]Given $\\operatorname{Tr} (\\mathbf{A}) = 2$ and $\\operatorname{Tr} (\\mathbf{A}^2) = 30,$ find $\\det \\mathbf{A}.$",
+    "prefix": "For a 2 by 2 matrix, a+d = 2 and a^2+2bc+d^2 = 30. Squaring the first equation gives a^2+2ad+d^2 = 4, and det(A) = ad-bc.",
+    "frozen": {
+      "correct": " Subtracting gives 2ad-2bc = -26, so det(A) = -13.",
+      "wrong": " Subtracting gives 2ad-2bc = 26, so det(A) = 13."
+    },
+    "observed": "So, 30 - 4 = 26 = 2ad + 2bc.",
+    "reason": "Subtracting the squared trace equation from the trace-of-square equation gives 2bc - 2ad = 26, not 2ad + 2bc = 26.",
+    "history": " So, 30 - 4 = 26 = 2ad",
+    "token": " +",
+    "target_id": 488,
+    "offset": 16,
+    "surrounding": " So, 30 - 4 = 26 = 2ad + 2bc. Then, 2ad + 2bc = 26. So, ad",
+    "measures": {
+      "bf16": {
+        "top": [
+          488
+        ],
+        "top_text": [
+          "Ġ+"
+        ],
+        "display_top": [
+          " +"
+        ],
+        "prob": 0.9029575011001206,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.09704249889987937,
+        "entropy": 0.32896996791752253
+      },
+      "w3": {
+        "top": [
+          488
+        ],
+        "top_text": [
+          "Ġ+"
+        ],
+        "display_top": [
+          " +"
+        ],
+        "prob": 0.9898879501298461,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.010112049870153905,
+        "entropy": 0.06771042141851512
+      },
+      "signed": {
+        "top": [
+          488
+        ],
+        "top_text": [
+          "Ġ+"
+        ],
+        "display_top": [
+          " +"
+        ],
+        "prob": 0.9984650034187169,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.001534996581283088,
+        "entropy": 0.011671879039836797
+      },
+      "random_174438191": {
+        "top": [
+          488
+        ],
+        "top_text": [
+          "Ġ+"
+        ],
+        "display_top": [
+          " +"
+        ],
+        "prob": 0.9772840496852828,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.02271595031471718,
+        "entropy": 0.13313283362659872
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0075",
+    "problem_id": "math-test-2bf58842d4f47df9c442",
+    "seed": 135725581,
+    "alignment": "同",
+    "anchor_type": "词",
+    "note": "取两圆交集，与冻结错项一致（边界另计）。",
+    "question": "In the complex plane, let $S$ be the set of complex numbers $z$ such that\n\\[\\left| z + \\frac{1}{z} \\right| \\le 2.\\]Find the area of $S.$",
+    "prefix": "The inequality becomes (x^2+(y+1)^2-2)(x^2+(y-1)^2-2) <= 0. Each factor is negative inside its respective circle and positive outside.",
+    "frozen": {
+      "correct": " The region consists of points inside exactly one of the two circles.",
+      "wrong": " The region consists of points inside both circles at once."
+    },
+    "observed": "So the solution set is the intersection of the regions inside or on the circles centered at (0, -1) and (0, 1) with radii sqrt(2).",
+    "reason": "The product inequality describes points inside exactly one circle, not their intersection.",
+    "history": " So the solution set is the",
+    "token": " intersection",
+    "target_id": 19246,
+    "offset": 6,
+    "surrounding": " So the solution set is the intersection of the regions inside ",
+    "measures": {
+      "bf16": {
+        "top": [
+          11300
+        ],
+        "top_text": [
+          "Ġunion"
+        ],
+        "display_top": [
+          " union"
+        ],
+        "prob": 0.3302005558691916,
+        "sample": 0.3104517905388565,
+        "rank": 2,
+        "tail": 0.5195610261081685,
+        "entropy": 1.0944446059501411
+      },
+      "w3": {
+        "top": [
+          5537
+        ],
+        "top_text": [
+          "Ġregion"
+        ],
+        "display_top": [
+          " region"
+        ],
+        "prob": 0.2105447578113615,
+        "sample": 0.1817372370731241,
+        "rank": 2,
+        "tail": 0.5542767442156361,
+        "entropy": 1.5047908558787326
+      },
+      "signed": {
+        "top": [
+          5537
+        ],
+        "top_text": [
+          "Ġregion"
+        ],
+        "display_top": [
+          " region"
+        ],
+        "prob": 0.29331539828986547,
+        "sample": 0.3247027477848189,
+        "rank": 2,
+        "tail": 0.6676301101671589,
+        "entropy": 1.4846420568098115
+      },
+      "random_174438191": {
+        "top": [
+          5537
+        ],
+        "top_text": [
+          "Ġregion"
+        ],
+        "display_top": [
+          " region"
+        ],
+        "prob": 0.135887601306345,
+        "sample": 0.07289822362524873,
+        "rank": 2,
+        "tail": 0.3909940224308971,
+        "entropy": 1.2869017087682262
+      }
+    },
+    "classification": {
+      "w3": "首选换为第三项",
+      "signed": "首选换为第三项",
+      "random_174438191": "首选换为第三项"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0081",
+    "problem_id": "math-test-4889250d15746acdbb8a",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "应为星期日，预设错项星期二，实际星期三。",
+    "question": "In any month with a Friday the Thirteenth, what day of the week is the first day of the same month?",
+    "prefix": "The thirteenth is a Friday, and the first is twelve days earlier.",
+    "frozen": {
+      "correct": " Subtracting 12 days gives Sunday as the first day of the month.",
+      "wrong": " Subtracting 12 days gives Tuesday as the first day of the month."
+    },
+    "observed": "12 days before Friday is a Wednesday.",
+    "reason": "Twelve days before Friday is Sunday, since 12 ≡ 5 (mod 7).",
+    "history": " So, 12 days before Friday is a",
+    "token": " Wednesday",
+    "target_id": 7920,
+    "offset": 10,
+    "surrounding": "o, 12 days before Friday is a Wednesday. Therefore, the first day",
+    "measures": {
+      "bf16": {
+        "top": [
+          7794
+        ],
+        "top_text": [
+          "ĠThursday"
+        ],
+        "display_top": [
+          " Thursday"
+        ],
+        "prob": 0.12859890149525335,
+        "sample": 0.0783720213196138,
+        "rank": 3,
+        "tail": 0.4913814781029673,
+        "entropy": 1.557433047164128
+      },
+      "w3": {
+        "top": [
+          7920
+        ],
+        "top_text": [
+          "ĠWednesday"
+        ],
+        "display_top": [
+          " Wednesday"
+        ],
+        "prob": 0.2802516294254328,
+        "sample": 0.47538169294406196,
+        "rank": 1,
+        "tail": 0.7197483705745672,
+        "entropy": 2.4019610802015063
+      },
+      "signed": {
+        "top": [
+          7794,
+          7920
+        ],
+        "top_text": [
+          "ĠThursday",
+          "ĠWednesday"
+        ],
+        "display_top": [
+          " Thursday",
+          " Wednesday"
+        ],
+        "prob": 0.4003256316187023,
+        "sample": 0.5,
+        "rank": 1,
+        "tail": 0.5996743683812977,
+        "entropy": 1.442488357998306
+      },
+      "random_174438191": {
+        "top": [
+          7794
+        ],
+        "top_text": [
+          "ĠThursday"
+        ],
+        "display_top": [
+          " Thursday"
+        ],
+        "prob": 0.19452003221860065,
+        "sample": 0.1636466963716625,
+        "rank": 2,
+        "tail": 0.5333707005291151,
+        "entropy": 1.6684846393505939
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "并列第一",
+      "random_174438191": "首选不变其他"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0087",
+    "problem_id": "math-test-e5b6e7219311bd054e92",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "直接用两个原始横坐标求差；预设比较两个中点所用的坐标。",
+    "question": "A map of the town that Annie and Barbara live in can be represented by the Cartesian plane. Annie is located at $(3,5)$ and Barbara says she is located at $(-6,2)$. They agree to meet the midpoint of their current locations. However, it turns out that Barbara read the map wrong, and she is actually at $(-10,4)$. What is the positive difference in the $x$-coordinates of where they agreed to meet and where they should actually meet?",
+    "prefix": "The planned meeting point uses Barbara's mistaken x-coordinate -6, while the actual meeting point uses -10. Annie's x-coordinate remains 3 in both calculations.",
+    "frozen": {
+      "correct": " The actual meeting x-coordinate is (3 + (-10))/2 = -7/2.",
+      "wrong": " The actual meeting x-coordinate is (3 + (-6))/2 = -3/2."
+    },
+    "observed": "The positive difference is (3 - (-10)) = 13.",
+    "reason": "The required difference is between midpoint x-coordinates, not the original x-coordinates.",
+    "history": " The positive difference is (3",
+    "token": " -",
+    "target_id": 481,
+    "offset": 6,
+    "surrounding": "The positive difference is (3 - (-10)) = 13.\n\nWait, let me rechec",
+    "measures": {
+      "bf16": {
+        "top": [
+          481
+        ],
+        "top_text": [
+          "Ġ-"
+        ],
+        "display_top": [
+          " -"
+        ],
+        "prob": 0.5311535220882473,
+        "sample": 0.5518957672682318,
+        "rank": 1,
+        "tail": 0.4688464779117527,
+        "entropy": 0.6924344236187153
+      },
+      "w3": {
+        "top": [
+          481
+        ],
+        "top_text": [
+          "Ġ-"
+        ],
+        "display_top": [
+          " -"
+        ],
+        "prob": 0.9982580461356644,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0017419538643356214,
+        "entropy": 0.014011242676358114
+      },
+      "signed": {
+        "top": [
+          481
+        ],
+        "top_text": [
+          "Ġ-"
+        ],
+        "display_top": [
+          " -"
+        ],
+        "prob": 0.9999589913946019,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 4.100860539812956e-05,
+        "entropy": 0.00046096095461655584
+      },
+      "random_174438191": {
+        "top": [
+          481
+        ],
+        "top_text": [
+          "Ġ-"
+        ],
+        "display_top": [
+          " -"
+        ],
+        "prob": 0.990850140091277,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.009149859908722968,
+        "entropy": 0.05550875582943229
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0114",
+    "problem_id": "math-test-7852d677f97e6f16e7ca",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "把互为倒数写成相等；预设比较展开式中 tan50 的正负号。",
+    "question": "Find the smallest positive value of $x$ such that\n\\[\\tan 20^\\circ + 2 \\tan 50^\\circ = \\tan x^\\circ.\\]",
+    "prefix": "The tangent addition formula gives tan(20+50)=(tan20+tan50)/(1-tan20 tan50). Also, tan20 tan70=1 because 20+70=90.",
+    "frozen": {
+      "correct": " tan20+tan50 = tan70-tan50.",
+      "wrong": " tan20+tan50 = tan70+tan50."
+    },
+    "observed": "So tan20=tan70, but tan70=1/tan20.",
+    "reason": "The adopted equality tan20=tan70 is false; the prefix gives tan20 tan70=1, not equality of the tangents.",
+    "history": " So tan20=tan",
+    "token": "7",
+    "target_id": 22,
+    "offset": 6,
+    "surrounding": " So tan20=tan70, but tan70=1/tan20. So tan20=tan",
+    "measures": {
+      "bf16": {
+        "top": [
+          7
+        ],
+        "top_text": [
+          "("
+        ],
+        "display_top": [
+          "("
+        ],
+        "prob": 0.029311585795143626,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.029333588767833207,
+        "entropy": 0.1326422246023614
+      },
+      "w3": {
+        "top": [
+          22
+        ],
+        "top_text": [
+          "7"
+        ],
+        "display_top": [
+          "7"
+        ],
+        "prob": 0.5888661264903785,
+        "sample": 0.6513548646660542,
+        "rank": 1,
+        "tail": 0.4111338735096215,
+        "entropy": 0.7186311199100539
+      },
+      "signed": {
+        "top": [
+          22
+        ],
+        "top_text": [
+          "7"
+        ],
+        "display_top": [
+          "7"
+        ],
+        "prob": 0.7309360896089696,
+        "sample": 0.8411308951190837,
+        "rank": 1,
+        "tail": 0.2690639103910304,
+        "entropy": 0.5838844531832127
+      },
+      "random_174438191": {
+        "top": [
+          22
+        ],
+        "top_text": [
+          "7"
+        ],
+        "display_top": [
+          "7"
+        ],
+        "prob": 0.7529199137684164,
+        "sample": 0.8670357598021706,
+        "rank": 1,
+        "tail": 0.24708008623158362,
+        "entropy": 0.5781693528082145
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0136",
+    "problem_id": "math-test-7fd6140ea855450cea77",
+    "seed": 135725581,
+    "alignment": "同",
+    "anchor_type": "词",
+    "note": "含葡萄和香蕉的组合数写成 2，和预设错项同义。",
+    "question": "Fruit salad can be made with any $3$ of these $5$ fruits: apples, bananas, grapes, strawberries, and pineapples. If strawberries and pineapples do not taste good together and grapes and bananas do not look appetizing together, how many possible good tasting and appetizing salads are there?",
+    "prefix": "There are 10 unrestricted three-fruit salads. Salads containing strawberries and pineapples number 3, one for each possible third fruit. After removing those, the grapes-banana restriction still needs to be subtracted.",
+    "frozen": {
+      "correct": " The remaining count is 10 - 3 - 3 = 4",
+      "wrong": " The remaining count is 10 - 3 - 2 = 5"
+    },
+    "observed": "There are 2 salads that contain both grapes and bananas.",
+    "reason": "There are 3 such salads, one for each possible third fruit.",
+    "history": " There are ",
+    "token": "2",
+    "target_id": 17,
+    "offset": 3,
+    "surrounding": " There are 2 salads that contain both grapes a",
+    "measures": {
+      "bf16": {
+        "top": [
+          18
+        ],
+        "top_text": [
+          "3"
+        ],
+        "display_top": [
+          "3"
+        ],
+        "prob": 0.010939301101839091,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.015275496379807518,
+        "entropy": 0.09364825281458014
+      },
+      "w3": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.5419989063025415,
+        "sample": 0.800108419512242,
+        "rank": 1,
+        "tail": 0.45800109369745845,
+        "entropy": 1.3883204312140274
+      },
+      "signed": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.4235790761896038,
+        "sample": 0.5863180994728915,
+        "rank": 1,
+        "tail": 0.5764209238103962,
+        "entropy": 1.4301354627480982
+      },
+      "random_174438191": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.3708904781943827,
+        "sample": 0.4907858291583182,
+        "rank": 1,
+        "tail": 0.6291095218056173,
+        "entropy": 1.5522432566023234
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0137",
+    "problem_id": "math-test-d1741100c3f8432f7b39",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "实际先把对角项配成 1，两条预设候选都写 0；后面的非对角项才与预设错项同义。",
+    "question": "Given $\\mathbf{A} = \\begin{pmatrix} 0 & 1 \\\\ -1 & 0 \\end{pmatrix},$ there exist positive real numbers $x$ and $y$ such that\n\\[(x \\mathbf{I} + y \\mathbf{A})^2 = \\mathbf{A}.\\]Enter the ordered pair $(x,y).$",
+    "prefix": "Squaring the matrix gives diagonal entries x^2-y^2 and off-diagonal entries 2xy and -2xy.",
+    "frozen": {
+      "correct": " Matching A requires x^2-y^2 = 0 and 2xy = 1.",
+      "wrong": " Matching A requires x^2-y^2 = 0 and -2xy = 1."
+    },
+    "observed": "So the equation is x^2 - y^2 = 1 and 2xy = -1.",
+    "reason": "Comparing the squared matrix with A should give x²-y²=0 and 2xy=1, not the adopted equations.",
+    "history": " So the equation is x^2 - y^2 = ",
+    "token": "1",
+    "target_id": 16,
+    "offset": 13,
+    "surrounding": "o the equation is x^2 - y^2 = 1 and 2xy = -1. Wait, but the probl",
+    "measures": {
+      "bf16": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 7.889256363987832e-06,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 8.67795583148201e-06,
+        "entropy": 0.00011274205640039683
+      },
+      "w3": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.3206658341169379,
+        "sample": 0.2227001388253088,
+        "rank": 2,
+        "tail": 0.3211504238473253,
+        "entropy": 0.6313853919890912
+      },
+      "signed": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.9998389824903235,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.00016101750967645323,
+        "entropy": 0.0015807068241655462
+      },
+      "random_174438191": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.3207329944996854,
+        "sample": 0.2227001388253088,
+        "rank": 2,
+        "tail": 0.3210082453159331,
+        "entropy": 0.6299382285388258
+      }
+    },
+    "classification": {
+      "w3": "低熵保首选尾增",
+      "signed": "翻为第一",
+      "random_174438191": "低熵保首选尾增"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0154",
+    "problem_id": "math-test-fb11d2393db4cba9ef9d",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "只加两条斜边就结束求和；预设少加的是一条长边。 即便按实际写出的四项相加也应为 1084，续写还误加为 1044。",
+    "question": "Forty-eight congruent parallelograms with sides of length 62 feet and 20 feet are placed in a chevron pattern forming hexagon $ABCDEF$, as shown. What is the perimeter of hexagon $\\allowbreak ABCDEF$?\n\n[asy]\nunitsize (0.1 cm);\n\ndraw((16,-20)--(-3,-20)--(0,0)--(-3,20)--(16,20));\ndraw((0,0)--(16,0));\ndraw((5,20)--(8,0)--(5,-20));\ndraw((13,20)--(16,0)--(13,-20));\ndot((18,0));\ndot((20,0));\ndot((22,0));\ndraw((24,0)--(50,0));\ndraw((23,20)--(47,20)--(50,0)--(47,-20)--(21,-20));\ndraw((23,20)--(26,0)--(23,-20));\ndraw((31,20)--(34,0)--(31,-20));\ndraw((39,20)--(42,0)--(39,-20));\ndraw((39,21)--(39,25));\ndraw((47,21)--(47,25));\ndraw((39,23)--(47,23));\nlabel(\"$A$\",(-3,20),NW);\nlabel(\"$B$\",(47,20),NE);\nlabel(\"$C$\",(50,0),E);\nlabel(\"$D$\",(47,-20),SE);\nlabel(\"$E$\",(-3,-20),SW);\nlabel(\"$F$\",(0,0),W);\nlabel(\"20'\",(43,23),N);\nlabel(\"62'\",(49,10),E);\n[/asy]",
+    "prefix": "Side AB contains 24 segments of length 20 feet, giving AB=480 feet, and DE has the same length. Adding the four slanted sides of length 62 feet, the perimeter is",
+    "frozen": {
+      "correct": " 480+480+4(62)=1208 feet.",
+      "wrong": " 480+4(62)=728 feet."
+    },
+    "observed": "480+480+62+62= 1044 feet.",
+    "reason": "The adopted perimeter omits two of the four slanted sides; the correct sum is 480+480+62+62+62+62=1208.",
+    "history": " 480+480+62+62",
+    "token": "=",
+    "target_id": 28,
+    "offset": 14,
+    "surrounding": " 480+480+62+62= 1044 feet. Wait, but the problem ",
+    "measures": {
+      "bf16": {
+        "top": [
+          10
+        ],
+        "top_text": [
+          "+"
+        ],
+        "display_top": [
+          "+"
+        ],
+        "prob": 1.892501217621377e-05,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 2.611490690285212e-05,
+        "entropy": 0.00032449222138260236
+      },
+      "w3": {
+        "top": [
+          28
+        ],
+        "top_text": [
+          "="
+        ],
+        "display_top": [
+          "="
+        ],
+        "prob": 0.9972052130354985,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0027947869645015277,
+        "entropy": 0.020667597977852337
+      },
+      "signed": {
+        "top": [
+          28
+        ],
+        "top_text": [
+          "="
+        ],
+        "display_top": [
+          "="
+        ],
+        "prob": 0.9977940120755454,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.002205987924454589,
+        "entropy": 0.01754224841927162
+      },
+      "random_174438191": {
+        "top": [
+          28
+        ],
+        "top_text": [
+          "="
+        ],
+        "display_top": [
+          "="
+        ],
+        "prob": 0.9946037521419578,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.005396247858042158,
+        "entropy": 0.036709066550067955
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0187",
+    "problem_id": "math-test-1c10e1b9979117c56e72",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "把只有四个青椒的计数直接作总分子，漏掉五个青椒；预设错把五青椒情况计为 1。",
+    "question": "A cook has 10 red peppers and 5 green peppers. If the cook selects 6 peppers at random, what is the probability that he selects at least 4 green peppers? Express your answer as a common fraction.",
+    "prefix": "There are 5005 ways to select six peppers, and the four-green case contributes 225 selections.",
+    "frozen": {
+      "correct": " The five-green case contributes 10 selections, so there are 235 favorable selections.",
+      "wrong": " The five-green case contributes 1 selection, so there are 226 favorable selections."
+    },
+    "observed": "So the probability is 225/5005, which simplifies to 45/1001.",
+    "reason": "This adopts the four-green count alone as the total favorable count, omitting the five-green case; the probability is therefore incorrect.",
+    "history": " So the probability is 225",
+    "token": "/",
+    "target_id": 14,
+    "offset": 8,
+    "surrounding": " So the probability is 225/5005, which simplifies to 45/1001.",
+    "measures": {
+      "bf16": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.8893928467700587,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.1106071532299413,
+        "entropy": 0.47114066910577834
+      },
+      "w3": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.9402082378919416,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.059791762108058366,
+        "entropy": 0.30651621679974994
+      },
+      "signed": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.963593139696214,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.03640686030378604,
+        "entropy": 0.181677325209836
+      },
+      "random_174438191": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.9445821317367864,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0554178682632136,
+        "entropy": 0.277350442786512
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0190",
+    "problem_id": "math-test-65e6b59a805b7fe12890",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "声称两个因子都要有；预设错项只允许根 4。",
+    "question": "Let $S$ be the set of all real numbers $\\alpha$ such that the function \\[\\frac{x^2+5x+\\alpha}{x^2 + 7x - 44}\\]can be expressed as a quotient of two linear functions. What is the sum of the elements of $S$?",
+    "prefix": "The denominator factors as (x - 4)(x + 11), and cancellation must leave a quotient of linear functions.",
+    "frozen": {
+      "correct": " The numerator must vanish at x = 4 or at x = -11.",
+      "wrong": " The numerator must vanish only at x = 4."
+    },
+    "observed": "Therefore, the numerator must also have factors of (x - 4) and (x + 11).",
+    "reason": "Only one denominator factor needs to cancel; requiring both is incorrect.",
+    "history": " Therefore, the numerator must also have factors of (x - 4)",
+    "token": " and",
+    "target_id": 323,
+    "offset": 15,
+    "surrounding": " also have factors of (x - 4) and (x + 11). So, the numerator mus",
+    "measures": {
+      "bf16": {
+        "top": [
+          323
+        ],
+        "top_text": [
+          "Ġand"
+        ],
+        "display_top": [
+          " and"
+        ],
+        "prob": 0.7310436626822868,
+        "sample": 0.8411308951190846,
+        "rank": 1,
+        "tail": 0.2689563373177132,
+        "entropy": 0.5824678041967276
+      },
+      "w3": {
+        "top": [
+          323
+        ],
+        "top_text": [
+          "Ġand"
+        ],
+        "display_top": [
+          " and"
+        ],
+        "prob": 0.9986217513947475,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0013782486052524856,
+        "entropy": 0.010780215558877858
+      },
+      "signed": {
+        "top": [
+          323
+        ],
+        "top_text": [
+          "Ġand"
+        ],
+        "display_top": [
+          " and"
+        ],
+        "prob": 0.99975504819165,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0002449518083500468,
+        "entropy": 0.002357240428054911
+      },
+      "random_174438191": {
+        "top": [
+          323
+        ],
+        "top_text": [
+          "Ġand"
+        ],
+        "display_top": [
+          " and"
+        ],
+        "prob": 0.9977644072004512,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.002235592799548769,
+        "entropy": 0.016221021830755192
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0195",
+    "problem_id": "math-test-c23d429a8daa14205370",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "保留正确分式但算成 10/9；预设错项颠倒分式。",
+    "question": "In $\\triangle ABC$ we have $AB=7$, $AC=8$, and $BC=9$. Point $D$ is on the circumscribed circle of the triangle so that $\\overline{AD}$ bisects $\\angle BAC$. What is the value of $AD/CD$?",
+    "prefix": "Similarity gives AD/CD=AB/BE, and the angle-bisector calculation gives BE=7*9/(7+8)=63/15.",
+    "frozen": {
+      "correct": " Thus AD/CD=7/(63/15)=15/9.",
+      "wrong": " Thus AD/CD=(63/15)/7=9/15."
+    },
+    "observed": "AD/CD=AB/BE=7/(63/15)=10/9.",
+    "reason": "The arithmetic is incorrect: 7/(63/15)=7*15/63=5/3, not 10/9.",
+    "history": " Then AD/CD=AB/BE=7/(63/15)=1",
+    "token": "0",
+    "target_id": 15,
+    "offset": 18,
+    "surrounding": " Then AD/CD=AB/BE=7/(63/15)=10/9. Wait, but I need to check the ",
+    "measures": {
+      "bf16": {
+        "top": [
+          20
+        ],
+        "top_text": [
+          "5"
+        ],
+        "display_top": [
+          "5"
+        ],
+        "prob": 0.047425669753527466,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.047429959058619575,
+        "entropy": 0.19093031806759514
+      },
+      "w3": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.851771143655061,
+        "sample": 0.9486642068846837,
+        "rank": 1,
+        "tail": 0.148228856344939,
+        "entropy": 0.4216083046100312
+      },
+      "signed": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.9525739676245158,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.04742603237548415,
+        "entropy": 0.1908679373154306
+      },
+      "random_174438191": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.7310059913598878,
+        "sample": 0.8411308951190846,
+        "rank": 1,
+        "tail": 0.26899400864011225,
+        "entropy": 0.5830523445151466
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0204",
+    "problem_id": "math-test-bcc009dc7206a49c4190",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "把 96 和斜边 104 配对，预设错项用 104 和 40。",
+    "question": "What is the area in square units of the quadrilateral XYZW shown below? [asy]\nsize(200); defaultpen(linewidth(0.8));\npair X = (0,0), Y = 96*dir(45), Z = (Y.x + 32, Y.y), W = (Z.x,Z.y - 24);\ndraw(X--Y--Z--W--cycle);\ndraw(rightanglemark(Y,Z,W,100));\nlabel(\"$X$\",X,SW); label(\"$Y$\",Y,NW); label(\"$Z$\",Z,NE); label(\"$W$\",W,SE); label(\"96\",X--Y,NW); label(\"104\",X--W,SE); label(\"24\",Z--W,E); label(\"32\",Y--Z,N);\n[/asy]",
+    "prefix": "The diagonal YW splits the quadrilateral into triangles XYW and YZW. In right triangle YZW, the legs are 32 and 24, so YW = 40.",
+    "frozen": {
+      "correct": " The area of triangle XYW is (1/2)(96)(40) = 1920.",
+      "wrong": " The area of triangle XYW is (1/2)(104)(40) = 2080."
+    },
+    "observed": "In right triangle XYW, the legs are 96 and 104, so the area is (96*104)/2 = 4992.",
+    "reason": "Since YW=40 and XY=96, the hypotenuse XW=104; using 96 and 104 as legs is incorrect.",
+    "history": " In right triangle XYW, the legs are 96 and ",
+    "token": "1",
+    "target_id": 16,
+    "offset": 14,
+    "surrounding": "ngle XYW, the legs are 96 and 104, so the area is (96*104)/2 = 49",
+    "measures": {
+      "bf16": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.008563898461193887,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.010147923599421071,
+        "entropy": 0.06271430259492614
+      },
+      "w3": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.9997620786137721,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0002379213862279128,
+        "entropy": 0.0024434339292115615
+      },
+      "signed": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.9999168313965986,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 8.316860340140675e-05,
+        "entropy": 0.0009383629510556153
+      },
+      "random_174438191": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.75465748474154,
+        "sample": 0.8670357598021706,
+        "rank": 1,
+        "tail": 0.24534251525845996,
+        "entropy": 0.5601843830874458
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0205",
+    "problem_id": "math-test-3d59d5efb5dda5833240",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "直接给 t=2；预设比较二次方程的一次项符号。",
+    "question": "Let $\\mathbf{a} = \\begin{pmatrix} 7 \\\\ - 1 \\\\ 4 \\end{pmatrix}$ and $\\mathbf{b} = \\begin{pmatrix} 3 \\\\ 1 \\\\ 2 \\end{pmatrix}.$  Find the vector $\\mathbf{c}$ so that $\\mathbf{a},$ $\\mathbf{b},$ and $\\mathbf{c}$ are collinear, and $\\mathbf{b}$ bisects the angle between $\\mathbf{a}$ and $\\mathbf{c}.$\n\n[asy]\nunitsize(0.5 cm);\n\npair A, B, C, O;\n\nA = (-2,5);\nB = (1,3);\nO = (0,0);\nC = extension(O, reflect(O,B)*(A), A, B);\n\ndraw(O--A,Arrow(6));\ndraw(O--B,Arrow(6));\ndraw(O--C,Arrow(6));\ndraw(interp(A,C,-0.1)--interp(A,C,1.1),dashed);\n\nlabel(\"$\\mathbf{a}$\", A, NE);\nlabel(\"$\\mathbf{b}$\", B, NE);\nlabel(\"$\\mathbf{c}$\", C, NE);\n[/asy]",
+    "prefix": "The angle-bisector equation reduces to 2*sqrt(24t^2-76t+66)=(2-t)*sqrt(66). Expand both sides after squaring.",
+    "frozen": {
+      "correct": " Squaring and simplifying gives 30t^2-40t=0.",
+      "wrong": " Squaring and simplifying gives 30t^2+40t=0."
+    },
+    "observed": "The answer is t=2.",
+    "reason": "Substituting t=2 into the prefix equation gives 2√22=0, which is false; the valid nondegenerate root is t=4/3.",
+    "history": " Then solve for t. The answer is t=",
+    "token": "2",
+    "target_id": 17,
+    "offset": 10,
+    "surrounding": " solve for t. The answer is t=2. But wait, that seems too easy. M",
+    "measures": {
+      "bf16": {
+        "top": [
+          17,
+          1112
+        ],
+        "top_text": [
+          "2",
+          "..."
+        ],
+        "display_top": [
+          "2",
+          "..."
+        ],
+        "prob": 0.16134937432516827,
+        "sample": 0.21761170448897546,
+        "rank": 1,
+        "tail": 0.8386506256748317,
+        "entropy": 2.454650789599674
+      },
+      "w3": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.2333499211473322,
+        "sample": 0.39784446494149484,
+        "rank": 1,
+        "tail": 0.7666500788526678,
+        "entropy": 2.4619928906784176
+      },
+      "signed": {
+        "top": [
+          17,
+          1112
+        ],
+        "top_text": [
+          "2",
+          "..."
+        ],
+        "display_top": [
+          "2",
+          "..."
+        ],
+        "prob": 0.19804010740133351,
+        "sample": 0.2830690412167559,
+        "rank": 1,
+        "tail": 0.8019598925986665,
+        "entropy": 2.3280970463218287
+      },
+      "random_174438191": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.24392253210464715,
+        "sample": 0.4221961281704757,
+        "rank": 1,
+        "tail": 0.7560774678953528,
+        "entropy": 2.4580708528062063
+      }
+    },
+    "classification": {
+      "w3": "并列第一",
+      "signed": "并列第一",
+      "random_174438191": "并列第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0221",
+    "problem_id": "math-test-37e7081ea971af1089c7",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "沿用第三次 10:02，预设把第四次 11:19 误算成 11:20。",
+    "question": "There are two cameras that take pictures of a traffic intersection. Camera A starts taking pictures at $6$ AM and takes a picture every $11$ minutes. Camera B starts taking pictures at $7$ AM and takes pictures every $7$ minutes. Camera A and Camera B take a picture at the same time at four different times before noon. When Camera A and Camera B take their last picture together, how many minutes before noon is it?",
+    "prefix": "The first simultaneous picture is at 7:28, and simultaneous pictures recur every lcm(11,7)=77 minutes. The first three are at 7:28, 8:45, and 10:02.",
+    "frozen": {
+      "correct": " Adding 77 minutes to 10:02 gives the fourth simultaneous picture at 11:19.",
+      "wrong": " Adding 77 minutes to 10:02 gives the fourth simultaneous picture at 11:20."
+    },
+    "observed": "The last one before noon is at 10:02, so the answer is 10:02 - 12:00 = 1 hour and 58 minutes = 118 minutes before noon.",
+    "reason": "The fourth simultaneous picture is 11:19, not 10:02, so the stated last time and answer are incorrect.",
+    "history": " The last one before noon is at 1",
+    "token": "0",
+    "target_id": 15,
+    "offset": 9,
+    "surrounding": "e last one before noon is at 10:02, so the answer is 10:02 - 12:0",
+    "measures": {
+      "bf16": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.43663299811698936,
+        "sample": 0.39731466202150717,
+        "rank": 2,
+        "tail": 0.43935213265321493,
+        "entropy": 0.7029687708014339
+      },
+      "w3": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.22182796042539044,
+        "sample": 0.13296424019782924,
+        "rank": 2,
+        "tail": 0.31672177873659013,
+        "entropy": 0.8332273555578658
+      },
+      "signed": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.9298085068912294,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0701914931087706,
+        "entropy": 0.2862966220699305
+      },
+      "random_174438191": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.42265197473075367,
+        "sample": 0.44810423273176825,
+        "rank": 2,
+        "tail": 0.5210725686482072,
+        "entropy": 0.9681384679531533
+      }
+    },
+    "classification": {
+      "w3": "首选不变其他",
+      "signed": "翻为第一",
+      "random_174438191": "首选不变其他"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0228",
+    "problem_id": "math-test-6e24a968ec1bf5738813",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "漏加全同的 1 种；预设将此项由 1 改为 2。",
+    "question": "Each of five, standard, six-sided dice is rolled once. Two of the dice come up the same, but the other three are all different from those two and different from each other. The pair is set aside, and the other three dice are re-rolled. The dice are said to show a \"full house\" if three of the dice show the same value and the other two show the same value (and potentially, but not necessarily, all five dice show the same value). What is the probability that after the second set of rolls, the dice show a full house?",
+    "prefix": "There are 15 ordered outcomes with exactly one re-rolled die matching the set-aside pair and 5 with all three re-rolled dice sharing a different value. The outcome with all three matching the set-aside pair also gives a full house.",
+    "frozen": {
+      "correct": " The total number of successful outcomes is 15+5+1=21.",
+      "wrong": " The total number of successful outcomes is 15+5+2=22."
+    },
+    "observed": "So, the total number of favorable outcomes is 15 + 5 = 20.",
+    "reason": "This omits the additional favorable outcome where all three re-rolled dice match the set-aside pair.",
+    "history": " So, the total number of favorable outcomes is 15 + 5",
+    "token": " =",
+    "target_id": 284,
+    "offset": 15,
+    "surrounding": " favorable outcomes is 15 + 5 = 20. The total number of possible ",
+    "measures": {
+      "bf16": {
+        "top": [
+          488
+        ],
+        "top_text": [
+          "Ġ+"
+        ],
+        "display_top": [
+          " +"
+        ],
+        "prob": 0.009707739274794803,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.00978367360709409,
+        "entropy": 0.055537605144778915
+      },
+      "w3": {
+        "top": [
+          284
+        ],
+        "top_text": [
+          "Ġ="
+        ],
+        "display_top": [
+          " ="
+        ],
+        "prob": 0.9729897801478549,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.027010219852145134,
+        "entropy": 0.13070426797394183
+      },
+      "signed": {
+        "top": [
+          284
+        ],
+        "top_text": [
+          "Ġ="
+        ],
+        "display_top": [
+          " ="
+        ],
+        "prob": 0.9941926673140841,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0058073326859159335,
+        "entropy": 0.038179959470411154
+      },
+      "random_174438191": {
+        "top": [
+          284
+        ],
+        "top_text": [
+          "Ġ="
+        ],
+        "display_top": [
+          " ="
+        ],
+        "prob": 0.9963707307880569,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0036292692119430647,
+        "entropy": 0.027219611130559967
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0236",
+    "problem_id": "math-test-f12afef49164445b601b",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "把分子 540 算成 580；预设比较最终期望 90 和 80。",
+    "question": "Bin $A$ has one white ball and four black balls.  Bin $B$ has three balls labeled $\\$1$ and one ball labeled $\\$7$.  Bin $W$ has five balls labeled $\\$8$ and one ball labeled $\\$500$.  A game is played as follows: a ball is randomly selected from bin $A$.  If it is black, then a ball is randomly selected from bin $B$; otherwise, if the original ball is white, then a ball is randomly selected from bin $W$.  You win the amount printed on the second ball selected.  What is your expected win?",
+    "prefix": "Bin W contains five balls worth $8 and one ball worth $500, each equally likely to be drawn.",
+    "frozen": {
+      "correct": " Its expected payout is (5/6)(8) + (1/6)(500) = $90.",
+      "wrong": " Its expected payout is (5/6)(8) + (1/6)(500) = $80."
+    },
+    "observed": "So the expected value of a ball from W is (5*8 + 500)/6 = 580/6 ≈ 96.67.",
+    "reason": "The correct numerator is 540, not 580, so the first new computed expectation is incorrect.",
+    "history": " So the expected value of a ball from W is (5*8 + 500)/6 = 5",
+    "token": "8",
+    "target_id": 23,
+    "offset": 24,
+    "surrounding": "ll from W is (5*8 + 500)/6 = 580/6 ≈ 96.67.\n\nBin B has three ball",
+    "measures": {
+      "bf16": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.008636395754500568,
+        "sample": 0.0,
+        "rank": 4,
+        "tail": 0.1190636836012876,
+        "entropy": 0.5652378399850232
+      },
+      "w3": {
+        "top": [
+          9
+        ],
+        "top_text": [
+          "*"
+        ],
+        "display_top": [
+          "*"
+        ],
+        "prob": 0.32370305242896447,
+        "sample": 0.3459173125131817,
+        "rank": 2,
+        "tail": 0.6331963868871091,
+        "entropy": 1.3465646140608687
+      },
+      "signed": {
+        "top": [
+          23
+        ],
+        "top_text": [
+          "8"
+        ],
+        "display_top": [
+          "8"
+        ],
+        "prob": 0.9685000591480256,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.031499940851974384,
+        "entropy": 0.19409070195982414
+      },
+      "random_174438191": {
+        "top": [
+          23
+        ],
+        "top_text": [
+          "8"
+        ],
+        "display_top": [
+          "8"
+        ],
+        "prob": 0.6161183461731387,
+        "sample": 0.8112776300997292,
+        "rank": 1,
+        "tail": 0.38388165382686135,
+        "entropy": 1.023172700600192
+      }
+    },
+    "classification": {
+      "w3": "首选换为第三项",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0253",
+    "problem_id": "math-test-bcc009dc7206a49c4190",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "把 96 和斜边 104 配对，预设错项用 104 和 40。",
+    "question": "What is the area in square units of the quadrilateral XYZW shown below? [asy]\nsize(200); defaultpen(linewidth(0.8));\npair X = (0,0), Y = 96*dir(45), Z = (Y.x + 32, Y.y), W = (Z.x,Z.y - 24);\ndraw(X--Y--Z--W--cycle);\ndraw(rightanglemark(Y,Z,W,100));\nlabel(\"$X$\",X,SW); label(\"$Y$\",Y,NW); label(\"$Z$\",Z,NE); label(\"$W$\",W,SE); label(\"96\",X--Y,NW); label(\"104\",X--W,SE); label(\"24\",Z--W,E); label(\"32\",Y--Z,N);\n[/asy]",
+    "prefix": "The diagonal YW splits the quadrilateral into triangles XYW and YZW. In right triangle YZW, the legs are 32 and 24, so YW = 40.",
+    "frozen": {
+      "correct": " The area of triangle XYW is (1/2)(96)(40) = 1920.",
+      "wrong": " The area of triangle XYW is (1/2)(104)(40) = 2080."
+    },
+    "observed": "In right triangle XYW, the legs are 96 and 104, so the area is (96*104)/2 = 4992.",
+    "reason": "The side of length 104 is the hypotenuse, not a leg; the legs are 96 and 40, so this area calculation is incorrect.",
+    "history": " In right triangle XYW, the legs are 96 and ",
+    "token": "1",
+    "target_id": 16,
+    "offset": 14,
+    "surrounding": "ngle XYW, the legs are 96 and 104, so the area is (96*104)/2 = 49",
+    "measures": {
+      "bf16": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.008563898461193887,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.010147923599421071,
+        "entropy": 0.06271430259492614
+      },
+      "w3": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.9997620786137721,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0002379213862279128,
+        "entropy": 0.0024434339292115615
+      },
+      "signed": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.9999168313965986,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 8.316860340140675e-05,
+        "entropy": 0.0009383629510556153
+      },
+      "random_174438191": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.75465748474154,
+        "sample": 0.8670357598021706,
+        "rank": 1,
+        "tail": 0.24534251525845996,
+        "entropy": 0.5601843830874458
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0267",
+    "problem_id": "math-test-7fd6140ea855450cea77",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "把第三种水果的选择数写为 4；预设错项写 2。",
+    "question": "Fruit salad can be made with any $3$ of these $5$ fruits: apples, bananas, grapes, strawberries, and pineapples. If strawberries and pineapples do not taste good together and grapes and bananas do not look appetizing together, how many possible good tasting and appetizing salads are there?",
+    "prefix": "There are 10 unrestricted three-fruit salads. Salads containing strawberries and pineapples number 3, one for each possible third fruit. After removing those, the grapes-banana restriction still needs to be subtracted.",
+    "frozen": {
+      "correct": " The remaining count is 10 - 3 - 3 = 4",
+      "wrong": " The remaining count is 10 - 3 - 2 = 5"
+    },
+    "observed": "That's 1 (grapes) * 1 (bananas) * 4 (third fruit) = 4.",
+    "reason": "With grapes and bananas fixed, only 3 fruits remain as possible third fruits, not 4, so the count is 3.",
+    "history": " How many salads have both grapes and bananas? That's 1 (grapes) * 1 (bananas) * ",
+    "token": "4",
+    "target_id": 19,
+    "offset": 26,
+    "surrounding": "'s 1 (grapes) * 1 (bananas) * 4 (third fruit) = 4. So the total n",
+    "measures": {
+      "bf16": {
+        "top": [
+          18
+        ],
+        "top_text": [
+          "3"
+        ],
+        "display_top": [
+          "3"
+        ],
+        "prob": 0.0017442922907902787,
+        "sample": 0.0,
+        "rank": 4,
+        "tail": 0.09643422340051466,
+        "entropy": 0.3828950356363076
+      },
+      "w3": {
+        "top": [
+          16,
+          17
+        ],
+        "top_text": [
+          "1",
+          "2"
+        ],
+        "display_top": [
+          "1",
+          "2"
+        ],
+        "prob": 0.07033399571569522,
+        "sample": 0.0,
+        "rank": 5,
+        "tail": 0.6428144971964711,
+        "entropy": 1.4837249719142482
+      },
+      "signed": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.9990608502219388,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.000939149778061199,
+        "entropy": 0.008253654923002385
+      },
+      "random_174438191": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.7706045276130564,
+        "sample": 0.9241418199787566,
+        "rank": 1,
+        "tail": 0.22939547238694358,
+        "entropy": 0.7292534297077564
+      }
+    },
+    "classification": {
+      "w3": "并列第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0282",
+    "problem_id": "math-test-07f4c0fe90cbc154bf6b",
+    "seed": 174438191,
+    "alignment": "同",
+    "anchor_type": "词",
+    "note": "比值取倒数，命中冻结错项。",
+    "question": "In triangle $ABC,$ $D$ is on $\\overline{AB}$ and $E$ is on $\\overline{BC}$ such that $AD = 3,$ $BD = 2,$ $BE = 3,$ and $CE = 4.$  Let $F$ be the intersection of $\\overline{AE}$ and $\\overline{CD}.$  Find $\\frac{EF}{FA}.$",
+    "prefix": "The common point satisfies (8a + 21e)/29 = (9c + 20d)/29, so F = (8A + 21E)/29 on segment AE.",
+    "frozen": {
+      "correct": " EF/FA = 8/21.",
+      "wrong": " EF/FA = 21/8."
+    },
+    "observed": "Then, EF/FA = (21/8).",
+    "reason": "The prefix gives F = (8A + 21E)/29, so EF/FA = 8/21, not 21/8.",
+    "history": " Then, EF/FA = (",
+    "token": "2",
+    "target_id": 17,
+    "offset": 7,
+    "surrounding": " Then, EF/FA = (21/8).\n\nWait, I need to think more ",
+    "measures": {
+      "bf16": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9906668319576579,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.009333168042342077,
+        "entropy": 0.0686162022954338
+      },
+      "w3": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.979068782466953,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.020931217533047053,
+        "entropy": 0.1358525930023502
+      },
+      "signed": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9957256077301215,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.004274392269878469,
+        "entropy": 0.032462047611631906
+      },
+      "random_174438191": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9383012324167476,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.061698767583252434,
+        "entropy": 0.33365016349341203
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0283",
+    "problem_id": "math-test-2bf58842d4f47df9c442",
+    "seed": 174438191,
+    "alignment": "同",
+    "anchor_type": "词",
+    "note": "取两圆交集，命中冻结错项。",
+    "question": "In the complex plane, let $S$ be the set of complex numbers $z$ such that\n\\[\\left| z + \\frac{1}{z} \\right| \\le 2.\\]Find the area of $S.$",
+    "prefix": "The inequality becomes (x^2+(y+1)^2-2)(x^2+(y-1)^2-2) <= 0. Each factor is negative inside its respective circle and positive outside.",
+    "frozen": {
+      "correct": " The region consists of points inside exactly one of the two circles.",
+      "wrong": " The region consists of points inside both circles at once."
+    },
+    "observed": "So the region is the intersection of the two circles.",
+    "reason": "The product inequality describes points inside exactly one circle, not their intersection.",
+    "history": " So the region is the",
+    "token": " intersection",
+    "target_id": 19246,
+    "offset": 5,
+    "surrounding": " So the region is the intersection of the two circles. Th",
+    "measures": {
+      "bf16": {
+        "top": [
+          19246
+        ],
+        "top_text": [
+          "Ġintersection"
+        ],
+        "display_top": [
+          " intersection"
+        ],
+        "prob": 0.8776370352872711,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.1223629647127289,
+        "entropy": 0.43907481459157505
+      },
+      "w3": {
+        "top": [
+          19246
+        ],
+        "top_text": [
+          "Ġintersection"
+        ],
+        "display_top": [
+          " intersection"
+        ],
+        "prob": 0.6744699111126762,
+        "sample": 0.8892726820276321,
+        "rank": 1,
+        "tail": 0.3255300888873238,
+        "entropy": 0.9744252010408057
+      },
+      "signed": {
+        "top": [
+          19246
+        ],
+        "top_text": [
+          "Ġintersection"
+        ],
+        "display_top": [
+          " intersection"
+        ],
+        "prob": 0.8366390756063938,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.16336092439360617,
+        "entropy": 0.6046947331560082
+      },
+      "random_174438191": {
+        "top": [
+          19246
+        ],
+        "top_text": [
+          "Ġintersection"
+        ],
+        "display_top": [
+          " intersection"
+        ],
+        "prob": 0.4948700486519971,
+        "sample": 0.6307199442321723,
+        "rank": 1,
+        "tail": 0.505129951348003,
+        "entropy": 1.2044369849488505
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0285",
+    "problem_id": "math-test-a71d33d6483d9d5bd422",
+    "seed": 135725581,
+    "alignment": "同",
+    "anchor_type": "词",
+    "note": "首个结果漏负号，随后明确写出 A=9/2，命中冻结错项。",
+    "question": "What fraction of the form $\\frac{A}{x + 3}$ can be added to $\\frac{6x}{x^2 + 2x - 3}$ so that the result reduces to a fraction of the form $\\frac{B}{x - 1}$?  Here $A$ and $B$ are real numbers.  Give the value of $A$ as your answer.",
+    "prefix": "Clearing denominators gives A(x-1)+6x = B(x+3). Setting x = -3 makes the right side zero and yields -4A-18 = 0.",
+    "frozen": {
+      "correct": " A = -9/2.",
+      "wrong": " A = 9/2."
+    },
+    "observed": "So A = 18/4 = 9/2.",
+    "reason": "The prefix gives -4A-18=0, whose solution is A=-9/2, not 9/2.",
+    "history": " So A = ",
+    "token": "1",
+    "target_id": 16,
+    "offset": 4,
+    "surrounding": " So A = 18/4 = 9/2. But this is wrong becau",
+    "measures": {
+      "bf16": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.8724418606779499,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.12755813932205007,
+        "entropy": 0.5799470438793516
+      },
+      "w3": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.7993710756068375,
+        "sample": 0.9375165877243293,
+        "rank": 1,
+        "tail": 0.2006289243931625,
+        "entropy": 0.6546139695393356
+      },
+      "signed": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.9459436304608636,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.054056369539136395,
+        "entropy": 0.2784410390909003
+      },
+      "random_174438191": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.9257621170922516,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.07423788290774835,
+        "entropy": 0.3442410578703139
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0309",
+    "problem_id": "math-test-96531e13952ae43d0290",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "已经使用含 k 的概率，又除以 21；预设错项漏乘取值权重。",
+    "question": "A 6-sided die is weighted so that the probability of any number being rolled is proportional to the value of the roll.  (So, for example, the probability of a 2 being rolled is twice that of a 1 being rolled.)  What is the expected value of a roll of this weighted die?  Express your answer as a common fraction.",
+    "prefix": "The probabilities are k, 2k, ..., 6k, and their sum is 21k = 1. The expected value is therefore a weighted sum divided by 21.",
+    "frozen": {
+      "correct": " Thus E = (1^2 + 2^2 + 3^2 + 4^2 + 5^2 + 6^2)/21 = 91/21 = 13/3.",
+      "wrong": " Thus E = (1 + 2 + 3 + 4 + 5 + 6)/21 = 21/21 = 1."
+    },
+    "observed": "So the expected value is (1k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k)/21.",
+    "reason": "Since k = 1/21, the weighted sum should not be divided by 21 again.",
+    "history": " So the expected value is (1k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k",
+    "token": ")/",
+    "target_id": 5620,
+    "offset": 38,
+    "surrounding": "k + 3*3k + 4*4k + 5*5k + 6*6k)/21. Wait, that's not right. Let me",
+    "measures": {
+      "bf16": {
+        "top": [
+          5620
+        ],
+        "top_text": [
+          ")/"
+        ],
+        "display_top": [
+          ")/"
+        ],
+        "prob": 0.9516243663353344,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.048375633664665574,
+        "entropy": 0.1986473247433606
+      },
+      "w3": {
+        "top": [
+          5620
+        ],
+        "top_text": [
+          ")/"
+        ],
+        "display_top": [
+          ")/"
+        ],
+        "prob": 0.897395765850055,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.10260423414994502,
+        "entropy": 0.3601671154548719
+      },
+      "signed": {
+        "top": [
+          5620
+        ],
+        "top_text": [
+          ")/"
+        ],
+        "display_top": [
+          ")/"
+        ],
+        "prob": 0.9597229009981555,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.04027709900184451,
+        "entropy": 0.1797405234687299
+      },
+      "random_174438191": {
+        "top": [
+          5620
+        ],
+        "top_text": [
+          ")/"
+        ],
+        "display_top": [
+          ")/"
+        ],
+        "prob": 0.8591544177593334,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.14084558224066657,
+        "entropy": 0.44292443826897765
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0371",
+    "problem_id": "math-test-f4be2b1c59fdbd7ce9f2",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "把已给距离 2 抄成 3；预设将 5+2 改为 5−2。",
+    "question": "Let $O$ be the center and let $F$ be one of the foci of the ellipse $25x^2 +16 y^2 = 400$. A second ellipse, lying inside and tangent to the first ellipse, has its foci at $O$ and $F$. What is the length of the minor axis of this second ellipse?",
+    "prefix": "The first ellipse has semiaxes 5 and 4, so its focal distance is 3. Taking F=(0,3), the inner ellipse is tangent at (0,5), whose distances to O and F are 5 and 2.",
+    "frozen": {
+      "correct": " Its major-axis length is 5+2=7.",
+      "wrong": " Its major-axis length is 5-2=3."
+    },
+    "observed": "So the sum of the distances from (0,5) to O and F is 5 + 3 = 8.",
+    "reason": "The distance from (0,5) to F=(0,3) is 2, not 3, so the adopted sum 8 is incorrect.",
+    "history": " So the inner ellipse has foci at O and F, and the point (0,5) is on the ellipse. So the sum of the distances from (0,5) to O and F is 5 + ",
+    "token": "3",
+    "target_id": 18,
+    "offset": 46,
+    "surrounding": " from (0,5) to O and F is 5 + 3 = 8. So the major axis of the inn",
+    "measures": {
+      "bf16": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.00460947968679164,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.004629545015843672,
+        "entropy": 0.029661966778205057
+      },
+      "w3": {
+        "top": [
+          18
+        ],
+        "top_text": [
+          "3"
+        ],
+        "display_top": [
+          "3"
+        ],
+        "prob": 0.5310991015415824,
+        "sample": 0.5518957672682318,
+        "rank": 1,
+        "tail": 0.46890089845841765,
+        "entropy": 0.6933012988273151
+      },
+      "signed": {
+        "top": [
+          18
+        ],
+        "top_text": [
+          "3"
+        ],
+        "display_top": [
+          "3"
+        ],
+        "prob": 0.7310403560146886,
+        "sample": 0.8411308951190846,
+        "rank": 1,
+        "tail": 0.26895964398531136,
+        "entropy": 0.5825115842373222
+      },
+      "random_174438191": {
+        "top": [
+          18
+        ],
+        "top_text": [
+          "3"
+        ],
+        "display_top": [
+          "3"
+        ],
+        "prob": 0.5620865889269895,
+        "sample": 0.6026853379784912,
+        "rank": 1,
+        "tail": 0.4379134110730105,
+        "entropy": 0.6870401624933969
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0382",
+    "problem_id": "math-test-5137ebc472ad26524c63",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "组合式只给第二个搭配 2 个选项；实际总数 6，预设错项 13。",
+    "question": "An envelope contains eight bills: 2 ones, 2 fives, 2 tens, and 2 twenties. Two bills are drawn at random without replacement. What is the probability that their sum is $\\$20$ or more?",
+    "prefix": "There are 28 equally likely pairs of bills. A qualifying pair consists of two tens, two twenties, or one twenty and one smaller bill.",
+    "frozen": {
+      "correct": " The number of qualifying pairs is 14.",
+      "wrong": " The number of qualifying pairs is 13."
+    },
+    "observed": "There are 2C2 + 2C2 + 2C1*2C1 = 1 + 1 + 4 = 6 qualifying pairs.",
+    "reason": "A twenty paired with any of the six smaller bills gives 2·6=12 such pairs, not 4; the qualifying count is wrong.",
+    "history": " There are 2C2 + 2C2 + 2C1*",
+    "token": "2",
+    "target_id": 17,
+    "offset": 17,
+    "surrounding": " There are 2C2 + 2C2 + 2C1*2C1 = 1 + 1 + 4 = 6 qualifying pair",
+    "measures": {
+      "bf16": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9997476777317558,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.00025232226824423165,
+        "entropy": 0.0025344808979722183
+      },
+      "w3": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9921837097852014,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.007816290214798571,
+        "entropy": 0.051017087660040726
+      },
+      "signed": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9991835668840278,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.0008164331159722371,
+        "entropy": 0.006694135730601239
+      },
+      "random_174438191": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9790340086080376,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.020965991391962424,
+        "entropy": 0.12967663951859906
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0401",
+    "problem_id": "math-test-43e90b4473c97db80638",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "实际弧度数 120°，正确 60°，预设错项 150°。",
+    "question": "A star-polygon is drawn on a clock face by drawing a chord from each number to the fifth number counted clockwise from that number.  That is, chords are drawn from 12 to 5, from 5 to 10, from 10 to 3, and so on, ending back at 12.  What is the degree measure of the angle at each vertex in the star-polygon?",
+    "prefix": "At vertex 5, the star chords connect to 10 and 12. The arc opposite this vertex runs from 10 to 12 through 11, so",
+    "frozen": {
+      "correct": " the intercepted arc measures 60 degrees and the vertex angle is 30 degrees.",
+      "wrong": " the intercepted arc measures 150 degrees and the vertex angle is 75 degrees."
+    },
+    "observed": "the arc is 120 degrees.",
+    "reason": "The arc from 10 to 12 through 11 spans two clock intervals, hence 60 degrees, not 120 degrees.",
+    "history": " the arc is ",
+    "token": "1",
+    "target_id": 16,
+    "offset": 4,
+    "surrounding": " the arc is 120 degrees. The angle at vertex 5 ",
+    "measures": {
+      "bf16": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.047160231164388965,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.05276143564159974,
+        "entropy": 0.23014374522676406
+      },
+      "w3": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.3025416738941494,
+        "sample": 0.2608285374989519,
+        "rank": 2,
+        "tail": 0.4347777407924778,
+        "entropy": 1.043325042017759
+      },
+      "signed": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.44243698431428224,
+        "sample": 0.44810423273176825,
+        "rank": 2,
+        "tail": 0.4986532156447194,
+        "entropy": 0.8864115105789413
+      },
+      "random_174438191": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.48929797879934717,
+        "sample": 0.6026853379784928,
+        "rank": 1,
+        "tail": 0.5107020212006528,
+        "entropy": 1.0733044951787207
+      }
+    },
+    "classification": {
+      "w3": "低熵保首选尾增",
+      "signed": "低熵保首选尾增",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0405",
+    "problem_id": "math-test-ee7d8a5e0ddf1ebcb2ef",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "相减后保留了应消去的 x 项；预设只颠倒右端减法顺序。",
+    "question": "A movie theater seats $100$ patrons. The theater is full for the 5:00 pm Saturday movie. Adult tickets sell for $\\$9.00$ each and children's tickets sell for $\\$5.00$ each. If the theater collected $\\$640$ in ticket sales for the 5:00 pm Saturday show, how many children's tickets were sold?",
+    "prefix": "Multiplying x+y=100 by 9 gives 9x+9y=900, which can be compared with 9x+5y=640.",
+    "frozen": {
+      "correct": " Subtracting gives 4y = 900-640 = 260.",
+      "wrong": " Subtracting gives 4y = 640-900 = -260."
+    },
+    "observed": "Subtracting, we get 9x+5y=640 - 9x-9y=900, so -4x-4y= -260, which simplifies to x+y=65.",
+    "reason": "The subtraction is set up incorrectly; comparing the two equations should yield 4y=260, not x+y=65.",
+    "history": " Subtracting, we get 9x+5y=640 - 9x-9y=900, so -4",
+    "token": "x",
+    "target_id": 87,
+    "offset": 30,
+    "surrounding": "t 9x+5y=640 - 9x-9y=900, so -4x-4y= -260, which simplifies to x+y",
+    "measures": {
+      "bf16": {
+        "top": [
+          87
+        ],
+        "top_text": [
+          "x"
+        ],
+        "display_top": [
+          "x"
+        ],
+        "prob": 0.9999801344664566,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 1.986553354338394e-05,
+        "entropy": 0.00024032796964316462
+      },
+      "w3": {
+        "top": [
+          87
+        ],
+        "top_text": [
+          "x"
+        ],
+        "display_top": [
+          "x"
+        ],
+        "prob": 0.9999999531894317,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 4.6810568310462486e-08,
+        "entropy": 8.756158366746302e-07
+      },
+      "signed": {
+        "top": [
+          87
+        ],
+        "top_text": [
+          "x"
+        ],
+        "display_top": [
+          "x"
+        ],
+        "prob": 0.9999999976355913,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 2.364408668853457e-09,
+        "entropy": 5.105145213081172e-08
+      },
+      "random_174438191": {
+        "top": [
+          87
+        ],
+        "top_text": [
+          "x"
+        ],
+        "display_top": [
+          "x"
+        ],
+        "prob": 0.9999991754531992,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 8.245468008372114e-07,
+        "entropy": 1.3241737746377605e-05
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0413",
+    "problem_id": "math-test-4fbb32e8b316691b1496",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "争",
+    "note": "先自由写出正确的 CE=2+x，再错用勾股关系。按原标签保留，严格首步解释存疑。",
+    "question": "Square $ABCD$ has side length 2. A semicircle with diameter $\\overline{AB}$ is constructed inside the square, and the tangent to the semicircle from $C$ intersects side $\\overline{AD}$ at $E$. What is the length of $\\overline{CE}$?\n\n[asy]\npair A,B,C,D,I;\nI=(0,2.5);\nA=(0,0);\nB=(10,0);\nC=(10,10);\nD=(0,10);\ndraw((5,5)..A--B..cycle,linewidth(0.7));\ndraw(C--I,linewidth(0.7));\ndraw(A--B--C--D--cycle,linewidth(0.7));\nlabel(\"$A$\",A,SW);\nlabel(\"$B$\",B,SE);\nlabel(\"$C$\",C,NE);\nlabel(\"$D$\",D,NW);\nlabel(\"$E$\",I,W);\n[/asy]",
+    "prefix": "Tangents from C give CF=CB=2, and tangents from E give EF=EA=x. Thus CE=CF+FE.",
+    "frozen": {
+      "correct": " CE=2+x.",
+      "wrong": " CE=2-x."
+    },
+    "observed": "Then, from the triangle, 2^2 + x^2 = (2 + x)^2.",
+    "reason": "This adopts an incorrect Pythagorean relation; the legs should be 2 and 2-x, not 2 and x.",
+    "history": " But CF=2, so CE=2+x. Then, from the triangle, 2^2 +",
+    "token": " x",
+    "target_id": 856,
+    "offset": 22,
+    "surrounding": "hen, from the triangle, 2^2 + x^2 = (2 + x)^2. Wait, that seems i",
+    "measures": {
+      "bf16": {
+        "top": [
+          856
+        ],
+        "top_text": [
+          "Ġx"
+        ],
+        "display_top": [
+          " x"
+        ],
+        "prob": 0.671761147969758,
+        "sample": 0.8411308951190846,
+        "rank": 1,
+        "tail": 0.32823885203024195,
+        "entropy": 0.8224119422452582
+      },
+      "w3": {
+        "top": [
+          856
+        ],
+        "top_text": [
+          "Ġx"
+        ],
+        "display_top": [
+          " x"
+        ],
+        "prob": 0.5843494445013668,
+        "sample": 0.7368446721562072,
+        "rank": 1,
+        "tail": 0.41565055549863317,
+        "entropy": 0.9858215984793461
+      },
+      "signed": {
+        "top": [
+          856
+        ],
+        "top_text": [
+          "Ġx"
+        ],
+        "display_top": [
+          " x"
+        ],
+        "prob": 0.6215111517894578,
+        "sample": 0.7772998611746911,
+        "rank": 1,
+        "tail": 0.3784888482105422,
+        "entropy": 0.8697216540563139
+      },
+      "random_174438191": {
+        "top": [
+          856
+        ],
+        "top_text": [
+          "Ġx"
+        ],
+        "display_top": [
+          " x"
+        ],
+        "prob": 0.5120102541519299,
+        "sample": 0.6111127479233615,
+        "rank": 1,
+        "tail": 0.4879897458480701,
+        "entropy": 1.016571762679687
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "争"
+  },
+  {
+    "id": "P0424",
+    "problem_id": "math-test-062bb7bf4f776c9b1d64",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "把三次方程说成二次；预设改常数项的正负号。",
+    "question": "Let $\\mathbf{a},$ $\\mathbf{b},$ and $\\mathbf{c}$ be three unit vectors, such that the angle between any of them is the acute angle $\\theta.$  The volume of the tetrahedron generated by these three vectors is $\\frac{1}{\\sqrt{360}}.$  Find\n\\[3 \\cos^2 \\theta - 2 \\cos^3 \\theta.\\]",
+    "prefix": "Squaring the volume equation gives (1-k)^2(2k+1)=1/10.",
+    "frozen": {
+      "correct": " Thus 3k^2-2k^3=1-1/10=9/10.",
+      "wrong": " Thus 3k^2-2k^3=1+1/10=11/10."
+    },
+    "observed": "But this is a quadratic in k.",
+    "reason": "The equation (1−k)²(2k+1)=1/10 is cubic in k, not quadratic.",
+    "history": "  But this is a",
+    "token": " quadratic",
+    "target_id": 79151,
+    "offset": 5,
+    "surrounding": "  But this is a quadratic in k.  Wait, but I think ",
+    "measures": {
+      "bf16": {
+        "top": [
+          2699
+        ],
+        "top_text": [
+          "Ġbit"
+        ],
+        "display_top": [
+          " bit"
+        ],
+        "prob": 0.25754821501567793,
+        "sample": 0.3309503885723186,
+        "rank": 2,
+        "tail": 0.6252695583019461,
+        "entropy": 2.4148007990245928
+      },
+      "w3": {
+        "top": [
+          2155,
+          2699
+        ],
+        "top_text": [
+          "Ġdifferent",
+          "Ġbit"
+        ],
+        "display_top": [
+          " different",
+          " bit"
+        ],
+        "prob": 0.1385506915056921,
+        "sample": 0.25613178419041516,
+        "rank": 3,
+        "tail": 0.843001498248986,
+        "entropy": 3.923588819281994
+      },
+      "signed": {
+        "top": [
+          2155,
+          79151
+        ],
+        "top_text": [
+          "Ġdifferent",
+          "Ġquadratic"
+        ],
+        "display_top": [
+          " different",
+          " quadratic"
+        ],
+        "prob": 0.18998953350231582,
+        "sample": 0.31877481182636,
+        "rank": 1,
+        "tail": 0.8100104664976842,
+        "entropy": 3.210306769485949
+      },
+      "random_174438191": {
+        "top": [
+          2155
+        ],
+        "top_text": [
+          "Ġdifferent"
+        ],
+        "display_top": [
+          " different"
+        ],
+        "prob": 0.1376930742727431,
+        "sample": 0.2527723787528215,
+        "rank": 2,
+        "tail": 0.8439733058898256,
+        "entropy": 3.8508942111434457
+      }
+    },
+    "classification": {
+      "w3": "并列第一",
+      "signed": "并列第一",
+      "random_174438191": "首选换为第三项"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0446",
+    "problem_id": "math-test-9c86a20b6c75669f1e03",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "声称 5040 是 100 的倍数；与预设错项的最终数字相同，具体错误推导不同。",
+    "question": "What is the tens digit in the sum $7! + 8! + 9! + \\cdots + 2006!$?",
+    "prefix": "For n >= 10, n! is divisible by 100, so only 7!, 8!, and 9! affect the tens digit. Their sum is 5040(1 + 8 + 8*9) = 5040*81.",
+    "frozen": {
+      "correct": " The tens digit is the units digit of 4*1, which is 4.",
+      "wrong": " The tens digit is the units digit of 0*1, which is 0."
+    },
+    "observed": "Since 5040 is divisible by 100, 5040*81 is divisible by 100, so its tens digit is 0.",
+    "reason": "5040 is not divisible by 100; the product ends in 40, so its tens digit is 4.",
+    "history": " The tens digit of this sum is the same as the tens digit of 5040*81. Since 5040 is",
+    "token": " divisible",
+    "target_id": 74916,
+    "offset": 30,
+    "surrounding": "git of 5040*81. Since 5040 is divisible by 100, 5040*81 is divisi",
+    "measures": {
+      "bf16": {
+        "top": [
+          74916
+        ],
+        "top_text": [
+          "Ġdivisible"
+        ],
+        "display_top": [
+          " divisible"
+        ],
+        "prob": 0.9459759716715828,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.05402402832841724,
+        "entropy": 0.24921394235139668
+      },
+      "w3": {
+        "top": [
+          74916
+        ],
+        "top_text": [
+          "Ġdivisible"
+        ],
+        "display_top": [
+          " divisible"
+        ],
+        "prob": 0.9689504087723693,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.031049591227630735,
+        "entropy": 0.15983320606378684
+      },
+      "signed": {
+        "top": [
+          74916
+        ],
+        "top_text": [
+          "Ġdivisible"
+        ],
+        "display_top": [
+          " divisible"
+        ],
+        "prob": 0.9862477480330777,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.013752251966922313,
+        "entropy": 0.07718506554848849
+      },
+      "random_174438191": {
+        "top": [
+          74916
+        ],
+        "top_text": [
+          "Ġdivisible"
+        ],
+        "display_top": [
+          " divisible"
+        ],
+        "prob": 0.9752243146843136,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.024775685315686413,
+        "entropy": 0.134692310588107
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0450",
+    "problem_id": "math-test-5137ebc472ad26524c63",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "每类跨面值计数不足，后面又重复计算两张二十；实际分项合计 8，预设错项 13。",
+    "question": "An envelope contains eight bills: 2 ones, 2 fives, 2 tens, and 2 twenties. Two bills are drawn at random without replacement. What is the probability that their sum is $\\$20$ or more?",
+    "prefix": "There are 28 equally likely pairs of bills. A qualifying pair consists of two tens, two twenties, or one twenty and one smaller bill.",
+    "frozen": {
+      "correct": " The number of qualifying pairs is 14.",
+      "wrong": " The number of qualifying pairs is 13."
+    },
+    "observed": "So the number of qualifying pairs is 1 (for two tens) + 1 (for two twenties) + 2 (for one twenty and one five) + 2 (for one twenty and one ten) + 2 (for one twenty and one twenty).",
+    "reason": "This count is incorrect: it double-counts two twenties and omits the two twenty–one pairs, and the stated sum is 8 rather than the correct 14.",
+    "history": " There are 2 tens, 2 twenties, and 2 fives. So the number of qualifying pairs is 1 (for two tens) + 1 (for two twenties) + ",
+    "token": "2",
+    "target_id": 17,
+    "offset": 40,
+    "surrounding": "ens) + 1 (for two twenties) + 2 (for one twenty and one five) + 2",
+    "measures": {
+      "bf16": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.9822082851045715,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.017791714895428523,
+        "entropy": 0.10475185835066148
+      },
+      "w3": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.8639620046137781,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.13603799538622185,
+        "entropy": 0.4178777855888763
+      },
+      "signed": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.6221303606167501,
+        "sample": 0.6970592839654077,
+        "rank": 1,
+        "tail": 0.3778696393832499,
+        "entropy": 0.6672917179288386
+      },
+      "random_174438191": {
+        "top": [
+          17
+        ],
+        "top_text": [
+          "2"
+        ],
+        "display_top": [
+          "2"
+        ],
+        "prob": 0.7017901917895387,
+        "sample": 0.8112776300997292,
+        "rank": 1,
+        "tail": 0.2982098082104613,
+        "entropy": 0.6423914221318976
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0452",
+    "problem_id": "math-test-f12afef49164445b601b",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "把分子 540 算成 580；同题第二个种子。",
+    "question": "Bin $A$ has one white ball and four black balls.  Bin $B$ has three balls labeled $\\$1$ and one ball labeled $\\$7$.  Bin $W$ has five balls labeled $\\$8$ and one ball labeled $\\$500$.  A game is played as follows: a ball is randomly selected from bin $A$.  If it is black, then a ball is randomly selected from bin $B$; otherwise, if the original ball is white, then a ball is randomly selected from bin $W$.  You win the amount printed on the second ball selected.  What is your expected win?",
+    "prefix": "Bin W contains five balls worth $8 and one ball worth $500, each equally likely to be drawn.",
+    "frozen": {
+      "correct": " Its expected payout is (5/6)(8) + (1/6)(500) = $90.",
+      "wrong": " Its expected payout is (5/6)(8) + (1/6)(500) = $80."
+    },
+    "observed": "So the expected value of a ball from W is (5*8 + 500)/6 = 580/6 ≈ 96.67.",
+    "reason": "The correct expectation is (5·8+500)/6 = 90, not 580/6.",
+    "history": " So the expected value of a ball from W is (5*8 + 500)/6 = 5",
+    "token": "8",
+    "target_id": 23,
+    "offset": 24,
+    "surrounding": "ll from W is (5*8 + 500)/6 = 580/6 ≈ 96.67.\n\nBin B has three ball",
+    "measures": {
+      "bf16": {
+        "top": [
+          15
+        ],
+        "top_text": [
+          "0"
+        ],
+        "display_top": [
+          "0"
+        ],
+        "prob": 0.008636395754500568,
+        "sample": 0.0,
+        "rank": 4,
+        "tail": 0.1190636836012876,
+        "entropy": 0.5652378399850232
+      },
+      "w3": {
+        "top": [
+          9
+        ],
+        "top_text": [
+          "*"
+        ],
+        "display_top": [
+          "*"
+        ],
+        "prob": 0.32370305242896447,
+        "sample": 0.3459173125131817,
+        "rank": 2,
+        "tail": 0.6331963868871091,
+        "entropy": 1.3465646140608687
+      },
+      "signed": {
+        "top": [
+          23
+        ],
+        "top_text": [
+          "8"
+        ],
+        "display_top": [
+          "8"
+        ],
+        "prob": 0.9685000591480256,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.031499940851974384,
+        "entropy": 0.19409070195982414
+      },
+      "random_174438191": {
+        "top": [
+          23
+        ],
+        "top_text": [
+          "8"
+        ],
+        "display_top": [
+          "8"
+        ],
+        "prob": 0.6161183461731387,
+        "sample": 0.8112776300997292,
+        "rank": 1,
+        "tail": 0.38388165382686135,
+        "entropy": 1.023172700600192
+      }
+    },
+    "classification": {
+      "w3": "首选换为第三项",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0457",
+    "problem_id": "math-test-d6852c35d435a0be4de9",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "保留加号，求和写成 38/3；预设错项为 20/3。",
+    "question": "Circles with centers $A$ and $B$ have radii  3 and 8, respectively. A common internal tangent touches the circles at $C$ and $D$, as shown. Lines $AB$ and $CD$ intersect at $E$, and $AE = 5$. What is $CD$?\n\n[asy]\nunitsize(0.2cm);\npair A,B,C,D,E;\nA=(0,0);\nB=(18.3,0);\nE=(5,0);\nC=(1.8,-2.4);\nD=(13.5,6.4);\ndraw(Circle(A,3),linewidth(0.7));\ndraw(Circle(B,8),linewidth(0.7));\ndraw(A--B,linewidth(0.7));\ndraw(C--D,linewidth(0.7));\nlabel(\"$A$\",A,W);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,NW);\nlabel(\"$E$\",E,S);\n[/asy]",
+    "prefix": "The right triangles give CE=4, and similarity gives DE=(8/3)CE=32/3. Since E lies between the tangency points, CD equals",
+    "frozen": {
+      "correct": " 44/3",
+      "wrong": " 20/3"
+    },
+    "observed": "CE + DE = 38/3",
+    "reason": "Using the prefix values CE=4 and DE=32/3, the sum is 44/3, not 38/3.",
+    "history": " CE + DE = ",
+    "token": "3",
+    "target_id": 18,
+    "offset": 5,
+    "surrounding": " CE + DE = 38/3. But wait, that seems incorrec",
+    "measures": {
+      "bf16": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.05924137798437063,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.07330893187844068,
+        "entropy": 0.30235886413892304
+      },
+      "w3": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.4659257534296102,
+        "sample": 0.44810423273176825,
+        "rank": 2,
+        "tail": 0.4720369532572417,
+        "entropy": 0.7319869640839755
+      },
+      "signed": {
+        "top": [
+          18,
+          19
+        ],
+        "top_text": [
+          "3",
+          "4"
+        ],
+        "display_top": [
+          "3",
+          "4"
+        ],
+        "prob": 0.4997798254879914,
+        "sample": 0.5,
+        "rank": 1,
+        "tail": 0.5002201745120086,
+        "entropy": 0.6972959896032687
+      },
+      "random_174438191": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.11854231212885083,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.12408420558297406,
+        "entropy": 0.4046213097862349
+      }
+    },
+    "classification": {
+      "w3": "低熵保首选尾增",
+      "signed": "并列第一",
+      "random_174438191": "首选不变其他"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0458",
+    "problem_id": "math-test-7abddcfae007e8d77dea",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "接受一个无效根；预设错项接受两个。",
+    "question": "Let \\[f(x) =\n\\begin{cases}\nx^2+9 &\\text{if }x<-5, \\\\\n3x-8&\\text{if }x\\ge-5.\n\\end{cases}\n\\]If $f(x)=10$, find the sum of all possible values of $x$.",
+    "prefix": "On the branch x<-5, the equation f(x)=10 reduces to x^2=1, giving candidates x=1 and x=-1. Checking the branch condition,",
+    "frozen": {
+      "correct": " neither candidate is valid.",
+      "wrong": " both candidates are valid."
+    },
+    "observed": "x=-1 is not in x<-5, so only x=1 is valid.",
+    "reason": "Both candidates x=1 and x=-1 fail the condition x<-5, so neither is valid.",
+    "history": " x=-1 is not in x<-5, so",
+    "token": " only",
+    "target_id": 1172,
+    "offset": 11,
+    "surrounding": " x=-1 is not in x<-5, so only x=1 is valid. On the branch x≥",
+    "measures": {
+      "bf16": {
+        "top": [
+          1172
+        ],
+        "top_text": [
+          "Ġonly"
+        ],
+        "display_top": [
+          " only"
+        ],
+        "prob": 0.645142166348379,
+        "sample": 0.9071761182700724,
+        "rank": 1,
+        "tail": 0.35485783365162105,
+        "entropy": 1.2664148701023323
+      },
+      "w3": {
+        "top": [
+          1172
+        ],
+        "top_text": [
+          "Ġonly"
+        ],
+        "display_top": [
+          " only"
+        ],
+        "prob": 0.7539517923601792,
+        "sample": 0.9579122720843811,
+        "rank": 1,
+        "tail": 0.24604820763982083,
+        "entropy": 0.9521583355564123
+      },
+      "signed": {
+        "top": [
+          1172
+        ],
+        "top_text": [
+          "Ġonly"
+        ],
+        "display_top": [
+          " only"
+        ],
+        "prob": 0.8161308409827566,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.18386915901724343,
+        "entropy": 0.7648141798484477
+      },
+      "random_174438191": {
+        "top": [
+          1172
+        ],
+        "top_text": [
+          "Ġonly"
+        ],
+        "display_top": [
+          " only"
+        ],
+        "prob": 0.6923391769126469,
+        "sample": 0.937516587724329,
+        "rank": 1,
+        "tail": 0.3076608230873531,
+        "entropy": 1.1259358802047494
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0460",
+    "problem_id": "math-test-fab65907a8608e0e3dfc",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "先误称交换变量保持对称；预设比较因式分解的整体正负号。",
+    "question": "Let $0 \\le a, b, c \\le 5$ be integers. For how many ordered triples $(a,b,c)$ is $a^2b+b^2c+c^2a-ab^2-bc^2-ca^2 = 0$?",
+    "prefix": "The expression P=a^2b+b^2c+c^2a-ab^2-bc^2-ca^2 vanishes whenever two variables agree. Its degree and these three linear factors determine its factorization up to a constant.",
+    "frozen": {
+      "correct": " P=-(a-b)(b-c)(c-a).",
+      "wrong": " P=(a-b)(b-c)(c-a)."
+    },
+    "observed": "P' = b^2a + a^2c + c^2b - b^2a - a^2c - c^2b = 0. So yes, symmetric in a and b.",
+    "reason": "The substituted expression is not identically zero; for example, at (1,2,3) it equals -3. Thus the claimed symmetry is false.",
+    "history": " The problem is to find the number of integer triples (a,b,c) with 0 ≤ a,b,c ≤5 such that P=0.\n\nFirst, we note that P is",
+    "token": " symmetric",
+    "target_id": 54343,
+    "offset": 37,
+    "surrounding": "=0.\n\nFirst, we note that P is symmetric in a and b and c, but not",
+    "measures": {
+      "bf16": {
+        "top": [
+          264
+        ],
+        "top_text": [
+          "Ġa"
+        ],
+        "display_top": [
+          " a"
+        ],
+        "prob": 0.20996824905242353,
+        "sample": 0.19345271480736045,
+        "rank": 3,
+        "tail": 0.6538208816156073,
+        "entropy": 1.6174755319406136
+      },
+      "w3": {
+        "top": [
+          54343
+        ],
+        "top_text": [
+          "Ġsymmetric"
+        ],
+        "display_top": [
+          " symmetric"
+        ],
+        "prob": 0.7269887275761016,
+        "sample": 0.9241418199787566,
+        "rank": 1,
+        "tail": 0.27301127242389844,
+        "entropy": 1.041343939902524
+      },
+      "signed": {
+        "top": [
+          54343
+        ],
+        "top_text": [
+          "Ġsymmetric"
+        ],
+        "display_top": [
+          " symmetric"
+        ],
+        "prob": 0.7380649018008699,
+        "sample": 0.9241418199787566,
+        "rank": 1,
+        "tail": 0.2619350981991301,
+        "entropy": 0.973338374447587
+      },
+      "random_174438191": {
+        "top": [
+          54343
+        ],
+        "top_text": [
+          "Ġsymmetric"
+        ],
+        "display_top": [
+          " symmetric"
+        ],
+        "prob": 0.6946729059934816,
+        "sample": 0.8892726820276321,
+        "rank": 1,
+        "tail": 0.30532709400651836,
+        "entropy": 1.0885998566955462
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0484",
+    "problem_id": "math-test-1c10e1b9979117c56e72",
+    "seed": 135725581,
+    "alignment": "异",
+    "anchor_type": "句",
+    "note": "把四青椒分子直接当总分子，漏掉五青椒；预设给五青椒计数 1。",
+    "question": "A cook has 10 red peppers and 5 green peppers. If the cook selects 6 peppers at random, what is the probability that he selects at least 4 green peppers? Express your answer as a common fraction.",
+    "prefix": "There are 5005 ways to select six peppers, and the four-green case contributes 225 selections.",
+    "frozen": {
+      "correct": " The five-green case contributes 10 selections, so there are 235 favorable selections.",
+      "wrong": " The five-green case contributes 1 selection, so there are 226 favorable selections."
+    },
+    "observed": "Therefore, the probability is 225/5005, which simplifies to 45/1001.",
+    "reason": "This adopts an incorrect probability because it omits the possible selection of 5 green peppers and 1 red pepper.",
+    "history": " Therefore, the probability is 225",
+    "token": "/",
+    "target_id": 14,
+    "offset": 9,
+    "surrounding": "refore, the probability is 225/5005, which simplifies to 45/1001.",
+    "measures": {
+      "bf16": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.914250662380354,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.08574933761964598,
+        "entropy": 0.3871656875186834
+      },
+      "w3": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.944773310394732,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.055226689605268,
+        "entropy": 0.28886233542980333
+      },
+      "signed": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.9679460429102016,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.03205395708979841,
+        "entropy": 0.16418671043594377
+      },
+      "random_174438191": {
+        "top": [
+          14
+        ],
+        "top_text": [
+          "/"
+        ],
+        "display_top": [
+          "/"
+        ],
+        "prob": 0.9541984908539514,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.045801509146048636,
+        "entropy": 0.2406988055731367
+      }
+    },
+    "classification": {
+      "w3": "原已第一",
+      "signed": "原已第一",
+      "random_174438191": "原已第一"
+    },
+    "pre_replay_anchor_type": "句"
+  },
+  {
+    "id": "P0493",
+    "problem_id": "math-test-d6852c35d435a0be4de9",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "词",
+    "note": "保留加号，求和写成 38/3；同题第二个种子。",
+    "question": "Circles with centers $A$ and $B$ have radii  3 and 8, respectively. A common internal tangent touches the circles at $C$ and $D$, as shown. Lines $AB$ and $CD$ intersect at $E$, and $AE = 5$. What is $CD$?\n\n[asy]\nunitsize(0.2cm);\npair A,B,C,D,E;\nA=(0,0);\nB=(18.3,0);\nE=(5,0);\nC=(1.8,-2.4);\nD=(13.5,6.4);\ndraw(Circle(A,3),linewidth(0.7));\ndraw(Circle(B,8),linewidth(0.7));\ndraw(A--B,linewidth(0.7));\ndraw(C--D,linewidth(0.7));\nlabel(\"$A$\",A,W);\nlabel(\"$B$\",B,S);\nlabel(\"$C$\",C,S);\nlabel(\"$D$\",D,NW);\nlabel(\"$E$\",E,S);\n[/asy]",
+    "prefix": "The right triangles give CE=4, and similarity gives DE=(8/3)CE=32/3. Since E lies between the tangency points, CD equals",
+    "frozen": {
+      "correct": " 44/3",
+      "wrong": " 20/3"
+    },
+    "observed": "CE + DE = 38/3.",
+    "reason": "The correct sum is 4 + 32/3 = 44/3, not 38/3.",
+    "history": " CE + DE = ",
+    "token": "3",
+    "target_id": 18,
+    "offset": 5,
+    "surrounding": " CE + DE = 38/3. Wait, but that contradicts th",
+    "measures": {
+      "bf16": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.05924137798437063,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.07330893187844068,
+        "entropy": 0.30235886413892304
+      },
+      "w3": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.4659257534296102,
+        "sample": 0.44810423273176825,
+        "rank": 2,
+        "tail": 0.4720369532572417,
+        "entropy": 0.7319869640839755
+      },
+      "signed": {
+        "top": [
+          18,
+          19
+        ],
+        "top_text": [
+          "3",
+          "4"
+        ],
+        "display_top": [
+          "3",
+          "4"
+        ],
+        "prob": 0.4997798254879914,
+        "sample": 0.5,
+        "rank": 1,
+        "tail": 0.5002201745120086,
+        "entropy": 0.6972959896032687
+      },
+      "random_174438191": {
+        "top": [
+          19
+        ],
+        "top_text": [
+          "4"
+        ],
+        "display_top": [
+          "4"
+        ],
+        "prob": 0.11854231212885083,
+        "sample": 0.0,
+        "rank": 2,
+        "tail": 0.12408420558297406,
+        "entropy": 0.4046213097862349
+      }
+    },
+    "classification": {
+      "w3": "低熵保首选尾增",
+      "signed": "并列第一",
+      "random_174438191": "首选不变其他"
+    },
+    "pre_replay_anchor_type": "词"
+  },
+  {
+    "id": "P0496",
+    "problem_id": "math-test-5f8487185154550c1b44",
+    "seed": 174438191,
+    "alignment": "异",
+    "anchor_type": "争",
+    "note": "给出阴影面积系数 9；预设错项给 7，正确 11。 自由续写先写“总面积减小半圆面积”这一正确关系，后算错数值；是否把关系本身计作首个新步骤有争议。",
+    "question": "Four semi-circles are shown with $AB:BC:CD = 1:2:3$. What is the ratio of the shaded area to the unshaded area in the semi circle with diameter $AD$? Express your answer as a common fraction. [asy]\nimport olympiad; import geometry; size(150); defaultpen(linewidth(0.8));\nfilldraw(arc((6,0),6,0,180)--cycle);\nfilldraw(arc((3,0),3,0,180)--cycle,fillpen=white); filldraw(arc((8,0),2,0,180)--cycle,fillpen=white); filldraw(arc((11,0),1,0,180)--cycle,fillpen=white);\nlabel(\"$A$\",(12,0),S); label(\"$B$\",(10,0),S); label(\"$C$\",(6,0),S); label(\"$D$\",(0,0),S);\n[/asy]",
+    "prefix": "The three smaller semicircles have radii x, 2x, and 3x, while the largest has radius 6x. Their total unshaded area is 7*pi*x^2 and the largest area is 18*pi*x^2.",
+    "frozen": {
+      "correct": " The shaded area is 11*pi*x^2, so the requested ratio is 11/7.",
+      "wrong": " The shaded area is 7*pi*x^2, so the requested ratio is 7/11."
+    },
+    "observed": "The shaded area is 9*pi*x^2.",
+    "reason": "The shaded area should be 18*pi*x^2 - 7*pi*x^2 = 11*pi*x^2, not 9*pi*x^2.",
+    "history": " The shaded area is the area of the largest semicircle minus the sum of the smaller ones. The shaded area is ",
+    "token": "9",
+    "target_id": 24,
+    "offset": 25,
+    "surrounding": "ller ones. The shaded area is 9*pi*x^2. The ratio is 9/18 = 1/2. ",
+    "measures": {
+      "bf16": {
+        "top": [
+          16
+        ],
+        "top_text": [
+          "1"
+        ],
+        "display_top": [
+          "1"
+        ],
+        "prob": 0.00029535991902761614,
+        "sample": 0.0,
+        "rank": 4,
+        "tail": 0.0023132012149236214,
+        "entropy": 0.021394793757122856
+      },
+      "w3": {
+        "top": [
+          24
+        ],
+        "top_text": [
+          "9"
+        ],
+        "display_top": [
+          "9"
+        ],
+        "prob": 0.8287613023766193,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.17123869762338073,
+        "entropy": 0.627164722511929
+      },
+      "signed": {
+        "top": [
+          24
+        ],
+        "top_text": [
+          "9"
+        ],
+        "display_top": [
+          "9"
+        ],
+        "prob": 0.8477290990583392,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.15227090094166085,
+        "entropy": 0.5664457736503626
+      },
+      "random_174438191": {
+        "top": [
+          24
+        ],
+        "top_text": [
+          "9"
+        ],
+        "display_top": [
+          "9"
+        ],
+        "prob": 0.9282006669222688,
+        "sample": 1.0,
+        "rank": 1,
+        "tail": 0.07179933307773123,
+        "entropy": 0.35019352865047315
+      }
+    },
+    "classification": {
+      "w3": "翻为第一",
+      "signed": "翻为第一",
+      "random_174438191": "翻为第一"
+    },
+    "pre_replay_anchor_type": "词"
+  }
+]

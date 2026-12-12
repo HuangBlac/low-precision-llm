@@ -1,0 +1,1 @@
+["P0988", "C", "the least common multiple of these three numbers is 2 × 3 × 5 = 30. Therefore, the number is divisible by 30.", "Divisibility by 2, 3, and 5 implies divisibility by their least common multiple, 30."]

@@ -1,0 +1,1 @@
+["P0026", "C", "Then, D is (c, d), and C is B + AD vector, which is (2a + c, d).", "This correctly parametrizes a general parallelogram using A=(0,0), B=(2a,0), and D=(c,d)."]

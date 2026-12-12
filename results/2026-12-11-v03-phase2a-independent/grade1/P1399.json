@@ -1,0 +1,1 @@
+["P1399", "C", "Since 125 is 5^3, we can write 5^(x/2) = 5^3 * 5^(1/2) = 5^(3 + 1/2) = 5^(7/2).", "Both sides are correctly expressed as powers of 5, giving exponent 7/2."]

@@ -1,0 +1,1 @@
+["P0524", "C", "(x + y)^2 = 13^2 = 169", "This correctly evaluates the squared sum as 169, a new checkable step toward the squared distance."]

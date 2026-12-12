@@ -1,0 +1,1 @@
+["P0095", "C", "Therefore, $\\frac{18!}{16!} = \\frac{18·17·16!}{16!} = 18·17 = 342$.", "Canceling \\(16!\\) correctly yields \\(18\\cdot17\\); this valid inference precedes the later arithmetic error."]

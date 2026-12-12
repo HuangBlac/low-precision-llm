@@ -1,0 +1,1 @@
+["P0849", "C", "The number of such paths is the number of ways to arrange these steps, which is $ \\binom{7}{2} = 21 $.", "Arranging five right steps and two up steps gives the valid path count."]

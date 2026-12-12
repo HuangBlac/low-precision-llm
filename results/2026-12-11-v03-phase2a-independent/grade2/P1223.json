@@ -1,0 +1,1 @@
+["P1223", "C", "The number of ways to choose the two captains is C(15,2).  Then, the number of ways to choose the other nine starters is C(13,9).  So the total number of ways is C(15,2)*C(13,9).", "The valid counting formula is adopted before the later unnecessary factorial discussion."]

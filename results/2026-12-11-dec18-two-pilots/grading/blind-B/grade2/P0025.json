@@ -1,0 +1,1 @@
+["P0025", "E", "2400 = 2^4 * 3 * 5^2", "The claimed prime factorization is incorrect: $2^4\\cdot3\\cdot5^2=1200$, not $2400$."]

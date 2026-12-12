@@ -1,0 +1,52 @@
+{
+  "pid": "test/algebra/661.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0254",
+    "T0359"
+  ],
+  "delta_pre": "4279",
+  "case": "B26",
+  "obstacle": "“每第三天”这一周期日程在28天内的计数，以及最少次数应由向下取整还是由起始日相位决定。",
+  "bf16": {
+    "account": "先考虑平年28天使里程最少，随后聚焦于从第3天开始的3、6、…、27，明确得到9次，并以9×4=36收束；没有展开讨论从第1天开始的10次情形。",
+    "evidence": [
+      {
+        "quote": "The question is asking for the fewest number of miles, so maybe it's better to assume February has 28 days?",
+        "start": 112,
+        "end": 137,
+        "segment": 0
+      },
+      {
+        "quote": "So, how many times does that happen in February? If February has 28 days, then the number of days she walks would be floor(28 / 3).",
+        "start": 257,
+        "end": 292,
+        "segment": 2
+      },
+      {
+        "quote": "So 9 times four miles is 36 miles.",
+        "start": 372,
+        "end": 383,
+        "segment": 2
+      }
+    ]
+  },
+  "w3": {
+    "account": "反复比较从第1天开始的1、4、…、28（10次、40英里）与从第2天开始的2、5、…、26（9次、36英里），也多次尝试把28/3解释为完整周期数。最终在起始日相位可造成9次或10次的区别中，以最少9次解决，得到36英里。",
+    "evidence": [
+      {
+        "quote": "if she starts on day 2, then the days would be 2, 5, 8, 11, 14, 17, 20, 23, 26, 29 (but February only has 28 days).",
+        "start": 4514,
+        "end": 4572,
+        "segment": 33
+      },
+      {
+        "quote": "9 or 10. Therefore, the fewest number of miles is 36.",
+        "start": 4644,
+        "end": 4662,
+        "segment": 34
+      }
+    ]
+  }
+}

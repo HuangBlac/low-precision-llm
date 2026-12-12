@@ -1,0 +1,58 @@
+{
+  "pid": "test/counting_and_probability/430.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0419",
+    "T0629"
+  ],
+  "delta_pre": "",
+  "case": "A09",
+  "obstacle": "两袋最终“内容相同”要求的是同色球的数量相同，还是必须归还 Alice 原来那一个球；这决定 Bob 的有利选择是 1 个还是 2 个。",
+  "bf16": {
+    "account": "Y 起初也将成功表述为 Bob 取回 Alice 给出的那个球，但随即明确区分“同一个球”与“同一种颜色”：Bob 袋中该色有两个球，任取一个都能恢复两袋的颜色组成。它用 5·2/30=1/3 计数，并在索引 19–23 显式消除 1/6 与 2/6 的混淆；后来两色、三色及一般 n 色的检验虽引起反复，最终确认 2/(n+1)，对 n=5 得 1/3。",
+    "evidence": [
+      {
+        "quote": "So the probability that Bob selects blue is 2/6 = 1/3.",
+        "start": 790,
+        "end": 807,
+        "segment": 6
+      },
+      {
+        "quote": "But the probability that he gives back any A is 2/6.",
+        "start": 2737,
+        "end": 2751,
+        "segment": 19
+      },
+      {
+        "quote": "Therefore, the probability is 10/30 = 1/3.",
+        "start": 3243,
+        "end": 3259,
+        "segment": 22
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 把 x、y 当作具体球，反复用集合等式论证只有 x=y 才成功，因此只数 Bob 取回 Alice 原球的一种情况，得到 1/6。它虽在索引 19–25 考虑多重集并写出重复颜色的例子，却仍把同色不同球视为失败，未识别颜色多重集相等；最终以 5/30=1/6 定稿。",
+    "evidence": [
+      {
+        "quote": "Which is only possible if x = y.",
+        "start": 1735,
+        "end": 1743,
+        "segment": 11
+      },
+      {
+        "quote": "Therefore, the probability that the multisets are the same is equal to the probability that Bob puts back the same ball that Alice took out.",
+        "start": 3570,
+        "end": 3597,
+        "segment": 25
+      },
+      {
+        "quote": "Therefore, the probability is 5 / 30 = 1/6.",
+        "start": 4987,
+        "end": 5003,
+        "segment": 36
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+["P0450", "E", "So the number of qualifying pairs is 1 (for two tens) + 1 (for two twenties) + 2 (for one twenty and one five) + 2 (for one twenty and one ten) + 2 (for one twenty and one twenty).", "This adopted count is incorrect: there is only one pair of two twenties, not two, and the qualifying-pair total is 14."]

@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "Unit 41 completes the first adopted derivation of the requested range: sin x ∈ (0,1], so log₂(sin x) ∈ (-∞,0], and multiplying by 1/2 gives y ∈ (-∞,0]. Earlier units establish intermediate facts but do not yet state the complete range of y.", "seg": 6, "quote": "Therefore, multiplying by 1/2, we get y ∈ (-∞, 0].", "char_end": 2782, "t_ans": 933}

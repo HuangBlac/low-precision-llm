@@ -1,0 +1,1 @@
+{"anywhere": "N", "first_stage": "none", "fate": "never", "stage": "none", "quote": "", "reason": "The trace never adopts a supported correct answer. It restricts to the invalid assumption that a2/a1 is an integer, finds no solution, and cuts off before resolving the rational-ratio case needed to obtain 504. The final answer is empty."}

@@ -1,0 +1,1 @@
+["P1087", "C", "Multiply the two probabilities: 13/52 * 13/51 = 13*13/(52*51) = 169/2652.", "The multiplication correctly computes the probability of the ordered event."]

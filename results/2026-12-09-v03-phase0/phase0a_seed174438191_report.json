@@ -1,0 +1,80 @@
+{
+  "correct_complete": {
+    "bf16_rate": 0.93359375,
+    "w3_rate": 0.89453125,
+    "risk_difference": -0.0390625,
+    "bf16_only": 13,
+    "w3_only": 3,
+    "mcnemar_exact_p": 0.021270751953125,
+    "paired_bootstrap_ci95": [
+      -0.0703125,
+      -0.01171875
+    ]
+  },
+  "unclosed_truncation": {
+    "bf16_rate": 0.04296875,
+    "w3_rate": 0.04296875,
+    "risk_difference": 0.0,
+    "bf16_only": 8,
+    "w3_only": 8,
+    "mcnemar_exact_p": 1.0,
+    "paired_bootstrap_ci95": [
+      -0.03125,
+      0.03125
+    ]
+  },
+  "closed_incorrect_nontruncated": {
+    "bf16_rate": 0.01953125,
+    "w3_rate": 0.04296875,
+    "risk_difference": 0.0234375,
+    "bf16_only": 2,
+    "w3_only": 8,
+    "mcnemar_exact_p": 0.109375,
+    "paired_bootstrap_ci95": [
+      0.0,
+      0.046875
+    ]
+  },
+  "groups": {
+    "bf16": {
+      "num_problems": 256,
+      "correct_complete_rate": 0.93359375,
+      "unclosed_truncation_rate": 0.04296875,
+      "post_think_truncation_rate": 0.00390625,
+      "repetition_loop_rate": 0.5625,
+      "intermediate_correct_but_failed_rate": 0.02734375,
+      "hedge_count_mean": 32.2421875,
+      "mean_tokens": 5095.45703125,
+      "p50_tokens": 3590.0,
+      "p95_tokens": 14873.25,
+      "wall_time_s": 1283.688716306,
+      "throughput_tok_s": 1016.1630178955737,
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "cuda": "13.0",
+      "quantization_backend": null,
+      "checkpoint": "/root/lp-workspace/assets/Qwen3-4B",
+      "mean_token_inflation_vs_bf16": 0.0,
+      "correct_complete_per_minute": 11.170932499325401
+    },
+    "w3a16_gptq_cot": {
+      "num_problems": 256,
+      "correct_complete_rate": 0.89453125,
+      "unclosed_truncation_rate": 0.04296875,
+      "post_think_truncation_rate": 0.01953125,
+      "repetition_loop_rate": 0.55859375,
+      "intermediate_correct_but_failed_rate": 0.04296875,
+      "hedge_count_mean": 37.33203125,
+      "mean_tokens": 5259.5,
+      "p50_tokens": 3677.0,
+      "p95_tokens": 16384.0,
+      "wall_time_s": 1194.0207423579996,
+      "throughput_tok_s": 1127.6454019894265,
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "cuda": "13.0",
+      "quantization_backend": "humming",
+      "checkpoint": "/root/lp-workspace/checkpoints/w3a16_gptq_cot",
+      "mean_token_inflation_vs_bf16": 0.032193965672546954,
+      "correct_complete_per_minute": 11.50733778113913
+    }
+  }
+}

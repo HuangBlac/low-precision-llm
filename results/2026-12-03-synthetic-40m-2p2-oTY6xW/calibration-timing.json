@@ -1,0 +1,74 @@
+[
+  {
+    "mode": "bf16",
+    "last_exposure_fraction": [
+      0,
+      0.5
+    ],
+    "facts": 324,
+    "immediate": 0.046296296296296294,
+    "delayed": 0.2993827160493827,
+    "gains": 0.2623456790123457,
+    "flips": 0.2716049382716049
+  },
+  {
+    "mode": "bf16",
+    "last_exposure_fraction": [
+      0.5,
+      0.8
+    ],
+    "facts": 414,
+    "immediate": 0.24396135265700483,
+    "delayed": 0.8285024154589372,
+    "gains": 0.5966183574879227,
+    "flips": 0.6086956521739131
+  },
+  {
+    "mode": "bf16",
+    "last_exposure_fraction": [
+      0.8,
+      1
+    ],
+    "facts": 798,
+    "immediate": 0.49624060150375937,
+    "delayed": 0.849624060150376,
+    "gains": 0.3659147869674185,
+    "flips": 0.37844611528822053
+  },
+  {
+    "mode": "nvfp4",
+    "last_exposure_fraction": [
+      0,
+      0.5
+    ],
+    "facts": 324,
+    "immediate": 0.04938271604938271,
+    "delayed": 0.2716049382716049,
+    "gains": 0.2345679012345679,
+    "flips": 0.24691358024691357
+  },
+  {
+    "mode": "nvfp4",
+    "last_exposure_fraction": [
+      0.5,
+      0.8
+    ],
+    "facts": 414,
+    "immediate": 0.24396135265700483,
+    "delayed": 0.8285024154589372,
+    "gains": 0.6014492753623188,
+    "flips": 0.6183574879227053
+  },
+  {
+    "mode": "nvfp4",
+    "last_exposure_fraction": [
+      0.8,
+      1
+    ],
+    "facts": 798,
+    "immediate": 0.5,
+    "delayed": 0.8383458646616542,
+    "gains": 0.35463659147869675,
+    "flips": 0.37092731829573933
+  }
+]

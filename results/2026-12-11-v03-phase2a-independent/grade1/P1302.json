@@ -1,0 +1,1 @@
+["P1302", "E", "So, the total number of favorable outcomes is 15 + 5 = 20.", "This omits the all-three-matching-the-set-aside-pair outcome, which the prefix explicitly identifies as favorable; the total should be 21."]

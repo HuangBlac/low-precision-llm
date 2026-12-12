@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 8, "quote": "Therefore, the remainder is 3?", "reason": "The modulo-4 cycle 1,1,2,3,1,0 has period 6, and 100 ≡ 4 (mod 6); the fourth term is 3, so the requested remainder is 3.", "char_end": 4223, "t_ans": 1639}

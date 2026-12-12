@@ -1,0 +1,1 @@
+["P0262", "C", "The prime factorization of A is 2^(18) * 3^9 * 5^(18).", "Raising 300^9 to its prime-power form correctly gives these exponents."]

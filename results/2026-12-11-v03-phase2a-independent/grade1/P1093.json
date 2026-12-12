@@ -1,0 +1,1 @@
+["P1093", "C", "So the (r-1) cancels, leaving (r^2 + r + 1)/(r^2(r+1)^2).", "Canceling the common factor r−1 correctly simplifies the expression."]

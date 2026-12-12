@@ -1,0 +1,1 @@
+["P0350", "C", "cot(theta)/tan(theta) = [cos(theta)/sin(theta)] / [sin(theta)/cos(theta)] = [cos(theta)/sin(theta)] * [cos(theta)/sin(theta)] = [cos^2(theta)/sin^2(theta)].", "Correctly simplifies the second quotient."]

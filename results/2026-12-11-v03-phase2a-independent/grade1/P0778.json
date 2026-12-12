@@ -1,0 +1,1 @@
+["P0778", "E", "Therefore, the largest such number less than 1000 is 420*2 -1= 839.", "Since k-1 must be divisible by 420, the largest candidate is 840+1=841, not 839."]

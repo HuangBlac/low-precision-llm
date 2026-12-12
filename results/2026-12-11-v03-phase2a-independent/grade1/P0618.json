@@ -1,0 +1,1 @@
+["P0618", "C", "The expected value is (3/4)*$1 + (1/4)*$7 = $ (3/4 + 7/4) = $10/4 = $2.5.", "This correctly computes the expected value of a draw from bin B."]

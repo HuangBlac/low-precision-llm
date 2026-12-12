@@ -1,0 +1,1 @@
+["P0483", "C", "The normal vector to P is an eigenvector of the matrix with eigenvalue -1, since reflecting through P would negate the normal vector.", "A reflection negates its normal direction, so the normal is a -1 eigenvector."]

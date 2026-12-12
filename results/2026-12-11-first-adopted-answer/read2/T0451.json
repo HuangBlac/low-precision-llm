@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 2, "quote": "Therefore, the number of boxes that contain neither pens nor pencils is 3.", "reason": "Inclusion-exclusion gives 5 + 4 - 2 = 7 boxes containing pens or pencils, so 10 - 7 = 3 contain neither. This is the earliest explicit complete final answer.", "char_end": 1474, "t_ans": 372}

@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace derives 7/4 < x < 7/3, equivalently 1.75 < x < 2.333..., and units 20–22 complete the justification that 2 is the only integer in that interval. This is the first complete, adopted solution; later units only repeat or verify it.", "seg": 1, "quote": "So the only integer is 2.", "char_end": 1091, "t_ans": 377}

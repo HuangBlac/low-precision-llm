@@ -1,0 +1,1 @@
+["P0141", "C", "The number of such paths is given by the binomial coefficient $\\binom{7}{2}$, which is equal to $\\frac{7 \\times 6}{2} = 21$.", "Choosing the positions of the two up steps among seven correctly counts the paths."]

@@ -1,0 +1,1 @@
+["P0034", "C", "So the denominator is n! * 1.", "Since n-n=0 and 0!=1, the denominator simplifies correctly to n!."]

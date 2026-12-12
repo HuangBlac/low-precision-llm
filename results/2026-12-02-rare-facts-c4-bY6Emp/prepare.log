@@ -1,0 +1,7 @@
+WARN `--no-project` was provided, but no project was found
+Downloading sentencepiece (1.4MiB)
+ Downloaded sentencepiece
+Installed 2 packages in 32ms
+Reading train from c4-train.00626-of-01024.json.gz
+Reading validation from c4-validation.00007-of-00008.json.gz
+Prepared C4 data in /Users/huangblac/Desktop/low-precision-llm/results/2026-12-02-rare-facts-c4-bY6Emp/corpus

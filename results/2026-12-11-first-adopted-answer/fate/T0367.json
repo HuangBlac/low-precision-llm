@@ -1,0 +1,1 @@
+{"anywhere": "N", "first_stage": "none", "fate": "never", "stage": "none", "quote": "", "reason": "The trace adopts 6, but its supporting geometric reasoning is invalid: the second filled triangle lies above the diagonal from (0,4) to (3,0), not below it, so the first triangle is not contained in it. The correct area 10 is never justified or adopted."}

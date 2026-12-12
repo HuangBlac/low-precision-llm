@@ -1,0 +1,1 @@
+["P0235", "C", "So x = (a² + b²)/(a + b).", "Solving the zero-numerator case gives this value, subject to the denominator and domain restrictions checked afterward."]

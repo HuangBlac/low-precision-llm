@@ -1,0 +1,1 @@
+["P0062", "E", "Since x and x+3 are coprime, their gcd is 1. So the gcd of 40 and x is (x+3).", "The coprimality claim is false in general (e.g. x=3), and the asserted gcd relation does not follow."]

@@ -1,0 +1,1 @@
+["P0092", "E", "If N = 0, then the equation is satisfied for any x.", "This is false: N=0 only makes both sides zero for admissible x, not for any x."]

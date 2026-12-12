@@ -1,0 +1,47 @@
+{
+  "attribution": [
+    "math-test-055548c359bb740d8866"
+  ],
+  "validation": [
+    "math-test-01757dbafb94d2e36f23"
+  ],
+  "audit": {
+    "seed": 174438191,
+    "strata": {
+      "error_0_flip_0": {
+        "total": 197,
+        "attribution": 99,
+        "validation": 98
+      },
+      "error_0_flip_1": {
+        "total": 19,
+        "attribution": 9,
+        "validation": 10
+      },
+      "error_1_flip_0": {
+        "total": 36,
+        "attribution": 18,
+        "validation": 18
+      },
+      "error_1_flip_1": {
+        "total": 4,
+        "attribution": 2,
+        "validation": 2
+      }
+    },
+    "counts": {
+      "error_0_flip_0": 197,
+      "error_0_flip_1": 19,
+      "error_1_flip_0": 36,
+      "error_1_flip_1": 4
+    }
+  },
+  "smoke": {
+    "attribution": [
+      "math-test-055548c359bb740d8866"
+    ],
+    "validation": [
+      "math-test-01757dbafb94d2e36f23"
+    ]
+  }
+}

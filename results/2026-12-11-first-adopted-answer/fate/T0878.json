@@ -1,0 +1,1 @@
+{"anywhere": "N", "first_stage": "none", "fate": "never", "stage": "none", "quote": "", "reason": "The trace never adopts the correct conclusion. It repeatedly drops the outermost f when simplifying H(-x), yielding an unsupported conclusion of neither; the final answer repeats this error. The even g absorbs the sign change, so H(-x)=H(x) and the correct answer is even."}

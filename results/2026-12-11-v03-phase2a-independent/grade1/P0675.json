@@ -1,0 +1,1 @@
+["P0675", "C", "The perfect squares between 5 and 211 are the squares of integers from 3 up to 14, since 14^2 is 196 and 15^2 is 225 which is over 211.", "The bounds correctly identify the integer bases whose squares lie in the interval."]

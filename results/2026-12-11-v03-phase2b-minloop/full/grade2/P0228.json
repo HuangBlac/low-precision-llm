@@ -1,0 +1,1 @@
+["P0228", "E", "the total number of favorable outcomes is 15 + 5 = 20.", "This omits the additional full-house outcome where all three re-rolled dice match the set-aside pair; the correct total is 21."]

@@ -1,0 +1,1 @@
+["P0449", "C", "$$\n\\text{Number of terms} = \\text{Last term} - \\text{First term} + 1\n$$", "The inclusive count of consecutive integers is correctly given by last minus first plus one."]

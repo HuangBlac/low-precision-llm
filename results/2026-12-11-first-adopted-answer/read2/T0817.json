@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 43, "quote": "Therefore, the measure of angle AHB is 106 degrees.", "reason": "The trace computes ∠ACB = 180° − 54° − 52° = 74° and uses the orthocenter relation ∠AHB = 180° − ∠ACB, supported by the equilateral check and approximate coordinate calculation, to adopt 106° as the answer.", "char_end": 25207, "t_ans": 8398}

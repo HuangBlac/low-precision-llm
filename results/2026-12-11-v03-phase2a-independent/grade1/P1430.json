@@ -1,0 +1,1 @@
+["P1430", "C", "the system has a unique solution modulo the product of these moduli, which is 3*5*7*9=945.", "The stated product is correctly computed, and uniqueness modulo 945 is valid, though not the sharp modulus."]

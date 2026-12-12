@@ -1,0 +1,1 @@
+["P0317", "E", "a is a perfect square, because the number of negative divisors is odd if and only if a is a perfect square.", "For negative a, the condition is that -a is a perfect square; no negative integer itself is a perfect square."]

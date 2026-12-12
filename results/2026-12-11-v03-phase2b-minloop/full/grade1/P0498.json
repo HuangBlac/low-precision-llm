@@ -1,0 +1,1 @@
+["P0498", "C", "(n^{x/2}) / n = n^{(x/2) - 1}", "Dividing the product of all divisors by n correctly gives the product of the proper divisors."]

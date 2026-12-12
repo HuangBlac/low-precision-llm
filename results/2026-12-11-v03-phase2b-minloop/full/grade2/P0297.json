@@ -1,0 +1,1 @@
+["P0297", "C", "The number of ways to choose the two captains is $ \\binom{15}{2} $, since we are choosing 2 out of 15 players.", "Selecting 2 captains from 15 players gives the valid count \\(\\binom{15}{2}\\)."]

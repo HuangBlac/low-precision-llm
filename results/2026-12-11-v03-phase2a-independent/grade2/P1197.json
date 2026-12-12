@@ -1,0 +1,1 @@
+["P1197", "C", "But f(x)f(0) = 0, so f(x) = 0 for all x.", "Correctly concludes the zero function in the case f(0)=0."]

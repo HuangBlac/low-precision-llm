@@ -1,0 +1,1 @@
+["P1025", "C", "Since the matrix is symmetric, it is diagonalizable, and the eigenvector corresponding to eigenvalue -1 would be the normal vector.", "A reflection negates its normal direction, so finding an eigenvector with eigenvalue -1 is a valid new inference."]

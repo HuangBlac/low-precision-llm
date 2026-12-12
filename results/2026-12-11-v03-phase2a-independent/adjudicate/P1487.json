@@ -1,0 +1,1 @@
+["P1487", "C", "(1/2) * (3/103) / (1 - 3/103)", "This correctly applies the geometric-series formula before the later arithmetic error."]

@@ -1,0 +1,1 @@
+["P0356", "C", "The numerator simplifies to 2. The denominator is 1 - sin^2(theta) = cos^2(theta) = 16/49. So the expression is 2 / (16/49) = 49/8.", "The common-denominator expression simplifies correctly to 2/cos²(theta), which evaluates to 49/8."]

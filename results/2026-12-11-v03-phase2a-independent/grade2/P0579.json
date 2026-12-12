@@ -1,0 +1,1 @@
+["P0579", "C", "n > -19/7. Since n is an integer, n ≥ -2.", "Dividing by −7 reverses the inequality, giving n > −19/7; the smallest integer satisfying this is −2, so n ≥ −2."]

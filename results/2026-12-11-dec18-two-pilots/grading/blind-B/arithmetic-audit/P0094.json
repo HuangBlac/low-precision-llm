@@ -1,0 +1,1 @@
+["P0094", "C", "\\frac{n(n+1)}{2} + 2015 = \\frac{n^2 + n}{2} + 2015", "Expanding n(n+1) gives n²+n, so this simplification is correct; the later constant 4030 is not."]

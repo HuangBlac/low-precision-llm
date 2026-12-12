@@ -1,0 +1,34 @@
+{
+  "gpu": "NVIDIA L4",
+  "parameters": 42476032,
+  "rate": 2.33,
+  "step_seconds": 1.7994230995000038,
+  "available": 48.120000000000005,
+  "options": [
+    {
+      "steps": 30517,
+      "tokens": 999981056,
+      "estimated_CU": 44.047092571646324
+    },
+    {
+      "steps": 22888,
+      "tokens": 749993984,
+      "estimated_CU": 33.3851688167199
+    },
+    {
+      "steps": 15259,
+      "tokens": 500006912,
+      "estimated_CU": 22.723245061793467
+    },
+    {
+      "steps": 7629,
+      "tokens": 249987072,
+      "estimated_CU": 12.059923754926427
+    },
+    {
+      "steps": 4096,
+      "tokens": 134217728,
+      "estimated_CU": 7.1223727487453985
+    }
+  ]
+}

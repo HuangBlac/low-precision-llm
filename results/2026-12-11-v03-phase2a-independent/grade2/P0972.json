@@ -1,0 +1,1 @@
+["P0972", "C", "Then cancel (r-1) and get (r^2 + r + 1)/(r^2(r+1)^2).", "Canceling the common factor r-1 is valid for both roots 3 and -5 and yields the stated simplified expression."]

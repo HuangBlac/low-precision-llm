@@ -1,0 +1,18 @@
+{
+  "bf16": {
+    "steps": 2048,
+    "facts": 1728,
+    "fact_readouts": 3456,
+    "final64_train_nll": 4.818579129874706,
+    "effective_tokens": 33554432,
+    "step_seconds_median": 0.25962918949997515
+  },
+  "nvfp4": {
+    "steps": 2048,
+    "facts": 1728,
+    "fact_readouts": 3456,
+    "final64_train_nll": 4.942894071340561,
+    "effective_tokens": 33554432,
+    "step_seconds_median": 0.3358912200000077
+  }
+}

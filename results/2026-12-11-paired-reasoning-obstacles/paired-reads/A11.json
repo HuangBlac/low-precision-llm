@@ -1,0 +1,52 @@
+{
+  "pid": "test/algebra/661.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0870",
+    "T0123"
+  ],
+  "delta_pre": "",
+  "case": "A11",
+  "obstacle": "28天中“每第三天”的行走次数应如何确定：是固定为3的倍数，还是允许选择起始日并最小化一个模3剩余类中的项数。",
+  "bf16": {
+    "account": "Y先以floor(28/3)=9得到36，再尝试自由选择起点，甚至推到第26日起仅走一次而得4。随后用模3剩余类计数发现：若起点可任意推迟，同一剩余类中前面的日期会被跳过，不能把“选择起点”与“整个月份固定周期”混为一谈。最终回到3的倍数这一固定日程，确认9次、36英里。",
+    "evidence": [
+      {
+        "quote": "So 8 walks. Therefore, 8*4=32 miles. Which is less than 36. So that's fewer.",
+        "start": 1325,
+        "end": 1353,
+        "segment": 7
+      },
+      {
+        "quote": "Ah! Wait, if she starts on day 5, which is 2 mod 3, then she walks on days 5, 8, 11, 14, 17, 20, 23, 26. That's 8 days.",
+        "start": 4992,
+        "end": 5052,
+        "segment": 29
+      },
+      {
+        "quote": "Therefore, I think the answer is \\boxed{36}.",
+        "start": 9460,
+        "end": 9473,
+        "segment": 53
+      }
+    ]
+  },
+  "w3": {
+    "account": "X先列出三种起点，误把从第3日起的9次写成8次，随后逐项计数纠正；又允许从第5日起只数8次，得到32。之后虽重新讨论4英里/3天的速率解释并出现36，最终仍选择可自由安排起点、最少8次的解释，以32结束。",
+    "evidence": [
+      {
+        "quote": "So, the minimum number of days she can walk is 8 days (if she starts on day 3). Therefore, total miles would be 8 * 4 = 32 miles.",
+        "start": 3615,
+        "end": 3654,
+        "segment": 24
+      },
+      {
+        "quote": "Therefore, the answer is \\boxed{32}.",
+        "start": 7319,
+        "end": 7330,
+        "segment": 44
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+# Step 5 实验初读
+
+指标文件 `results/2026-12-03-synthetic-40m-2p2-oTY6xW/summary.json`
+
+机械初读（字段相对 `metrics`，斜杠顺序同字段）：
+
+- `relative_gaps`=0.274%/0.261%/0.237%；`bf16.nll`/`nvfp4.nll`末三点均NVFP4较高，`loss_ok=true`。
+- `bf16.cal`/`nvfp4.cal`：`all.flip_share`=19.33%/18.72%，`low.flip_share`=41.80%/41.15%；`all.gain_share`=18.78%/17.97%，`low.gain_share`=40.63%/39.58%，明显超出5%/10%门槛，`cal_ok=false`。
+- `low_diff`=0.875个百分点；`low_ci`=[-0.354,2.167]个百分点，含0；差值方向未知。
+- `bf16.recall`/`nvfp4.recall`端点16.58%→100%/15%→100%，跨度83.42/85.00个百分点，`span_ok=true`。
+- `readout_bf16`/`readout_nvfp4`：50%档 `by_level["50"]` 的 loss/token 分别为0.9951/1.0130、1.0250/1.0580；`loss_matched.geomean`=1.0006/1.0245，`token_matched.geomean`=1.0305/1.0733；倍数及分母口径未知。
+- `bf16.median_train_step_seconds`/`nvfp4.median_train_step_seconds`=0.5853/1.1197秒，NVFP4约慢91%；`selection.microbatches`=8。
+
+待核：`low_diff`正负；两组 `cal.all.n`=3456、`cal.low.n`=1536 的人数/题数口径；`nvfp4.nll`/`recall` 与 `readout_nvfp4.nvfp4_nll`/`nvfp4_recall` 不一致；`selection.paired_step_seconds`=1.6449 与步时关系、高档基准缺失（`benchmark`=[]）。
+
+`verdict`：acceptance_conditions_failed
+
+初读归档 `outputs/step-reviews/results/2026-12-03-synthetic-40m-2p2-oTY6xW/summary.json/dad11efde5f857f536a3d130d7876642a9b5fce3fd957f0d1bb3a83ca741815c.md`

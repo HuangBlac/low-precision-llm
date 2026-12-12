@@ -1,0 +1,1 @@
+["P0736", "C", "(1/j^2)/(1 - 1/j) ) = sum_{j=2}^\\infty 1/(j(j - 1))", "The geometric-series evaluation 1/(j(j−1)) is valid, although the displayed outer upper limit is incorrectly changed from 2008 to infinity."]

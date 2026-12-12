@@ -1,0 +1,14 @@
+anchor56_disadvantage_not_replicated
+# Step 5 实验初读
+
+指标文件 `results/2026-12-04-finqa-seed2-nuvyra4g/summary.json`
+
+前缀`F=metrics.fixed`、`M=metrics.matched`，步号内字段名同JSON；CI=95%，仅题目抽样误差。`robust_diff`/`first_recent_bf_minus_fp`为BF16−FP4比例差，×100为百分点；`worst_margin`为logits。
+
+- 等步：`F.0`两臂相同；`F.16.nll_test_fp_minus_bf=-0.5059[-0.5419,-0.4701]`（FP4优），`robust_diff=+0.0473[0.0208,0.0789]`（BF16+4.73pp）。`F.32.robust_diff=-0.4865[-0.5,-0.46875]`且`bf.robust_n=0`、`fp.robust_n=144`，但`first_recent_bf_minus_fp=+0.4932[0.4786,0.5]`；`F.72.robust_diff=-0.1723[-0.2361,-0.1042]`（FP4优）。
+- 匹配：`M.16.loss_equivalent=false`、`robust_diff=0`；`M.32.loss_equivalent=true`、`robust_diff=-0.07432[-0.11585,-0.03676]`（FP4优）；`M.56.fp_step=60`、`dev_nll_gap=0.000574`、`nll_test_fp_minus_bf=-0.00687[-0.02771,0.01304]`、`loss_equivalent=true`，但`robust_diff=-0.02365[-0.05488,0]`（FP4+2.36pp，CI触0），`first_recent_bf_minus_fp=-0.12838[-0.19079,-0.07430]`（FP4+12.84pp）。
+- 56等步：`F.56.dev_nll_gap=0.0743`、`nll_test_fp_minus_bf=+0.0594[0.0455,0.0734]`（FP4差）、`loss_equivalent=false`。
+- 验收：损失匹配需`|dev_nll_gap|≤0.05`且`nll_test_fp_minus_bf.ci95`落在±0.10内；`M.56`通过。复现需`M.56.robust_diff.ci95[0]>0`，实际0，未满足。`verdict`原样：`anchor56_disadvantage_not_replicated`。
+- 待核：`first_recent`旧口径细节、`order_sensitivity`公式、`signal`量纲、`exploratory_four_pass`定义/多重性未知；匹配步非等步，依赖及跨阶段稳定性待主代理核。
+
+初读归档 `outputs/step-reviews/results/2026-12-04-finqa-seed2-nuvyra4g/summary.json/f5052e66021ed7afc637d5bde9716aa8b9cc8fbc7408c50ee4eeb8f04d9b49b6.md`

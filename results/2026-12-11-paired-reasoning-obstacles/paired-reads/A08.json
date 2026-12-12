@@ -1,0 +1,52 @@
+{
+  "pid": "test/precalculus/145.json",
+  "seed": 135725581,
+  "group": "A",
+  "ids": [
+    "T0797",
+    "T0993"
+  ],
+  "delta_pre": "",
+  "case": "A08",
+  "obstacle": "由叉积方程得到单参数解后，如何最小化其模长；Y 还先在第一分量公式上出错，并在修正后反复误算叉积。",
+  "bf16": {
+    "account": "X 正确识别方程相关性，得到 v=[t,2t+30,-5t-30]，将模平方展开为 30t²+420t+1800，并在 t=-7 处取得最小值，算出 [-7,16,5]。随后用垂直条件和 |c|/|a|=√330 复核，最终又用三重积公式确认同一向量。",
+    "evidence": [
+      {
+        "quote": "So, let me solve for v1, v2, v3. Let me use equation 2 and equation 3. Let me take equation 3: v2 = 2v1 + 30. Then, from equation 2: -5v1 - v3 = 30 ⇒ v3 = -5v1 - 30.",
+        "start": 773,
+        "end": 848,
+        "segment": 3
+      },
+      {
+        "quote": "Therefore, t = -7.",
+        "start": 1235,
+        "end": 1241,
+        "segment": 5
+      },
+      {
+        "quote": "Therefore, v = [-210/30, 480/30, 150/30] = [-7, 16, 5], which is exactly the vector we found earlier!",
+        "start": 5483,
+        "end": 5530,
+        "segment": 29
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y 起初把第一分量误写为 v3+5v2，得到唯一解 [-6,18,0]，并与题设的无穷多解反复冲突。后来修正为 2v3+5v2，得到正确参数式，但模平方系数先误算为 26、后误算为 29，且验算时又退回错误第一分量 v3+5v2，因而始终未完成最小化。",
+    "evidence": [
+      {
+        "quote": "Wait, previously, I had first component as v3 +5v2, but here it's 2v3 +5v2. Wait, that's a mistake!",
+        "start": 7099,
+        "end": 7134,
+        "segment": 43
+      },
+      {
+        "quote": "= 29v1^2 + 420v1 + 1800",
+        "start": 11081,
+        "end": 11101,
+        "segment": 61
+      }
+    ]
+  }
+}

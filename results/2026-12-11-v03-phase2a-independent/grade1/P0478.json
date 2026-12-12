@@ -1,0 +1,1 @@
+["P0478", "C", "The numerator is zero when x = 2 or x = 11.", "This correctly identifies the numerator's roots before checking exclusions."]

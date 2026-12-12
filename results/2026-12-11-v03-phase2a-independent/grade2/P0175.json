@@ -1,0 +1,1 @@
+["P0175", "C", "Then, 121 is 11², so the only possible factor pairs are (11, 11), but since x+2 is at least 3 and y+3 is at least 4, the only possible factor pair is (11, 11).", "The positivity bounds exclude factor pairs involving 1, leaving (11,11)."]

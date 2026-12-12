@@ -1,0 +1,1 @@
+["P1143", "C", "Since 5040 is divisible by 10, the tens digit is the same as the tens digit of 40*81 = 3240.", "The tens digit is preserved by replacing 5040 with 40, and 40*81=3240."]

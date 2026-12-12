@@ -1,0 +1,1 @@
+["P0286", "C", "So the expected value is (1* k + 2*2k + 3*3k + 4*4k + 5*5k + 6*6k)/21k = (1 + 4 + 9 + 16 + 25 + 36)/21 = 91/21 = 13/3.", "The weighted expectation and its simplification to 13/3 are correct."]

@@ -1,0 +1,1 @@
+["P0144", "E", "1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 27, 36, 48, 54, 72.", "This is not the divisor list of 72: it includes non-divisors such as 16 and 27 and omits valid divisors."]

@@ -1,0 +1,37 @@
+{
+  "spec": {
+    "schema": 1,
+    "model": "/root/lp-workspace/assets/Qwen3-4B",
+    "requested_model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "dataset": "HuggingFaceH4/MATH-500",
+    "dataset_split": "test",
+    "num_problems": 256,
+    "seed": 174438191,
+    "max_model_len": 18432,
+    "dtype": "bfloat16",
+    "gpu_memory_utilization": 0.9,
+    "max_num_seqs": 32,
+    "enforce_eager": false,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 16384,
+    "calib_samples": 128,
+    "calib_seq_len": 2048,
+    "general_calibration_dataset": "Salesforce/wikitext/wikitext-2-raw-v1/train",
+    "cot_calibration_dataset": "SevenAIGmbH/MATH-lighteval/train@a0a04f94eeec05101d92e7c621af0561e3e6e476",
+    "cot_max_problems": 512,
+    "software": {
+      "vllm": "0.34.0",
+      "humming-kernels": "0.1.19",
+      "torch": "2.14.0",
+      "transformers": "5.21.0",
+      "math-verify": "0.9.0"
+    },
+    "dataset_file_sha256": "62b71161d8dae8c50435cb87f5ea860d4dfbee01dd9a61e42fc05effae696f33",
+    "cot_checkpoint_recipe_id": "w3a16_gptq_cot-from-archived-cot"
+  },
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "data_hash": "62c64bd61d63f850ab960909aba1c346726a03b708512d98ff5c665d95d306d0",
+  "eos_token_id": 151645
+}

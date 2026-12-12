@@ -1,0 +1,1 @@
+["P0060", "C", "when it's 2 p.m. in New York, it's 10 a.m. in Denver.", "Correctly converts the departure time to Denver time; the preceding tentative subtraction is immediately abandoned."]

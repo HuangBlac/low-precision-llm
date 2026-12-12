@@ -1,0 +1,1 @@
+["P0762", "C", "But wait, n - n is 0, so the denominator is n!0!.", "Substituting n-n=0 correctly advances the factorial simplification."]

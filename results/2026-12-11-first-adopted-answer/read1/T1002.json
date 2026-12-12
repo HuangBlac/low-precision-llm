@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 9, "quote": "Therefore, this confirms that the minimum is indeed 64.", "reason": "Cauchy-Schwarz gives the lower bound 64, and the equality condition yields feasible values a=1/8, b=1/8, c=1/4, d=1/2, so the bound is attained.", "char_end": 5571, "t_ans": 1997}

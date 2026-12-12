@@ -1,0 +1,46 @@
+{
+  "pid": "test/number_theory/516.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0965",
+    "T0205"
+  ],
+  "delta_pre": "2675",
+  "case": "B19",
+  "obstacle": "将11位二进制数正确补零并按三位分组，以及把各组按从高位到低位排列成八进制数字；两条路径都在此处反复出错，随后均改用十进制校验。",
+  "bf16": {
+    "account": "X先多次纠结补零位数，最终写成010101001110并分组为010、101、010、110，但把中间组误读，得到2526。随后转向十进制，按2的幂求和得1358，再连除8得到余数6、1、5、2，倒序为2516，纠正了直接分组的结果。",
+    "evidence": [
+      {
+        "quote": "Then grouping into 010 101 010 110. So each group is three digits.",
+        "start": 1600,
+        "end": 1626,
+        "segment": 7
+      },
+      {
+        "quote": "So writing the remainders from last to first: 2, 5, 1, 6.",
+        "start": 3030,
+        "end": 3051,
+        "segment": 13
+      }
+    ]
+  },
+  "w3": {
+    "account": "Y同样在补零后的位序和从右分组上反复混淆，先得到110、111、010、010，并一度写成2276。之后明确改用十进制验证，求得1358，再依次除以8得到余数6、1、5、2，最终倒序写成2516。",
+    "evidence": [
+      {
+        "quote": "Group 2: 1 1 1 → 7",
+        "start": 3629,
+        "end": 3641,
+        "segment": 15
+      },
+      {
+        "quote": "So, writing the remainders from last to first: 2 5 1 6.",
+        "start": 5707,
+        "end": 5726,
+        "segment": 24
+      }
+    ]
+  }
+}

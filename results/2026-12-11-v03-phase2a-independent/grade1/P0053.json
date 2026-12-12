@@ -1,0 +1,1 @@
+["P0053", "C", "9* (-11)=1 mod 100", "This correctly verifies that -11 is the multiplicative inverse of 9 modulo 100."]

@@ -1,0 +1,1 @@
+["P1480", "E", "Multiplying both sides by -1, we have 9*11 ≡ -1 mod 100.", "Negating the congruence should give -99 ≡ 1, not leave the left side unchanged."]

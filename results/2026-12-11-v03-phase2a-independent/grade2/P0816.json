@@ -1,0 +1,1 @@
+["P0816", "C", "The number of ways to assign three different objects to six people is P(6,3) = 6 * 5 * 4 = 120.", "Assigning three distinct objects to distinct remaining members gives 6·5·4=120 ways."]

@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "By this unit the trace has correctly derived 11213141 ≡ 5 (mod 18), hence -11213141 ≡ -5 ≡ 13 (mod 18). This complete congruence identifies the unique integer in the already established range 0 ≤ n < 18; the immediately following doubts do not invalidate it.", "seg": 23, "quote": "Therefore, n ≡ 13 mod 18.", "char_end": 11955, "t_ans": 5219}

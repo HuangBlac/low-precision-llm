@@ -1,0 +1,1 @@
+["P0948", "C", "First, expand (a - b)(b - c) = a(b - c) - b(b - c) = ab - ac - b^2 + bc.", "This is a correct new algebraic expansion, explicitly adopted as the first step in factoring the expression."]

@@ -1,0 +1,1 @@
+["P0852", "C", "So, xI + yA is:\n\n[[x, y], [-y, x]]", "This correctly computes the matrix sum using I and the given A, providing a new checkable step beyond the prefix."]

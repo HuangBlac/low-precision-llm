@@ -1,0 +1,1 @@
+["P1252", "E", "a^2 * abc >= 27", "Multiplying (abc)^2 >= 27 by a^2 does not yield this inequality; the valid substitution is a^6 >= 27."]

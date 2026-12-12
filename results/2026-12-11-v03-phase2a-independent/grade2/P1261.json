@@ -1,0 +1,1 @@
+["P1261", "C", "The sum of the roots is 3, so the other root is 3 - (3 + sqrt(5)) = -sqrt(5).", "Correctly uses Vieta's formula to determine the other root."]

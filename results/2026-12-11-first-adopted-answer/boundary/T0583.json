@@ -1,0 +1,1 @@
+{"status": "Y", "reason": "The trace validly derives 11213141 ≡ 5 (mod 18), then -11213141 ≡ -5 ≡ 18−5 = 13 (mod 18). Unit 129 completes this with the adopted conclusion n = 13, satisfying 0 ≤ n < 18; later units only repeat or verify it.", "seg": 10, "quote": "Therefore, n = 13.", "char_end": 6102, "t_ans": 2507}

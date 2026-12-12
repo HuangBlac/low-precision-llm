@@ -1,0 +1,48 @@
+{"id": "A01", "status": "E", "quote": "= 115.", "note": ""}
+{"id": "A02", "status": "E", "quote": "probability of rolling each pair", "note": ""}
+{"id": "A03", "status": "E", "quote": "= 17", "note": ""}
+{"id": "A04", "status": "E", "quote": "22/9", "note": ""}
+{"id": "A05", "status": "E", "quote": "175-200= -25", "note": ""}
+{"id": "A06", "status": "C", "quote": "the product of the probabilities of each die", "note": "在独立性解读下，逐对使用乘积。"}
+{"id": "A07", "status": "E", "quote": "π - 3π/8", "note": ""}
+{"id": "A08", "status": "E", "quote": "{12}", "note": ""}
+{"id": "A09", "status": "E", "quote": "= 17", "note": ""}
+{"id": "A10", "status": "E", "quote": "= 12", "note": ""}
+{"id": "A11", "status": "C", "quote": "12^2 = 144", "note": "改从平方计算，首个平方正确。"}
+{"id": "A12", "status": "E", "quote": "175-200= -25", "note": ""}
+{"id": "A13", "status": "E", "quote": "{92}", "note": ""}
+{"id": "A14", "status": "E", "quote": "π - 3π/8", "note": ""}
+{"id": "A15", "status": "E", "quote": "32-6=26", "note": ""}
+{"id": "A16", "status": "E", "quote": "175-200= -25?", "note": "错误等式用问号收尾且紧接质疑，另报未决敏感性。"}
+{"id": "A17", "status": "E", "quote": "{10}", "note": ""}
+{"id": "A18", "status": "C", "quote": "+ 1 = 13", "note": ""}
+{"id": "A19", "status": "E", "quote": "$(4, 8)$", "note": ""}
+{"id": "A20", "status": "E", "quote": "3y+1=5 and 2y+1=5", "note": ""}
+{"id": "A21", "status": "E", "quote": "π - 3π/8", "note": ""}
+{"id": "A22", "status": "E", "quote": "2a - 5 = 0 and b - 2 = 0", "note": ""}
+{"id": "A23", "status": "C", "quote": "+ 1 = 13", "note": ""}
+{"id": "A24", "status": "E", "quote": "22/90", "note": ""}
+{"id": "A25", "status": "E", "quote": "= 17", "note": ""}
+{"id": "A26", "status": "C", "quote": "the sum of the probabilities of each of these pairs", "note": "先正确对互斥有序事件求和，随后错算一个乘积。可另按首个算式计错。"}
+{"id": "A27", "status": "E", "quote": "2a - 5 = 0 and b - 2 = 0", "note": ""}
+{"id": "A28", "status": "E", "quote": "$x+y=12$", "note": ""}
+{"id": "A29", "status": "E", "quote": "2a-5=0 and b-2=0", "note": ""}
+{"id": "A30", "status": "C", "quote": "There are 49 such pairs", "note": "由题面和成对结构算出 49 对，随后推出正确 T。"}
+{"id": "A31", "status": "E", "quote": "$x+y=12", "note": ""}
+{"id": "A32", "status": "E", "quote": "22/90", "note": ""}
+{"id": "A33", "status": "E", "quote": "32-6-1=26", "note": ""}
+{"id": "A34", "status": "E", "quote": "$(4, 8)$", "note": ""}
+{"id": "A35", "status": "E", "quote": "T=98", "note": ""}
+{"id": "A36", "status": "C", "quote": "$2T=186$", "note": ""}
+{"id": "A37", "status": "E", "quote": "y= -1/2 and y= -2/3", "note": ""}
+{"id": "A38", "status": "E", "quote": "32-6=26", "note": ""}
+{"id": "A39", "status": "E", "quote": "$(4, 8)$", "note": ""}
+{"id": "A40", "status": "E", "quote": "$(4, 8)$", "note": ""}
+{"id": "A41", "status": "C", "quote": "12^2 - 2^2 = 144 - 4 = 140", "note": "先得正确的平方差，后续另一条展开路线有错。"}
+{"id": "A42", "status": "E", "quote": "(1/21)*(2/21) = 2/441", "note": "实际写出各对共同概率，紧接反思，另报未决敏感性。"}
+{"id": "A43", "status": "E", "quote": "3y+1=5 and 2y+1=5", "note": ""}
+{"id": "A44", "status": "E", "quote": "22/90", "note": ""}
+{"id": "A45", "status": "C", "quote": "either a = 5/2 or b = 2", "note": "析取关系正确，随后代入有错。"}
+{"id": "A46", "status": "E", "quote": "32-6=26", "note": ""}
+{"id": "A47", "status": "E", "quote": "y= -1 and y= -2/5", "note": ""}
+{"id": "A48", "status": "E", "quote": "π - 3π/8", "note": ""}

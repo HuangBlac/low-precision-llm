@@ -1,0 +1,1 @@
+["P1156", "C", "Therefore, the sum of the y-coordinates is the sum of the function values at x1, x2, x3, x4.", "At each intersection, the common y-coordinate equals either function evaluated at the corresponding x-coordinate, so summing these values gives the desired sum."]

@@ -1,0 +1,1 @@
+["P0234", "C", "So, discriminant must be 0: (32m)^2 - 4*1*32b = 0 → 1024m² - 128b = 0 → 8m² - b = 0 → b = 8m².", "Setting the quadratic's discriminant to zero correctly yields b = 8m²."]

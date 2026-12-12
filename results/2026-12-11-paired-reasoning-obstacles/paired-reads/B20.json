@@ -1,0 +1,52 @@
+{
+  "pid": "test/intermediate_algebra/964.json",
+  "seed": 174438191,
+  "group": "B",
+  "ids": [
+    "T0794",
+    "T0258"
+  ],
+  "delta_pre": "11510",
+  "case": "B20",
+  "obstacle": "如何由递推的小规模计算严格推出 f(i,2) 在 i≥5 时恒为 1，而不是仅凭若干项猜测周期性或稳定性。",
+  "bf16": {
+    "account": "Y 连续而紧凑地计算 i=0 至 5，发现第 5 行全为 1；随后用 f(6,0)=f(5,1)=1 及同一递推验证第 6 行也全为 1，并据此断言 i≥5 时所有 j 均有 f(i,j)=1，最终得到 f(2015,2)=1。与 X 不同，Y 没有经历公式与周期猜测，直接以全 1 行及其延续完成论证。",
+    "evidence": [
+      {
+        "quote": "So for i=5, the values are [1,1,1,1,1]. That's interesting. All ones?",
+        "start": 1498,
+        "end": 1524,
+        "segment": 4
+      },
+      {
+        "quote": "Similarly, all f(6,j) = 1 for all j. So for i ≥ 5, is f(i,j) always 1?",
+        "start": 1678,
+        "end": 1708,
+        "segment": 5
+      },
+      {
+        "quote": "Therefore, for i ≥5, f(i,j)=1. Therefore, f(2015,2)=1.",
+        "start": 2163,
+        "end": 2188,
+        "segment": 6
+      }
+    ]
+  },
+  "w3": {
+    "account": "X 先逐项算出 i=0 至 4 的各行，随后多次尝试线性模 5 公式，并因 f(2,1)=0 而反复否定；又错误地把 f(i,0) 猜成周期 5。最终转向逐列计算，得到 f(5,0)=f(5,1)=1，并由 f(5,2)=f(4,f(5,1))=f(4,1)=1 推出 i≥5 时全行恒为 1，结论为 f(2015,2)=1。其关键推进是放弃周期猜测、验证全 1 行。",
+    "evidence": [
+      {
+        "quote": "Wait, but for i=5, f(5,0)=f(4,1)=1. So, f(5,0)=1. Similarly, for i=6, f(6,0)=f(5,1)=1. So, for i ≥5, f(i,0)=1.",
+        "start": 13236,
+        "end": 13302,
+        "segment": 46
+      },
+      {
+        "quote": "Therefore, if this is true, then f(2015, 2)=1.",
+        "start": 13679,
+        "end": 13698,
+        "segment": 47
+      }
+    ]
+  }
+}

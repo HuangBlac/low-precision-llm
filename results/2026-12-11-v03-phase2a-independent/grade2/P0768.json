@@ -1,0 +1,1 @@
+["P0768", "C", "So the gcd of x and x+3 is gcd(x,3).", "This validly follows from the Euclidean algorithm: gcd(x,x+3)=gcd(x,3)."]

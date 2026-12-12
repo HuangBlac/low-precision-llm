@@ -1,0 +1,1 @@
+["P0065", "C", "Simplifying, we get (r^2 + r + 1)/(r^2(r+1)^2).", "This correctly cancels the common factor r-1 from the factored expression given in the verified prefix, yielding a valid new simplification."]

@@ -1,0 +1,1 @@
+["P0558", "C", "Let's check x=5, 5*8^2=5*64=320, which is divisible by 40.", "This correctly verifies that x=5 makes the required expression integral, yielding the other integer 8."]

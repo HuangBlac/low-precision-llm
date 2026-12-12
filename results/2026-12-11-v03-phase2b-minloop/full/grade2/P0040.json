@@ -1,0 +1,1 @@
+["P0040", "E", "The number of qualifying pairs is 2C2 + 2C2 + 2C1*2C2 = 1 + 1 + 2*2 = 1 + 1 + 4 = 6.", "The twenty-plus-smaller-bill term should be 2*6=12, not 2*2=4, so the qualifying count is wrong."]

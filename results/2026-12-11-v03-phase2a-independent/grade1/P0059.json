@@ -1,0 +1,1 @@
+["P0059", "C", "So the inner sum is 1/j^2 + 1/j^3 + 1/j^4 + ... = 1/(j^2 - j).", "Correctly evaluates the geometric inner sum."]

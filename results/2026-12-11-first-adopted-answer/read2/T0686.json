@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 4, "quote": "Therefore, Jim walks 200 feet less than Martha.", "reason": "The trace computes Martha’s distance as 400 + 300 = 700 feet and Jim’s diagonal as √(300² + 400²) = 500 feet, then explicitly concludes the requested difference is 200 feet.", "char_end": 2769, "t_ans": 906}

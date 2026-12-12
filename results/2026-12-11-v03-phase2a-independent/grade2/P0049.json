@@ -1,0 +1,1 @@
+["P0049", "C", "Let me rewrite sqrt(5) as 5^(1/2). Then, (5^(1/2))^x = 125 * 5^(1/2).", "This validly rewrites the exponential equation with a common base."]

@@ -1,0 +1,1 @@
+{"thinking": {"status": "Y", "reason": "The log condition gives root product 32, and Vieta gives product -a/8, so -a/8=32 yields a=-256. Unit 20 states this only as a tentative question; unit 25 is the earliest affirmative adoption of the complete conclusion.", "seg": 2, "quote": "- a / 8 = 32 ⇒ a = -256.", "char_end": 1376, "t_ans": 514}}

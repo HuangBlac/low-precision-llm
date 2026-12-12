@@ -1,0 +1,1 @@
+["P0383", "C", "So b = 54/(6b) = 9/b, so b^2 = 9, so b = 3.", "Using 6b=54/b correctly gives b²=9, and positivity gives b=3."]

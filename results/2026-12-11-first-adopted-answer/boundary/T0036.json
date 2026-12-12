@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The trace computes the correct unrounded difference, 10000/451 ≈ 22.16, and notes that it rounds to 22, but never adopts 22 as the answer. Instead, it repeatedly adopts 23 by incorrectly rounding the intermediate currency amounts before subtracting, ending with boxed 23."}

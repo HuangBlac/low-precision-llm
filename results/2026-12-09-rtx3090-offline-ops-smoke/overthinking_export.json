@@ -1,0 +1,11 @@
+{
+  "recipe_id": "8b528c197c9c0065e4438514fa0176429bc62d34434af3649353f4426f82556c",
+  "group": "w3a16_gptq",
+  "bits": 3,
+  "group_size": 128,
+  "calib_samples": 16,
+  "calib_seq_len": 2048,
+  "llmcompressor": "0.15.0",
+  "compressed_tensors": "0.20.1",
+  "torch": "2.14.0"
+}

@@ -1,0 +1,1 @@
+["P0729", "C", "f(x) - 15 is divisible by x - 3, so f(x) - 15 = (x - 3)h(x).", "This validly applies the Remainder Theorem to the given condition f(3)=15."]

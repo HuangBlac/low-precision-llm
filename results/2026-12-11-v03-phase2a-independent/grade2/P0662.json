@@ -1,0 +1,1 @@
+["P0662", "E", "But I think that the numerator is equal to the denominator, so the equation reduces to (a+b)x -a^2 -b^2 = 0", "The numerator and denominator are not equal; this incorrectly discards the reciprocal-relation case."]

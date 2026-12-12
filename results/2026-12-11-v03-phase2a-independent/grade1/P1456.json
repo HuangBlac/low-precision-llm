@@ -1,0 +1,1 @@
+["P1456", "C", "So, the probability is C(5,3)*(2/6)^3*(4/6)^2.", "Choosing three successful positions and multiplying by the success and failure probabilities gives the correct binomial expression."]

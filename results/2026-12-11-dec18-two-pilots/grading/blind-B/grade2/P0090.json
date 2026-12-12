@@ -1,0 +1,1 @@
+["P0090", "E", "A(n) = \\frac{n^2 + n + 4030}{2(n + 2)}", "Combining the terms should give 4032, not 4030, since 2·2015=4030 and the numerator also includes n²+n."]

@@ -1,0 +1,1 @@
+["P0051", "E", "the hundreds digit is the same as the hundreds digit of 1^2011, which is 1", "This is incorrect: 11^2011 is not congruent to 1 modulo 1000, so its hundreds digit is not 1."]

@@ -1,0 +1,1 @@
+["P0075", "C", "$h(10)=1$ gives $f(1)=10$", "Because h=f^{-1}, the relation h(10)=1 is equivalent to f(1)=10, so this is a correct new inverse-function inference."]

@@ -1,0 +1,1 @@
+{"status": "Y", "seg": 2, "quote": "So is the answer 144?", "reason": "The squared distances give side lengths 3, 4, and 5, so the triangle is right with area 6. Since the determinant is twice the signed area, its square is 4·36 = 144; this complete result is first adopted here.", "char_end": 1398, "t_ans": 395}

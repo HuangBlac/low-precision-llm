@@ -1,0 +1,1 @@
+{"status": "N", "t_ans": null, "seg": -1, "quote": "", "reason": "The trace adopts 32 miles, based on minimizing walking days by shifting the schedule. This is invalid: a recurring every-third-day schedule cannot be shifted to omit walks, and in 28 days it yields 9 walks, hence 36 miles. The correct target is never derived."}

@@ -1,0 +1,1 @@
+["P0139", "C", "cos 2x = 1 - 2*(2 +/- sqrt(3))/4", "Substituting the prefix's values of sin²x into cos 2x = 1 - 2 sin²x is a valid new inference."]

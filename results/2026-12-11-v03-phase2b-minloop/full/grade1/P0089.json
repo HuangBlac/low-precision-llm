@@ -1,0 +1,1 @@
+["P0089", "C", "So, that would be n^{x/2} / n = n^{(x/2 - 1)}.", "Excluding n from the product of all divisors correctly divides that product by n."]

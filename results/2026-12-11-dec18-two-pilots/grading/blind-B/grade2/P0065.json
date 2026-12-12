@@ -1,0 +1,1 @@
+["P0065", "C", "Solving $\\sin(x+45^\\circ)=0$ gives $x+45^\\circ=0^\\circ$ or $180^\\circ$", "The first complete new inference correctly restricts the sine-zero solutions to the given range, yielding $x=135^\\circ$."]

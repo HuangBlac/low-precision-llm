@@ -1,0 +1,1 @@
+["P0023", "C", "4a + 3b + (4 - a - b)³ / [(a - b)b]", "Substituting c=4-a-b into the given expression is a valid new step."]
