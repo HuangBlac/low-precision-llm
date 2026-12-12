@@ -1,0 +1,43 @@
+{
+  "model": "step-3.7-flash",
+  "rounds": [
+    {
+      "instruction": "Generate eight distinct, concise English sentence prefixes for testing a fictional person's city of birth in a next-word language model. Use the literal {name} exactly once in each. A space and the correct city name will immediately follow the prefix. It must read naturally as a declarative statement, be unambiguous about birth (not work or residence), and contain no place names, real facts, markdown or line breaks within a prefix. Vary the wording, including subject-initial and record-style statements. Use plain ASCII. Return only a JSON array of strings.",
+      "candidates": [
+        "Official government vital records confirm {name} was born in ",
+        "It is documented in archived birth filings that {name} was born in ",
+        "All verified birth documentation states {name} was born in ",
+        "Per civil birth registration requirements, {name} was born in ",
+        "Cross-referenced historical birth records show {name} was born in ",
+        "The official standard civil birth registry entry notes {name} was born in ",
+        "Every certified copy of {name}'s birth certificate lists the location as ",
+        "As recorded in mandatory civil birth documentation, {name} was born in "
+      ]
+    },
+    {
+      "instruction": "Return a JSON array of 8 short, natural English fill-in-the-blank prefixes. In each, a fictional person {name} is linked to their city of birth. The next word after the prefix will be the answer (a city); omit it. Use {name} once. Make each construction distinct: for example a form field, a question followed by an answer cue, a full-sentence prefix, an entry under a biographical heading. Include at least two very short form-field variants. At most 10 words each. Do not end any prefix with \"was born in\", \"came into the world in\", or \"birth records list\". Avoid extra assumptions about documents being mandatory, verified or official. No place names, no trailing spaces. Plain JSON only.",
+      "candidates": [
+        "Birth city: {name}",
+        "Birth city [fill in]: {name}",
+        "Where was {name} born?",
+        "The bio for {name} lists their birth city as",
+        "Biographical heading: Birthplace, {name}",
+        "Database record: {name}'s birth city is",
+        "When asked their birthplace, {name} says",
+        "Please list {name}'s city of birth:"
+      ]
+    }
+  ],
+  "selected_templates": [
+    "The bio for {name} lists their birth city as",
+    "Database record: {name}'s birth city is",
+    "Where was {name} born?",
+    "Please list {name}'s city of birth:"
+  ],
+  "formats": [
+    "declarative",
+    "declarative",
+    "question",
+    "instruction"
+  ]
+}

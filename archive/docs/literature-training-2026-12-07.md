@@ -1,10 +1,10 @@
 # 混合精度训练相关论文
 
-更新至 2026 年 12 月 7 日。围绕[本项目的 L4 对照](../nanoGPT/README.md)，最先读 INF 图 7、Fishman 等人的图 3 和 InfiR2 图 4。三张图分别回答：训练已经失稳后能否挽回、哪个算子会引发失稳，以及采用更好的固定 FP8 配方时还剩多少质量差距。
+更新至 2026 年 12 月 7 日。围绕[本项目的 L4 对照](../../nanoGPT/README.md)，最先读 INF 图 7、Fishman 等人的图 3 和 InfiR2 图 4。三张图分别回答：训练已经失稳后能否挽回、哪个算子会引发失稳，以及采用更好的固定 FP8 配方时还剩多少质量差距。
 
 ## FP4 预训练与低频事实
 
-Chang Lu、Mengjiao Zhang（2026）。*What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts*. arXiv:2611.12832v1 [cs.LG]，11 月 9 日。[原文](https://arxiv.org/abs/2611.12832v1) · [本地 PDF](参考文献/2611.12832v1.pdf) · [Step 中文译文与摘要](参考文献/2611.12832v1-中文.md)
+Chang Lu、Mengjiao Zhang（2026）。*What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts*. arXiv:2611.12832v1 [cs.LG]，11 月 9 日。[原文](https://arxiv.org/abs/2611.12832v1) · [本地 PDF](papers/2611.12832v1.pdf) · [Step 中文译文与摘要](papers/2611.12832v1-中文.md)
 
 | 对照 | 纯合成传记 | 传记混入 FineWeb-Edu |
 |---|---:|---:|
@@ -14,7 +14,7 @@ Chang Lu、Mengjiao Zhang（2026）。*What the Loss Curve Misses: FP4 Pretraini
 
 表中倍数指基础 NVFP4 相对 BF16 达到相同召回率所需的曝光次数。两种语料中的目标事实都是人工生成的，主评测用训练中见过的句式预测属性值的首个词元。混合语料中，曝光 8 次及以下的事实很少被学会，支撑倍数估计的主要是约 10 至 100 次曝光之间的召回曲线。[原文第 3–4 节](https://arxiv.org/html/2611.12832v1#S4)
 
-与本项目关系最密切的是末段切回 BF16 的实验。作者已经按切换前后拆分事实，发现切换后才出现的事实仍保留部分最终召回差距。我们的第一项区分是记录首次曝光所带来的提升和停止曝光后的回落，第二项是比较等预算的集中与分散干预能否改变随后遇到的新事实。原论文第 6 节提供前例，项目草稿第三、四节给出因果对照和等预算检验。[原论文第 6 节](https://arxiv.org/html/2611.12832v1#S6) · [项目引言与实验设计](../ChineseScratch.md)
+与本项目关系最密切的是末段切回 BF16 的实验。作者已经按切换前后拆分事实，发现切换后才出现的事实仍保留部分最终召回差距。我们的第一项区分是记录首次曝光所带来的提升和停止曝光后的回落，第二项是比较等预算的集中与分散干预能否改变随后遇到的新事实。原论文第 6 节提供前例，项目草稿第三、四节给出因果对照和等预算检验。[原论文第 6 节](https://arxiv.org/html/2611.12832v1#S6) · [项目引言与实验设计](../../archive/docs/drafts/ChineseScratch.md)
 
 ### 低频事实机制的最接近先例
 
@@ -54,7 +54,7 @@ Chang Lu、Mengjiao Zhang（2026）。*What the Loss Curve Misses: FP4 Pretraini
 
 | 论文或技术报告 | 原文证据 | 对本项目的意义 |
 |---|---|---|
-| **INF’s Open-Source Large Language Models**（2024） | 图 7 从第 94,000 步的同一个 FP8 检查点分叉。继续用 FP8 时训练损失向上波动，改用 BF16 后训练损失持续下降。图 6 单独展示反方向切换时的首步校准。 | 本项目的分叉对照改用固定留出集损失，并用全程 BF16 衡量已形成的差距。三个种子中有一个在分叉前超过门槛，该种子回退后的差距扩大。[单卡实测](../nanoGPT/results/l4-recovery-768-01/summary.json) · [图 6–7](https://s.infly.cn/f/img/pdf/inf_34b_tech_report.pdf#page=10) |
+| **INF’s Open-Source Large Language Models**（2024） | 图 7 从第 94,000 步的同一个 FP8 检查点分叉。继续用 FP8 时训练损失向上波动，改用 BF16 后训练损失持续下降。图 6 单独展示反方向切换时的首步校准。 | 本项目的分叉对照改用固定留出集损失，并用全程 BF16 衡量已形成的差距。三个种子中有一个在分叉前超过门槛，该种子回退后的差距扩大。[单卡实测](../../nanoGPT/results/l4-recovery-768-01/summary.json) · [图 6–7](https://s.infly.cn/f/img/pdf/inf_34b_tech_report.pdf#page=10) |
 | **Scaling FP8 Training to Trillion-Token LLMs**（Fishman 等，ICLR 2025） | 在 Llama 2 7B 长程训练中，SwiGLU 放大异常激活，采用延迟缩放的 FP8 配方失稳。让 MLP 下投影保留高精度可以防止发散，Smooth-SwiGLU 也能恢复稳定。 | 给出了可定位到算子的失效机制。本文测的是预防发散。当前 nanoGPT 用 GELU，是否有相同机制需要另测。[图 2–3、表 3](https://arxiv.org/html/2409.12517v2#S4.SS4) |
 | **InfiR2: A Comprehensive FP8 Training Recipe for Reasoning-Enhanced Language Models**（Wang 等，2025，讨论采用 v1） | 在 Qwen 系列继续预训练与监督微调中，权重按块、激活按词元缩放。Qwen2.5-1.5B 的 160B 词元继续预训练中，FP8 与 BF16 的损失曲线接近。 | 若逐张量 FP8 确实掉质量，应加入细粒度固定 FP8 对照，检验问题是否来自缩放粒度。[第 4 节、图 4](https://arxiv.org/html/2509.22536v1) |
 | **Command A: An Enterprise-Ready Large Language Model**（Cohere，2025） | 作者报告全程 FP8 出现轻微下游性能损失，训练初期采用一些 BF16 步后恢复。 | 评估对象是下游能力。论文未给出从已受损检查点恢复的对照或单次切换耗时。[第 2.4 节](https://cohere.com/research/papers/command-a-technical-report.pdf#page=4) |
@@ -79,9 +79,9 @@ Chang Lu、Mengjiao Zhang（2026）。*What the Loss Curve Misses: FP4 Pretraini
 
 ## 推理量化配方搜索与部署闭环
 
-Xingyang Li、Tianlang Zhao、Song Han、Ligeng Zhu（2026）。*QDA: Closed-Loop LLM Quantization Design with Agents*。arXiv:2611.23388v1 [cs.LG]，11 月 17 日。[原文](https://arxiv.org/abs/2611.23388v1) · [本地 PDF](参考文献/2611.23388v1.pdf) · [阅读与理解笔记](参考文献/2611.23388v1-阅读笔记.md)
+Xingyang Li、Tianlang Zhao、Song Han、Ligeng Zhu（2026）。*QDA: Closed-Loop LLM Quantization Design with Agents*。arXiv:2611.23388v1 [cs.LG]，11 月 17 日。[原文](https://arxiv.org/abs/2611.23388v1) · [本地 PDF](papers/2611.23388v1.pdf) · [阅读与理解笔记](papers/2611.23388v1-阅读笔记.md)
 
-针对不同模型和位宽下最优 PTQ 配方不通用、推理模型完整评测耗时 23–86 GPU-小时的问题，QDA 用编码 Agent 在隔离沙盒中组合 21 种 PTQ 原子方法，在真实 vLLM 内核内部以缓存 Top-128 + 剩余桶计算分钟级正向 KL 代理，并对候选做长文本截断/死循环体检与 on-policy scale 蒸馏。在 4 个推理模型上相对最强公开配方平均提升 0.9（W4A16）、1.4（W4A8）、2.2（W3A16）个百分点，320B GLM-5.3-Flash NVFP4 恢复 FP8 精度的 98.3%，全部产物运行在现有内核且零推理开销。方法细节、推理底层模型与评估指标见[阅读与理解笔记](参考文献/2611.23388v1-阅读笔记.md)。
+针对不同模型和位宽下最优 PTQ 配方不通用、推理模型完整评测耗时 23–86 GPU-小时的问题，QDA 用编码 Agent 在隔离沙盒中组合 21 种 PTQ 原子方法，在真实 vLLM 内核内部以缓存 Top-128 + 剩余桶计算分钟级正向 KL 代理，并对候选做长文本截断/死循环体检与 on-policy scale 蒸馏。在 4 个推理模型上相对最强公开配方平均提升 0.9（W4A16）、1.4（W4A8）、2.2（W3A16）个百分点，320B GLM-5.3-Flash NVFP4 恢复 FP8 精度的 98.3%，全部产物运行在现有内核且零推理开销。方法细节、推理底层模型与评估指标见[阅读与理解笔记](papers/2611.23388v1-阅读笔记.md)。
 
 ## 切换成本讨论中用到的补充对照
 

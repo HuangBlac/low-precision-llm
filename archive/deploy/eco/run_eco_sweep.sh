@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Measure the published sizes on a newly allocated, dedicated L4 or A100.
 set -euo pipefail
-root=$(cd "$(dirname "$0")/.." && pwd)
+root=$(cd "$(dirname "$0")/../../.." && pwd)
 protocol="$root/results/2026-12-01-eco-l4-sweep"
 inputs="$root/results/2026-12-01-eco-l4-gate"
 output=${1:?Pass a new local results directory}

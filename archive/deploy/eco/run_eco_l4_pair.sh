@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Allocate a dedicated Colab L4, stage the paired protocol and retrieve its records.
 set -euo pipefail
-root=$(cd "$(dirname "$0")/.." && pwd)
+root=$(cd "$(dirname "$0")/../../.." && pwd)
 out=${1:?Provide a new local results directory}
 mkdir "$out"
 out=$(cd "$out" && pwd)
@@ -17,8 +17,9 @@ else
 fi
 remote_dir="/content/eco-430m-pair-$(date +%s)"
 printf '%s\n' "$remote_dir" > "$out/remote-directory.txt"
-COPYFILE_DISABLE=1 tar -czf "$work/input.tgz" -C "$root/experiments" \
-    eco_l4_pair.py eco_l4_summary.py eco_l4_batch.sh eco_compact.py eco_memory_gate.py eco_diagnostics.py \
+COPYFILE_DISABLE=1 tar -czf "$work/input.tgz" -C "$root/archive/experiments" \
+    eco_l4_pair.py eco_l4_summary.py eco_compact.py eco_memory_gate.py eco_diagnostics.py \
+    -C "$root/archive/deploy/eco" eco_l4_batch.sh \
     -C "$root/results/2026-12-01-eco-l4-gate" train.npy validation.npy \
     -C "$root/results/2026-12-01-eco-a100-40g" pyproject.toml uv.lock
 "$cli" upload -s "$session" "$work/input.tgz" "$remote_dir.tgz"
