@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root=${LP_WORKSPACE:-/root/lp-workspace}
+repo=$root/repo
+inputs=${DEC18_INPUTS:-$repo/outputs/dec18-pilot}
+run=${DEC18_RUN:-$root/runs/dec18-pilot-20261211}
+infer=$root/envs/reasoning-infer-v1
+quant=$root/envs/reasoning-quant-v1
+base=$root/assets/Qwen3-4B
+w3=$root/checkpoints/w3a16_gptq_cot
+
+mkdir -p "$run"
+cd "$repo"
+sha256sum -c "$inputs/FROZEN.sha256"
+export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export VLLM_USE_FLASHINFER_SAMPLER=0
+export GPU_ENV_ROOT="${GPU_ENV_ROOT:-$root/cache/gpu-env}"
+
+"$quant/gpu-env" run "$quant" --workdir "$PWD" --gpus all -- \
+  python -u scripts/eval/run_dec18_b.py \
+  --pilot-dir "$inputs" --base "$base" --w3 "$w3" --output "$run/B-outputs.jsonl" \
+  >"$run/B.log" 2>&1
+
+"$infer/gpu-env" run "$infer" --workdir "$PWD" --gpus all -- \
+  python -u scripts/eval/run_dec18_a.py \
+  --pilot-dir "$inputs" --base "$base" --w3 "$w3" --output "$run/A-outputs.jsonl" \
+  >"$run/A.log" 2>&1
+
+"$quant/gpu-env" run "$quant" --workdir "$PWD" --gpus all -- \
+  python scripts/eval/verify_dec18_outputs.py \
+  --pilot-dir "$inputs" --output-dir "$run" --report "$run/verification.json" \
+  >"$run/verification.log" 2>&1
+
+cd "$run"
+sha256sum A-outputs.jsonl B-outputs.jsonl A-outputs.run.json B-outputs.run.json verification.json \
+  > outputs.sha256

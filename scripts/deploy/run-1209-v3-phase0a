@@ -1,0 +1,87 @@
+#!/bin/bash
+# Run Phase 0A and 0B on the existing A100 workspace.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+# Override the address and port if the provider changes them on a later boot.
+host=${1:-223.109.239.30}
+port=${2:-23532}
+local_python=.venv/bin/python
+if [[ ! -x "$local_python" ]]; then local_python=python3; fi
+local_run=results/2026-12-09-v03-phase0
+remote_run=lp-workspace/runs/1209-exp-v3-phase0a
+ssh_cmd=(ssh -o "HostName=$host" -p "$port" -o ConnectTimeout=8)
+"${ssh_cmd[@]}" eco-a100 "mkdir -p $remote_run/inputs"
+# Stream only the experiment driver and the 256 selected questions.
+tar -czf - scripts/eval/run_vllm_overthinking.py scripts/eval/run_v3_decode.py "$local_run/dev-math500.jsonl" |
+  "${ssh_cmd[@]}" eco-a100 "tar -xzf - -C $remote_run/inputs"
+remote_status=0
+"${ssh_cmd[@]}" eco-a100 'bash -s' <<'REMOTE' || remote_status=$?
+set -euo pipefail
+root="$HOME/lp-workspace"
+run="$root/runs/1209-exp-v3-phase0a"
+checkpoint="$root/checkpoints/w3a16_gptq_cot"
+test -s "$root/assets/Qwen3-4B/config.json"
+python3 - "$checkpoint/overthinking_export.json" <<'PYTHON'
+import json, sys
+with open(sys.argv[1]) as f:
+    if json.load(f)["recipe_id"] != "e30fc23af44567ac268cbac71e5bb5b0a41df9dac7bedfb7fb3dbd13213fefa9":
+        raise SystemExit("Unexpected quantized checkpoint")
+PYTHON
+nvidia-smi -L
+release="$root/envs/reasoning-infer-v1"
+bootstrap="$release/gpu-env-bootstrap"
+if [[ ! -x "$bootstrap" ]]; then bootstrap="$release/gpu-env"; fi
+export XDG_CACHE_HOME="$root/cache" HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 TRANSFORMERS_OFFLINE=1 VLLM_USE_FLASHINFER_SAMPLER=0
+run_baseline() {
+  local seed=$1 output=$2
+  "$bootstrap" run "$release" -- python "$run/inputs/scripts/eval/run_vllm_overthinking.py" \
+  --model "$root/assets/Qwen3-4B" --model-revision 1cfa9a7208912126459214e8b04321603b3df60c \
+  --dataset-file "$run/inputs/results/2026-12-09-v03-phase0/dev-math500.jsonl" \
+  --dataset-revision 6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be --cot-checkpoint "$checkpoint" \
+  --skip-cot-calibration --groups bf16,w3a16_gptq_cot --seed "$seed" --quant-seed 174438191 \
+  --num-problems 256 --max-num-seqs 32 --output-dir "$output"
+}
+status=0
+run_baseline 135725581 "$run" || status=1
+mkdir -p "$run/decode"
+for group in bf16 w3a16_gptq_cot w4a16_awq; do
+  result="$run/decode/$group.json"
+  [[ -s "$result" ]] && continue
+  case "$group" in
+    bf16) model="$root/assets/Qwen3-4B" ;;
+    w3a16_gptq_cot) model="$checkpoint" ;;
+    w4a16_awq)
+      model="$root/checkpoints/w4a16_awq"
+      if [[ ! -s "$model/config.json" ]]; then
+        model="$root/runs/full/checkpoints/w4a16_awq-dcfe338ad829f9c7"
+      fi
+      if [[ ! -s "$model/config.json" ]]; then
+        model="$HOME/reasoning-a100-20261209/full/checkpoints/w4a16_awq-dcfe338ad829f9c7"
+      fi
+      if [[ ! -s "$model/config.json" ]]; then
+        echo "Phase 0B: W4A16-AWQ checkpoint missing from the retained workspace" >&2
+        status=1
+        continue
+      fi
+      ;;
+  esac
+  "$bootstrap" run "$release" -- python "$run/inputs/scripts/eval/run_v3_decode.py" \
+    "$run/prompts.jsonl" "$root/assets/Qwen3-4B" "$group" "$model" "$result" || status=1
+done
+run_baseline 192268709 "$run/seed-192268709" || status=1
+exit "$status"
+REMOTE
+mkdir -p "$local_run/phase0a"
+"${ssh_cmd[@]}" eco-a100 "cd $remote_run && find . -maxdepth 2 -type f \( -name summary.json -o -name prompts.jsonl -o -name run_config.json -o -name 'predictions_*.jsonl' -o -path './decode/*.json' \) -print0 | tar -czf - --null -T -" |
+  tar -xzf - -C "$local_run/phase0a"
+for run in "$local_run/phase0a" "$local_run/phase0a/seed-192268709"; do
+  if "$local_python" scripts/eval/verify_a100_run.py "$run" 256 bf16 w3a16_gptq_cot; then
+    "$local_python" scripts/eval/report_v3_baseline.py "$run" "$run/paired-stats.json"
+  else
+    remote_status=1
+  fi
+done
+if [[ -s "$local_run/phase0a/paired-stats.json" ]]; then
+  "$local_python" tools/step_review.py "$local_run/phase0a/paired-stats.json" --protocol "docs/experiment-plans/03-同前缀纠错归因与修复协议-V3.md"
+fi
+exit "$remote_status"

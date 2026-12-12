@@ -1,0 +1,58 @@
+#!/bin/bash
+# Run the missing same-prefix comparison on the validated retained A100.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+host=${1:-eco-a100}
+local_run=results/2026-12-11-v03-phase1-self-source
+pool=results/2026-12-09-v03-phase0/exogenous_prefix_pool.jsonl
+remote_run=lp-workspace/runs/v03_phase1_self_source_20261211
+ssh_options=(-o BatchMode=yes -o ConnectTimeout=8)
+ssh "${ssh_options[@]}" "$host" "mkdir -p $remote_run/inputs"
+tar -czf - "$pool" scripts/eval/run_v3_phase1_behavior.py scripts/eval/run_vllm_overthinking.py |
+  ssh "${ssh_options[@]}" "$host" "tar -xzf - -C $remote_run/inputs"
+ssh "${ssh_options[@]}" "$host" 'bash -s' <<'REMOTE'
+set -euo pipefail
+root="$HOME/lp-workspace"
+run="$root/runs/v03_phase1_self_source_20261211"
+release="$root/envs/reasoning-infer-v1"
+model="$root/assets/Qwen3-4B"
+w3="$root/checkpoints/w3a16_gptq_cot"
+test -s "$model/config.json"
+test -s "$w3/config.json"
+nvidia-smi -L
+export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export VLLM_USE_FLASHINFER_SAMPLER=0 GPU_ENV_ROOT="$root/cache/gpu-env"
+unset VLLM_HUMMING_ONLINE_QUANT_CONFIG VLLM_HUMMING_INPUT_QUANT_CONFIG
+"$release/gpu-env" run "$release" --workdir "$run/inputs" --gpus all -- python -u \
+  scripts/eval/run_v3_phase1_behavior.py \
+  --pool results/2026-12-09-v03-phase0/exogenous_prefix_pool.jsonl \
+  --base "$model" --w3-checkpoint "$w3" --output-dir "$run/output" \
+  --pool-tier secondary_self_source --cuts 4096,8192 --modes natural \
+  --max-model-len 18432 --seed 135725581 --checkpoint-modes
+REMOTE
+mkdir -p "$local_run"
+ssh "${ssh_options[@]}" "$host" "tar -czf - -C $remote_run/output ." |
+  tar -xzf - -C "$local_run"
+python3 - "$pool" "$local_run" <<'PY'
+import collections
+import json
+from pathlib import Path
+import sys
+
+with open(sys.argv[1]) as source:
+    pool = [json.loads(line) for line in source]
+expected = {row["prefix_id"] for row in pool if row["pool_tier"] == "secondary_self_source"
+            and row["cut_thinking_tokens"] in (4096, 8192)}
+with (Path(sys.argv[2]) / "phase1_results.jsonl").open() as source:
+    rows = [json.loads(line) for line in source]
+for model in ("bf16", "w3a16_gptq_cot"):
+    actual = collections.Counter(row["prefix_id"] for row in rows
+                                 if row["target_model"] == model and row["mode"] == "natural")
+    if actual != collections.Counter(expected):
+        raise SystemExit(f"Incomplete pairing for {model}")
+if len(expected) != 144 or len(rows) != 2 * len(expected):
+    raise SystemExit("Unexpected result count")
+print("Verified 144 shared prefixes and 288 natural continuations")
+PY
+protocol=$(find docs/experiment-plans -maxdepth 1 -name '03-*.md')
+python3 tools/step_review.py "$local_run/phase1_summary.json" --protocol "$protocol"
