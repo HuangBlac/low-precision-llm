@@ -1,0 +1,15 @@
+{
+  "seconds": 2223.95711663,
+  "hashes": {
+    "branches.jsonl": "477083bde72675086322fc8de13fd72e1db9dcd73b832eb96b4af4cdb6a3e3e5",
+    "candidates.jsonl": "1b22a0f2e00aa1097b4df41d7194332ab57c098bd1c382d8aa6e61ca698d3b0e",
+    "config.json": "ba2613f23be572d7cbdcf5d44c25787417bf0b9c3fd995f29061c95061df20aa",
+    "consequence.json": "ac4a1800c66bd5fdd6c518513df76f5e11a1876bf75f61345b8233583d87aeb1",
+    "fork.json": "1b15d7867b2f21ab2d39c927a53c9ea1ec69c5ff2be2ccba27ce276d87d42806",
+    "forks.jsonl": "08b3b38efd3f320a42def86a2ceadf59c040664c381a7b2d11e7d1d64c55ffe3",
+    "metrics.json": "e9e04f20d90799bbc2f8e11a4335a361c3aa40cda40187c69dd8b41ed64c6048",
+    "selection.jsonl": "9f05364b440b2e4fa279f072122d58688741c9dab3143a11238dc5688f1a6936",
+    "solve.json": "89f78d77ccaf984ced89525a25535e563f2b08d4d64290d713e152b7cdcd0191",
+    "teacher.json": "c85bfb80e168703cf375ceb636fe0d77ddeae583d14659d0b6c79809a9dc2773"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "data/aime2425.jsonl",
+  "dataset_sha256": "4a49d980d9798f1ba10b8108256aa43349a8de399b04b34ad3f92b6d9c723da0",
+  "num_problems": 60,
+  "groups": [
+    "w3a16_gptq_cot"
+  ],
+  "seeds": [
+    174438191,
+    135725581
+  ],
+  "max_tokens": 32768,
+  "max_model_len": 36864,
+  "max_num_seqs": 32,
+  "bf16_model": "/root/scale14/Qwen3-4B",
+  "w3_model": "run01/preference/model"
+}

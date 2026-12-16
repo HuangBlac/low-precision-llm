@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Extend the installed ai-galaxy-compute MCP with SSH artifact operations."""
 
+import argparse
 import hashlib
 import ipaddress
 import json
@@ -12,6 +13,7 @@ import socket
 import subprocess
 import tempfile
 import time
+import tomllib
 from pathlib import Path, PurePosixPath
 from typing import Any
 from urllib.parse import urlencode
@@ -19,6 +21,45 @@ from urllib.request import urlopen
 
 from ai_galaxy_compute.mcp_server import get_instance, main, mcp
 from mcp.types import ToolAnnotations
+
+
+def load_compute_env():
+    """Restore only this server's non-secret settings if the launcher omitted them."""
+    keys = ("AI_GALAXY_CREDENTIALS_FILE", "AI_GALAXY_STATE_DIR", "AI_GALAXY_SSH_INTERFACE")
+    config = Path.home() / ".codex/config.toml"
+    if all(os.environ.get(k) for k in keys) or not config.is_file():
+        return
+    with config.open("rb") as stream:
+        server = tomllib.load(stream).get("mcp_servers", {}).get("aiGalaxyCompute", {})
+    for k in keys:
+        v = server.get("env", {}).get(k)
+        if not os.environ.get(k) and isinstance(v, str) and v:
+            os.environ[k] = v
+
+
+def check_connection():
+    """Use the same credential validation and API client as the MCP, without printing keys."""
+    from ai_galaxy_compute.mcp_server import _client
+    from urllib.parse import urlsplit
+
+    stage = "credentials"
+    try:
+        client = _client()
+        print("credentials: loaded")
+        if os.environ.get("CODEX_SANDBOX_NETWORK_DISABLED") == "1":
+            print("network: disabled by Codex sandbox")
+            return 2
+        stage = "DNS"
+        host = urlsplit(client.base_url).hostname
+        socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+        print(f"DNS: {host} resolved")
+        stage = "API"
+        client.get_apikey_info()
+        print("API: authenticated")
+        return 0
+    except Exception as exc:
+        print(f"{stage}: failed ({type(exc).__name__})")
+        return 1
 
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"
@@ -216,4 +257,15 @@ def pull_run_artifacts(
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--query", choices=("check", "costs", "kept_disks", "catalog"),
+                        help="Run a read-only query instead of starting the MCP server")
+    args = parser.parse_args()
+    load_compute_env()
+    if args.query:
+        from ai_galaxy_compute import mcp_server
+        if args.query == "check" or os.environ.get("CODEX_SANDBOX_NETWORK_DISABLED") == "1":
+            raise SystemExit(check_connection())
+        print(json.dumps(getattr(mcp_server, args.query)(), ensure_ascii=False, indent=2))
+        raise SystemExit(0)
     main()

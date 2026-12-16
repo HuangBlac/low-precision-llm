@@ -1,0 +1,13 @@
+# Step 5 实验初读
+
+指标文件 `outputs/scale14/pulled/metrics.json`
+
+- 口径：各组 `n` 均为60；`metrics.seeds`仅`[174438191]`。`protocol`明确正式结果为单种子探索性分析，校准仍用双种子；`verdict`未提供。
+- 正确率：原组34/60=56.7%（`original.correct/n`），KL 32/60=53.3%（`kl.correct/n`），正例30/60=50.0%（`positive.correct/n`），试跑34/60=56.7%（`pilot.metrics.correct/n`）；方向为正例<KL<原组，试跑=原组。分年正确数2024/2025分别为18/16、14/18、13/17（`*.by_year`）。
+- 首要比较：正例−原组点估计**−6.67个百分点**，95%CI **[−16.67, 3.33]个百分点**（`paired.positive_minus_original.delta_pp/ci95_pp`）；损失7、救回3（`lost/rescued`）。区间跨0，下界未大于0，`protocol`验收未通过，不能认定正收益。
+- 其他比较：KL−原组−3.33［−13.33,6.67］；正例−KL −3.33［−15.00,8.33］；试跑−原组0［−8.33,8.33］，均为百分点（对应三个`delta_pp/ci95_pp`）。
+- 负担：正例平均词元20631.8、耗时2617.6秒、截断率36.7%；原组18184.7、2004.4秒、15.0%，截断率高21.7个百分点（`mean_tokens/elapsed_s/truncated/n`）。
+- 训练：两组`scored_tokens`均1477872、`updates`均60；但`questions`128对73、`sequences`256对118，实际计算量不同（`training.kl/positive`）。
+- 待主代理核实：`elapsed_s`口径、配对重采样实现与记录、`pairs_sha256`、账单≤¥20、scale张量及原模型哈希；这些结果字段均`unknown`，仅`protocol`提出要求。
+
+初读归档 `outputs/step-reviews/outputs/scale14/pulled/metrics.json/e0be110c23b6e4771b783dd7a5964a4f4d2c1fc5951a57e056738d6daa2ed4be.md`

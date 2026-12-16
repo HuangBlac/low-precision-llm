@@ -1,0 +1,9 @@
+{
+  "stage": "replay",
+  "arm": "cot",
+  "run_id": "ebecea4b05b97038b7301754dd511e38db56d62701a4d5198cc630cc80f25fe1",
+  "weight_manifest": "a9dd52e02e7e8625da813865b891c3cda2895a6d78c0c1173a28b2a0904d4308",
+  "seconds": 112.09267535200024,
+  "seed": 174438191,
+  "script_sha256": "d8f69b04c185c93c416b0ded07268af6bace89e669084ab4ea615399ba7c4196"
+}

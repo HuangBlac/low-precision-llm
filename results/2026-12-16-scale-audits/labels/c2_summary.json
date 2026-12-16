@@ -1,0 +1,13 @@
+{
+  "positives_total": 197,
+  "negatives_total": 16,
+  "truncated_excluded": 43,
+  "batches": 16,
+  "epochs": 2,
+  "negs_per_batch": 2,
+  "scored_tokens": 801664,
+  "matched_pos_mean_len": 12514.0625,
+  "matched_neg_mean_len": 12537.9375,
+  "mean_abs_len_diff": 159.375,
+  "max_abs_len_diff": 958
+}

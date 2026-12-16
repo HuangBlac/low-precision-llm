@@ -1,0 +1,13 @@
+2026-12-15T20:59:08+08:00
+name, memory.total [MiB], memory.free [MiB], uuid, driver_version
+NVIDIA A100-SXM4-40GB, 40960 MiB, 40428 MiB, GPU-41a65bd6-2020-a52a-0eb0-7c13cf4960bf, 595.84
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G   43G  144G  23% /
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.4Gi       5.2Gi        15Mi        17Gi        22Gi
+Swap:          8.0Gi          0B       8.0Gi
+uv environment ready in 59.89 s
+uv environment ready in 7.45 s
+2.14.0+cu130 13.0 NVIDIA A100-SXM4-40GB (41828745216, 42405855232)
+/root/.cache/gpu-env/environments/f3cbc82e313781b0ecb3c199ee696a2f0f915960b3e276a935492c177aca5088/generation-bc3cc8ef487d43428cb99811d1d134cf/venv/bin/python
+2026-12-15T21:00:28+08:00

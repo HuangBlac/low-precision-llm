@@ -1,0 +1,30 @@
+2026-12-15T02:54:33+08:00 verified inputs, session 20261215-025427
+2026-12-15T02:54:33+08:00 starting replay_bf16
+2026-12-15T02:59:57+08:00 done replay_bf16
+2026-12-15T02:59:57+08:00 starting build_gptq
+2026-12-15T03:04:37+08:00 done build_gptq
+2026-12-15T03:04:37+08:00 starting solve_gptq
+2026-12-15T03:13:06+08:00 done solve_gptq
+2026-12-15T03:13:06+08:00 starting replay_gptq
+2026-12-15T03:15:06+08:00 done replay_gptq
+2026-12-15T03:15:06+08:00 starting build_awq
+2026-12-15T03:22:50+08:00 done build_awq
+2026-12-15T03:22:50+08:00 starting solve_awq
+2026-12-15T03:29:42+08:00 done solve_awq
+2026-12-15T03:29:42+08:00 starting replay_awq
+2026-12-15T03:31:35+08:00 done replay_awq
+2026-12-15T03:31:35+08:00 exit=0 job=20261215-025427
+2026-12-15T03:31:45+08:00 verified inputs, session 20261215-033135
+2026-12-15T03:31:45+08:00 starting build_cot
+2026-12-15T03:31:51+08:00 done build_cot
+2026-12-15T03:31:51+08:00 starting solve_cot
+2026-12-15T03:40:07+08:00 done solve_cot
+2026-12-15T03:40:07+08:00 starting replay_cot
+2026-12-15T03:42:01+08:00 done replay_cot
+2026-12-15T03:42:01+08:00 starting build_wiki
+2026-12-15T03:46:29+08:00 done build_wiki
+2026-12-15T03:46:29+08:00 starting solve_wiki
+2026-12-15T04:07:44+08:00 done solve_wiki
+2026-12-15T04:07:44+08:00 starting replay_wiki
+2026-12-15T04:09:37+08:00 done replay_wiki
+2026-12-15T04:09:37+08:00 exit=0 job=20261215-033135

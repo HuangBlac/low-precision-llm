@@ -1,0 +1,43 @@
+{
+  "n": 64,
+  "delta": -0.046875,
+  "ci95": [
+    -0.15625,
+    0.0625
+  ],
+  "p": 0.5810546875,
+  "high_only": 5,
+  "low_only": 8,
+  "high": {
+    "flips": 11,
+    "r_only": 5,
+    "c_only": 6,
+    "both_correct": 43,
+    "both_failed": 10,
+    "mean_a": 0.6931408522722907,
+    "mean_kl": 0.6042566582143806,
+    "mean_local": 9.097394820351095,
+    "mean_pos": 83.359375,
+    "mean_tokens": 7291.9921875,
+    "unclosed": 19,
+    "post_close": 2
+  },
+  "low": {
+    "flips": 14,
+    "r_only": 8,
+    "c_only": 6,
+    "both_correct": 43,
+    "both_failed": 7,
+    "mean_a": 0.054506981100229425,
+    "mean_kl": 0.5980249289904359,
+    "mean_local": 8.34113143623041,
+    "mean_pos": 106.015625,
+    "mean_tokens": 7367.6328125,
+    "unclosed": 19,
+    "post_close": 2
+  },
+  "coverage_total": 64,
+  "seed": 174438191,
+  "long_seconds": 1816.5416620700003,
+  "long_new_tokens": 1850912
+}

@@ -1,0 +1,13 @@
+{
+  "methods": {
+    "UnquantizedEmbeddingMethod": 2,
+    "CompressedTensorsLinearMethod/CompressedTensorsWNA16/MarlinLinearKernel": 144,
+    "CompressedTensorsKVCacheMethod": 36
+  },
+  "device": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0",
+  "model": "Qwen3ForCausalLM",
+  "backend": "compressed-tensors",
+  "weight_manifest": "3c41ea7892dedb1b30de0b8739fffd5f87484721b685612b6aff6b27e86bf181"
+}

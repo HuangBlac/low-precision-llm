@@ -281,6 +281,10 @@ def general_calibration(job):
         if job["spec"].get("calibration_revision") is not None:
             options["revision"] = job["spec"]["calibration_revision"]
         source = load_dataset(WIKI_DATASET, WIKI_CONFIG, split="train", streaming=True, **options)
+    write_general_blocks(job, tokenizer, source)
+
+
+def write_general_blocks(job, tokenizer, source):
     # Keep the source prose in order within each block. Select disjoint blocks
     # with the experiment seed and use the same tokens in all general-text groups.
     count = job["calib_samples"]
@@ -361,14 +365,18 @@ def generate(engine, problems, params):
 def cot_candidates(job, tokenizer):
     from datasets import load_dataset
 
-    def problem_key(text):
-        return "".join(text.split())
-
-    seen = {problem_key(item["problem"]) for item in read_rows(Path(job["prompts"]))}
     if job.get("cot_dataset_file"):
         data = load_dataset("parquet", data_files=job["cot_dataset_file"], split="train")
     else:
         data = load_dataset(COT_DATASET, split="train", revision=COT_REVISION)
+    return select_cot_candidates(job, tokenizer, data)
+
+
+def select_cot_candidates(job, tokenizer, data):
+    def problem_key(text):
+        return "".join(text.split())
+
+    seen = {problem_key(item["problem"]) for item in read_rows(Path(job["prompts"]))}
     indexes = list(range(len(data)))
     random.Random(job["seed"]).shuffle(indexes)
     candidates = []

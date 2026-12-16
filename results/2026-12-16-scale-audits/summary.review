@@ -1,0 +1,13 @@
+# Step 5 实验初读
+
+指标文件 `results/2026-12-16-scale-audits/fixed-prefix/summary.json`
+
+**机械初读**（仅依据输入；无协议、区间及显著性检验）
+- **KL均值**：`metrics.kl.orig_w3.*.mean_kl`→`metrics.kl.*`均下降。AIME正确24×384由0.21495降至0.10358；中间2K 16×256由0.10449降至0.06418；错误16×384由0.23662降至0.13375；数学尾64由0.53495降至0.46792。
+- **配对方向**：`metrics.kl.paired_vs_orig_w3.kl.*.delta_kl_mean`均为负，依次-0.11137、-0.04031、-0.10287、-0.06703；`kl_improved_count`依次24/24、16/16、16/16、90/128。
+- **NLL方向**：`paired_vs_orig_w3.kl.*.delta_nll_mean`在AIME三组为+0.06699、+0.03052、+0.07602（上升）；数学尾64为-0.16819（下降）。
+- **positive对照**：`metrics.kl.positive.*.mean_kl`较`orig_w3`全升；配对`delta_kl_mean`为+0.12958、+0.11401、+0.15880、+0.15059。
+- **验收项**：输入未提供阈值，无法判定通过；`verdict`字段缺失，无可保留内容。
+- **待核实**：`metrics`未注明估计量定义、配对单位及权重，`n`口径未知；无置信区间，不能作统计显著性判断。
+
+初读归档 `outputs/step-reviews/results/2026-12-16-scale-audits/fixed-prefix/summary.json/74d363e0b6e59f816354dee24a62bf41fa71d317f444c11312c049283919921b.md`

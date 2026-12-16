@@ -1,0 +1,5 @@
+#!/bin/sh
+# Project-local read-only client using the installed ai-galaxy-compute environment.
+set -eu
+python="$HOME/.local/share/uv/tools/ai-galaxy-compute/bin/python"
+exec "$python" "$(dirname "$0")/compute_mcp.py" --query "${1:-check}"

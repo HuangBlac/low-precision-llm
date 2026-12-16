@@ -1,0 +1,13 @@
+{
+  "arm": "positive",
+  "pairs_sha256": "77d196d5045c35dc1529aed686f900833c778b41fa5684eef611d081656dcda9",
+  "pairs": 118,
+  "seconds": 658.2694082409998,
+  "peak_bytes": 10787853824,
+  "base_sha256": "5b38e06e2d6278ff012c8d41fc8d55258667f47dc0d0ba150d587780ff4c5086",
+  "scored_tokens": 1477872,
+  "changed": 20137274,
+  "total": 28385280,
+  "bound": 269841,
+  "sha256": "4481c0b5b325574dde6f7fcbfc5040dae86e37ff3e441eff3214adbb9b1a6abf"
+}

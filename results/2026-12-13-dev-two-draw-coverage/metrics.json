@@ -1,0 +1,32 @@
+{
+  "source": "results/2026-12-09-v03-phase0",
+  "scope": "post hoc dev correct_complete, oracle coverage only, original grading",
+  "correct_counts_Bfull_Bseed2_Wfull_Wseed2": [
+    239,
+    239,
+    221,
+    229
+  ],
+  "rows_B_successes_012_cols_W_successes_012": [
+    [
+      11,
+      1,
+      0
+    ],
+    [
+      5,
+      2,
+      3
+    ],
+    [
+      7,
+      13,
+      214
+    ]
+  ],
+  "extra_oracle_gain_W_minus_B": 0.01171875,
+  "paired_question_bootstrap95_seed1213_10000": [
+    -0.005859375,
+    0.029296875
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "input_sha256": {
+    "prompts.jsonl": "cb2b3cbcb308d857f09bddc6089d4e5676bea7ab0c36e085679348d4e5334b31",
+    "predictions_w3a16_gptq_cot.jsonl": "4cc740cc7ccd60d911b92b262107f3a866cc00ca98f45d8dfbe244cd28973b3f",
+    "model.sha256": "5ad3de3a6369732946b1944606ace70ad4ed7e2bfdf3e6c7e821c87a69105b28",
+    "cot.sha256": "a9dd52e02e7e8625da813865b891c3cda2895a6d78c0c1173a28b2a0904d4308"
+  },
+  "seed": 174438191,
+  "max_generated": 16384,
+  "steps": 4,
+  "candidates": 16,
+  "scan": 256,
+  "temperature": 0.0
+}

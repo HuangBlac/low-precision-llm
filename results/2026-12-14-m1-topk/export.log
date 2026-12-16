@@ -1,0 +1,34 @@
+W1214 15:56:19.598000 8189 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 6391.33it/s]
+BF16 1 math_train/6733 65.75
+BF16 2 math_train/47 143.77
+BF16 3 math_train/191 1029.72
+BF16 4 math_train/4619 1100.05
+BF16 5 math_train/4885 1132.97
+BF16 6 math_train/4080 1179.58
+BF16 7 math_train/6986 1238.23
+BF16 8 math_train/2177 1315.9
+BF16 9 math_train/3211 1415.56
+BF16 10 math_train/5527 1456.68
+BF16 11 math_train/3812 1533.3
+BF16 12 math_train/5227 1596.4
+BF16 13 math_train/3349 1850.76
+BF16 14 math_train/2427 2043.63
+BF16 15 math_train/4055 2182.76
+BF16 16 math_train/3754 2245.43
+W3 1 2294.71
+W3 2 2314.15
+W3 3 2590.6
+W3 4 2613.12
+W3 5 2625.27
+W3 6 2642.93
+W3 7 2664.48
+W3 8 2692.96
+W3 9 2728.84
+W3 10 2744.21
+W3 11 2764.0
+W3 12 2781.04
+W3 13 2848.25
+W3 14 2873.64
+W3 15 2910.67
+W3 16 2927.07

@@ -1,0 +1,473 @@
+{
+  "records": [
+    {
+      "problem_id": "math_train/6733",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        11625,
+        369,
+        281,
+        304,
+        419,
+        23606,
+        1380,
+        678
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "2d50b9c1914c2d95ff0cf222dfcea497c842c443d55e25650aaa613a240f897a"
+    },
+    {
+      "problem_id": "math_train/47",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        1477,
+        279,
+        897,
+        315,
+        296,
+        1741,
+        429,
+        979
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "ebac7c2a34fb0ae97d1e195daf75b398a8553ebbea53db2994a4d64c992ec309"
+    },
+    {
+      "problem_id": "math_train/191",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        7071,
+        700,
+        279,
+        2629,
+        315,
+        678,
+        25780,
+        272
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "c1043117449cf5d301b534935b8aee100f1f44aba1b66e37eed7c93c69864a77"
+    },
+    {
+      "problem_id": "math_train/4619",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        11625,
+        419,
+        1849,
+        315,
+        37906,
+        323,
+        1477,
+        279
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "6b273475ce9fe356be86bbba6567ff82e2c7c67b0e2bf0dbec981f540c5464ef"
+    },
+    {
+      "problem_id": "math_train/4885",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        1477,
+        279,
+        24632,
+        6785,
+        3040,
+        48342,
+        1372,
+        429
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "4ef27c2d8a56d476e95865fb4035c6fd8216be96d38e94bda876b78234fddacd"
+    },
+    {
+      "problem_id": "math_train/4080",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        15442,
+        279,
+        7493,
+        57960,
+        37018,
+        90,
+        64,
+        61
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "0c6a514b40b41790c49e74184dda7ab4238f870ddf9fd6ac2976813d7069a956"
+    },
+    {
+      "problem_id": "math_train/6986",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        11625,
+        419,
+        23606,
+        25,
+        4710,
+        14085,
+        17,
+        59
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "64f95ffa1021b23a5356d4a062e7010970761eba295f4852778597c7f899391f"
+    },
+    {
+      "problem_id": "math_train/2177",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        7071,
+        700,
+        1246,
+        1657,
+        42446,
+        448,
+        6785,
+        3082
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "fbb825b50fb9833b947ca37f48f81d2f1f4bac0e71b2e1c1ab959376fe05374d"
+    },
+    {
+      "problem_id": "math_train/3211",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        7071,
+        700,
+        1246,
+        1657,
+        3204,
+        7546,
+        2750,
+        315
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "ee4f7580707b07c7393437ee97b3b3943442ce2c375f4110ddfc224230694e5f"
+    },
+    {
+      "problem_id": "math_train/5527",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        20391,
+        3834,
+        6139,
+        1495,
+        678,
+        279,
+        3175,
+        48342,
+        2331,
+        1455,
+        5109
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "11cf0dc775df4c7c295f7237e95ce5f2772bc7922b992adb04b2c00b8a8af487"
+    },
+    {
+      "problem_id": "math_train/3812",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        1477,
+        400,
+        856,
+        62,
+        17,
+        2075,
+        62,
+        16
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "19145e57d9494d1ea0af25d4cedb0afa9e36c8145587955d4ebda3e63fe07a4e"
+    },
+    {
+      "problem_id": "math_train/5227",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        7071,
+        700,
+        1246,
+        1657,
+        5109,
+        1948,
+        220,
+        16
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "7dcbd9f06155ae5768d77d17af2e15b3a96fcffe55246f4a16d327943b6ca0d2"
+    },
+    {
+      "problem_id": "math_train/3349",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        1477,
+        279,
+        3084,
+        315,
+        23690,
+        304,
+        21495,
+        19360
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "d6f78664d1a4840d5430557ff7bbe50c007f184ac0ba98c4f4d9e7bb6bc92fbc"
+    },
+    {
+      "problem_id": "math_train/2427",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        1077,
+        752,
+        1430,
+        311,
+        7071,
+        700,
+        419,
+        18927,
+        3491,
+        13,
+        2055,
+        11
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "59d60892b616149adf9aab1f29193bca5250a84071a86d0dcad5f72ec389869f"
+    },
+    {
+      "problem_id": "math_train/4055",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        1477,
+        279,
+        1156,
+        2326,
+        18509,
+        311,
+        279,
+        1290
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "e506ac994eaa8290dab50c77191241e750aee87cc8025b618990557f89f0301b"
+    },
+    {
+      "problem_id": "math_train/3754",
+      "tokens": [
+        151667,
+        198,
+        32313,
+        11,
+        773,
+        358,
+        1184,
+        311,
+        1477,
+        264,
+        47311,
+        393,
+        2075,
+        8,
+        315,
+        8381
+      ],
+      "top1_match": [
+        true,
+        true,
+        true
+      ],
+      "replay_identical": true,
+      "sha256": "36e5c9e472d99ac806b6262136dddcb9d72ea24ad920cb2f1a97c3eaef5a131d"
+    }
+  ],
+  "seed": 174438191,
+  "refs_sha256": "d21dedac7ba508acc1dd28429b4c50ce2d26d9db0a0fcb1163c9ec37c760e155",
+  "w3_sha256": "5b38e06e2d6278ff012c8d41fc8d55258667f47dc0d0ba150d587780ff4c5086",
+  "model_hashes": {
+    "Qwen3-4B/LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "Qwen3-4B/config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+    "Qwen3-4B/generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "Qwen3-4B/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "Qwen3-4B/model-00001-of-00003.safetensors": "328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223",
+    "Qwen3-4B/model-00002-of-00003.safetensors": "6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5",
+    "Qwen3-4B/model-00003-of-00003.safetensors": "e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1",
+    "Qwen3-4B/model.safetensors.index.json": "6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2",
+    "Qwen3-4B/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "Qwen3-4B/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "Qwen3-4B/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "unpack_wheel_sha256": "15307c904904219cafcb57d55f16b1bd6baf108d0421b65dfa79eece01672382",
+  "torch": "2.15.0",
+  "transformers": "5.21.0",
+  "numpy": "2.5.5",
+  "seconds": 2927.075448750009
+}

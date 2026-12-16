@@ -1,0 +1,29 @@
+{
+  "version": "M1-v1",
+  "reference_seed": 20261213,
+  "calibration_seed": 174438191,
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "train_revision": "a0a04f94eeec05101d92e7c621af0561e3e6e476",
+  "wiki_sha256": "b15d1177598dbfe9a8970dbd791572291cd5c4e6f3a3dbdfe5b059b5ba51ba9c",
+  "references_sha256": "d21dedac7ba508acc1dd28429b4c50ce2d26d9db0a0fcb1163c9ec37c760e155",
+  "candidates_sha256": "9a9e835e652e5ee00c8e769c77650eb3cfbaa56e6fabf63491f78be043ab79b4",
+  "blacklist_sha256": "44da8511b19b2e742584e8cf38e33e395d50ce51ecba5df59fb1792cc9be77e4",
+  "ids": [
+    "math_train/6733",
+    "math_train/47",
+    "math_train/191",
+    "math_train/4619",
+    "math_train/4885",
+    "math_train/4080",
+    "math_train/6986",
+    "math_train/2177",
+    "math_train/3211",
+    "math_train/5527",
+    "math_train/3812",
+    "math_train/5227",
+    "math_train/3349",
+    "math_train/2427",
+    "math_train/4055",
+    "math_train/3754"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "released": true,
+  "kept_disk_cleaned": true,
+  "summary": {
+    "addCpuCost": 0,
+    "addDiskCost": 0,
+    "addMemoryCost": 0,
+    "bandwidthCost": 1.152,
+    "diskKeeppedCost": 0.0004,
+    "otherCost": 0,
+    "refundCost": 2.4775,
+    "renewCost": 10.45,
+    "rentCost": 5.225,
+    "totalCost": 14.3499
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "seeds": [
+    174438191
+  ],
+  "original": {
+    "n": 60,
+    "correct": 34,
+    "by_year": {
+      "2024": 18,
+      "2025": 16
+    },
+    "elapsed_s": 2004.4061895880004,
+    "mean_tokens": 18184.7,
+    "truncated": 9
+  },
+  "pilot": {
+    "metrics": {
+      "n": 60,
+      "correct": 34,
+      "by_year": {
+        "2024": 16,
+        "2025": 18
+      },
+      "elapsed_s": 2220.190707123,
+      "mean_tokens": 18850.516666666666,
+      "truncated": 10
+    },
+    "vs_original": {
+      "rescued": 4,
+      "lost": 4,
+      "delta_pp": 0,
+      "ci95_pp": [
+        -8.333333333333332,
+        8.333333333333332
+      ]
+    }
+  },
+  "groups": {
+    "positive": {
+      "n": 60,
+      "correct": 30,
+      "by_year": {
+        "2024": 13,
+        "2025": 17
+      },
+      "elapsed_s": 2617.617908979999,
+      "mean_tokens": 20631.766666666666,
+      "truncated": 22
+    }
+  },
+  "paired": {
+    "positive_minus_original": {
+      "rescued": 3,
+      "lost": 7,
+      "delta_pp": -6.666666666666667,
+      "ci95_pp": [
+        -16.666666666666664,
+        3.3333333333333335
+      ]
+    }
+  },
+  "training": {
+    "positive": {
+      "sequences": 118,
+      "questions": 73,
+      "updates": 60,
+      "scored_tokens": 1477872,
+      "seconds": 658.2694082409998,
+      "changed": 20137274,
+      "total": 28385280,
+      "peak_bytes": 10787853824
+    }
+  }
+}

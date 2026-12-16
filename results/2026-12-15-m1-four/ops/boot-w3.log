@@ -1,0 +1,39 @@
+12c-M1-W4.md: OK
+inputs.json: OK
+run_config.json: OK
+prompts.jsonl: OK
+references.jsonl: OK
+wikitext_calib.jsonl: OK
+m1_w4_replay.py: OK
+m1_w4_run.py: OK
+run_vllm_overthinking.py: OK
+model.sha256: OK
+Qwen3-4B/LICENSE: OK
+Qwen3-4B/config.json: OK
+Qwen3-4B/generation_config.json: OK
+Qwen3-4B/merges.txt: OK
+Qwen3-4B/model-00001-of-00003.safetensors: OK
+Qwen3-4B/model-00002-of-00003.safetensors: OK
+Qwen3-4B/model-00003-of-00003.safetensors: OK
+Qwen3-4B/model.safetensors.index.json: OK
+Qwen3-4B/tokenizer.json: OK
+Qwen3-4B/tokenizer_config.json: OK
+Qwen3-4B/vocab.json: OK
+12d-M1-four.md: OK
+bf16_cot_calib.jsonl: OK
+cot.sha256: OK
+m1_w4_run.py: OK
+2026-12-15T03:31:45+08:00 verified inputs, session 20261215-033135
+2026-12-15T03:31:45+08:00 starting build_cot
+2026-12-15T03:31:51+08:00 done build_cot
+2026-12-15T03:31:51+08:00 starting solve_cot
+2026-12-15T03:40:07+08:00 done solve_cot
+2026-12-15T03:40:07+08:00 starting replay_cot
+2026-12-15T03:42:01+08:00 done replay_cot
+2026-12-15T03:42:01+08:00 starting build_wiki
+2026-12-15T03:46:29+08:00 done build_wiki
+2026-12-15T03:46:29+08:00 starting solve_wiki
+2026-12-15T04:07:44+08:00 done solve_wiki
+2026-12-15T04:07:44+08:00 starting replay_wiki
+2026-12-15T04:09:37+08:00 done replay_wiki
+2026-12-15T04:09:37+08:00 exit=0 job=20261215-033135

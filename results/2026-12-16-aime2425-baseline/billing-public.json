@@ -1,0 +1,13 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "released": true,
+  "kept_disk_cleaned": true,
+  "summary": {
+    "rentCost": 5.225,
+    "renewCost": 10.45,
+    "bandwidthCost": 1.152,
+    "diskKeeppedCost": 0.0008,
+    "refundCost": 2.1364,
+    "totalCost": 14.6914
+  }
+}

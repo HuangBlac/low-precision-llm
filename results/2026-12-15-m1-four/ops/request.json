@@ -1,0 +1,1 @@
+{"gpu_type":"NVIDIA A100-SXM4-40GB","gpu_num":"1","image_name":"ubuntu24_cuda13.0","unit":"hour","pack_time":"3","pay_type_first":"money","autorenew_on":"false","autorenew_unit":"hour","add_disk_size":"0","bandwidth":"32","due_mode":"1","spec_name":"gcs.g1.xlarge"}

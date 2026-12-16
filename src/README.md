@@ -1,6 +1,6 @@
 # 现役可复用 Python 模块（`src/`）
 
-本目录存放现役课题（**低精度推理时改进效率**）可复用的 Python 模块。已归档训练课题的实验代码位于 [archive/experiments/](../archive/README.md)。
+本目录存放低精度推理评测的可复用 Python 模块。已归档训练课题的实验代码位于 [archive/experiments/](../archive/README.md)。
 
 ## 模块清单
 

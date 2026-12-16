@@ -1,0 +1,9 @@
+{
+  "stage": "build",
+  "arm": "awq",
+  "run_id": "ebecea4b05b97038b7301754dd511e38db56d62701a4d5198cc630cc80f25fe1",
+  "weight_manifest": "b10ac25e918037891e49aa8b63fe866c97a7ecb667e0c3c3dd1d4e9ff0ed2da4",
+  "seconds": 462.33398489700016,
+  "seed": 174438191,
+  "script_sha256": "e6ffa9a4bde011c4c33808a9d75a264bdc19e1669e77f0f3b6679a5e472153e0"
+}

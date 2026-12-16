@@ -1,0 +1,27 @@
+2026-12-15T02:46:29+08:00
+name, memory.total [MiB], memory.free [MiB], uuid, driver_version
+NVIDIA A100-SXM4-40GB, 40960 MiB, 40428 MiB, GPU-04e07a7a-8e3f-b763-ae55-1ad9c038d151, 595.84
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G   36G  151G  20% /
+               total        used        free      shared  buff/cache   available
+Mem:            31Gi       2.0Gi        19Gi        13Mi        10Gi        29Gi
+Swap:          8.0Gi          0B       8.0Gi
+uv environment ready in 75.91 s
+Mount, entrypoint, PID and network namespace options require Docker; uv restores offline
+2026-12-15T02:48:03+08:00
+name, memory.total [MiB], memory.free [MiB], uuid, driver_version
+NVIDIA A100-SXM4-40GB, 40960 MiB, 40428 MiB, GPU-04e07a7a-8e3f-b763-ae55-1ad9c038d151, 595.84
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G   47G  139G  26% /
+               total        used        free      shared  buff/cache   available
+Mem:            31Gi       1.4Gi       8.9Gi        13Mi        21Gi        29Gi
+Swap:          8.0Gi       4.0Ki       8.0Gi
+uv environment ready in 6.82 s
+uv environment ready in 6.75 s
+2.14.0+cu130 13.0 NVIDIA A100-SXM4-40GB (41828745216, 42405855232)
+/root/.cache/gpu-env/environments/f3cbc82e313781b0ecb3c199ee696a2f0f915960b3e276a935492c177aca5088/generation-8303156e8c934db2bc7c68f06a24c385/venv/bin/python
+uv environment ready in 35.56 s
+uv environment ready in 3.09 s
+2.14.0+cu130 13.0 NVIDIA A100-SXM4-40GB (41828745216, 42405855232)
+/root/.cache/gpu-env/environments/b5691cc283d742b8491979ac0ebca137ba39248ffb16023e09f7ce9eb9f8e353/generation-98c3dcddd0fe4f36b5b5497d6c4f820f/venv/bin/python
+2026-12-15T02:49:15+08:00

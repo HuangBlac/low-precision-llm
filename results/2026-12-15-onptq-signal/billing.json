@@ -1,0 +1,41 @@
+{
+  "currency": "CNY",
+  "auto_renew": false,
+  "bandwidth_mbps": 256,
+  "bandwidth_hourly_quote": 0.672,
+  "summary": {
+    "addCpuCost": 0,
+    "addDiskCost": 0,
+    "addMemoryCost": 0,
+    "bandwidthCost": 0,
+    "diskKeeppedCost": 0.0014,
+    "otherCost": 0,
+    "refundCost": 4.5012,
+    "renewCost": 0,
+    "rentCost": 8.0156,
+    "totalCost": 3.5158
+  },
+  "running_after": 0,
+  "kept_disks_after": 0,
+  "release_status": 0,
+  "items": [
+    {
+      "Remark": "保留实例释放结算(磁盘)",
+      "DiffMoney": 0,
+      "DiffPower": -0.0014,
+      "CreateTime": "2026-12-15 21:55:20"
+    },
+    {
+      "Remark": "实例提前退租:退费至算力账户",
+      "DiffMoney": 0,
+      "DiffPower": 4.5012,
+      "CreateTime": "2026-12-15 21:54:36"
+    },
+    {
+      "Remark": "租用实例费用",
+      "DiffMoney": -3.9579,
+      "DiffPower": -4.0577,
+      "CreateTime": "2026-12-15 20:35:42"
+    }
+  ]
+}

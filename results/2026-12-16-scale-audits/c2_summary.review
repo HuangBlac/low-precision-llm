@@ -1,0 +1,13 @@
+# Step 5 实验初读
+
+指标文件 `results/2026-12-16-scale-audits/labels/c2_summary.json`
+
+- **规模**：16 批、2 轮；负例16条、每批2条；正例197条（`batches`、`epochs`、`negatives_total`、`negs_per_batch`、`positives_total`）。
+- **长度匹配**：负例平均12537.9375 token，正例平均12514.0625 token；负例比正例长23.875 token。最大绝对长度差958、平均绝对长度差159.375（`matched_neg_mean_len`、`matched_pos_mean_len`、`max_abs_len_diff`、`mean_abs_len_diff`）。
+- **评分覆盖**：计分801664 token，排除截断样本43条（`scored_tokens`、`truncated_excluded`）。
+- **统计口径**：以上均为原始点估计，无百分比、百分点或区间估计。
+- **验收项**：未提供协议、阈值或判定字段，验收要求与结果均未知。
+- **仍需主代理核实**：43条截断样本的排除口径、长度匹配是否覆盖全部样本、`epochs`与统计独立性的关系，以及正负例数量悬殊对结论的影响。
+- **verdict**：输入未提供，无法保留或判定。
+
+初读归档 `outputs/step-reviews/results/2026-12-16-scale-audits/labels/c2_summary.json/9d472d42a3a837e936cbd792123bc04ca348b096de7319623ff1313c8ec85e6a.md`

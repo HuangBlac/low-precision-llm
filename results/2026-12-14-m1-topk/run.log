@@ -1,0 +1,41 @@
+2026-12-14T08:47:19Z
+python.tar.gz: OK
+numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: OK
+Processing ./runtime/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+3.12.3 2.5.5
+test_bf16_bits (test_m1_topk_score.TestTopKScore.test_bf16_bits) ... ok
+test_extreme_and_bad_inputs (test_m1_topk_score.TestTopKScore.test_extreme_and_bad_inputs) ... ok
+test_ratio_of_sums (test_m1_topk_score.TestTopKScore.test_ratio_of_sums) ... ok
+test_tail_loss (test_m1_topk_score.TestTopKScore.test_tail_loss) ... ok
+test_tie_uses_lower_id_and_bf16_support (test_m1_topk_score.TestTopKScore.test_tie_uses_lower_id_and_bf16_support) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.050s
+
+OK
+2026-12-14T08:47:27Z
+logits/index.json: OK
+logits/00.npz: OK
+logits/01.npz: OK
+logits/02.npz: OK
+logits/03.npz: OK
+logits/04.npz: OK
+logits/05.npz: OK
+logits/06.npz: OK
+logits/07.npz: OK
+logits/08.npz: OK
+logits/09.npz: OK
+logits/10.npz: OK
+logits/11.npz: OK
+logits/12.npz: OK
+logits/13.npz: OK
+logits/14.npz: OK
+logits/15.npz: OK
+m1_topk_score.py: OK
+test_m1_topk_score.py: OK
+run.sh: OK
+{"n": 256, "mean_kl": {"8": 0.14321367815361935, "32": 0.1432141041923986, "128": 0.14321456246505787, "512": 0.14321514333367188, "full": 0.1432166982662793}, "retained": {"8": 0.9999789122867898, "32": 0.9999818870710462, "128": 0.999985086925985, "512": 0.9999891427981077}}
+2026-12-14T08:47:50Z

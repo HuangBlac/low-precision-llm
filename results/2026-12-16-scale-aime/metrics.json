@@ -1,0 +1,113 @@
+{
+  "seeds": [
+    174438191
+  ],
+  "original": {
+    "n": 60,
+    "correct": 34,
+    "by_year": {
+      "2024": 18,
+      "2025": 16
+    },
+    "elapsed_s": 2004.4061895880004,
+    "mean_tokens": 18184.7,
+    "truncated": 9
+  },
+  "pilot": {
+    "metrics": {
+      "n": 60,
+      "correct": 34,
+      "by_year": {
+        "2024": 16,
+        "2025": 18
+      },
+      "elapsed_s": 2220.190707123,
+      "mean_tokens": 18850.516666666666,
+      "truncated": 10
+    },
+    "vs_original": {
+      "rescued": 4,
+      "lost": 4,
+      "delta_pp": 0,
+      "ci95_pp": [
+        -8.333333333333332,
+        8.333333333333332
+      ]
+    }
+  },
+  "groups": {
+    "positive": {
+      "n": 60,
+      "correct": 30,
+      "by_year": {
+        "2024": 13,
+        "2025": 17
+      },
+      "elapsed_s": 2617.617908979999,
+      "mean_tokens": 20631.766666666666,
+      "truncated": 22
+    },
+    "kl": {
+      "n": 60,
+      "correct": 32,
+      "by_year": {
+        "2024": 14,
+        "2025": 18
+      },
+      "elapsed_s": 2160.3480704760004,
+      "mean_tokens": 18602.466666666667,
+      "truncated": 7
+    }
+  },
+  "paired": {
+    "positive_minus_original": {
+      "rescued": 3,
+      "lost": 7,
+      "delta_pp": -6.666666666666667,
+      "ci95_pp": [
+        -16.666666666666664,
+        3.3333333333333335
+      ]
+    },
+    "kl_minus_original": {
+      "rescued": 4,
+      "lost": 6,
+      "delta_pp": -3.3333333333333335,
+      "ci95_pp": [
+        -13.333333333333334,
+        6.666666666666667
+      ]
+    },
+    "positive_minus_kl": {
+      "rescued": 5,
+      "lost": 7,
+      "delta_pp": -3.3333333333333335,
+      "ci95_pp": [
+        -15.0,
+        8.333333333333332
+      ]
+    }
+  },
+  "training": {
+    "positive": {
+      "sequences": 118,
+      "questions": 73,
+      "updates": 60,
+      "scored_tokens": 1477872,
+      "seconds": 658.2694082409998,
+      "changed": 20137274,
+      "total": 28385280,
+      "peak_bytes": 10787853824
+    },
+    "kl": {
+      "sequences": 256,
+      "questions": 128,
+      "updates": 60,
+      "scored_tokens": 1477872,
+      "seconds": 2125.235600926999,
+      "changed": 20372048,
+      "total": 28385280,
+      "peak_bytes": 20076279296
+    }
+  }
+}

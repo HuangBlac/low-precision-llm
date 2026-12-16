@@ -1,8 +1,14 @@
 # 已暂停课题归档（`archive/`）
 
-本目录集中存放已暂停方向的只读历史资产（FinQA 短训对照、40M FP4 低频事实、ECO 显存与写回、Engram 查表、秩与精度联合预训练）。现役课题（**低精度推理时改进效率**）位于 [docs/](../docs/README.md)、[src/](../src/README.md) 与 [scripts/](../scripts/README.md)。除非用户明确指令重启某一历史方向，本目录仅作查阅与引用。
+[当前项目状态](../docs/PROGRESS.md) · [当前实验结果](../results/README.md)
 
-[归档实验结果总账](experiment-results.md)
+历史材料按研究问题整理，原始证据保留在对应运行目录。旧稿中的“当前”和“下一步”均指成稿当日。只读查阅，重新运行须另建输出目录。
+
+## 量化推理与旧队列
+
+- [2026 年 12 月 8–15 日推理实验](inference-2026-12-15/README.md)收录闭合与纠错、首错和局部干预、四配方 KL、短分支、专属测试和部署脚本。
+- [12 月 16 日最初的三组启动脚本](experiments/scale-aime-initial/run_scale_aime.sh)保留当时的同题配对设计。实际只执行到偏好组，后两组改用[调整方案](../docs/experiment-plans/14b-W3-success-vs-teacher.md)。不直接执行旧队列。
+- [应用与训练侧结果总账](experiment-results.md)包括 FinQA、FP4 低频事实、ECO 写回、Engram 和秩与精度等历史研究。ECO 的 [A100 入口](deploy/eco/start-a100)已放回对应部署目录。
 
 ## 归档文档（`archive/docs/`）
 

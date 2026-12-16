@@ -16,3 +16,8 @@ outputs/
 connection.json
 results/**/train.npy
 results/**/validation.npy
+
+# Local billing records contain identifying instance names.
+/results/2026-12-16-aime2425-baseline/billing.json
+/results/2026-12-16-scale-aime/billing.json
+/results/2026-12-16-scale-aime/SHA256SUMS

@@ -1,0 +1,19 @@
+{
+  "currency": "CNY",
+  "auto_renew": false,
+  "running_after": 0,
+  "kept_disks_after": 0,
+  "bandwidth_mbps": 256,
+  "summary": {
+    "addCpuCost": 0,
+    "addDiskCost": 0,
+    "addMemoryCost": 0,
+    "bandwidthCost": 0.672,
+    "diskKeeppedCost": 0.0082,
+    "otherCost": 0,
+    "refundCost": 4.0659,
+    "renewCost": 0,
+    "rentCost": 8.0869,
+    "totalCost": 4.7012
+  }
+}

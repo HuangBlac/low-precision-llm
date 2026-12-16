@@ -1,0 +1,9 @@
+{
+  "stage": "replay",
+  "arm": "bf16",
+  "run_id": "ebecea4b05b97038b7301754dd511e38db56d62701a4d5198cc630cc80f25fe1",
+  "weight_manifest": "5ad3de3a6369732946b1944606ace70ad4ed7e2bfdf3e6c7e821c87a69105b28",
+  "seconds": 322.119998132,
+  "seed": 20261213,
+  "script_sha256": "e6ffa9a4bde011c4c33808a9d75a264bdc19e1669e77f0f3b6679a5e472153e0"
+}

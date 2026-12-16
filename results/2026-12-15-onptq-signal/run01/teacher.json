@@ -1,0 +1,19 @@
+{
+  "runtime": {
+    "methods": {
+      "UnquantizedEmbeddingMethod": 2,
+      "UnquantizedLinearMethod": 144
+    },
+    "device": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.14.0+cu130",
+    "cuda": "13.0",
+    "model": "Qwen3ForCausalLM",
+    "backend": null
+  },
+  "init_s": 99.35674345000007,
+  "work_s": 4.748672146999979,
+  "replay": 4.741396108000572,
+  "short_generate": 0.0,
+  "branch_teacher": 0.0,
+  "max_logp_error": 2.9656323597379565e-06
+}

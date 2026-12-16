@@ -1,0 +1,1 @@
+../../../../scripts/eval/verify_a100_run.py

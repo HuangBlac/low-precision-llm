@@ -1,0 +1,18 @@
+{
+  "num_problems": 64,
+  "correct_complete_rate": 0.78125,
+  "unclosed_truncation_rate": 0.15625,
+  "post_think_truncation_rate": 0,
+  "repetition_loop_rate": 0.765625,
+  "intermediate_correct_but_failed_rate": 0.078125,
+  "hedge_count_mean": 49.46875,
+  "mean_tokens": 7099.171875,
+  "p50_tokens": 5066.0,
+  "p95_tokens": 16384.0,
+  "wall_time_s": 403.69229361800035,
+  "throughput_tok_s": 1125.4785072264283,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "cuda": "13.0",
+  "quantization_backend": "humming",
+  "checkpoint": "/root/w4/cot"
+}

@@ -1,0 +1,544 @@
+2026-12-15T21:16:09+08:00
+   3024  3564       00:00 bash
+   3033 29024       00:00 python
+0 %, 14 MiB
+26
+2026-12-15T21:16:08+08:00
+2026-12-15T21:16:39+08:00
+   3024  3564       00:30 bash
+   3033 41680       00:30 python
+0 %, 14 MiB
+401
+cache config.json
+3047 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1215 21:16:22.235000 3047 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026-12-15T21:17:09+08:00
+   3024  3564       01:00 bash
+   3033 41680       01:00 python
+0 %, 9059 MiB
+7822
+cache config.json
+
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+2026-12-15T21:17:39+08:00
+   3024  3564       01:30 bash
+   3033 41680       01:30 python
+0 %, 9943 MiB
+9314
+cache config.json
+pid=3100) INFO 12-15 21:17:24 [backends.py:1167] [backbone] Dynamo bytecode transform time: 8.61 s
+(EngineCore pid=3100) INFO 12-15 21:17:35 [backends.py:421] [backbone] Compiling a graph for compile range (1, 8192) takes 11.09 s
+2026-12-15T21:18:09+08:00
+   3024  3564       02:00 bash
+   3033 41680       02:00 python
+0 %, 14 MiB
+17346
+cache config.json teacher.json
+3257 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1215 21:18:06.987000 3257 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026-12-15T21:18:39+08:00
+   3024  3564       02:30 bash
+   3033 41680       02:30 python
+0 %, 2769 MiB
+25700
+cache config.json teacher.json
+ for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
+(EngineCore pid=3288) INFO 12-15 21:18:38 [utils.py:419] Using LBNHC KV cache layout.
+2026-12-15T21:19:09+08:00
+   3024  3564       03:00 bash
+   3033 41680       03:00 python
+0 %, 4385 MiB
+26222
+cache config.json teacher.json
+id=3288) INFO 12-15 21:18:52 [backends.py:1167] [backbone] Dynamo bytecode transform time: 12.55 s
+(EngineCore pid=3288) INFO 12-15 21:19:03 [backends.py:421] [backbone] Compiling a graph for compile range (1, 8192) takes 10.18 s
+2026-12-15T21:19:39+08:00
+   3024  3564       03:30 bash
+   3033 41680       03:30 python
+0 %, 3181 MiB
+27098
+cache config.json teacher.json
+(EngineCore pid=3288) INFO 12-15 21:19:36 [kernel_warmup.py:294] JIT kernel warmup starting.
+(EngineCore pid=3288) INFO 12-15 21:19:36 [kernel_warmup.py:304] JIT kernel warmup finished in 0.00s.
+2026-12-15T21:20:09+08:00
+   3024  3564       04:00 bash
+   3033 41680       04:00 python
+97 %, 37832 MiB
+32623
+cache config.json teacher.json
+fork 45 test/algebra/2430.json 0.437
+fork 46 test/algebra/824.json 0.437
+2026-12-15T21:20:39+08:00
+   3024  3564       04:30 bash
+   3033 41680       04:30 python
+0 %, 14 MiB
+40094
+cache config.json fork.json forks.jsonl teacher.json
+lse, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+2026-12-15T21:21:09+08:00
+   3024  3564       05:00 bash
+   3033 41680       05:00 python
+0 %, 8589 MiB
+45104
+cache config.json fork.json forks.jsonl teacher.json
+gpu_memory_utilization config with `--kv-cache-memory=29064203469` (27.07 GiB) to fit into requested memory, or `--kv-cache-memory=32729776128` (30.48 GiB) to fully utilize gpu memory. Current kv cache memory in use is 27.36 GiB.
+2026-12-15T21:21:39+08:00
+   3024  3564       05:30 bash
+   3033 41680       05:30 python
+78 %, 37900 MiB
+48819
+cache config.json fork.json forks.jsonl teacher.json
+consequence 35 test/geometry/473.json 0.656
+consequence 36 test/intermediate_algebra/2196.json 0.711
+2026-12-15T21:22:09+08:00
+   3024  3564       06:00 bash
+   3033 41680       06:00 python
+0 %, 14 MiB
+51152
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+3732 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1215 21:22:03.331000 3732 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026-12-15T21:22:39+08:00
+   3024  3564       06:30 bash
+   3033 41680       06:30 python
+0 %, 3013 MiB
+62133
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+to fully utilize gpu memory. Current kv cache memory in use is 32.78 GiB.
+(EngineCore pid=3764) INFO 12-15 21:22:39 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+2026-12-15T21:23:09+08:00
+   3024  3564       07:00 bash
+   3033 41680       07:00 python
+100 %, 36937 MiB
+65060
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+9%|█▉        | 6/32 [00:23<01:16,  2.95s/it, est. speed input: 32.09 toks/s, output: 416.90 toks/s]
+Processed prompts:  22%|██▏       | 7/32 [00:28<01:25,  3.42s/it, est. speed input: 35.31 toks/s, output: 440.75 toks/s]2026-12-15T21:23:39+08:00
+   3024  3564       07:30 bash
+   3033 41680       07:30 python
+100 %, 36937 MiB
+66234
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�█     | 16/32 [00:38<00:28,  1.78s/it, est. speed input: 67.96 toks/s, output: 989.06 toks/s]
+Processed prompts:  53%|█████▎    | 17/32 [00:57<01:44,  6.95s/it, est. speed input: 59.87 toks/s, output: 739.28 toks/s]2026-12-15T21:24:09+08:00
+   3024  3564       08:00 bash
+   3033 41680       08:00 python
+100 %, 36937 MiB
+67048
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��   | 22/32 [01:21<00:45,  4.56s/it, est. speed input: 64.94 toks/s, output: 900.25 toks/s]
+Processed prompts:  72%|███████▏  | 23/32 [01:26<00:43,  4.82s/it, est. speed input: 70.92 toks/s, output: 924.36 toks/s]2026-12-15T21:24:39+08:00
+   3024  3564       08:30 bash
+   3033 41680       08:30 python
+100 %, 36937 MiB
+67186
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▏  | 23/32 [01:26<00:43,  4.82s/it, est. speed input: 70.92 toks/s, output: 924.36 toks/s]
+Processed prompts:  75%|███████▌  | 24/32 [01:40<00:59,  7.50s/it, est. speed input: 64.37 toks/s, output: 878.67 toks/s]2026-12-15T21:25:09+08:00
+   3024  3564       09:00 bash
+   3033 41680       09:00 python
+100 %, 36937 MiB
+67604
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�� | 26/32 [02:04<00:54,  9.09s/it, est. speed input: 61.60 toks/s, output: 869.32 toks/s]
+Processed prompts:  84%|████████▍ | 27/32 [02:14<00:47,  9.40s/it, est. speed input: 58.92 toks/s, output: 885.29 toks/s]2026-12-15T21:25:39+08:00
+   3024  3564       09:30 bash
+   3033 41680       09:30 python
+100 %, 36937 MiB
+67744
+cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�� | 27/32 [02:14<00:47,  9.40s/it, est. speed input: 58.92 toks/s, output: 885.29 toks/s]
+Processed prompts:  88%|████████▊ | 28/32 [02:56<01:17, 19.29s/it, est. speed input: 46.83 toks/s, output: 754.88 toks/s]2026-12-15T21:26:09+08:00
+   3024  3564       10:01 bash
+   3033 41680       10:01 python
+100 %, 36937 MiB
+68752
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]2026-12-15T21:26:40+08:00
+   3024  3564       10:31 bash
+   3033 41680       10:31 python
+100 %, 36937 MiB
+70135
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�█▏      | 10/32 [00:39<00:53,  2.44s/it, est. speed input: 29.61 toks/s, output: 668.55 toks/s]
+Processed prompts:  34%|███▍      | 11/32 [00:40<00:40,  1.93s/it, est. speed input: 31.13 toks/s, output: 739.62 toks/s]2026-12-15T21:27:10+08:00
+   3024  3564       11:01 bash
+   3033 41680       11:01 python
+100 %, 36937 MiB
+71604
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��   | 21/32 [01:09<00:32,  2.96s/it, est. speed input: 53.02 toks/s, output: 1078.06 toks/s]
+Processed prompts:  69%|██████▉   | 22/32 [01:10<00:21,  2.15s/it, est. speed input: 57.54 toks/s, output: 1154.36 toks/s]2026-12-15T21:27:40+08:00
+   3024  3564       11:31 bash
+   3033 41680       11:31 python
+100 %, 36937 MiB
+71743
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+   | 22/32 [01:10<00:21,  2.15s/it, est. speed input: 57.54 toks/s, output: 1154.36 toks/s]
+Processed prompts:  72%|███████▏  | 23/32 [01:25<00:55,  6.22s/it, est. speed input: 48.79 toks/s, output: 1023.13 toks/s]2026-12-15T21:28:10+08:00
+   3024  3564       12:01 bash
+   3033 41680       12:01 python
+100 %, 36937 MiB
+72020
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��  | 24/32 [01:44<01:18,  9.83s/it, est. speed input: 42.01 toks/s, output: 924.27 toks/s] 
+Processed prompts:  78%|███████▊  | 25/32 [01:44<00:49,  7.11s/it, est. speed input: 42.59 toks/s, output: 997.96 toks/s]2026-12-15T21:28:40+08:00
+   3024  3564       12:31 bash
+   3033 41680       12:31 python
+100 %, 36937 MiB
+72300
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�� | 26/32 [02:11<01:17, 12.85s/it, est. speed input: 35.47 toks/s, output: 879.77 toks/s]
+Processed prompts:  84%|████████▍ | 27/32 [02:39<01:27, 17.48s/it, est. speed input: 30.43 toks/s, output: 804.93 toks/s]2026-12-15T21:29:10+08:00
+   3024  3564       13:01 bash
+   3033 41680       13:01 python
+100 %, 36937 MiB
+72300
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�� | 26/32 [02:11<01:17, 12.85s/it, est. speed input: 35.47 toks/s, output: 879.77 toks/s]
+Processed prompts:  84%|████████▍ | 27/32 [02:39<01:27, 17.48s/it, est. speed input: 30.43 toks/s, output: 804.93 toks/s]2026-12-15T21:29:40+08:00
+   3024  3564       13:31 bash
+   3033 41680       13:31 python
+100 %, 36939 MiB
+74178
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+9%|█▉        | 6/32 [00:17<00:52,  2.03s/it, est. speed input: 55.98 toks/s, output: 509.41 toks/s]
+Processed prompts:  22%|██▏       | 7/32 [00:17<00:35,  1.43s/it, est. speed input: 65.39 toks/s, output: 606.73 toks/s]2026-12-15T21:30:10+08:00
+   3024  3564       14:01 bash
+   3033 41680       14:01 python
+100 %, 36939 MiB
+75358
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+     | 16/32 [00:25<00:15,  1.06it/s, est. speed input: 105.47 toks/s, output: 1209.86 toks/s]
+Processed prompts:  53%|█████▎    | 17/32 [00:40<01:08,  4.59s/it, est. speed input: 69.73 toks/s, output: 846.64 toks/s]  2026-12-15T21:30:40+08:00
+   3024  3564       14:31 bash
+   3033 41680       14:31 python
+100 %, 36939 MiB
+75626
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��▋    | 18/32 [00:53<01:32,  6.61s/it, est. speed input: 56.77 toks/s, output: 745.11 toks/s]
+Processed prompts:  59%|█████▉    | 19/32 [01:05<01:46,  8.16s/it, est. speed input: 48.10 toks/s, output: 696.05 toks/s]2026-12-15T21:31:10+08:00
+   3024  3564       15:01 bash
+   3033 41680       15:01 python
+100 %, 36939 MiB
+76034
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�▌   | 21/32 [01:35<01:57, 10.68s/it, est. speed input: 36.71 toks/s, output: 641.73 toks/s]
+Processed prompts:  69%|██████▉   | 22/32 [01:38<01:26,  8.67s/it, est. speed input: 38.76 toks/s, output: 699.92 toks/s]2026-12-15T21:31:40+08:00
+   3024  3564       15:31 bash
+   3033 41680       15:31 python
+100 %, 36939 MiB
+76172
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��   | 22/32 [01:38<01:26,  8.67s/it, est. speed input: 38.76 toks/s, output: 699.92 toks/s]
+Processed prompts:  72%|███████▏  | 23/32 [02:13<02:27, 16.43s/it, est. speed input: 30.56 toks/s, output: 592.53 toks/s]2026-12-15T21:32:10+08:00
+   3024  3564       16:01 bash
+   3033 41680       16:01 python
+100 %, 36939 MiB
+76448
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▌  | 24/32 [02:34<02:22, 17.78s/it, est. speed input: 27.59 toks/s, output: 587.22 toks/s]
+Processed prompts:  78%|███████▊  | 25/32 [02:40<01:39, 14.25s/it, est. speed input: 28.23 toks/s, output: 640.55 toks/s]2026-12-15T21:32:40+08:00
+   3024  3564       16:31 bash
+   3033 41680       16:31 python
+100 %, 36939 MiB
+76448
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▌  | 24/32 [02:34<02:22, 17.78s/it, est. speed input: 27.59 toks/s, output: 587.22 toks/s]
+Processed prompts:  78%|███████▊  | 25/32 [02:40<01:39, 14.25s/it, est. speed input: 28.23 toks/s, output: 640.55 toks/s]2026-12-15T21:33:10+08:00
+   3024  3564       17:01 bash
+   3033 41680       17:01 python
+100 %, 36939 MiB
+77592
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]2026-12-15T21:33:40+08:00
+   3024  3564       17:31 bash
+   3033 41680       17:31 python
+100 %, 36939 MiB
+78084
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+:   9%|▉         | 3/32 [00:28<03:16,  6.77s/it, est. speed input: 20.17 toks/s, output: 252.56 toks/s]
+Processed prompts:  12%|█▎        | 4/32 [00:32<02:41,  5.76s/it, est. speed input: 20.87 toks/s, output: 303.30 toks/s]2026-12-15T21:34:10+08:00
+   3024  3564       18:01 bash
+   3033 41680       18:01 python
+100 %, 36939 MiB
+78588
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+|██▏       | 7/32 [00:48<02:21,  5.67s/it, est. speed input: 19.39 toks/s, output: 409.46 toks/s]
+Processed prompts:  25%|██▌       | 8/32 [00:51<01:57,  4.88s/it, est. speed input: 20.15 toks/s, output: 460.43 toks/s]2026-12-15T21:34:40+08:00
+   3024  3564       18:31 bash
+   3033 41680       18:31 python
+100 %, 36939 MiB
+78715
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+|██▌       | 8/32 [00:51<01:57,  4.88s/it, est. speed input: 20.15 toks/s, output: 460.43 toks/s]
+Processed prompts:  28%|██▊       | 9/32 [01:14<03:56, 10.29s/it, est. speed input: 18.11 toks/s, output: 392.90 toks/s]2026-12-15T21:35:10+08:00
+   3024  3564       19:01 bash
+   3033 41680       19:01 python
+100 %, 36939 MiB
+78715
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+|██▌       | 8/32 [00:51<01:57,  4.88s/it, est. speed input: 20.15 toks/s, output: 460.43 toks/s]
+Processed prompts:  28%|██▊       | 9/32 [01:14<03:56, 10.29s/it, est. speed input: 18.11 toks/s, output: 392.90 toks/s]2026-12-15T21:35:40+08:00
+   3024  3564       19:31 bash
+   3033 41680       19:31 python
+100 %, 36939 MiB
+78845
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�█▊       | 9/32 [01:14<03:56, 10.29s/it, est. speed input: 18.11 toks/s, output: 392.90 toks/s]
+Processed prompts:  31%|███▏      | 10/32 [02:31<11:18, 30.86s/it, est. speed input: 10.26 toks/s, output: 249.88 toks/s]2026-12-15T21:36:10+08:00
+   3024  3564       20:01 bash
+   3033 41680       20:01 python
+100 %, 36939 MiB
+79235
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�█▊      | 12/32 [02:55<07:09, 21.48s/it, est. speed input: 11.69 toks/s, output: 320.40 toks/s]
+Processed prompts:  41%|████      | 13/32 [02:56<04:50, 15.31s/it, est. speed input: 13.77 toks/s, output: 372.66 toks/s]2026-12-15T21:36:40+08:00
+   3024  3564       20:31 bash
+   3033 41680       20:31 python
+100 %, 36939 MiB
+79367
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��█      | 13/32 [02:56<04:50, 15.31s/it, est. speed input: 13.77 toks/s, output: 372.66 toks/s]
+Processed prompts:  44%|████▍     | 14/32 [03:30<06:16, 20.94s/it, est. speed input: 12.39 toks/s, output: 364.26 toks/s]2026-12-15T21:37:10+08:00
+   3024  3564       21:01 bash
+   3033 41680       21:01 python
+100 %, 36939 MiB
+79899
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��▎    | 17/32 [03:54<02:51, 11.43s/it, est. speed input: 13.83 toks/s, output: 475.29 toks/s]
+Processed prompts:  56%|█████▋    | 18/32 [04:00<02:14,  9.61s/it, est. speed input: 14.70 toks/s, output: 514.50 toks/s]2026-12-15T21:37:40+08:00
+   3024  3564       21:31 bash
+   3033 41680       21:31 python
+100 %, 36939 MiB
+80441
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�▌   | 21/32 [04:28<01:43,  9.38s/it, est. speed input: 16.51 toks/s, output: 603.15 toks/s]
+Processed prompts:  69%|██████▉   | 22/32 [04:28<01:06,  6.64s/it, est. speed input: 17.62 toks/s, output: 651.67 toks/s]2026-12-15T21:38:10+08:00
+   3024  3564       22:01 bash
+   3033 41680       22:01 python
+100 %, 36939 MiB
+80579
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��   | 22/32 [04:28<01:06,  6.64s/it, est. speed input: 17.62 toks/s, output: 651.67 toks/s]
+Processed prompts:  72%|███████▏  | 23/32 [04:38<01:08,  7.58s/it, est. speed input: 17.60 toks/s, output: 677.68 toks/s]2026-12-15T21:38:40+08:00
+   3024  3564       22:32 bash
+   3033 41680       22:31 python
+100 %, 36941 MiB
+82003
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]2026-12-15T21:39:10+08:00
+   3024  3564       23:02 bash
+   3033 41680       23:02 python
+100 %, 36941 MiB
+83265
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�█▏      | 10/32 [00:31<00:52,  2.40s/it, est. speed input: 46.02 toks/s, output: 661.85 toks/s]
+Processed prompts:  34%|███▍      | 11/32 [00:33<00:50,  2.41s/it, est. speed input: 45.51 toks/s, output: 707.15 toks/s]2026-12-15T21:39:41+08:00
+   3024  3564       23:32 bash
+   3033 41680       23:32 python
+100 %, 36941 MiB
+84189
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��▎    | 17/32 [00:56<00:44,  2.99s/it, est. speed input: 53.88 toks/s, output: 873.82 toks/s]
+Processed prompts:  56%|█████▋    | 18/32 [01:01<00:51,  3.70s/it, est. speed input: 52.82 toks/s, output: 882.22 toks/s]2026-12-15T21:40:11+08:00
+   3024  3564       24:02 bash
+   3033 41680       24:02 python
+100 %, 36941 MiB
+84595
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�▎   | 20/32 [01:19<01:08,  5.74s/it, est. speed input: 47.39 toks/s, output: 848.43 toks/s]
+Processed prompts:  66%|██████▌   | 21/32 [01:33<01:29,  8.12s/it, est. speed input: 41.51 toks/s, output: 803.02 toks/s]2026-12-15T21:40:41+08:00
+   3024  3564       24:32 bash
+   3033 41680       24:32 python
+100 %, 36941 MiB
+85145
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▌  | 24/32 [01:52<00:55,  6.93s/it, est. speed input: 39.66 toks/s, output: 883.97 toks/s]
+Processed prompts:  78%|███████▊  | 25/32 [01:55<00:39,  5.69s/it, est. speed input: 41.00 toks/s, output: 939.96 toks/s]2026-12-15T21:41:11+08:00
+   3024  3564       25:02 bash
+   3033 41680       25:02 python
+100 %, 36941 MiB
+85145
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▌  | 24/32 [01:52<00:55,  6.93s/it, est. speed input: 39.66 toks/s, output: 883.97 toks/s]
+Processed prompts:  78%|███████▊  | 25/32 [01:55<00:39,  5.69s/it, est. speed input: 41.00 toks/s, output: 939.96 toks/s]2026-12-15T21:41:41+08:00
+   3024  3564       25:32 bash
+   3033 41680       25:32 python
+100 %, 36941 MiB
+85425
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�� | 26/32 [02:40<01:45, 17.56s/it, est. speed input: 30.97 toks/s, output: 753.02 toks/s]
+Processed prompts:  84%|████████▍ | 27/32 [02:57<01:26, 17.31s/it, est. speed input: 29.78 toks/s, output: 759.63 toks/s]2026-12-15T21:42:11+08:00
+   3024  3564       26:02 bash
+   3033 41680       26:02 python
+100 %, 36941 MiB
+86427
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]2026-12-15T21:42:41+08:00
+   3024  3564       26:32 bash
+   3033 41680       26:32 python
+100 %, 36941 MiB
+87298
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+9%|█▉        | 6/32 [00:30<01:56,  4.47s/it, est. speed input: 48.11 toks/s, output: 397.45 toks/s]
+Processed prompts:  22%|██▏       | 7/32 [00:33<01:34,  3.78s/it, est. speed input: 50.90 toks/s, output: 456.39 toks/s]2026-12-15T21:43:11+08:00
+   3024  3564       27:02 bash
+   3033 41680       27:02 python
+100 %, 36941 MiB
+88077
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��█      | 13/32 [00:40<00:31,  1.68s/it, est. speed input: 63.66 toks/s, output: 841.57 toks/s]
+Processed prompts:  44%|████▍     | 14/32 [00:51<01:15,  4.20s/it, est. speed input: 54.57 toks/s, output: 753.21 toks/s]2026-12-15T21:43:41+08:00
+   3024  3564       27:32 bash
+   3033 41680       27:32 python
+100 %, 36941 MiB
+88609
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��▎    | 17/32 [01:12<01:15,  5.04s/it, est. speed input: 45.68 toks/s, output: 760.59 toks/s]
+Processed prompts:  56%|█████▋    | 18/32 [01:13<00:56,  4.06s/it, est. speed input: 46.96 toks/s, output: 820.09 toks/s]2026-12-15T21:44:11+08:00
+   3024  3564       28:02 bash
+   3033 41680       28:02 python
+100 %, 36941 MiB
+88879
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▉    | 19/32 [01:47<02:46, 12.84s/it, est. speed input: 33.28 toks/s, output: 637.93 toks/s]
+Processed prompts:  62%|██████▎   | 20/32 [01:53<02:08, 10.74s/it, est. speed input: 32.57 toks/s, output: 678.15 toks/s]2026-12-15T21:44:41+08:00
+   3024  3564       28:32 bash
+   3033 41680       28:32 python
+100 %, 36941 MiB
+89289
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��   | 22/32 [02:10<01:34,  9.44s/it, est. speed input: 30.35 toks/s, output: 727.92 toks/s]
+Processed prompts:  72%|███████▏  | 23/32 [02:17<01:17,  8.64s/it, est. speed input: 30.89 toks/s, output: 762.33 toks/s]2026-12-15T21:45:11+08:00
+   3024  3564       29:02 bash
+   3033 41680       29:02 python
+100 %, 36941 MiB
+89427
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▏  | 23/32 [02:17<01:17,  8.64s/it, est. speed input: 30.89 toks/s, output: 762.33 toks/s]
+Processed prompts:  75%|███████▌  | 24/32 [02:39<01:42, 12.82s/it, est. speed input: 27.18 toks/s, output: 724.63 toks/s]2026-12-15T21:45:41+08:00
+   3024  3564       29:32 bash
+   3033 41680       29:32 python
+100 %, 36941 MiB
+89427
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▏  | 23/32 [02:17<01:17,  8.64s/it, est. speed input: 30.89 toks/s, output: 762.33 toks/s]
+Processed prompts:  75%|███████▌  | 24/32 [02:39<01:42, 12.82s/it, est. speed input: 27.18 toks/s, output: 724.63 toks/s]2026-12-15T21:46:11+08:00
+   3024  3564       30:02 bash
+   3033 41680       30:02 python
+100 %, 36941 MiB
+90711
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]2026-12-15T21:46:41+08:00
+   3024  3564       30:32 bash
+   3033 41680       30:32 python
+100 %, 36941 MiB
+90711
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]2026-12-15T21:47:11+08:00
+   3024  3564       31:02 bash
+   3033 41680       31:02 python
+100 %, 36941 MiB
+91834
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+|██▌       | 8/32 [00:53<01:21,  3.41s/it, est. speed input: 28.37 toks/s, output: 510.51 toks/s]
+Processed prompts:  28%|██▊       | 9/32 [01:01<01:47,  4.67s/it, est. speed input: 28.06 toks/s, output: 520.36 toks/s]2026-12-15T21:47:41+08:00
+   3024  3564       31:32 bash
+   3033 41680       31:32 python
+100 %, 36941 MiB
+93152
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+��▋    | 18/32 [01:20<00:26,  1.90s/it, est. speed input: 39.05 toks/s, output: 971.72 toks/s]
+Processed prompts:  59%|█████▉    | 19/32 [01:30<00:55,  4.30s/it, est. speed input: 35.97 toks/s, output: 935.13 toks/s]2026-12-15T21:48:11+08:00
+   3024  3564       32:02 bash
+   3033 41680       32:02 python
+100 %, 36941 MiB
+93288
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▉    | 19/32 [01:30<00:55,  4.30s/it, est. speed input: 35.97 toks/s, output: 935.13 toks/s]
+Processed prompts:  62%|██████▎   | 20/32 [01:40<01:13,  6.10s/it, est. speed input: 33.38 toks/s, output: 909.41 toks/s]2026-12-15T21:48:41+08:00
+   3024  3564       32:32 bash
+   3033 41680       32:32 python
+100 %, 36941 MiB
+93424
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�▎   | 20/32 [01:40<01:13,  6.10s/it, est. speed input: 33.38 toks/s, output: 909.41 toks/s]
+Processed prompts:  66%|██████▌   | 21/32 [02:17<02:48, 15.30s/it, est. speed input: 25.51 toks/s, output: 734.02 toks/s]2026-12-15T21:49:11+08:00
+   3024  3564       33:02 bash
+   3033 41680       33:02 python
+100 %, 36941 MiB
+93560
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+�▌   | 21/32 [02:17<02:48, 15.30s/it, est. speed input: 25.51 toks/s, output: 734.02 toks/s]
+Processed prompts:  69%|██████▉   | 22/32 [02:32<02:30, 15.06s/it, est. speed input: 23.82 toks/s, output: 730.04 toks/s]2026-12-15T21:49:41+08:00
+   3024  3564       33:32 bash
+   3033 41680       33:32 python
+100 %, 36941 MiB
+93974
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▌  | 24/32 [03:14<02:18, 17.27s/it, est. speed input: 21.66 toks/s, output: 694.25 toks/s]
+Processed prompts:  78%|███████▊  | 25/32 [03:28<01:54, 16.31s/it, est. speed input: 20.89 toks/s, output: 711.03 toks/s]2026-12-15T21:50:11+08:00
+   3024  3564       34:02 bash
+   3033 41680       34:02 python
+100 %, 36941 MiB
+93974
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▌  | 24/32 [03:14<02:18, 17.27s/it, est. speed input: 21.66 toks/s, output: 694.25 toks/s]
+Processed prompts:  78%|███████▊  | 25/32 [03:28<01:54, 16.31s/it, est. speed input: 20.89 toks/s, output: 711.03 toks/s]2026-12-15T21:50:41+08:00
+   3024  3564       34:32 bash
+   3033 41680       34:32 python
+100 %, 36941 MiB
+95262
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+
+Processed prompts:   0%|          | 0/32 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]2026-12-15T21:51:11+08:00
+   3024  3564       35:02 bash
+   3033 41680       35:02 python
+100 %, 36941 MiB
+97574
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+▎    | 17/32 [00:41<00:14,  1.05it/s, est. speed input: 63.02 toks/s, output: 1160.39 toks/s]
+Processed prompts:  56%|█████▋    | 18/32 [00:43<00:17,  1.24s/it, est. speed input: 67.68 toks/s, output: 1196.08 toks/s]2026-12-15T21:51:41+08:00
+   3024  3564       35:33 bash
+   3033 41680       35:33 python
+100 %, 36941 MiB
+98678
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+ | 25/32 [01:10<00:21,  3.06s/it, est. speed input: 63.29 toks/s, output: 1263.45 toks/s]
+Processed prompts:  81%|████████▏ | 26/32 [01:15<00:20,  3.36s/it, est. speed input: 63.23 toks/s, output: 1283.18 toks/s]2026-12-15T21:52:12+08:00
+   3024  3564       36:03 bash
+   3033 41680       36:03 python
+100 %, 36941 MiB
+98819
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+ | 26/32 [01:15<00:20,  3.36s/it, est. speed input: 63.23 toks/s, output: 1283.18 toks/s]
+Processed prompts:  84%|████████▍ | 27/32 [01:22<00:23,  4.60s/it, est. speed input: 59.50 toks/s, output: 1257.09 toks/s]2026-12-15T21:52:42+08:00
+   3024  3564       36:33 bash
+   3033 41680       36:33 python
+100 %, 36941 MiB
+99244
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl selection.jsonl teacher.json
+ 29/32 [01:55<00:28,  9.34s/it, est. speed input: 46.00 toks/s, output: 1080.59 toks/s]
+Processed prompts:  94%|█████████▍| 30/32 [01:58<00:14,  7.26s/it, est. speed input: 46.47 toks/s, output: 1152.60 toks/s]2026-12-15T21:53:12+08:00
+   3024  3564       37:03 bash
+   3033 41680       37:03 python
+0 %, 14 MiB
+100431
+branches.jsonl cache candidates.jsonl config.json consequence.json fork.json forks.jsonl metrics.json selection.jsonl solve.json teacher.json
+ineCore pid=3764) INFO 12-15 21:53:01 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=3764) INFO 12-15 21:53:01 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+2026-12-15T21:53:42+08:00
+0
+ process EngineCore
+(EngineCore pid=3764) INFO 12-15 21:53:01 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=3764) INFO 12-15 21:53:01 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=3764) INFO 12-15 21:53:01 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=3764) INFO 12-15 21:53:01 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+2026-12-15T21:53:13+08:00

@@ -1,0 +1,13 @@
+problem_id,step,generated_prefix,full_kl,token_id,token,p_bf16,q_unpacked_math_w3
+math_train/3812,10,"'<think>\nOkay, so I need to find'",6.667669045167083,400,' $',0.9220296335634375,0.0005527785289587537
+math_train/3812,10,"'<think>\nOkay, so I need to find'",6.667669045167083,279,' the',0.07568480120224867,0.9994470261580558
+math_train/3211,14,"'<think>\nOkay, so I need to figure out how many possible'",5.6170437304679375,7546,' integer',0.9622740502964168,0.0024723170868008537
+math_train/3211,14,"'<think>\nOkay, so I need to figure out how many possible'",5.6170437304679375,2750,' values',0.03731141401726618,0.997403899459542
+math_train/6733,16,"'<think>\nOkay, so I need to solve for p in this equation where'",5.012015131845331,678,' all',0.6035850334240997,0.00022026741960089874
+math_train/6733,16,"'<think>\nOkay, so I need to solve for p in this equation where'",5.012015131845331,1052,' there',0.3660928285153911,0.14650903117980948
+math_train/6733,16,"'<think>\nOkay, so I need to solve for p in this equation where'",5.012015131845331,5248,' multiple',0.030050729324905098,0.8431012628863386
+math_train/5527,6,"'<think>\nOkay, so'",4.552989188144747,358,' I',0.4990615844412021,0.9929765734347608
+math_train/5527,6,"'<think>\nOkay, so'",4.552989188144747,20391,' Vin',0.4990615844412021,2.734304911987178e-05
+math_train/5527,6,"'<think>\nOkay, so'",4.552989188144747,279,' the',0.0015884036272351455,0.006690623523136916
+math_train/3349,14,"'<think>\nOkay, so I need to find the length of GP'",2.813401510263425,304,' in',0.8175742955654827,0.017986086897649595
+math_train/3349,14,"'<think>\nOkay, so I need to find the length of GP'",2.813401510263425,11,"','",0.18242548350276586,0.9820070709470425

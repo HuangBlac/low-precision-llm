@@ -106,7 +106,7 @@ docker run --rm --pull=never --gpus all --pid=host \
   -v "$run_dir:/workspace" -w /workspace "$(cat eco-a100.image-id)" bash run.sh
 ```
 
-发布目录自带[一键启动脚本](../../scripts/deploy/start-a100)。例如将整套文件放入 `/mnt/eco-a100`，并将已有的 `/mnt/runs` 用作结果父目录后，以下一条命令会按 ID 复用已加载的镜像；首次使用会先核对归档并导入。验卡与输入校验通过后，脚本立即执行这次实验的七档基线筛查。
+发布目录自带[一键启动脚本](../../archive/deploy/eco/start-a100)。例如将整套文件放入 `/mnt/eco-a100`，并将已有的 `/mnt/runs` 用作结果父目录后，以下一条命令会按 ID 复用已加载的镜像；首次使用会先核对归档并导入。验卡与输入校验通过后，脚本立即执行这次实验的七档基线筛查。
 
 ```bash
 /mnt/eco-a100/start-a100 /mnt/eco-a100 /mnt/runs

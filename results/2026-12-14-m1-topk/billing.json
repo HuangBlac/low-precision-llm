@@ -1,0 +1,19 @@
+{
+  "currency": "CNY",
+  "spec": "ecs.c2.base",
+  "auto_renew": false,
+  "summary": {
+    "addCpuCost": 0,
+    "addDiskCost": 0,
+    "addMemoryCost": 0,
+    "bandwidthCost": 0,
+    "diskKeeppedCost": 0.0002,
+    "otherCost": 0,
+    "refundCost": 0.1828,
+    "renewCost": 0,
+    "rentCost": 0.2007,
+    "totalCost": 0.0181
+  },
+  "running_after": 0,
+  "kept_disks_after": 0
+}

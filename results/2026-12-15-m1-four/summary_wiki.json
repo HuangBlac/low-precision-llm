@@ -1,0 +1,18 @@
+{
+  "num_problems": 64,
+  "correct_complete_rate": 0.109375,
+  "unclosed_truncation_rate": 0.8125,
+  "post_think_truncation_rate": 0.046875,
+  "repetition_loop_rate": 0.921875,
+  "intermediate_correct_but_failed_rate": 0.3125,
+  "hedge_count_mean": 81.375,
+  "mean_tokens": 15143.296875,
+  "p50_tokens": 16384.0,
+  "p95_tokens": 16384.0,
+  "wall_time_s": 1198.1536043669998,
+  "throughput_tok_s": 808.8871046813949,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "cuda": "13.0",
+  "quantization_backend": "humming",
+  "checkpoint": "/root/w4/wiki"
+}

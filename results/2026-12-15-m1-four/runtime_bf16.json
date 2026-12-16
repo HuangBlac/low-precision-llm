@@ -1,0 +1,12 @@
+{
+  "methods": {
+    "UnquantizedEmbeddingMethod": 2,
+    "UnquantizedLinearMethod": 144
+  },
+  "device": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0",
+  "model": "Qwen3ForCausalLM",
+  "backend": null,
+  "weight_manifest": "5ad3de3a6369732946b1944606ace70ad4ed7e2bfdf3e6c7e821c87a69105b28"
+}

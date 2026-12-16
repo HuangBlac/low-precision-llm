@@ -1,0 +1,47 @@
+20:37:45 ops/warm.sh 0.09
+20:40:50 chunks/env.ab 185.45
+20:40:50 chunks/env.aa 185.46
+20:40:50 chunks/env.ac 185.51
+20:44:10 chunks/env.ae 200.11
+20:44:10 chunks/env.ad 200.14
+20:44:10 chunks/env.af 200.22
+20:46:56 chunks/env.ag 165.44
+20:46:56 chunks/env.ah 165.96
+20:46:56 chunks/env.ai 166.04
+20:49:43 chunks/env.aj 167.21
+20:49:44 chunks/env.ak 167.73
+20:49:44 chunks/env.al 167.61
+20:52:27 chunks/env.am 164.39
+20:52:29 chunks/env.an 165.11
+20:52:29 chunks/env.ao 165.15
+20:55:12 chunks/env.ap 164.45
+20:55:14 chunks/env.aq 165.5
+20:55:15 chunks/env.ar 165.54
+20:57:56 chunks/env.as 164.38
+20:58:00 chunks/env.at 165.06
+20:58:00 chunks/env.au 165.2
+20:58:21 chunks/env.aw 21.93
+20:59:05 chunks/env.av 68.51
+21:01:53 chunks/model.bo 164.36
+21:01:53 chunks/model.au 164.6
+21:01:53 chunks/model.at 164.61
+21:04:38 chunks/model.bp 165.15
+21:04:39 chunks/model.bq 166.2
+21:04:39 chunks/model.br 166.26
+21:07:22 chunks/model.bs 164.44
+21:07:25 chunks/model.bt 165.82
+21:07:25 chunks/model.bu 165.87
+21:10:07 chunks/model.bv 164.68
+21:10:10 chunks/model.bw 165.47
+21:10:10 chunks/model.bx 165.45
+21:12:51 chunks/model.by 164.4
+21:12:56 chunks/model.bz 165.46
+21:12:56 chunks/model.ca 165.5
+21:15:36 chunks/model.cb 164.52
+21:15:40 chunks/model.ce 4.38
+21:15:41 chunks/model.cc 165.46
+21:15:41 chunks/model.cd 165.37
+21:15:42 bundle.tar 0.97
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G   67G  120G  36% /
+UPLOAD_DONE
